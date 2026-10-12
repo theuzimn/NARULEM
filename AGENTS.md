@@ -7,12 +7,13 @@ Este arquivo é a constituição curta e permanente para qualquer agente que tra
 Antes de agir:
 
 1. leia este `AGENTS.md`;
-2. leia `docs/PROJECT_STATE.md`;
-3. identifique sua lane de trabalho;
-4. se você for GPT-5.6 Sol, leia `tasks/SOL_CURRENT_TASK.md`;
-5. se você for Codex, leia `tasks/CODEX_CURRENT_TASK.md`;
-6. leia apenas a documentação específica citada pela sua tarefa;
-7. abra apenas os arquivos de código necessários e suas dependências diretas.
+2. leia `docs/AI_CONTEXT.md`;
+3. leia `docs/PROJECT_STATE.md`;
+4. identifique sua lane de trabalho;
+5. se você for GPT-5.6 Sol, leia `tasks/SOL_CURRENT_TASK.md`;
+6. se você for Codex, leia `tasks/CODEX_CURRENT_TASK.md`;
+7. leia apenas a documentação específica citada pela sua tarefa;
+8. abra apenas os arquivos de código necessários e suas dependências diretas.
 
 `tasks/CURRENT_TASK.md` existe apenas como ponte de compatibilidade e aponta para as duas lanes.
 
@@ -29,7 +30,25 @@ Sempre diferencie:
 
 Nunca declare uma feature como implementada apenas porque apareceu em um prompt, documento de visão ou conversa.
 
-## 3. Donos das camadas
+Se chat, documentação e código divergirem, priorize o estado real mais recente do repositório e registre a divergência.
+
+## 3. GitHub é a memória compartilhada
+
+Chats/agentes diferentes NÃO compartilham memória implícita.
+
+Portanto:
+
+- não dependa de “isso foi dito no outro chat”;
+- contexto duradouro vai em `docs/AI_CONTEXT.md`;
+- estado real consolidado vai em `docs/PROJECT_STATE.md`;
+- decisões relevantes vão em `docs/DECISIONS.md`;
+- tarefa atual vai na lane correta;
+- código atual vale mais que lembrança de conversa;
+- use commits/branches quando houver concorrência real.
+
+Detalhes: `docs/CHAT_LANES.md` e `docs/CONCURRENCY_AND_SYNC.md`.
+
+## 4. Donos das camadas
 
 ### GPT-5.6 Sol — lane de programação / lógica / contratos
 
@@ -72,11 +91,12 @@ A tarefa ativa do Codex vive em `tasks/CODEX_CURRENT_TASK.md`.
 
 Codex não deve reimplementar lógica já resolvida pelo Sol.
 
-## 4. Política econômica do Codex
+## 5. Política econômica do Codex
 
 - **Single-agent por padrão.**
 - Não criar/delegar para subagentes salvo pedido explícito ou necessidade real documentada.
 - Não fazer investigação ampla se a tarefa já indicar arquivos, eventos e contratos.
+- Não reler todos os docs por padrão.
 - Não rodar a suíte inteira de testes para uma mudança visual pequena sem motivo.
 - Não criar alternativas paralelas desnecessárias.
 - Não expandir escopo proativamente.
@@ -84,7 +104,7 @@ Codex não deve reimplementar lógica já resolvida pelo Sol.
 
 Objetivo: reduzir leituras, loops de ferramentas e consumo de créditos sem reduzir qualidade.
 
-## 5. Regra anti-duplicação
+## 6. Regra anti-duplicação
 
 Durante uma tarefa, a camada tem dono.
 
@@ -96,7 +116,21 @@ O Sol resolve o contrato; depois a tarefa visual continua.
 
 Se o Sol identificar que uma tarefa é puramente visual/interativa, ele não deve gastar tempo reimplementando essa apresentação: deve preparar contratos/contexto e registrar a missão em `tasks/CODEX_CURRENT_TASK.md`.
 
-## 6. Autoridade de gameplay
+## 7. Regra para vários chats no mesmo projeto
+
+Dois chats não devem editar a mesma área sem coordenação.
+
+Antes de alterar arquivos compartilhados:
+
+- consulte a task da outra lane;
+- identifique owner;
+- evite sobrescrever trabalho em andamento;
+- para mudanças significativas simultâneas, prefira branches `sol/<task>` e `codex/<task>`;
+- se houver sobreposição ou conflito, pare e registre coordenação/BLOCKER.
+
+Detalhes: `docs/CONCURRENCY_AND_SYNC.md`.
+
+## 8. Autoridade de gameplay
 
 O Narulem é multiplayer persistente. Sistemas importantes devem permanecer autoritativos no servidor, incluindo quando aplicável:
 
@@ -114,7 +148,7 @@ O Narulem é multiplayer persistente. Sistemas importantes devem permanecer auto
 
 O cliente apresenta e prediz apenas o necessário para responsividade, sem transformar regra crítica em autoridade local.
 
-## 7. Contratos entre lógica e apresentação
+## 9. Contratos entre lógica e apresentação
 
 Preferir IDs, eventos e estados estáveis.
 
@@ -129,7 +163,7 @@ Exemplos conceituais:
 
 Os nomes exatos devem ser confirmados no código quando ele estiver sincronizado.
 
-## 8. Preservação do projeto
+## 10. Preservação do projeto
 
 - Não reconstruir o projeto do zero sem decisão explícita.
 - Fazer mudanças incrementais.
@@ -138,7 +172,7 @@ Os nomes exatos devem ser confirmados no código quando ele estiver sincronizado
 - Não esconder bugs desabilitando testes.
 - Não afirmar que executou testes/capturas que não executou.
 
-## 9. Direção artística e propriedade intelectual
+## 11. Direção artística e propriedade intelectual
 
 Dead Cells e Castlevania: Symphony of the Night são **referências de qualidade e princípios**, não fontes para cópia.
 
@@ -170,14 +204,14 @@ Não copiar:
 
 Narulem deve manter identidade original.
 
-## 10. Filosofia de teste
+## 12. Filosofia de teste
 
 - Sol: testes de regras, dados, servidor, contratos e regressão lógica.
 - Codex: testes ligados à integração + inspeção visual + capturas quando fizer sentido.
 - Ampliar a suíte somente quando risco/dependência justificar.
 - Um teste passando não substitui inspeção visual para animação/UI/VFX.
 
-## 11. Duas lanes de tarefa
+## 13. Duas lanes de tarefa
 
 O projeto possui duas filas ativas independentes:
 
@@ -195,6 +229,7 @@ Cada tarefa deve informar:
 
 - objetivo;
 - contexto mínimo;
+- owner/lane;
 - o que já está pronto;
 - contratos disponíveis;
 - arquivos/pastas esperados;
@@ -207,8 +242,16 @@ Ao concluir uma tarefa, arquive um resumo em `tasks/archive/` e deixe a respecti
 
 Nunca use uma lane como desculpa para invadir a responsabilidade da outra.
 
-## 12. Documentos permanentes
+## 14. Documentos permanentes
 
-Detalhes vivem em `docs/`. Não transforme este arquivo numa enciclopédia.
+- `docs/AI_CONTEXT.md` — cérebro canônico/contexto geral.
+- `docs/PROJECT_STATE.md` — estado atual real.
+- `docs/IMMUTABLE_RULES.md` — limites fortes.
+- `docs/ARCHITECTURE.md` — arquitetura.
+- `docs/DECISIONS.md` — decisões duradouras.
+- `docs/CHAT_LANES.md` — divisão dos chats/agentes.
+- `docs/CONCURRENCY_AND_SYNC.md` — sincronização/concorrência.
+- `docs/SOL_CODEX_PROTOCOL.md` — handoff entre Sol e Codex.
+- docs específicos de arte, combate e versões conforme necessário.
 
-Atualize `AGENTS.md` somente quando uma regra permanente de como os agentes trabalham mudar.
+Não transforme este arquivo numa enciclopédia. Atualize `AGENTS.md` somente quando uma regra permanente da forma de trabalho mudar.

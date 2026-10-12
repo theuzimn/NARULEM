@@ -8,9 +8,13 @@ Antes de agir:
 
 1. leia este `AGENTS.md`;
 2. leia `docs/PROJECT_STATE.md`;
-3. se houver uma tarefa ativa, leia `tasks/CURRENT_TASK.md`;
-4. leia apenas a documentação específica citada pela tarefa;
-5. abra apenas os arquivos de código necessários e suas dependências diretas.
+3. identifique sua lane de trabalho;
+4. se você for GPT-5.6 Sol, leia `tasks/SOL_CURRENT_TASK.md`;
+5. se você for Codex, leia `tasks/CODEX_CURRENT_TASK.md`;
+6. leia apenas a documentação específica citada pela sua tarefa;
+7. abra apenas os arquivos de código necessários e suas dependências diretas.
+
+`tasks/CURRENT_TASK.md` existe apenas como ponte de compatibilidade e aponta para as duas lanes.
 
 **Não faça varredura do repositório inteiro por padrão.**
 
@@ -27,7 +31,7 @@ Nunca declare uma feature como implementada apenas porque apareceu em um prompt,
 
 ## 3. Donos das camadas
 
-### GPT-5.6 Sol — dono de lógica e contratos
+### GPT-5.6 Sol — lane de programação / lógica / contratos
 
 Responsável principalmente por:
 
@@ -45,7 +49,9 @@ Responsável principalmente por:
 - testes lógicos;
 - refatorações estruturais.
 
-### Codex — especialista cirúrgico de integração visual/interativa
+A tarefa ativa do Sol vive em `tasks/SOL_CURRENT_TASK.md`.
+
+### Codex — lane visual / integração / interação
 
 Responsável principalmente por tarefas que ganham valor ao abrir o jogo, observar e iterar:
 
@@ -61,6 +67,8 @@ Responsável principalmente por tarefas que ganham valor ao abrir o jogo, observ
 - responsividade visual/mobile;
 - integração de assets;
 - revisão visual e capturas.
+
+A tarefa ativa do Codex vive em `tasks/CODEX_CURRENT_TASK.md`.
 
 Codex não deve reimplementar lógica já resolvida pelo Sol.
 
@@ -80,9 +88,13 @@ Objetivo: reduzir leituras, loops de ferramentas e consumo de créditos sem redu
 
 Durante uma tarefa, a camada tem dono.
 
+Sol e Codex não devem executar a mesma implementação em paralelo.
+
 Se Codex precisar de um novo dado/evento vindo da lógica, ele deve **parar e registrar um `BLOCKER`** em vez de alterar silenciosamente servidor, regras de combate ou contratos centrais.
 
 O Sol resolve o contrato; depois a tarefa visual continua.
+
+Se o Sol identificar que uma tarefa é puramente visual/interativa, ele não deve gastar tempo reimplementando essa apresentação: deve preparar contratos/contexto e registrar a missão em `tasks/CODEX_CURRENT_TASK.md`.
 
 ## 6. Autoridade de gameplay
 
@@ -165,11 +177,21 @@ Narulem deve manter identidade original.
 - Ampliar a suíte somente quando risco/dependência justificar.
 - Um teste passando não substitui inspeção visual para animação/UI/VFX.
 
-## 11. Tarefas Codex
+## 11. Duas lanes de tarefa
 
-A única missão ativa deve ficar em `tasks/CURRENT_TASK.md`.
+O projeto possui duas filas ativas independentes:
 
-Uma tarefa deve informar:
+### Lane Sol
+Arquivo: `tasks/SOL_CURRENT_TASK.md`
+
+Usada apenas para programação, lógica, arquitetura, contratos, servidor, dados e testes lógicos.
+
+### Lane Codex
+Arquivo: `tasks/CODEX_CURRENT_TASK.md`
+
+Usada apenas para integração visual/interativa, animações, assets, mapas, UI, HUD, VFX e tarefas locais que exigem observar o jogo rodando.
+
+Cada tarefa deve informar:
 
 - objetivo;
 - contexto mínimo;
@@ -181,7 +203,9 @@ Uma tarefa deve informar:
 - validação necessária;
 - condição de parada.
 
-Ao concluir, mover/copiar a tarefa para `tasks/archive/` com resultado resumido e deixar `CURRENT_TASK.md` sem missão ativa.
+Ao concluir uma tarefa, arquive um resumo em `tasks/archive/` e deixe a respectiva lane como `IDLE` até a próxima missão.
+
+Nunca use uma lane como desculpa para invadir a responsabilidade da outra.
 
 ## 12. Documentos permanentes
 

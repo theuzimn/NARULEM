@@ -1,111 +1,27 @@
-# Task: sincronizar o projeto local do Narulem com este GitHub
+# CURRENT_TASK.md — compatibility pointer
 
-Status: **READY**
-Owner: **CODEX**
-Type: **BOOTSTRAP / REPOSITORY SYNC**
+O Narulem agora possui **duas lanes separadas de trabalho**.
 
-## Objective
+## Programação / lógica
+Use:
 
-Conectar/importar a pasta local atual do jogo Narulem para `theuzimn/NARULEM`, preservando **todo o código/assets locais** e também **todo o cérebro já existente neste repositório**.
+`tasks/SOL_CURRENT_TASK.md`
 
-Esta tarefa é somente de sincronização/versionamento. **Não implementar features e não alterar gameplay.**
+Owner: **GPT-5.6 Sol**
 
-## Already done
+Responsável por lógica, arquitetura, sistemas, servidor, multiplayer, persistência, combate, IA, quests, dados, contratos e testes lógicos.
 
-O GitHub já contém documentação persistente como:
+## Visual / integração
+Use:
 
-- `AGENTS.md`;
-- `docs/PROJECT_STATE.md`;
-- `docs/IMMUTABLE_RULES.md`;
-- `docs/ARCHITECTURE.md`;
-- `docs/SOL_CODEX_PROTOCOL.md`;
-- `docs/GAME_DESIGN.md`;
-- `docs/ART_DIRECTION.md`;
-- `docs/ART_PIPELINE.md`;
-- `docs/COMBAT_CONTRACTS.md`;
-- `docs/BETA_0.4_VISION.md`;
-- `docs/REPOSITORY_SYNC.md`;
-- esta tarefa.
+`tasks/CODEX_CURRENT_TASK.md`
 
-O jogo completo ainda está na pasta local usada no desenvolvimento anterior.
+Owner: **Codex**
 
-## Read first
+Responsável por personagem, armas visuais, animações, ambiente, mapas, menus, HUD, UI/UX, VFX, assets e integração visual/interativa.
 
-1. `AGENTS.md`
-2. `docs/PROJECT_STATE.md`
-3. `docs/REPOSITORY_SYNC.md`
+## Regra
 
-Não leia todos os documentos/artivos do projeto sem necessidade para esta sincronização.
+Este arquivo não deve mais receber a descrição completa das tarefas. Ele existe apenas como ponte de compatibilidade para agentes que ainda procuram `tasks/CURRENT_TASK.md`.
 
-## Required behavior
-
-1. Inspecione o estado Git da pasta local atual.
-2. **Não delete, mova ou sobrescreva a única cópia do projeto sem backup/caminho seguro.**
-3. Se a pasta local tiver histórico Git incompatível ou não estiver conectada a este remoto, prefira o método seguro documentado em `docs/REPOSITORY_SYNC.md`: clone este repo em pasta separada e copie o conteúdo útil do jogo para o clone, preservando o `.git` do clone e o cérebro remoto.
-4. Não copie `.git` antigo para cima do clone.
-5. Não versionar segredos, `.env`, tokens, chaves ou credenciais.
-6. Criar/ajustar `.gitignore` com base nos artefatos reais do projeto.
-7. Não versionar `node_modules`, builds, coverage, test-results ou caches salvo justificativa forte.
-8. Preservar assets realmente necessários ao jogo.
-9. Fazer commit coerente da importação.
-10. Enviar ao branch principal/remoto somente quando o conteúdo estiver consistente.
-
-## Allowed to modify
-
-- metadados Git necessários;
-- `.gitignore`;
-- arquivos de documentação apenas para corrigir conflito inevitável da importação;
-- inclusão dos arquivos reais do projeto no repositório.
-
-## Do not modify
-
-Não alterar intencionalmente:
-
-- lógica de combate;
-- servidor;
-- multiplayer;
-- quests;
-- inventário;
-- balanceamento;
-- sprites;
-- animações;
-- mapas;
-- UI;
-- VFX;
-- assets de jogo;
-- arquitetura funcional.
-
-Não fazer refactor, prettier massivo ou atualização de dependências nesta tarefa.
-
-## Validation
-
-Antes de concluir:
-
-- confirme que o repositório contém o cérebro existente **e** o jogo local;
-- confirme que nenhum segredo conhecido foi incluído;
-- confirme que `git status` está limpo após commit/push;
-- identifique os comandos reais de build/test pelos arquivos do projeto;
-- rode pelo menos a validação mínima segura disponível (por exemplo build/typecheck/test relevante) sem transformar esta tarefa em uma investigação longa;
-- se alguma validação falhar por problema preexistente, registre exatamente a falha; não conserte features fora do escopo.
-
-## Stop condition
-
-Pare quando:
-
-1. o projeto local estiver versionado neste repositório com o cérebro preservado;
-2. o remoto estiver atualizado;
-3. não houver segredo óbvio versionado;
-4. a validação mínima tiver sido executada/registrada;
-5. você tiver produzido um resumo curto do que foi importado e de qualquer problema encontrado.
-
-## Result
-
-Preencher ao terminar:
-
-- pasta final usada pelo Codex;
-- commit/branch enviado;
-- build/test executado e resultado;
-- itens deliberadamente ignorados;
-- blockers ou riscos encontrados.
-
-Depois da conclusão, marque `Status: DONE`. Não inicie nenhuma feature da Beta 0.4 nesta mesma missão.
+Cada agente deve executar **somente a sua própria lane**, salvo instrução explícita em contrário.

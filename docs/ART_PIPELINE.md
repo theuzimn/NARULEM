@@ -170,6 +170,30 @@ Requisitos obrigatórios:
 
 Para armas grandes, a pose de preparação pode deslocar a arma para um dos lados, baixa/diagonal, em vez de manter tudo sobre o eixo central do peito. Os ataques também precisam variar direção, altura e linha de ação; três clips não podem ser apenas o mesmo corte repetido sobre a mesma reta.
 
+### Regra permanente — volumes corporais de clearance/self-collision
+
+Na cena de AUTORIA e VALIDAÇÃO das animações, o corpo deve ser tratado como um conjunto de volumes que não podem ser atravessados. O objetivo é impedir que arma, mãos ou membros “entrem” no personagem para completar uma pose.
+
+Usar proxies simples de colisão/clearance acompanhando o rig, por exemplo:
+
+- cabeça: esfera ou cápsula;
+- tórax/abdômen/pelve: cápsulas ou volumes convexos simples;
+- braços e antebraços: cápsulas por segmento;
+- coxas e canelas: cápsulas por segmento;
+- mãos e pés: volumes simples quando ajudarem a detectar interpenetração;
+- arma/grip: validar a trajetória contra esses volumes.
+
+Regras de aprovação:
+
+- arma não atravessa cabeça, tronco, braços ou pernas;
+- mãos/antebraços não atravessam tórax ou abdômen;
+- braços e pernas não se cruzam de forma impossível dentro do mesmo volume corporal;
+- se um movimento precisar trocar de lado, ele deve contornar o corpo em 3D;
+- qualquer interpenetração evidente em frame stepping reprova o clip;
+- esses volumes são guias de animação e podem ficar invisíveis no render final.
+
+Isto NÃO altera hitbox/hurtbox de gameplay e NÃO exige colisão física no runtime. É uma ferramenta de qualidade do pipeline 3D para evitar bugs visuais antes da pixelização.
+
 ## Animation Lab
 
 Planejado como ferramenta DEV para:

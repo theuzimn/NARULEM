@@ -154,6 +154,22 @@ Isto é uma regra de design/animação do jogo, não uma instrução de uso real
 
 Antes de aprovar uma família, revisar quadro a quadro e perguntar: “se o mesh estivesse cinza, sem VFX e sem nome, ainda daria para reconhecer que tipo de arma está sendo usada pelo movimento?” Se a resposta for não, a animação ainda está genérica demais.
 
+### Regra permanente — trajetória precisa contornar o corpo
+
+Personagem, mãos e arma existem em volume 3D antes da conversão para sprite. Uma animação não pode tratar o corpo como se fosse uma linha sem espessura.
+
+Requisitos obrigatórios:
+
+- arma, mãos e antebraços não podem atravessar barriga, peito, cabeça ou pernas durante a animação;
+- a ida e a volta não devem usar exatamente a mesma linha se isso obrigar o rig a cruzar o torso;
+- ataques amplos precisam ter deslocamento lateral/vertical real, não apenas rotação no mesmo plano estreito em frente ao personagem;
+- preparação, fase ativa e recovery podem ocupar lados/alturas diferentes ao redor do corpo para manter trajetória limpa;
+- tangências em que cabo, mão e torso se fundem visualmente devem ser evitadas;
+- auto-interseção que já existe no 3D deve ser corrigida no 3D, nunca escondida por pixelização, VFX ou motion blur;
+- frame stepping deve confirmar que grip, mãos e lâmina contornam o volume corporal de modo legível na câmera final.
+
+Para armas grandes, a pose de preparação pode deslocar a arma para um dos lados, baixa/diagonal, em vez de manter tudo sobre o eixo central do peito. Os ataques também precisam variar direção, altura e linha de ação; três clips não podem ser apenas o mesmo corte repetido sobre a mesma reta.
+
 ## Animation Lab
 
 Planejado como ferramenta DEV para:

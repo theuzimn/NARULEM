@@ -1,0 +1,61 @@
+{
+  "baselineCommit": "10385b963ad88624578bc43766d4d71162c50fd6",
+  "blender": "5.2.2 LTS",
+  "geometryRigCameraBindings": "unchanged",
+  "otherEightSourcesSha256": {
+    "sword": "d2c1d4f4d61f29494fba04cecf2a9a33c1f2e8b7b394f97931f7abaec58e790f",
+    "dagger": "b6a5ef65fb7c5e7790f03f75052f658bcf446acd493b28faaaedc3b30e43fc46",
+    "scythe": "130e3896710170d358928ea0402cc4e772de2959956534f1ab77722df5fa3649",
+    "axe": "26e00cb044c819c95dd78c3166b790f365d4d1f73250a3777e9f1dfac5e1cf58",
+    "shovel": "205a7b2883297c0affd9d113bcaeb4203c866ed2b4f98f7a0e2c4de6183c7088",
+    "wand": "012fd9559655c916565f27f13f25762c7e35fc445a6e4821c64681e59b2611c0",
+    "staff": "310e9f83d2ad784740590f887cd2edb1d1d50cd9da8e9ebe0688531db886b1d9",
+    "gauntlets": "860396dbc01164ff8c05472631fa6d63f7e597a0dda6232614d399c349880b15"
+  },
+  "maxGripErrorM": 0.00022621003491847752,
+  "maxRearToeTravelM": 4.162334717352218e-07,
+  "frames": 184,
+  "clips": {
+    "stance_idle": {
+      "frames": 24,
+      "fps": 12,
+      "durationS": 2.0,
+      "activeMaxElbowR": 137.11,
+      "guardClosureErrorM": 0.0,
+      "minimumBladeTipZ": 0.3813
+    },
+    "attack_01": {
+      "frames": 40,
+      "fps": 24,
+      "durationS": 1.6666666666666667,
+      "activeMaxElbowR": 161.204,
+      "guardClosureErrorM": 0.0,
+      "minimumBladeTipZ": 0.31532
+    },
+    "attack_02": {
+      "frames": 44,
+      "fps": 24,
+      "durationS": 1.8333333333333333,
+      "activeMaxElbowR": 157.688,
+      "guardClosureErrorM": 0.0,
+      "minimumBladeTipZ": 0.36752
+    },
+    "attack_03": {
+      "frames": 44,
+      "fps": 24,
+      "durationS": 1.8333333333333333,
+      "activeMaxElbowR": 162.164,
+      "guardClosureErrorM": 0.0,
+      "minimumBladeTipZ": 0.20064
+    },
+    "defend_parry_test": {
+      "frames": 32,
+      "fps": 24,
+      "durationS": 1.3333333333333333,
+      "activeMaxElbowR": 93.541,
+      "guardClosureErrorM": 0.0,
+      "minimumBladeTipZ": 0.38731
+    }
+  },
+  "sourceSha256": "1cec119b2d5528ad6e8619bb742c8bc23fdd77c0b1a11b226909eb2f50e105db"
+}

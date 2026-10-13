@@ -1,5 +1,7 @@
 # NARULEM
 
+Prévia visual atual: [espadão piloto Weapon Proxy 03](client/public/art-review/weapon-proxy03/index.html), com comparação ao Proxy 02. [Fonte, processo e limites](docs/WEAPON_PROXY_03_REVIEW.md). POLISH, aprovação estética pendente; somente espadão, sem integração ao gameplay.
+
 **Sincronização de 12/10/2026:** código e assets da Beta 0.4 local importados preservando o cérebro deste repositório. Instruções reais de instalação, execução e validação: [README_GAME.md](README_GAME.md). Node.js 24+, `npm ci`, `npm run dev`; produção: `npm run build` e `npm start`.
 
 Leia `AGENTS.md` → `docs/AI_CONTEXT.md` → `docs/PROJECT_STATE.md` → `tasks/CODEX_CURRENT_TASK.md` (visual) ou `tasks/SOL_CURRENT_TASK.md` (lógica). O arquivo `tasks/CURRENT_TASK.md` é somente um índice das duas lanes. As afirmações de bootstrap ainda pendente abaixo são contexto histórico anterior a esta importação; prevalece a atualização acima.

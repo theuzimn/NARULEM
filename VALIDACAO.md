@@ -1,5 +1,9 @@
 # Validação — NARULEM Beta 0.4
 
+## Espadão piloto Weapon Proxy 03 — 13/10/2026
+
+PASS: fonte Blender reaberta e 184 quadros avaliados; cinco actions do espadão alteradas, geometria/rig/câmera/bindings preservados e hashes das outras oito fontes idênticos à base `10385b9`. Grips com erro máximo 0,226 mm; comprimentos e apoio traseiro preservados. Pixelização/paleta/alpha/enquadramento, cinco atlas e pranchas inspecionados. Player Chromium offline percorreu 184 quadros e verificou controles, tempo real/fase, 1×/0,5×, retenção de pose final e viewport 390 px, sem erros JS. Relatórios reproduzíveis em `client/public/art-review/weapon-proxy03/`; processo/limites em `docs/WEAPON_PROXY_03_REVIEW.md`. Aprovação estética pendente; nenhuma alteração/teste de gameplay nesta missão.
+
 ## Corrida atlética v4 — 12/10/2026
 
 Fonte Blender reaberta:30ossos,curvas,pesos,juntas,comprimentos de pernas,fechamento e enquadramento PASS sem erros/avisos. Pack16quadros/32cores/alpha binário PASS. Todas as16poses inspecionadas; julgamento estético pendente. Prévia offline Chromium conferiu16quadros,pausa/restart/passo/scrub/0,5×/espelho/juntas,sem erros JS; screenshot inspecionada. Build passou, com aviso conhecido de bundle grande. Evidências: `test-results/art-motion-v4/`. Nenhuma bateria histórica repetida ou save real usado.

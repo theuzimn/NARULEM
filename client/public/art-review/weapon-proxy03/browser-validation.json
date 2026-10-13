@@ -1,0 +1,12 @@
+{
+  "offline": true,
+  "clips": 5,
+  "pixelFramesStepped": 184,
+  "sourceAndPixelHashes": "PASS",
+  "nativeTiming": "PASS",
+  "phaseMode": "PASS",
+  "finalPoseHold": "PASS",
+  "controls": "PASS",
+  "mobileOverflow": false,
+  "javascriptErrors": []
+}

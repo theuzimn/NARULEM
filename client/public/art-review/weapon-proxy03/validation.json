@@ -1,0 +1,108 @@
+{
+  "frames": 184,
+  "maxGripErrorM": 0.00022621003491847752,
+  "maxRearToeTravelM": 4.162334717352218e-07,
+  "fixedPaletteColors": 32,
+  "clipping": 0,
+  "source": "art/weapons/proxy01/greatsword.blend",
+  "sourceSha256": "1cec119b2d5528ad6e8619bb742c8bc23fdd77c0b1a11b226909eb2f50e105db",
+  "pixelAtlasSha256": {
+    "stance_idle": "bf0bc888be20ce8ce22c43004c5cdea777fef757fdbd9777bf4389c95092468b",
+    "attack_01": "90eeff3c1d4b0dbdc971270407ee86fccde7654fd56e8e0dfe0618f318ca29f3",
+    "attack_02": "bea7de474468f26176280108154825e2e47708f2139a57a1f1c2d3008fca8261",
+    "attack_03": "ec07e1b9955cfc0afdf3d155fefa31793a14796d1af647a7aca6c1d58499b867",
+    "defend_parry_test": "9ec457d28eba36d257f3aab7ea042d9448cd7ef74f1cc6299436bea0e65bed62"
+  },
+  "comparison": {
+    "stance_idle": {
+      "before": {
+        "handTravelPx": 0.95,
+        "handVsChestTravelPx": 0.5,
+        "handVsChestHorizontalPx": 0.0
+      },
+      "after": {
+        "handTravelPx": 0.37,
+        "handVsChestTravelPx": 0.19,
+        "handVsChestHorizontalPx": 0.19
+      },
+      "durationBeforeS": 2.0,
+      "durationAfterS": 2.0,
+      "maxElbowDegrees": {
+        "R": 137.134,
+        "L": 150.253
+      }
+    },
+    "attack_01": {
+      "before": {
+        "handTravelPx": 29.45,
+        "handVsChestTravelPx": 15.53,
+        "handVsChestHorizontalPx": 9.72
+      },
+      "after": {
+        "handTravelPx": 42.33,
+        "handVsChestTravelPx": 30.39,
+        "handVsChestHorizontalPx": 22.41
+      },
+      "durationBeforeS": 0.889,
+      "durationAfterS": 1.667,
+      "maxElbowDegrees": {
+        "R": 161.204,
+        "L": 149.988
+      }
+    },
+    "attack_02": {
+      "before": {
+        "handTravelPx": 15.76,
+        "handVsChestTravelPx": 7.34,
+        "handVsChestHorizontalPx": 4.99
+      },
+      "after": {
+        "handTravelPx": 33.53,
+        "handVsChestTravelPx": 30.62,
+        "handVsChestHorizontalPx": 19.44
+      },
+      "durationBeforeS": 0.889,
+      "durationAfterS": 1.833,
+      "maxElbowDegrees": {
+        "R": 157.688,
+        "L": 149.988
+      }
+    },
+    "attack_03": {
+      "before": {
+        "handTravelPx": 28.63,
+        "handVsChestTravelPx": 19.48,
+        "handVsChestHorizontalPx": 8.24
+      },
+      "after": {
+        "handTravelPx": 42.24,
+        "handVsChestTravelPx": 27.43,
+        "handVsChestHorizontalPx": 27.43
+      },
+      "durationBeforeS": 0.889,
+      "durationAfterS": 1.833,
+      "maxElbowDegrees": {
+        "R": 162.164,
+        "L": 149.988
+      }
+    },
+    "defend_parry_test": {
+      "before": {
+        "handTravelPx": 10.35,
+        "handVsChestTravelPx": 7.71,
+        "handVsChestHorizontalPx": 3.61
+      },
+      "after": {
+        "handTravelPx": 19.58,
+        "handVsChestTravelPx": 21.48,
+        "handVsChestHorizontalPx": 15.65
+      },
+      "durationBeforeS": 0.889,
+      "durationAfterS": 1.333,
+      "maxElbowDegrees": {
+        "R": 137.102,
+        "L": 149.988
+      }
+    }
+  }
+}

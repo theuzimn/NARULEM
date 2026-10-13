@@ -1,5 +1,15 @@
 # Estado Atual do Narulem
 
+## Weapon Proxy 03 — espadão piloto para aprovação (13/10/2026)
+
+Resposta ao feedback de mãos comprimidas perto do peito: guarda baixa, trajetórias amplas das mãos e extensão real dos braços. Somente o espadão foi alterado, incluindo stance_idle, attack_01/02/03 e defesa coerente com a nova guarda. Ataques de 1,67–1,83 s com preparação e recuperação maiores; tempos apenas visuais. **POLISH, aprovação estética pendente. Parar no piloto.**
+
+Fonte editável `art/weapons/proxy01/greatsword.blend`; cinco atlas/184 quadros, GIFs comparativos e player offline em `client/public/art-review/weapon-proxy03/`. A comparação usa Proxy02 como antes e diferencia tempo real de inspeção por fase. Amplitude horizontal da mão relativa ao peito: 9,72→22,41 px, 4,99→19,44 px e 8,24→27,43 px nos ataques 01/02/03. Cotovelo direito chega a 157,7–162,2°.
+
+Fonte reaberta, estrutura, grips, comprimentos, contatos e fechamento passaram. Outras oito fontes byte a byte idênticas. Atlas/pranchas inspecionados; Chromium offline percorreu 184 quadros, controles e ambos os modos, com 390 px sem overflow e sem erros JS. Servidor, gameplay, saves, catálogo e assets jogáveis preservados. Limites visuais: segundo grip se sobrepõe em algumas poses altas; ataques 01/03 compartilham finalização semelhante. [Revisão completa](WEAPON_PROXY_03_REVIEW.md), [missão arquivada](../tasks/archive/2026-10-13-codex-weapon-proxy03.md). Lane Codex IDLE; propagação exige aprovação e missão posterior.
+
+Branch `codex/weapon-proxy03`, base `10385b9`. Confirmação de envio/limpeza registrada no fechamento da missão.
+
 ## Weapon Proxy 02 — entregue no GitHub; limpeza local bloqueada (13/10/2026)
 
 Missão visual: 22 clips revisados nas nove famílias, incluindo todos os attack_03, doze secundários e a guarda do espadão. Outros 23 clips preservados com curvas idênticas à entrega 01. Fontes editadas incrementalmente em `art/weapons/proxy01/`; geometria, rig, materiais, câmera e bindings conservados. Personagem inteiro participa da preparação, transferência e recuperação; manoplas incluem impulso pelo calcanhar traseiro com ponta apoiada.

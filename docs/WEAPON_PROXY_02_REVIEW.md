@@ -1,5 +1,7 @@
 # Weapon Proxy 02 — corpo conduzindo a arma
 
+**Continuidade 03:** o feedback do usuário apontou mãos ainda próximas demais do peito. A revisão seguinte usa somente o espadão como piloto; ver [WEAPON_PROXY_03_REVIEW.md](WEAPON_PROXY_03_REVIEW.md). A fonte `greatsword.blend` foi incrementada. Os hashes e testes deste relatório descrevem o commit histórico `df815a895e2b3d82e8cf664244828dbd37f2f4b8`; os exports 02 permanecem como comparação.
+
 Revisão incremental das fontes entregues em Weapon Proxy 01. Candidatos em **POLISH, aprovação estética pendente**. A missão trata somente de animação e revisão pixelada; não altera gameplay.
 
 ## Resultado e escopo

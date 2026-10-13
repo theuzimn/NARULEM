@@ -1,0 +1,42 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NARULEM · Espadão piloto 03</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:24px;background:#101720;color:#edf1f5;font:16px/1.5 system-ui}main{max-width:1120px;margin:auto}h1{font-size:28px;margin:0}p{color:#b4c3d3;margin:8px 0 18px}.tag{color:#f1c67c}nav{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:18px 0}label{display:grid;gap:4px;font-size:14px}select,button{font:inherit;color:inherit;background:#253243;border:1px solid #526175;border-radius:6px;padding:9px;min-height:44px}button{cursor:pointer}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}article{min-width:0;border:1px solid #34475a;background:#18202b;border-radius:8px;overflow:hidden}h2{font-size:17px;padding:12px 16px;margin:0}.readout{padding:8px 16px;color:#b4c3d3;font-variant-numeric:tabular-nums;font-size:14px}canvas{width:100%;aspect-ratio:144/128;image-rendering:pixelated;display:block}.slider{display:flex;align-items:center;gap:12px;margin:16px 0}input[type=range]{width:100%}#evidence{border-top:1px solid #34475a;padding-top:14px}#error{color:#ff9c92}.toggle{display:flex;align-items:center;gap:8px}input[type=checkbox]{width:20px;height:20px}#board{width:100%;image-rendering:pixelated}summary{cursor:pointer;padding:12px 0}small{color:#b4c3d3}@media(max-width:600px){body{padding:12px}.pair{gap:6px}h1{font-size:22px}h2,.readout{padding:8px;font-size:12px}nav{gap:8px}nav label{max-width:100%}select{max-width:100%}}
+</style><main>
+<span class="tag">POLISH · aprovação estética pendente</span><h1>Espadão · mãos em movimento</h1>
+<p>Piloto 03: guarda baixa, braços com alcance e recuperação longa. As outras oito famílias aguardam uma missão posterior.</p>
+<nav>
+<label>Animação<select id="clip"></select></label>
+<label>Comparação<select id="mode"><option value="native">Tempo real · cada animação no seu ritmo</option><option value="phase">Mesma fase · diagnóstico de poses</option></select></label>
+<label>Velocidade<select id="speed"><option value="1">1×</option><option value=".5">0,5×</option></select></label>
+<button id="play">Pausar</button><button id="restart">Reiniciar</button>
+<label class="toggle"><input type="checkbox" id="trails">Percurso das mãos</label>
+</nav>
+<p id="timing"></p><div id="error" role="alert"></div>
+<div class="pair"><article><h2>Antes · Proxy 02</h2><canvas id="before" width="576" height="512"></canvas><div class="readout" id="beforeText"></div></article><article><h2>Piloto · Proxy 03</h2><canvas id="after" width="576" height="512"></canvas><div class="readout" id="afterText"></div></article></div>
+<div class="slider"><button id="prev" aria-label="Quadro anterior">←</button><input aria-label="Posição na comparação" id="frame" type="range" min="0" max="1000" value="0"><button id="next" aria-label="Próximo quadro">→</button></div>
+<div id="evidence"></div><details><summary>Poses e braços, alinhados por fase</summary><img id="board" alt="Comparação de poses do espadão e marcação das mãos"></details>
+<p><small>Pixelização 144 × 128, câmera e paleta preservadas. Tempo visual de autoria; nenhuma alteração de combate, dano ou servidor. Medidas ajudam a revisão e não aprovam a estética.</small></p>
+</main><script>
+const DATA=__DATA__;
+const $=id=>document.getElementById(id),images=new Map();
+let current,elapsed=0,playing=true,last=0;
+for(const c of DATA.clips){const o=document.createElement('option');o.value=c.name;o.textContent=c.name;$('clip').append(o);for(const s of [c.before,c.after])if(!images.has(s.atlas)){const i=new Image();i.onerror=()=>$('error').textContent='Falha ao abrir '+s.atlas;i.src=s.atlas;images.set(s.atlas,i)}}
+const duration=c=>c.frames/c.fps;
+function total(){return Math.max(duration(current.before),duration(current.after))}
+function choose(){current=DATA.clips.find(c=>c.name===$('clip').value);elapsed=0;playing=true;$('play').textContent='Pausar';$('board').src=current.name+'-poses.png';const m=current.metrics;$('evidence').textContent=`Percurso da mão em relação ao peito: ${m.before.handVsChestTravelPx} → ${m.after.handVsChestTravelPx} px. Extensão máxima do cotovelo direito: ${Math.round(m.maxElbowDegrees.R)}°. (180° = braço reto.)`;draw()}
+function index(c){const phase=$('mode').value==='phase';return Math.min(c.frames-1,Math.max(0,Math.floor(phase?elapsed/total()*c.frames:elapsed*c.fps)))}
+function drawSide(side){const c=current[side],i=index(c),canvas=$(side),ctx=canvas.getContext('2d');ctx.setTransform(4,0,0,4,0,0);ctx.imageSmoothingEnabled=false;ctx.fillStyle='#18202b';ctx.fillRect(0,0,144,128);const img=images.get(c.atlas);if(img.complete&&img.naturalWidth)ctx.drawImage(img,i%c.cols*144,(c.offsetRow+Math.floor(i/c.cols))*128,144,128,0,0,144,128);
+ if($('trails').checked){for(const [suffix,color] of [['R','#f3c565'],['L','#78d7f0']]){ctx.lineWidth=.65;ctx.strokeStyle=color;ctx.globalAlpha=.5;ctx.beginPath();c.joints.forEach((j,n)=>{const p=j['grip'+suffix];n?ctx.lineTo(...p):ctx.moveTo(...p)});ctx.stroke();ctx.globalAlpha=1;ctx.lineWidth=1;ctx.beginPath();['shoulder','elbow','hand','grip'].forEach((k,n)=>{const p=c.joints[i][k+suffix];n?ctx.lineTo(...p):ctx.moveTo(...p)});ctx.stroke();const p=c.joints[i]['grip'+suffix];ctx.fillStyle=color;ctx.fillRect(p[0]-1,p[1]-1,3,3)}}
+ $(side+'Text').textContent=`Quadro ${i+1}/${c.frames} · ${c.fps} fps · ${duration(c).toFixed(2)} s${side==='after'?' · cotovelo '+Math.round(c.elbowDegrees[i].R)+'°':''}`;
+}
+function draw(){if(!current)return;drawSide('before');drawSide('after');$('frame').value=Math.min(1000,elapsed/total()*1000);$('timing').textContent=$('mode').value==='native'?'Tempo real: o antes segura a pose final enquanto o piloto termina. O golpe 03 tem preparação e retorno mais longos.':'Mesma fase: comparação de poses. A velocidade do antes é ajustada aqui; este modo não compara o ritmo original.';window.__PROXY03__={clip:current.name,before:index(current.before),after:index(current.after),elapsed,playing,mode:$('mode').value}}
+$('clip').onchange=choose;$('mode').onchange=()=>{elapsed=0;draw()};$('trails').onchange=draw;
+$('play').onclick=()=>{playing=!playing;$('play').textContent=playing?'Pausar':'Reproduzir';draw()};
+$('restart').onclick=()=>{elapsed=0;playing=true;$('play').textContent='Pausar';draw()};
+$('frame').oninput=()=>{playing=false;$('play').textContent='Reproduzir';elapsed=Number($('frame').value)/1000*total();draw()};
+function step(sign){playing=false;$('play').textContent='Reproduzir';const n=current.after.frames;elapsed=Math.max(0,Math.min(total(),elapsed+sign*total()/n));draw()}
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+function tick(now){if(last&&playing){elapsed+=Math.min(.1,(now-last)/1000)*Number($('speed').value);if(elapsed>=total()){if(current.after.loop)elapsed%=total();else{elapsed=total();playing=false;$('play').textContent='Reproduzir'}}}last=now;draw();requestAnimationFrame(tick)}
+$('clip').value=DATA.clips.some(c=>c.name==='attack_03')?'attack_03':DATA.clips[0].name;choose();requestAnimationFrame(tick);
+</script></html>

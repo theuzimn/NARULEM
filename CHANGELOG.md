@@ -1,5 +1,11 @@
 # Changelog
 
+## ART — Weapon Proxy 03 — 13/10/2026
+
+- Piloto exclusivo do espadão: guarda baixa, percursos amplos das mãos, extensão de braços e preparação/recuperação mais longas em três ataques; defesa ajustada à nova guarda.
+- Fonte Blender incremental e comparação pixelada 02/03, com tempo real, inspeção por fase e percurso das mãos. Ainda POLISH; aprovação estética pendente.
+- Outras oito famílias e gameplay preservados. Processo e validação em `docs/WEAPON_PROXY_03_REVIEW.md`.
+
 ## ART — corrida atlética v4 — 12/10/2026
 
 - Refinamento original de apoio/propulsão/recuperação de perna, braços e estabilidade do tronco, mantendo postura humana e16f/24fps.

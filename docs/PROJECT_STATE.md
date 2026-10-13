@@ -1,5 +1,13 @@
 # Estado Atual do Narulem
 
+## Fluxo vigente — alterações remotas e prévias no chat (12/10/2026)
+
+Após o bootstrap, o usuário determinou que as próximas alterações sejam feitas no GitHub, sem continuar o desenvolvimento no notebook por falta de espaço. O repositório remoto passa a ser a referência; os caminhos locais abaixo descrevem somente a importação já concluída.
+
+A regra permanente está no AGENTS.md: edição pelas ferramentas GitHub, execução em ambiente remoto quando disponível, prévias no chat para aprovação e nenhuma entrega por ZIP/download por padrão. Esta mudança foi registrada diretamente pela API, sem atualizar os checkouts locais. Nenhum arquivo local foi apagado; saves continuam preservados fora do Git.
+
+**Limite atual confirmado:** edição remota disponível; este chat ainda possui executor local e nenhum ambiente remoto de build/Blender foi configurado ou validado nesta missão. Não executar testes/renders no notebook como alternativa automática. Não alegar que a mudança de documentação migrou a execução para a nuvem. Gameplay e arte permanecem iguais, candidata v4 ainda POLISH e lane Codex IDLE.
+
 ## CONFIRMADO — importação do snapshot local Beta 0.4 em 12/10/2026
 
 Este adendo substitui como estado operacional as seções históricas Beta0.3/PLANEJADO abaixo; elas foram mantidas como histórico, não como trabalho a refazer. Base remota anterior: `3f2b649731a287c41cbe47497b929754ef976dc3`. Snapshot local importado sem mudanças de gameplay:683 arquivos / 26.553.531 bytes, com manifesto e backup privados; os hashes de código/assets foram comparados na cópia.
@@ -14,7 +22,7 @@ Este adendo substitui como estado operacional as seções históricas Beta0.3/PL
 
 Próxima continuidade visual: ler task Codex, revisar a candidata v4 com o usuário e o brief do estudo; limites em ATHLETIC_RUN_REVIEW.md, HEROIC_RUN_REVIEW.md e REFERENCE_VIDEO_STUDY.md. A lane Codex fica IDLE após concluir o bootstrap. Nenhuma feature nova autorizada pela tarefa de bootstrap.
 
-Validação do bootstrap: `npm run build` e catálogo `--check` passaram. Código/assets conferidos por SHA256; saves e segredos conhecidos excluídos. Lane Codex IDLE; resultado em [tasks/archive/2026-10-12-codex-bootstrap-sync.md](../tasks/archive/2026-10-12-codex-bootstrap-sync.md). Checkout canônico: `outputs/narulem-github`, branch `main`.
+Validação do bootstrap: `npm run build` e catálogo `--check` passaram. Código/assets conferidos por SHA256; saves e segredos conhecidos excluídos. Lane Codex IDLE; resultado em [tasks/archive/2026-10-12-codex-bootstrap-sync.md](../tasks/archive/2026-10-12-codex-bootstrap-sync.md). Checkout usado no bootstrap: `outputs/narulem-github`, branch `main`; tornou-se histórico após a instrução de trabalho remoto acima.
 
 Última atualização deste cérebro: **2026-10-12**.
 

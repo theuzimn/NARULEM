@@ -65,3 +65,10 @@ Resultados finais são registrados em `validation.json`, `source-validation.json
 Inspeção dos cinco atlas e três pranchas de ataque: mãos em posições distintas na carga/alcance/finalização, retorno gradual e desaceleração até a guarda. Auditoria auxiliar somente leitura confrontou imagens e percurso relativo ao peito para evitar repetir o defeito anterior. Limites visuais observados: as mãos se sobrepõem parcialmente nas poses altas; os ataques 01 e 03 compartilham finalização/retorno semelhantes e se distinguem principalmente na preparação. Estes pontos ficam expostos para a revisão humana, sem aprovação automática.
 
 Chromium offline: cinco clips/184 quadros percorridos, imagens carregadas, hashes da fonte/atlas, controles, 1×/0,5×, tempo real com retenção da pose anterior, comparação por fase e viewport 390 px passaram, sem erro JavaScript. Capturas desktop/mobile inspecionadas. Não houve campanha histórica de gameplay nem teste físico de hardware.
+
+
+## Entrega e armazenamento
+
+Entrega integrada a `main` no commit `12d3defbdfd6cec9168bbbf3706accf5a2264100`; HEAD remoto e hashes dos 16 binários (fonte/atlas/GIFs/pranchas) conferidos após o push.
+
+**Pendência operacional / BLOCKED — limpeza local:** revisão automática recusou a remoção antes da execução com `blocked by policy`, sem motivo adicional. Permanecem 188 arquivos / 7.194.487 bytes em `test-results/weapon-proxy03`, seis logs / 57.148 bytes e cache da receita / 21.371 bytes: total **7.273.006 bytes**. Nenhuma limpeza realizada; 0 bytes liberados. Não contornar a recusa por outra ferramenta. Pendências das missões 01/02 continuam separadas.

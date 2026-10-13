@@ -1,6 +1,6 @@
 # Estado Atual do Narulem
 
-## Weapon Proxy 03 — espadão piloto para aprovação (13/10/2026)
+## Weapon Proxy 03 — entregue; aprovação estética pendente; limpeza bloqueada (13/10/2026)
 
 Resposta ao feedback de mãos comprimidas perto do peito: guarda baixa, trajetórias amplas das mãos e extensão real dos braços. Somente o espadão foi alterado, incluindo stance_idle, attack_01/02/03 e defesa coerente com a nova guarda. Ataques de 1,67–1,83 s com preparação e recuperação maiores; tempos apenas visuais. **POLISH, aprovação estética pendente. Parar no piloto.**
 
@@ -8,7 +8,9 @@ Fonte editável `art/weapons/proxy01/greatsword.blend`; cinco atlas/184 quadros,
 
 Fonte reaberta, estrutura, grips, comprimentos, contatos e fechamento passaram. Outras oito fontes byte a byte idênticas. Atlas/pranchas inspecionados; Chromium offline percorreu 184 quadros, controles e ambos os modos, com 390 px sem overflow e sem erros JS. Servidor, gameplay, saves, catálogo e assets jogáveis preservados. Limites visuais: segundo grip se sobrepõe em algumas poses altas; ataques 01/03 compartilham finalização semelhante. [Revisão completa](WEAPON_PROXY_03_REVIEW.md), [missão arquivada](../tasks/archive/2026-10-13-codex-weapon-proxy03.md). Lane Codex IDLE; propagação exige aprovação e missão posterior.
 
-Branch `codex/weapon-proxy03`, base `10385b9`. Confirmação de envio/limpeza registrada no fechamento da missão.
+Branch `codex/weapon-proxy03`, base `10385b9`. Entrega integrada a `main` no commit `12d3defbdfd6cec9168bbbf3706accf5a2264100`; HEAD remoto e hashes dos 16 binários (fonte/atlas/GIFs/pranchas) conferidos após o push.
+
+**Pendência operacional / BLOCKED — limpeza local:** revisão automática recusou a remoção antes da execução com `blocked by policy`, sem motivo adicional. Permanecem 188 arquivos / 7.194.487 bytes em `test-results/weapon-proxy03`, seis logs / 57.148 bytes e cache da receita / 21.371 bytes: total **7.273.006 bytes**. Nenhuma limpeza realizada; 0 bytes liberados. Não contornar a recusa por outra ferramenta. Pendências das missões 01/02 continuam separadas.
 
 ## Weapon Proxy 02 — entregue no GitHub; limpeza local bloqueada (13/10/2026)
 

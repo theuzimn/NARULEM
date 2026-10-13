@@ -114,6 +114,27 @@ Toda animação importante deve considerar:
 - center of mass;
 - secondary motion.
 
+### Regra permanente — mão não fica presa ao peito
+
+Para combate com arma, especialmente armas longas ou pesadas, o personagem não pode parecer um torso rígido com a arma girando ao redor da mão.
+
+Requisitos:
+
+- as mãos devem percorrer espaço visível durante a ação;
+- cotovelos podem abrir e os braços devem estender de verdade quando o golpe pedir alcance;
+- quadril, tronco e ombros acompanham a trajetória;
+- o corpo deve transferir peso entre os pés e reposicionar o centro de massa;
+- o grip acompanha a arma sem escorregar nem atravessar as mãos;
+- a amplitude deve combinar com comprimento, massa aparente e alavanca da família;
+- poses de ataque não devem manter as duas mãos permanentemente coladas ao esterno/peito;
+- a arma não pode ser a única coisa que muda de posição.
+
+Para armas pesadas, o descanso e a preparação devem comunicar peso antes do golpe. Um espadão, por exemplo, pode descansar baixo/diagonalmente para trás ou ao lado do corpo; a preparação desloca o peso e abre os braços, e o corte usa alcance amplo com extensão clara dos braços e follow-through longo. Não usar uma pose comprimida junto ao peito como padrão para todos os quadros.
+
+Ataques pesados devem parecer mais lentos, longos e comprometidos do que armas leves. O personagem precisa parecer capaz de sustentar e controlar o objeto pela postura, e não prestes a tombar por uma distribuição de peso incoerente.
+
+Esta regra vale daqui para frente para todas as famílias e deve ser verificada em frame stepping antes de aprovação estética.
+
 ## Animation Lab
 
 Planejado como ferramenta DEV para:

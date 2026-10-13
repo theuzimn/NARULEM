@@ -135,6 +135,25 @@ Ataques pesados devem parecer mais lentos, longos e comprometidos do que armas l
 
 Esta regra vale daqui para frente para todas as famílias e deve ser verificada em frame stepping antes de aprovação estética.
 
+### Regra permanente — cada família precisa atacar de acordo com a própria forma
+
+Não reutilizar uma gramática de movimento só porque todos os objetos são tecnicamente “armas”. A animação deve comunicar visualmente como aquela silhueta funciona dentro do jogo.
+
+Princípios obrigatórios:
+
+- uma família com lâmina curva/lateral não deve parecer uma lança simplesmente avançando em linha reta;
+- uma arma de haste longa não deve usar a mesma leitura corporal de uma adaga curta;
+- uma arma de cabeça pesada deve mostrar a massa concentrada influenciando preparação e follow-through;
+- uma arma longa e curva, como a foice do Narulem, deve priorizar arcos, varridas e alavanca visual coerentes com sua silhueta, em vez de ser empurrada para frente como se fosse um objeto de estocada;
+- espada, espadão, machado, foice, cajado, adaga, manoplas, pá e demais famílias devem ter poses e trajetórias visualmente distinguíveis mesmo em graybox;
+- cada `attack_01/02/03` deve fazer sentido com a silhueta da família e formar uma sequência coerente, não três rotações genéricas;
+- a trajetória da arma deve nascer do corpo e do grip, não de rotação arbitrária do mesh;
+- leitura de gameplay e coerência visual vêm antes de efeitos decorativos.
+
+Isto é uma regra de design/animação do jogo, não uma instrução de uso real de armas. O objetivo é apenas manter a linguagem visual de cada família clara, original e crível dentro do Narulem.
+
+Antes de aprovar uma família, revisar quadro a quadro e perguntar: “se o mesh estivesse cinza, sem VFX e sem nome, ainda daria para reconhecer que tipo de arma está sendo usada pelo movimento?” Se a resposta for não, a animação ainda está genérica demais.
+
 ## Animation Lab
 
 Planejado como ferramenta DEV para:

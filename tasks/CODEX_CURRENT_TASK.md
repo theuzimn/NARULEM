@@ -64,6 +64,29 @@ Em frame stepping:
 - se houver cruzamento de frente para trás, ele precisa ocorrer por uma rota espacial coerente e legível na câmera 2D;
 - evitar tangências em que mão, cabo e barriga se fundem num único bloco de pixels.
 
+## Volumes corporais de clearance obrigatórios
+
+Nesta missão, a cena de animação deve tratar o personagem como um conjunto de volumes NÃO atravessáveis para fins de autoria/validação.
+
+Criar ou usar proxies simples acompanhando o rig para pelo menos:
+
+- cabeça;
+- tórax/abdômen/pelve;
+- braços e antebraços;
+- coxas e canelas;
+- mãos/pés quando necessário para detectar interpenetração visual.
+
+Esses volumes podem ser cápsulas, esferas ou formas simples. Eles não precisam aparecer no render final.
+
+A arma, o cabo, as mãos e os membros devem respeitar esses volumes durante todo o clip. Se a trajetória precisar trocar de lado, ela deve contornar o corpo em 3D.
+
+IMPORTANTE:
+
+- isto NÃO altera hitbox/hurtbox de gameplay;
+- não adicionar física/runtime nova ao jogo;
+- é uma ferramenta de validação do Blender/pipeline;
+- qualquer interpenetração clara em frame stepping reprova a animação.
+
 ## Direção do espadão
 
 ### Stance
@@ -143,6 +166,8 @@ Se o erro existe no 3D, corrigir no 3D; não tentar “consertar” apenas no sp
 ## Critérios de aceitação
 
 - nenhuma auto-interseção visível de arma/mãos/braços com torso;
+- nenhuma interpenetração clara com cabeça, braços ou pernas;
+- volumes de clearance acompanham o rig e são usados na revisão;
 - grip não cruza a barriga no retorno;
 - trajetória usa espaço lateral/vertical de forma legível;
 - stance mantém arma pesada fora do centro do peito;

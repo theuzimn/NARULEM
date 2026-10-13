@@ -1,0 +1,65 @@
+{
+  "previousId": "ART_run_intense_v2",
+  "candidateId": "ART_run_heroic_v3",
+  "sameFps": true,
+  "sameFrameCount": true,
+  "approval": "pending",
+  "gifs": [
+    {
+      "file": "test-results/art-motion-v3/ART_run_heroic_v3/v2-v3-1x.gif",
+      "frames": 16,
+      "speed": 1,
+      "loop": true,
+      "repeatExtension": 0,
+      "endBehavior": "repeat",
+      "frameDurationsMs": [
+        40,
+        40,
+        40,
+        50,
+        40,
+        40,
+        40,
+        40,
+        50,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        50
+      ],
+      "encodedDurationMs": 670,
+      "idealDurationMs": 666.666667
+    },
+    {
+      "file": "test-results/art-motion-v3/ART_run_heroic_v3/v2-v3-0.5x.gif",
+      "frames": 16,
+      "speed": 0.5,
+      "loop": true,
+      "repeatExtension": 0,
+      "endBehavior": "repeat",
+      "frameDurationsMs": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80,
+        80,
+        90,
+        80,
+        80,
+        90,
+        80,
+        80,
+        90,
+        80,
+        80
+      ],
+      "encodedDurationMs": 1330,
+      "idealDurationMs": 1333.333333
+    }
+  ]
+}

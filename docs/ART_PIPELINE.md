@@ -1,5 +1,9 @@
 # Pipeline de Arte e Animação — Narulem
 
+## Atualização confirmada — 12/10/2026
+
+A Foundation01 e as versões motion-v2/v3/v4 já possuem fontes Blender reais e exports separados do gameplay. Portanto, PLANEJADO no texto histórico abaixo não significa que a fundação ainda precise ser recriada. Detalhes técnicos locais preservados em [ART_PIPELINE_LOCAL.md](ART_PIPELINE_LOCAL.md), [CHARACTER_FOUNDATION_01.md](CHARACTER_FOUNDATION_01.md) e [HEROIC_RUN_REVIEW.md](HEROIC_RUN_REVIEW.md). O runtime Beta0.4 conserva os sprites TypeScript existentes. V4 é a candidata atual em revisão estética, produzida na missão artística anterior; ver [ATHLETIC_RUN_REVIEW.md](ATHLETIC_RUN_REVIEW.md). A importação não alterou clips.
+
 ## Status
 
 O pipeline 3D → pixel é **PLANEJADO** para a Beta 0.4 e deve ser validado tecnicamente antes de ser tratado como padrão definitivo.

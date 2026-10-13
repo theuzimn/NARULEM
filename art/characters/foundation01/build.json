@@ -1,0 +1,13 @@
+{
+  "blender": "5.2.2 LTS",
+  "bones": 24,
+  "meshObjects": 74,
+  "vertices": 3540,
+  "actions": [
+    "idle",
+    "walk",
+    "run"
+  ],
+  "rendered": "none",
+  "source": "art\\characters\\foundation01\\narulem_foundation01.blend"
+}

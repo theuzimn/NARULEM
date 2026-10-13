@@ -1,0 +1,20 @@
+import { chromium } from 'playwright';
+import assert from 'node:assert/strict';
+import { writeFileSync } from 'node:fs';
+import { createGameServer } from '../server/src/index.js';
+process.env.NARULEM_DEV='1';const app=await createGameServer({port:0,host:'127.0.0.1',dbPath:':memory:',dev:true});
+const browser=await chromium.launch({headless:true,args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-gpu-compositing']});
+const errors:string[]=[];let diagnosticPage:import('playwright').Page|undefined;
+try{
+ const page=await browser.newPage({viewport:{width:960,height:640}});diagnosticPage=page;page.setDefaultTimeout(60000);page.on('pageerror',e=>errors.push(e.message));page.on('console',e=>{if(e.type()==='error'){errors.push(e.text());console.log('BROWSER',e.text());}});
+ await page.goto(`http://127.0.0.1:${app.port}/?audio=off`);await page.locator('#play-button').waitFor({state:'visible',timeout:180000});await page.locator('#play-button').click();await page.locator('#player-name').fill('WebGLLight');await page.locator('#login-button').click();await page.locator('#hud').waitFor({state:'visible'});
+ for(const enemy of app.world.enemies.values()){enemy.state='stagger';enemy.staggerUntil=app.world.now+180000;}
+ await page.locator('#menu-toggle').click();await page.locator('[data-tab="settings"]').click();await page.locator('#graphics-preset').selectOption('high');await page.keyboard.press('Escape');
+ await page.waitForTimeout(1500);const before=await page.evaluate(()=>Reflect.get(window,'__NARULEM_METRICS__'));assert.equal(before.renderer,'WebGL');assert(before.normalObjects>0);assert(before.normalLightingActive);await page.screenshot({path:'test-results/beta4/webgl-high.png'});
+ await page.locator('#dev-panel summary').click();await page.locator('#open-animation-lab').click();await page.locator('#animation-lab-play').click();await page.locator('#animation-lab-backdrop').selectOption('cave');
+ await page.locator('#animation-lab-light').fill('-135');await page.waitForTimeout(350);const a=await page.locator('canvas').screenshot();await page.screenshot({path:'test-results/beta4/light-left.png'});
+ await page.locator('#animation-lab-light').fill('-20');await page.waitForTimeout(350);const b=await page.locator('canvas').screenshot();await page.screenshot({path:'test-results/beta4/light-right.png'});assert.notEqual(a.compare(b),0);
+ await page.locator('[data-lab-overlay="normals"]').check();await page.waitForTimeout(300);await page.screenshot({path:'test-results/beta4/webgl-normal-map.png'});
+ const cdp=await page.context().newCDPSession(page);const gpu=await cdp.send('Runtime.evaluate',{expression:`(()=>{const gl=document.querySelector('canvas').getContext('webgl2')||document.querySelector('canvas').getContext('webgl');const ext=gl?.getExtension('WEBGL_debug_renderer_info');return ext?gl.getParameter(ext.UNMASKED_RENDERER_WEBGL):'unavailable'})()`,returnByValue:true});
+ assert.deepEqual(errors,[]);writeFileSync('test-results/beta4/webgl-results.json',JSON.stringify({date:new Date().toISOString(),passed:true,renderer:gpu.result.value,before,errors,scope:'Chromium software WebGL SwiftShader. No physical GPU validation.'},null,2));console.log('PASS native Light2D normal materials, independent light angle, normal preview, WebGL pipeline without errors.');
+}catch(error){writeFileSync('test-results/beta4/webgl-results.json',JSON.stringify({date:new Date().toISOString(),passed:false,error:String(error),errors,scope:'Whole-world software WebGL test; failure is retained, not treated as a pass.'},null,2));console.log('ERRORS',errors);if(diagnosticPage){console.log('METRICS',await diagnosticPage.evaluate(()=>Reflect.get(window,'__NARULEM_METRICS__')));console.log('STATE',await diagnosticPage.locator('body').innerText({timeout:5000}).catch(()=>''));await diagnosticPage.screenshot({path:'test-results/beta4/webgl-failure.png',timeout:10000}).catch(()=>{});}throw error;}finally{await browser.close();await app.close();}

@@ -1,0 +1,1162 @@
+{
+  "status": "passed",
+  "source": {
+    "manifest": "art/characters/motion-v3/manifest-source.json",
+    "manifestSha256": "06a7208f06c982b97834ee79d5422fcafb3051658db32b01c17438e56460be8c",
+    "frames": {
+      "ART_run_heroic_v3": [
+        {
+          "file": "art/characters/motion-v3/frames/ART_run_heroic_v3/00.png",
+          "sha256": "f308859aaeebde5ffc7e6b932e07e7b7c779d85101a42b2e6f62a1524be4abd8",
+          "dimensions": [
+            256,
+            320
+          ],
+          "opaquePixels": 17907,
+          "transparentPixels": 64013,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            47,
+            19,
+            214,
+            306
+          ],
+          "pixelSha256": "cf07e9d7f8d5f605a96cb049d4cdfa75a6fdaaabf5dd66364f1bf551073e17fb",
+          "opaqueColorCount": 2131,
+          "transparentMarginsLTRB": [
+            47,
+            19,
+            42,
+            14
+          ],
+          "touchesFrameBorder": false
+        },
+        {
+          "file": "art/characters/motion-v3/frames/ART_run_heroic_v3/01.png",
+          "sha256": "3cdc0d132a65ea0a1e8e1da6f148e96551d925be607d8bbc1866a44fae29880f",
+          "dimensions": [
+            256,
+            320
+          ],
+          "opaquePixels": 18021,
+          "transparentPixels": 63899,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            52,
+            22,
+            217,
+            306
+          ],
+          "pixelSha256": "b35a37b9403d1677a3aa4c34ebf6384ea55f1d8f9c7cf8af0568b00f3f57d615",
+          "opaqueColorCount": 2100,
+          "transparentMarginsLTRB": [
+            52,
+            22,
+            39,
+            14
+          ],
+          "touchesFrameBorder": false
+        },
+        {
+          "file": "art/characters/motion-v3/frames/ART_run_heroic_v3/02.png",
+          "sha256": "34e1bcc8ef4fa24713029577b29757c2ccef8c63aaeb51bbaec855da4ca846cf",
+          "dimensions": [
+            256,
+            320
+          ],
+          "opaquePixels": 18171,
+          "transparentPixels": 63749,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            56,
+            24,
+            216,
+            306
+          ],
+          "pixelSha256": "3b724c298e0e0030d0b6551f378e43e519d0527c5f4c0b382029369a5f107d5d",
+          "opaqueColorCount": 2108,
+          "transparentMarginsLTRB": [
+            56,
+            24,
+            40,
+            14
+          ],
+          "touchesFrameBorder": false
+        },
+        {
+          "file": "art/characters/motion-v3/frames/ART_run_heroic_v3/03.png",
+          "sha256": "b5bb4676c599a297a53fe00897113535d28e65f6700f797ee92683c355590b34",
+          "dimensions": [
+            256,
+            320
+          ],
+          "opaquePixels": 18028,
+          "transparentPixels": 63892,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            56,
+            20,
+            208,
+            306
+          ],
+          "pixelSha256": "88219191c357450d2cec87adbb65b5279dc1fe13e9bd64856474c3c8f13730aa",
+          "opaqueColorCount": 2083,
+          "transparentMarginsLTRB": [
+            56,
+            20,
+            48,
+            14
+          ],
+          "touchesFrameBorder": false
+        },
+        {
+          "file": "art/characters/motion-v3/frames/ART_run_heroic_v3/04.png",
+          "sha256": "e162b5534a41a294276916be7bb0e157b10cbe7d00f62bb528e4952ec41a8b75",
+          "dimensions": [
+            256,
+            320
+          ],
+          "opaquePixels": 17972,
+          "transparentPixels": 63948,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            53,
+            18,
+            216,
+            300
+          ],
+          "pixelSha256": "027de038275ba652c612bda76698e5e6a58ca7377a8728d87ed63dbee16ddc93",
+          "opaqueColorCount": 2100,
+          "transparentMarginsLTRB": [
+            53,
+            18,
+            40,
+            20
+          ],
+          "touchesFrameBorder": false
+        },
+        {
+          "file": "art/characters/motion-v3/frames/ART_run_heroic_v3/05.png",
+          "sha256": "0859434029444fb4908e4c783b835760c0833012adff01af8efa6fc6aa35b157",
+          "dimensions": [
+            256,
+            320
+          ],
+          "opaquePixels": 17752,
+          "transparentPixels": 64168,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            49,
+            14,
+            215,
+            289
+          ],
+          "pixelSha256": "414f2f6870a32570ce2f99c4ca9f69d76e57269b3dc5c10f6b680f5e8db13ee9",
+          "opaqueColorCount": 2001,
+          "transparentMarginsLTRB": [
+            49,
+            14,
+            41,
+            31
+          ],
+          "touchesFrameBorder": false
+        },
+        {
+          "file": "art/characters/motion-v3/frames/ART_run_heroic_v3/06.png",
+          "sha256": "57df59ee00a4c7e9f000ac467beeb1973389d0dd079ee9618c8284dca039d6f6",
+          "dimensions": [
+            256,
+            320
+          ],
+          "opaquePixels": 17706,
+          "transparentPixels": 64214,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            44,
+            12,
+            214,
+            295
+          ],
+          "pixelSha256": "fba2c64b43d9a456ea8953c2138a38951e2226de157ab772e7ecdc29cdfe63aa",
+          "opaqueColorCount": 1961,
+          "transparentMarginsLTRB": [
+            44,
+            12,
+            42,
+            25
+          ],
+          "touchesFrameBorder": false
+        },
+        {
+          "file": "art/characters/motion-v3/frames/ART_run_heroic_v3/07.png",
+          "sha256": "2276803823cef46e97846d83398c0329e604e066837d6ce46d73f88e161b2a62",
+          "dimensions": [
+            256,
+            320
+          ],
+          "opaquePixels": 16643,
+          "transparentPixels": 65277,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            45,
+            16,
+            210,
+            301
+          ],
+          "pixelSha256": "df69804f4cebaa09cde27134bfb2182b817c96c1da170a4b5f143514dd5786de",
+          "opaqueColorCount": 1927,
+          "transparentMarginsLTRB": [
+            45,
+            16,
+            46,
+            19
+          ],
+          "touchesFrameBorder": false
+        },
+        {
+          "file": "art/characters/motion-v3/frames/ART_run_heroic_v3/08.png",
+          "sha256": "2418c474d875deb249fdd65e8141c7f7f17b20c333d5b82b77e9fe535a97c345",
+          "dimensions": [
+            256,
+            320
+          ],
+          "opaquePixels": 16226,
+          "transparentPixels": 65694,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            47,
+            19,
+            206,
+            306
+          ],
+          "pixelSha256": "6145cc020c09c260e2169bdd905262bb9dfeee1e986daa8326cc102813b82c31",
+          "opaqueColorCount": 1868,
+          "transparentMarginsLTRB": [
+            47,
+            19,
+            50,
+            14
+          ],
+          "touchesFrameBorder": false
+        },
+        {
+          "file": "art/characters/motion-v3/frames/ART_run_heroic_v3/09.png",
+          "sha256": "c975af4487a6ecc8ece24a37e192f3d6915fbb6275261ee003fba92c8a44d698",
+          "dimensions": [
+            256,
+            320
+          ],
+          "opaquePixels": 16229,
+          "transparentPixels": 65691,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            51,
+            22,
+            190,
+            306
+          ],
+          "pixelSha256": "4ddded0935dc222bcbf57744e8dbf21d3faee561afe9f123655bd55d8a4ac7f1",
+          "opaqueColorCount": 1879,
+          "transparentMarginsLTRB": [
+            51,
+            22,
+            66,
+            14
+          ],
+          "touchesFrameBorder": false
+        },
+        {
+          "file": "art/characters/motion-v3/frames/ART_run_heroic_v3/10.png",
+          "sha256": "d3e561a6c62ab380ffdad2dad45df813de8b59e1a4ef3d6d75ef287fbc682e88",
+          "dimensions": [
+            256,
+            320
+          ],
+          "opaquePixels": 16056,
+          "transparentPixels": 65864,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            55,
+            24,
+            190,
+            306
+          ],
+          "pixelSha256": "d34279515f9391e1c6d35ecccf96179834f08a1f7f837f697d73138ac9d3c810",
+          "opaqueColorCount": 1874,
+          "transparentMarginsLTRB": [
+            55,
+            24,
+            66,
+            14
+          ],
+          "touchesFrameBorder": false
+        },
+        {
+          "file": "art/characters/motion-v3/frames/ART_run_heroic_v3/11.png",
+          "sha256": "eddf9d67dea7e9a4d6acf34a6cad9e09037570b94cafb57ad6a0a582c9e558a4",
+          "dimensions": [
+            256,
+            320
+          ],
+          "opaquePixels": 17419,
+          "transparentPixels": 64501,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            54,
+            20,
+            198,
+            306
+          ],
+          "pixelSha256": "42a4c8e99312b26cad011c442ebdd53aad116401f5bfdabc90c5bca0ecd8dec2",
+          "opaqueColorCount": 1999,
+          "transparentMarginsLTRB": [
+            54,
+            20,
+            58,
+            14
+          ],
+          "touchesFrameBorder": false
+        },
+        {
+          "file": "art/characters/motion-v3/frames/ART_run_heroic_v3/12.png",
+          "sha256": "62320c7abef0d381f113d0abe31dbfca27e8f4981faea9a3dfb51506439700c1",
+          "dimensions": [
+            256,
+            320
+          ],
+          "opaquePixels": 17486,
+          "transparentPixels": 64434,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            51,
+            18,
+            201,
+            300
+          ],
+          "pixelSha256": "7f5218b5eb8d682ba28b0f6e94185b6b8d1f7504c489b56e1c157556e3764010",
+          "opaqueColorCount": 2067,
+          "transparentMarginsLTRB": [
+            51,
+            18,
+            55,
+            20
+          ],
+          "touchesFrameBorder": false
+        },
+        {
+          "file": "art/characters/motion-v3/frames/ART_run_heroic_v3/13.png",
+          "sha256": "819ed52d1f0d1d5b72872a57b2b529c7ba99156f7f1396086bac4a55977f3f1d",
+          "dimensions": [
+            256,
+            320
+          ],
+          "opaquePixels": 17620,
+          "transparentPixels": 64300,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            47,
+            14,
+            202,
+            289
+          ],
+          "pixelSha256": "fe77795c5ed3bd42d131291894751fc0e7e51d19cedbd80506d00d57d0d32499",
+          "opaqueColorCount": 1991,
+          "transparentMarginsLTRB": [
+            47,
+            14,
+            54,
+            31
+          ],
+          "touchesFrameBorder": false
+        },
+        {
+          "file": "art/characters/motion-v3/frames/ART_run_heroic_v3/14.png",
+          "sha256": "ca1506b2b26f9018815772b80b19db797867b842e90b3fc4b2997c0200ce7b44",
+          "dimensions": [
+            256,
+            320
+          ],
+          "opaquePixels": 17437,
+          "transparentPixels": 64483,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            43,
+            12,
+            207,
+            295
+          ],
+          "pixelSha256": "6f40cf3aab809150a84ad06c4783aed7d27e27d565a8efe30adfb1822d4dd226",
+          "opaqueColorCount": 1974,
+          "transparentMarginsLTRB": [
+            43,
+            12,
+            49,
+            25
+          ],
+          "touchesFrameBorder": false
+        },
+        {
+          "file": "art/characters/motion-v3/frames/ART_run_heroic_v3/15.png",
+          "sha256": "ae8f4dd2395b4bbecd0fc44a6ba327c0f699550bf982e554acdace538658e51c",
+          "dimensions": [
+            256,
+            320
+          ],
+          "opaquePixels": 17947,
+          "transparentPixels": 63973,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            44,
+            16,
+            212,
+            301
+          ],
+          "pixelSha256": "bdb22797bc7ce36b1b70c364f69089647773217dbb352df31574fe1919a482b9",
+          "opaqueColorCount": 2069,
+          "transparentMarginsLTRB": [
+            44,
+            16,
+            44,
+            19
+          ],
+          "touchesFrameBorder": false
+        }
+      ]
+    }
+  },
+  "palette": [
+    [
+      30,
+      32,
+      42
+    ],
+    [
+      28,
+      44,
+      56
+    ],
+    [
+      53,
+      38,
+      44
+    ],
+    [
+      23,
+      53,
+      61
+    ],
+    [
+      56,
+      41,
+      48
+    ],
+    [
+      33,
+      53,
+      64
+    ],
+    [
+      55,
+      46,
+      53
+    ],
+    [
+      70,
+      45,
+      47
+    ],
+    [
+      34,
+      61,
+      72
+    ],
+    [
+      84,
+      54,
+      51
+    ],
+    [
+      46,
+      64,
+      80
+    ],
+    [
+      97,
+      60,
+      50
+    ],
+    [
+      38,
+      82,
+      93
+    ],
+    [
+      55,
+      74,
+      89
+    ],
+    [
+      40,
+      90,
+      100
+    ],
+    [
+      112,
+      70,
+      54
+    ],
+    [
+      94,
+      84,
+      80
+    ],
+    [
+      129,
+      81,
+      59
+    ],
+    [
+      141,
+      79,
+      55
+    ],
+    [
+      89,
+      96,
+      98
+    ],
+    [
+      142,
+      89,
+      61
+    ],
+    [
+      57,
+      118,
+      126
+    ],
+    [
+      136,
+      100,
+      71
+    ],
+    [
+      150,
+      97,
+      65
+    ],
+    [
+      91,
+      122,
+      119
+    ],
+    [
+      184,
+      120,
+      80
+    ],
+    [
+      175,
+      139,
+      85
+    ],
+    [
+      184,
+      134,
+      85
+    ],
+    [
+      110,
+      155,
+      152
+    ],
+    [
+      204,
+      162,
+      108
+    ],
+    [
+      221,
+      186,
+      120
+    ],
+    [
+      235,
+      210,
+      153
+    ]
+  ],
+  "paletteScope": "All animations in the source manifest, all opaque resized pixels; fixed palette per export batch.",
+  "resize": "nearest 256x320 to 64x80",
+  "alphaThreshold": 128,
+  "dithering": false,
+  "perFrameRecentering": false,
+  "animations": {
+    "ART_run_heroic_v3": {
+      "frames": [
+        {
+          "dimensions": [
+            64,
+            80
+          ],
+          "opaquePixels": 1121,
+          "transparentPixels": 3999,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            12,
+            5,
+            53,
+            76
+          ],
+          "pixelSha256": "6c47b71851d6a8071526608bc5b1b386f0753143064c5092c7fc3ac9cde618f3",
+          "opaqueColorCount": 32,
+          "transparentMarginsLTRB": [
+            12,
+            5,
+            11,
+            4
+          ],
+          "touchesFrameBorder": false,
+          "frame": 0,
+          "changedPixelsFromPrevious": 862
+        },
+        {
+          "dimensions": [
+            64,
+            80
+          ],
+          "opaquePixels": 1130,
+          "transparentPixels": 3990,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            13,
+            5,
+            54,
+            76
+          ],
+          "pixelSha256": "c193356bb5c13326cc88da09815180dd76f0da13a77c58c6c6ef6bf68739c6e0",
+          "opaqueColorCount": 32,
+          "transparentMarginsLTRB": [
+            13,
+            5,
+            10,
+            4
+          ],
+          "touchesFrameBorder": false,
+          "frame": 1,
+          "changedPixelsFromPrevious": 1056
+        },
+        {
+          "dimensions": [
+            64,
+            80
+          ],
+          "opaquePixels": 1139,
+          "transparentPixels": 3981,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            14,
+            6,
+            54,
+            76
+          ],
+          "pixelSha256": "b15396652243ba31533c03d330b961a310b6991e13377bf9a3fe348427a0358c",
+          "opaqueColorCount": 32,
+          "transparentMarginsLTRB": [
+            14,
+            6,
+            10,
+            4
+          ],
+          "touchesFrameBorder": false,
+          "frame": 2,
+          "changedPixelsFromPrevious": 969
+        },
+        {
+          "dimensions": [
+            64,
+            80
+          ],
+          "opaquePixels": 1124,
+          "transparentPixels": 3996,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            14,
+            5,
+            52,
+            76
+          ],
+          "pixelSha256": "844e3ead468b6d0afa0bdcf4ad4685c221fbfbc7a18011eb063798cafbc2b600",
+          "opaqueColorCount": 32,
+          "transparentMarginsLTRB": [
+            14,
+            5,
+            12,
+            4
+          ],
+          "touchesFrameBorder": false,
+          "frame": 3,
+          "changedPixelsFromPrevious": 1056
+        },
+        {
+          "dimensions": [
+            64,
+            80
+          ],
+          "opaquePixels": 1130,
+          "transparentPixels": 3990,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            13,
+            4,
+            54,
+            75
+          ],
+          "pixelSha256": "e597cda46d9cfeed7cbf6a15c3d950f2ebbe92337e87675cd06495d19e303d9c",
+          "opaqueColorCount": 32,
+          "transparentMarginsLTRB": [
+            13,
+            4,
+            10,
+            5
+          ],
+          "touchesFrameBorder": false,
+          "frame": 4,
+          "changedPixelsFromPrevious": 917
+        },
+        {
+          "dimensions": [
+            64,
+            80
+          ],
+          "opaquePixels": 1102,
+          "transparentPixels": 4018,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            12,
+            3,
+            54,
+            72
+          ],
+          "pixelSha256": "e8f402771e83312b76c0667ccfa9b8a99df0c1926fe28c728164b457a56ee257",
+          "opaqueColorCount": 32,
+          "transparentMarginsLTRB": [
+            12,
+            3,
+            10,
+            8
+          ],
+          "touchesFrameBorder": false,
+          "frame": 5,
+          "changedPixelsFromPrevious": 1009
+        },
+        {
+          "dimensions": [
+            64,
+            80
+          ],
+          "opaquePixels": 1097,
+          "transparentPixels": 4023,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            11,
+            3,
+            53,
+            74
+          ],
+          "pixelSha256": "a8a3d2c80f352d0d080c4cf984243c17b4d5ae673ed6541a67e488c5d1f70509",
+          "opaqueColorCount": 32,
+          "transparentMarginsLTRB": [
+            11,
+            3,
+            11,
+            6
+          ],
+          "touchesFrameBorder": false,
+          "frame": 6,
+          "changedPixelsFromPrevious": 1016
+        },
+        {
+          "dimensions": [
+            64,
+            80
+          ],
+          "opaquePixels": 1047,
+          "transparentPixels": 4073,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            11,
+            4,
+            52,
+            75
+          ],
+          "pixelSha256": "e5344ce11e5784ad8fed141dbe3784031aab75fdbf90b9d76b95447bf6b25530",
+          "opaqueColorCount": 32,
+          "transparentMarginsLTRB": [
+            11,
+            4,
+            12,
+            5
+          ],
+          "touchesFrameBorder": false,
+          "frame": 7,
+          "changedPixelsFromPrevious": 843
+        },
+        {
+          "dimensions": [
+            64,
+            80
+          ],
+          "opaquePixels": 1014,
+          "transparentPixels": 4106,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            12,
+            5,
+            51,
+            76
+          ],
+          "pixelSha256": "6b9e6f20a4e38c6b942653c4e4382be8567583f0b4c5592a79b8b9c9b40e4397",
+          "opaqueColorCount": 31,
+          "transparentMarginsLTRB": [
+            12,
+            5,
+            13,
+            4
+          ],
+          "touchesFrameBorder": false,
+          "frame": 8,
+          "changedPixelsFromPrevious": 813
+        },
+        {
+          "dimensions": [
+            64,
+            80
+          ],
+          "opaquePixels": 1012,
+          "transparentPixels": 4108,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            13,
+            5,
+            47,
+            76
+          ],
+          "pixelSha256": "d3c12ef10afd14634702d509b3291a08e82f7ceaee2b8217b2f2adedc4b05742",
+          "opaqueColorCount": 32,
+          "transparentMarginsLTRB": [
+            13,
+            5,
+            17,
+            4
+          ],
+          "touchesFrameBorder": false,
+          "frame": 9,
+          "changedPixelsFromPrevious": 973
+        },
+        {
+          "dimensions": [
+            64,
+            80
+          ],
+          "opaquePixels": 991,
+          "transparentPixels": 4129,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            14,
+            6,
+            47,
+            76
+          ],
+          "pixelSha256": "62f2cef36d1cb4c6998d2f2e1aca5b5969091197b81d1586eb12c4494f1307b2",
+          "opaqueColorCount": 32,
+          "transparentMarginsLTRB": [
+            14,
+            6,
+            17,
+            4
+          ],
+          "touchesFrameBorder": false,
+          "frame": 10,
+          "changedPixelsFromPrevious": 814
+        },
+        {
+          "dimensions": [
+            64,
+            80
+          ],
+          "opaquePixels": 1094,
+          "transparentPixels": 4026,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            14,
+            5,
+            49,
+            76
+          ],
+          "pixelSha256": "2d5daf6a97cec8e6c507f4114ea726cced28071ca6245a208fd047d5e3a5b4c5",
+          "opaqueColorCount": 32,
+          "transparentMarginsLTRB": [
+            14,
+            5,
+            15,
+            4
+          ],
+          "touchesFrameBorder": false,
+          "frame": 11,
+          "changedPixelsFromPrevious": 878
+        },
+        {
+          "dimensions": [
+            64,
+            80
+          ],
+          "opaquePixels": 1098,
+          "transparentPixels": 4022,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            13,
+            4,
+            50,
+            75
+          ],
+          "pixelSha256": "4e94160f256b98632cccf6ad78eda22ff854ac37a0734fc18d91ee6349527b2a",
+          "opaqueColorCount": 32,
+          "transparentMarginsLTRB": [
+            13,
+            4,
+            14,
+            5
+          ],
+          "touchesFrameBorder": false,
+          "frame": 12,
+          "changedPixelsFromPrevious": 905
+        },
+        {
+          "dimensions": [
+            64,
+            80
+          ],
+          "opaquePixels": 1104,
+          "transparentPixels": 4016,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            12,
+            4,
+            50,
+            72
+          ],
+          "pixelSha256": "d776b6296d5266384b47a5c49edebf77ad539c1839c25c21b145040f69f7c768",
+          "opaqueColorCount": 32,
+          "transparentMarginsLTRB": [
+            12,
+            4,
+            14,
+            8
+          ],
+          "touchesFrameBorder": false,
+          "frame": 13,
+          "changedPixelsFromPrevious": 986
+        },
+        {
+          "dimensions": [
+            64,
+            80
+          ],
+          "opaquePixels": 1095,
+          "transparentPixels": 4025,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            11,
+            3,
+            52,
+            74
+          ],
+          "pixelSha256": "7d0804d3c4233abc5a06f16cbc82846915dd86290222cb7c27d757c0256e9a66",
+          "opaqueColorCount": 32,
+          "transparentMarginsLTRB": [
+            11,
+            3,
+            12,
+            6
+          ],
+          "touchesFrameBorder": false,
+          "frame": 14,
+          "changedPixelsFromPrevious": 982
+        },
+        {
+          "dimensions": [
+            64,
+            80
+          ],
+          "opaquePixels": 1130,
+          "transparentPixels": 3990,
+          "intermediateAlphaPixels": 0,
+          "bounds": [
+            11,
+            4,
+            53,
+            75
+          ],
+          "pixelSha256": "3d87824695916fe9244272f290e22f578008f1475481f4673f88f40a61e40730",
+          "opaqueColorCount": 32,
+          "transparentMarginsLTRB": [
+            11,
+            4,
+            11,
+            5
+          ],
+          "touchesFrameBorder": false,
+          "frame": 15,
+          "changedPixelsFromPrevious": 875
+        }
+      ],
+      "uniqueFrames": 16,
+      "jointsPreserved": true,
+      "lastToFirstChangedPixels": 862,
+      "loop": true,
+      "review": {
+        "files": [
+          "test-results/art-motion-v3/ART_run_heroic_v3/strip.png",
+          "test-results/art-motion-v3/ART_run_heroic_v3/plate.png",
+          "test-results/art-motion-v3/ART_run_heroic_v3/comparison.png"
+        ],
+        "gifs": [
+          {
+            "file": "test-results/art-motion-v3/ART_run_heroic_v3/preview-1x.gif",
+            "frames": 16,
+            "speed": 1,
+            "loop": true,
+            "repeatExtension": 0,
+            "endBehavior": "repeat",
+            "frameDurationsMs": [
+              40,
+              40,
+              40,
+              50,
+              40,
+              40,
+              40,
+              40,
+              50,
+              40,
+              40,
+              40,
+              40,
+              40,
+              40,
+              50
+            ],
+            "encodedDurationMs": 670,
+            "idealDurationMs": 666.666667
+          },
+          {
+            "file": "test-results/art-motion-v3/ART_run_heroic_v3/preview-0.5x.gif",
+            "frames": 16,
+            "speed": 0.5,
+            "loop": true,
+            "repeatExtension": 0,
+            "endBehavior": "repeat",
+            "frameDurationsMs": [
+              80,
+              90,
+              80,
+              80,
+              90,
+              80,
+              80,
+              90,
+              80,
+              80,
+              90,
+              80,
+              80,
+              90,
+              80,
+              80
+            ],
+            "encodedDurationMs": 1330,
+            "idealDurationMs": 1333.333333
+          },
+          {
+            "file": "test-results/art-motion-v3/ART_run_heroic_v3/comparison-1x.gif",
+            "frames": 16,
+            "speed": 1,
+            "loop": true,
+            "repeatExtension": 0,
+            "endBehavior": "repeat",
+            "frameDurationsMs": [
+              40,
+              40,
+              40,
+              50,
+              40,
+              40,
+              40,
+              40,
+              50,
+              40,
+              40,
+              40,
+              40,
+              40,
+              40,
+              50
+            ],
+            "encodedDurationMs": 670,
+            "idealDurationMs": 666.666667
+          }
+        ],
+        "comparison": {
+          "baseline": "run",
+          "phaseAligned": true,
+          "playbackTiming": "motion-v2; references retimed",
+          "pixelScale": 3,
+          "pivot": [
+            32,
+            76
+          ]
+        }
+      },
+      "exports": [
+        {
+          "file": "client/public/assets/characters/motion-v3/ART_run_heroic_v3.png",
+          "sha256": "5fe688997a9d972478d76b784893f63e0f6d97632cd26629d88f6701dcf02d2e",
+          "bytes": 23576
+        },
+        {
+          "file": "client/public/assets/characters/motion-v3/ART_run_heroic_v3.json",
+          "sha256": "68e55fb0f4b988f7fc79ccbd3ce8b5906f0de2b29800e048e3e4c51691c369cf",
+          "bytes": 19507
+        },
+        {
+          "file": "art/exports/motion-v3/ART_run_heroic_v3.png",
+          "sha256": "5fe688997a9d972478d76b784893f63e0f6d97632cd26629d88f6701dcf02d2e",
+          "bytes": 23576
+        },
+        {
+          "file": "art/exports/motion-v3/ART_run_heroic_v3.json",
+          "sha256": "68e55fb0f4b988f7fc79ccbd3ce8b5906f0de2b29800e048e3e4c51691c369cf",
+          "bytes": 19507
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "warnings": [],
+  "references": {
+    "beta": {
+      "file": "client/public/assets/characters/player.png",
+      "sha256": "0f4a68b97e9dea7e7b92815419912d20a69b04c68efb05c32579c8015aa450eb"
+    },
+    "foundation": {
+      "file": "client/public/assets/characters/foundation01/player.png",
+      "sha256": "f7b6232c245cf8026c15fdcd0d7dd12ce9e3fbf261cc69a50f7a034eebcfa9d3"
+    }
+  },
+  "scope": "Technical export validation. Aesthetic approval remains pending; statuses preserved from source. No gameplay or server integration.",
+  "gallery": {
+    "file": "test-results/art-motion-v3/index.html",
+    "sha256": "a994b2911005b76706e86c71732a545d60e6aa757548f0978edfd34dc6499a45"
+  }
+}

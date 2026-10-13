@@ -1,0 +1,39 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NARULEM · Motion v2</title>
+<style>
+:root{color-scheme:dark;font:16px system-ui;background:#101e25;color:#e8e8d2}*{box-sizing:border-box}body{max-width:1200px;margin:0 auto;padding:28px}h1{font-size:36px;margin:8px 0}p{line-height:1.55;color:#b9cdc8}a{color:#dbbe7e}label{display:inline-flex;gap:8px;align-items:center}button,select,input{font:inherit}button,select{background:#24414a;border:1px solid #647d7d;border-radius:5px;color:inherit;padding:9px}button{cursor:pointer}button[aria-pressed=true]{background:#715a32}nav,.controls{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}canvas{width:100%;background:#182e37;image-rendering:pixelated;border:1px solid #3b5960;border-radius:8px}details{background:#172d35;padding:16px;margin:20px 0}summary{cursor:pointer}#plate{display:block;max-width:100%;height:auto;margin:20px auto;image-rendering:pixelated}.tag{font-size:12px;letter-spacing:2px;color:#d8c086}#error{color:#ffad9c}#info{min-height:50px}@media(max-width:600px){body{padding:14px}h1{font-size:27px}}
+</style>
+<div class="tag">NARULEM / ANIMAÇÃO ORIGINAL / BLENDER → PIXEL</div><h1>Corpo inteiro em movimento</h1>
+<p>Candidatos em revisão. Nenhuma animação está aprovada automaticamente. Versões históricas preservadas; a reprodução não altera o jogo.</p>
+<label>Animação <select id="clip"></select></label><p id="info"></p>
+<canvas id="stage" width="960" height="400" aria-label="Comparação das animações"></canvas>
+<div class="controls"><button id="play">Pausar</button><button id="restart">Reiniciar</button><button id="prev">← Quadro</button><button id="next">Quadro →</button><button data-speed="1" aria-pressed="true">1×</button><button data-speed="0.5" aria-pressed="false">0,5×</button><label><input id="compare" type="checkbox" checked>Comparar</label><label><input id="guides" type="checkbox">Juntas</label><label><input id="mirror" type="checkbox">Espelhar</label></div>
+<label style="display:flex">Quadro <input id="scrub" type="range" min="0" value="0" style="flex:1"><output id="frame"></output></label><p id="timing"></p><p id="error" role="alert"></p>
+<nav id="links"></nav><details open><summary>Todos os quadros · 2× nearest</summary><img id="plate" alt="Prancha de poses"></details>
+<p>Comparação por fase normalizada no timing do candidato. Beta 0.4 e Foundation 01 são retimadas somente nesta comparação. Escala idêntica, pivô (32,76) fixo; sem recentralização por quadro. Os GIFs possuem timing arredondado aos 10 ms do formato.</p>
+<script>
+'use strict';
+const DATA=__MOTION_V2_DATA__;
+const $=id=>document.getElementById(id),canvas=$('stage'),ctx=canvas.getContext('2d'),cache=new Map();
+let clip=DATA.animations[0],frame=0,elapsed=0,speed=1,playing=true,last=0,loading=0;
+function image(url){if(!cache.has(url))cache.set(url,new Promise((resolve,reject)=>{const im=new Image();im.onload=()=>resolve(im);im.onerror=()=>reject(Error('Arquivo indisponível: '+url));im.src=url}));return cache.get(url)}
+for(const a of DATA.animations)$('clip').add(new Option(a.id+' · '+a.status,a.id));
+function setPlaying(value){playing=value;$('play').textContent=playing?'Pausar':'Reproduzir'}
+function select(){clip=DATA.animations.find(a=>a.id===$('clip').value);frame=0;elapsed=0;$('scrub').max=clip.frames-1;$('compare').disabled=!clip.baseline;
+ $('info').textContent=clip.status+' · '+clip.frames+' quadros / '+clip.fps+' fps · '+(clip.loop?'loop':'one-shot · segura a última pose')+' · 64×80 RGBA';
+ $('links').replaceChildren();for(const [file,label] of [['preview-1x.gif','GIF 1×'],['preview-0.5x.gif','GIF 0,5×'],['strip.png','Frame strip'],['plate.png','Prancha'],...(clip.baseline?[['comparison-1x.gif','GIF comparativo'],['comparison.png','Prancha comparativa']]:[])]){const a=document.createElement('a');a.href=clip.id+'/'+file;a.textContent=label;$('links').append(a)}
+ $('plate').src=clip.id+'/plate.png';setPlaying(true);draw();}
+async function draw(){const generation=++loading,selected=clip,index=frame,compare=$('compare').checked&&!!clip.baseline;try{
+ const images=await Promise.all([image(clip.id+'/strip.png'),...(compare?['beta','foundation'].map(k=>image(DATA.references[k].image)):[])]);if(generation!==loading)return;
+ ctx.clearRect(0,0,960,400);ctx.imageSmoothingEnabled=false;ctx.strokeStyle='#648083';ctx.beginPath();ctx.moveTo(10,335);ctx.lineTo(950,335);ctx.stroke();
+ const cols=compare?[[DATA.references.beta.label||'Beta 0.4',images[1],DATA.references.beta.animations[selected.baseline],160],[DATA.references.foundation.label||'Foundation 01',images[2],DATA.references.foundation.animations[selected.baseline],480],[selected.versionLabel||'Motion v2',images[0],selected,800]]:[[selected.versionLabel||'Motion v2',images[0],selected,480]];
+ ctx.font='17px system-ui';ctx.textAlign='center';
+ for(const [label,im,meta,x]of cols){const f=Math.min(meta.frames-1,Math.floor(index/selected.frames*meta.frames)),row=meta.row||0;ctx.fillStyle='#e8e8d2';ctx.fillText(label,x,30);ctx.font='13px system-ui';ctx.fillStyle='#adc6c1';ctx.fillText(meta.frames+'f / '+meta.fps+'fps · '+(meta.frames/meta.fps).toFixed(3)+'s nativos',x,54);ctx.font='17px system-ui';ctx.save();ctx.translate(x,335);if($('mirror').checked)ctx.scale(-1,1);ctx.drawImage(im,f*64,row*80,64,80,-96,-228,192,240);ctx.restore();}
+ if($('guides').checked){const x=compare?800:480,sign=$('mirror').checked?-1:1,j=selected.joints[index];ctx.strokeStyle='#f0cb7c';for(const [a,b]of [['pelvis','lumbar'],['lumbar','chest'],['chest','neck'],['neck','head'],...['L','R'].flatMap(s=>[['chest','shoulder'+s],['shoulder'+s,'elbow'+s],['elbow'+s,'hand'+s],['pelvis','hip'+s],['hip'+s,'knee'+s],['knee'+s,'foot'+s]])]){if(!j[a]||!j[b])continue;ctx.beginPath();ctx.moveTo(x+(j[a][0]-32)*3*sign,335+(j[a][1]-76)*3);ctx.lineTo(x+(j[b][0]-32)*3*sign,335+(j[b][1]-76)*3);ctx.stroke()}for(const point of Object.values(j)){ctx.fillStyle='#f0cb7c';ctx.fillRect(x+(point[0]-32)*3*sign-2,335+(point[1]-76)*3-2,4,4)}}
+ $('frame').textContent=(index+1)+' / '+selected.frames;$('scrub').value=index;$('timing').textContent=speed+'× · quadro '+(index/selected.fps).toFixed(3)+' s · duração '+(selected.frames/selected.fps/speed).toFixed(3)+' s';$('error').textContent='';
+ }catch(error){if(generation===loading){$('error').textContent=error.message;setPlaying(false)}}}
+$('clip').onchange=select;$('play').onclick=()=>{if(frame===clip.frames-1&&!clip.loop){frame=0;elapsed=0}setPlaying(!playing);draw()};$('restart').onclick=()=>{frame=0;elapsed=0;draw()};
+function step(delta){setPlaying(false);frame=clip.loop?(frame+delta+clip.frames)%clip.frames:Math.max(0,Math.min(clip.frames-1,frame+delta));elapsed=frame/clip.fps;draw()}
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('scrub').oninput=()=>{setPlaying(false);frame=+$('scrub').value;elapsed=frame/clip.fps;draw()};for(const id of ['compare','guides','mirror'])$(id).onchange=draw;
+for(const button of document.querySelectorAll('[data-speed]'))button.onclick=()=>{speed=+button.dataset.speed;for(const b of document.querySelectorAll('[data-speed]'))b.setAttribute('aria-pressed',String(b===button));draw()};
+function tick(now){const dt=last?Math.min((now-last)/1000,.1):0;last=now;if(playing){elapsed+=dt*speed;const total=clip.frames/clip.fps;if(clip.loop)elapsed%=total;else if(elapsed>=total){elapsed=(clip.frames-1)/clip.fps;setPlaying(false)}const next=Math.min(clip.frames-1,Math.floor(elapsed*clip.fps));if(next!==frame){frame=next;draw()}}requestAnimationFrame(tick)}select();requestAnimationFrame(tick);
+</script></html>

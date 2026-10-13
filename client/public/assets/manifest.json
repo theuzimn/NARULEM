@@ -1,0 +1,463 @@
+{
+  "version": "0.4.0",
+  "combatAtlases": {
+    "attack1": 0,
+    "attack2": 1,
+    "attack3": 2,
+    "attackThrust": 3,
+    "attackSlam": 4,
+    "attackSweep": 5,
+    "attackDouble": 6,
+    "parry": 7,
+    "perfect": 8
+  },
+  "grips": {
+    "short_sword": {
+      "angle": -0.45,
+      "secondary": 0,
+      "tip": 45,
+      "twoHanded": false
+    },
+    "sword": {
+      "angle": -0.72,
+      "secondary": 0,
+      "tip": 65,
+      "twoHanded": false
+    },
+    "greatsword": {
+      "angle": -1.85,
+      "secondary": -9,
+      "tip": 70,
+      "twoHanded": true
+    },
+    "katana": {
+      "angle": -0.14,
+      "secondary": -8,
+      "tip": 67,
+      "twoHanded": true
+    },
+    "scythe": {
+      "angle": -1.12,
+      "secondary": 19,
+      "tip": 58,
+      "twoHanded": true
+    },
+    "hammer": {
+      "angle": -1.15,
+      "secondary": 16,
+      "tip": 54,
+      "twoHanded": true
+    },
+    "spear": {
+      "angle": -0.12,
+      "secondary": 24,
+      "tip": 70,
+      "twoHanded": true
+    },
+    "daggers": {
+      "angle": -0.32,
+      "secondary": 0,
+      "tip": 37,
+      "twoHanded": false
+    },
+    "pickaxe": {
+      "angle": -1.16,
+      "secondary": 15,
+      "tip": 56,
+      "twoHanded": true
+    },
+    "shovel": {
+      "angle": 0.19,
+      "secondary": 21,
+      "tip": 67,
+      "twoHanded": true
+    }
+  },
+  "normals": "Stylized 2.5D silhouette/height field; not rendered from Blender",
+  "provenance": "Original deterministic pixel art. scripts/art contains the editable source.",
+  "filter": "nearest",
+  "player": {
+    "width": 64,
+    "height": 80,
+    "columns": 8,
+    "animations": {
+      "idle": {
+        "row": 0,
+        "frames": 8,
+        "fps": 6,
+        "loop": true
+      },
+      "walk": {
+        "row": 1,
+        "frames": 8,
+        "fps": 11,
+        "loop": true
+      },
+      "run": {
+        "row": 2,
+        "frames": 8,
+        "fps": 14,
+        "loop": true
+      },
+      "jump": {
+        "row": 3,
+        "frames": 4,
+        "fps": 16,
+        "loop": false
+      },
+      "fall": {
+        "row": 4,
+        "frames": 4,
+        "fps": 10,
+        "loop": true
+      },
+      "land": {
+        "row": 5,
+        "frames": 4,
+        "fps": 18,
+        "loop": false
+      },
+      "dash": {
+        "row": 6,
+        "frames": 6,
+        "fps": 30,
+        "loop": false
+      },
+      "hurt": {
+        "row": 7,
+        "frames": 4,
+        "fps": 17,
+        "loop": false
+      },
+      "death": {
+        "row": 8,
+        "frames": 8,
+        "fps": 11,
+        "loop": false
+      },
+      "parry": {
+        "row": 9,
+        "frames": 6,
+        "fps": 24,
+        "loop": false
+      },
+      "perfect": {
+        "row": 10,
+        "frames": 6,
+        "fps": 22,
+        "loop": false
+      },
+      "attack1": {
+        "row": 11,
+        "frames": 8,
+        "fps": 24,
+        "loop": false
+      },
+      "attack2": {
+        "row": 12,
+        "frames": 8,
+        "fps": 24,
+        "loop": false
+      },
+      "attack3": {
+        "row": 13,
+        "frames": 8,
+        "fps": 21,
+        "loop": false
+      },
+      "attackThrust": {
+        "row": 14,
+        "frames": 8,
+        "fps": 24,
+        "loop": false
+      },
+      "attackSlam": {
+        "row": 15,
+        "frames": 8,
+        "fps": 20,
+        "loop": false
+      },
+      "attackSweep": {
+        "row": 16,
+        "frames": 8,
+        "fps": 24,
+        "loop": false
+      },
+      "attackDouble": {
+        "row": 17,
+        "frames": 8,
+        "fps": 28,
+        "loop": false
+      },
+      "idleShift": {
+        "row": 18,
+        "frames": 8,
+        "fps": 5,
+        "loop": true
+      },
+      "idleLook": {
+        "row": 19,
+        "frames": 8,
+        "fps": 4,
+        "loop": true
+      },
+      "idleAdjust": {
+        "row": 20,
+        "frames": 8,
+        "fps": 5,
+        "loop": true
+      },
+      "idleRest": {
+        "row": 21,
+        "frames": 8,
+        "fps": 4,
+        "loop": true
+      },
+      "stop": {
+        "row": 22,
+        "frames": 6,
+        "fps": 32,
+        "loop": false
+      },
+      "jumpStart": {
+        "row": 23,
+        "frames": 4,
+        "fps": 58,
+        "loop": false
+      },
+      "dashEnd": {
+        "row": 24,
+        "frames": 6,
+        "fps": 38,
+        "loop": false
+      },
+      "interact": {
+        "row": 25,
+        "frames": 8,
+        "fps": 17,
+        "loop": false
+      },
+      "pickup": {
+        "row": 26,
+        "frames": 8,
+        "fps": 19,
+        "loop": false
+      },
+      "mine": {
+        "row": 27,
+        "frames": 8,
+        "fps": 14,
+        "loop": false
+      },
+      "dig": {
+        "row": 28,
+        "frames": 8,
+        "fps": 13,
+        "loop": false
+      },
+      "gather": {
+        "row": 29,
+        "frames": 8,
+        "fps": 16,
+        "loop": false
+      },
+      "stanceShortSword": {
+        "row": 30,
+        "frames": 8,
+        "fps": 6,
+        "loop": true
+      },
+      "stanceSword": {
+        "row": 31,
+        "frames": 8,
+        "fps": 6,
+        "loop": true
+      },
+      "stanceGreatsword": {
+        "row": 32,
+        "frames": 8,
+        "fps": 5,
+        "loop": true
+      },
+      "stanceKatana": {
+        "row": 33,
+        "frames": 8,
+        "fps": 6,
+        "loop": true
+      },
+      "stanceScythe": {
+        "row": 34,
+        "frames": 8,
+        "fps": 5,
+        "loop": true
+      },
+      "stanceHammer": {
+        "row": 35,
+        "frames": 8,
+        "fps": 5,
+        "loop": true
+      },
+      "stanceSpear": {
+        "row": 36,
+        "frames": 8,
+        "fps": 6,
+        "loop": true
+      },
+      "stanceDaggers": {
+        "row": 37,
+        "frames": 8,
+        "fps": 7,
+        "loop": true
+      },
+      "stancePickaxe": {
+        "row": 38,
+        "frames": 8,
+        "fps": 5,
+        "loop": true
+      },
+      "stanceShovel": {
+        "row": 39,
+        "frames": 8,
+        "fps": 5,
+        "loop": true
+      },
+      "startWalk": {
+        "row": 40,
+        "frames": 4,
+        "fps": 28,
+        "loop": false
+      },
+      "startRun": {
+        "row": 41,
+        "frames": 4,
+        "fps": 30,
+        "loop": false
+      },
+      "turn": {
+        "row": 42,
+        "frames": 6,
+        "fps": 34,
+        "loop": false
+      },
+      "apex": {
+        "row": 43,
+        "frames": 4,
+        "fps": 14,
+        "loop": true
+      },
+      "hardLand": {
+        "row": 44,
+        "frames": 8,
+        "fps": 27,
+        "loop": false
+      },
+      "hurtHeavy": {
+        "row": 45,
+        "frames": 6,
+        "fps": 21,
+        "loop": false
+      },
+      "knockback": {
+        "row": 46,
+        "frames": 6,
+        "fps": 19,
+        "loop": false
+      },
+      "consume": {
+        "row": 47,
+        "frames": 8,
+        "fps": 13,
+        "loop": false
+      },
+      "open": {
+        "row": 48,
+        "frames": 8,
+        "fps": 15,
+        "loop": false
+      },
+      "activate": {
+        "row": 49,
+        "frames": 8,
+        "fps": 14,
+        "loop": false
+      },
+      "idleShoulder": {
+        "row": 50,
+        "frames": 8,
+        "fps": 5,
+        "loop": true
+      }
+    }
+  },
+  "enemies": {
+    "slime": {
+      "width": 64,
+      "height": 48
+    },
+    "wolf": {
+      "width": 96,
+      "height": 64
+    },
+    "sentinel": {
+      "width": 80,
+      "height": 112
+    },
+    "guardian": {
+      "width": 192,
+      "height": 240
+    },
+    "thornling": {
+      "width": 64,
+      "height": 80
+    },
+    "mistwolf": {
+      "width": 96,
+      "height": 64
+    },
+    "elderbloom": {
+      "width": 192,
+      "height": 240
+    }
+  },
+  "weapon": {
+    "width": 96,
+    "height": 96,
+    "pivot": {
+      "x": 24,
+      "y": 72
+    }
+  },
+  "weapons": [
+    "sword",
+    "short_sword_vale",
+    "short_sword_lunar",
+    "short_sword_ancient",
+    "sword_vale",
+    "sword_lunar",
+    "sword_ancient",
+    "greatsword_vale",
+    "greatsword_lunar",
+    "greatsword_ancient",
+    "katana_vale",
+    "katana_lunar",
+    "katana_ancient",
+    "scythe_vale",
+    "scythe_lunar",
+    "scythe_ancient",
+    "hammer_vale",
+    "hammer_lunar",
+    "hammer_ancient",
+    "spear_vale",
+    "spear_lunar",
+    "spear_ancient",
+    "daggers_vale",
+    "daggers_lunar",
+    "daggers_ancient",
+    "pickaxe_vale",
+    "pickaxe_lunar",
+    "pickaxe_ancient",
+    "shovel_vale",
+    "shovel_lunar",
+    "shovel_ancient"
+  ]
+}

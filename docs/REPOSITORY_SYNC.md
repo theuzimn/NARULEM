@@ -1,10 +1,14 @@
 # Sincronização da Pasta Local com o GitHub
 
-## Situação atual
+## Execução — 12/10/2026
+
+Clone separado em `outputs/narulem-github`, preservando `outputs/narulem`. Colisões: AGENTS local preservado como docs/LOCAL_CONTINUITY_2026_10_12.md; README local como README_GAME.md; ART_PIPELINE local como docs/ART_PIPELINE_LOCAL.md. O cérebro remoto foi mantido e recebeu adendos de reconciliação. Resultado/validação em tasks/archive/2026-10-12-codex-bootstrap-sync.md. A descrição de sincronização pendente abaixo é histórica.
+
+## Situação anterior ao bootstrap
 
 O repositório `theuzimn/NARULEM` foi criado primeiro para armazenar o cérebro persistente do projeto.
 
-O código completo da versão local do jogo ainda precisa ser conectado/importado.
+Antes desta missão, o código completo ainda estava somente na pasta local. A importação descrita acima substitui esse estado.
 
 ## Objetivo
 

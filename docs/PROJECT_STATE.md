@@ -1,5 +1,21 @@
 # Estado Atual do Narulem
 
+## CONFIRMADO — importação do snapshot local Beta 0.4 em 12/10/2026
+
+Este adendo substitui como estado operacional as seções históricas Beta0.3/PLANEJADO abaixo; elas foram mantidas como histórico, não como trabalho a refazer. Base remota anterior: `3f2b649731a287c41cbe47497b929754ef976dc3`. Snapshot local importado sem mudanças de gameplay:683 arquivos / 26.553.531 bytes, com manifesto e backup privados; os hashes de código/assets foram comparados na cópia.
+
+- Versão real do pacote:0.4.0. Cliente Phaser3.90/TypeScript/Vite; servidor Node24+,ws8,SQLite nativo em PlayerRepository. Código em client/src,server/src,shared; assets em client/public/assets.
+- Menu, carregamento, configurações/perfis, Animation Lab, ambiente/luz e51faixas legadas já implementados. Conteúdo Vale/Elyra, dez categorias/30armas mais espada legada, inventário, quests e autoridade preservados.
+- Fontes reais Blender Foundation01, motion-v2, motion-v3 e motion-v4 importadas. Foundation tem3ciclos; motion-v2 tem9clips; v3 acrescenta corrida humana/heroica; v4 refina apoio, propulsão e recuperação do calcanhar, com os mesmos 16 quadros/24 fps. Candidatos separados do corpo jogável, sem aprovação estética. Receitas aéreo/dash WIP não equivalem a exports.
+- Catálogo: 248 entradas, 234 PLANNED, 14 POLISH, 0 APPROVED; destaque ART_run_athletic_v4. Não produzir a biblioteca toda numa missão nem promover conjunto parcial ao jogo.
+- Estudo de referência12/10:13trechos/356capturas amostradas, relatório e receita do leitor versionados. Capturas/MP4 ficam fora do repo; MP4 ausente no caminho original. V4 foi produzida na missão artística anterior; a importação conserva os assets sem alterar a animação.
+- Validação histórica em VALIDACAO.md; somente a validação mínima da importação é nova nesta missão. Não alegar nova campanha completa ou teste físico.
+- Saves reais,dependências,builds,test-results,caches,.env e backups Blender excluídos do Git. A fonte local original permanece preservada fora deste checkout. Não copiar saves para testar.
+
+Próxima continuidade visual: ler task Codex, revisar a candidata v4 com o usuário e o brief do estudo; limites em ATHLETIC_RUN_REVIEW.md, HEROIC_RUN_REVIEW.md e REFERENCE_VIDEO_STUDY.md. A lane Codex fica IDLE após concluir o bootstrap. Nenhuma feature nova autorizada pela tarefa de bootstrap.
+
+Validação do bootstrap: `npm run build` e catálogo `--check` passaram. Código/assets conferidos por SHA256; saves e segredos conhecidos excluídos. Lane Codex IDLE; resultado em [tasks/archive/2026-10-12-codex-bootstrap-sync.md](../tasks/archive/2026-10-12-codex-bootstrap-sync.md). Checkout canônico: `outputs/narulem-github`, branch `main`.
+
 Última atualização deste cérebro: **2026-10-12**.
 
 ## Regra de confiança

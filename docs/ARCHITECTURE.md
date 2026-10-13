@@ -1,5 +1,15 @@
 # Arquitetura do Narulem
 
+## Caminhos reais confirmados na importação — 12/10/2026
+
+- `client/src/main.ts`:boot; `network.ts`:WebSocket; `game/WorldScene.ts`:cena; `game/actors.ts`:apresentação; `presentation-lab.ts`:Lab.
+- `server/src/index.ts`/`network.ts`:HTTP/ws; `world.ts`:simulação; `repository.ts`:SQLite transacional. Runtime usa ws, não Colyseus.
+- `shared/types.ts`,`config.ts`,`weapons.ts`,`world.ts`,`animation-data.ts`:contratos/dados existentes.
+- `tools/character_pipeline/`, `art/characters/`, `art/exports/`:autoria Blender e exports; `client/public/assets/`:assets runtime.
+- `tests/`:testes reproduzíveis. `test-results/` e `dist/` são saídas ignoradas.
+
+A árvore conceitual abaixo é histórico/alvo, não instrução para reorganizar os módulos reais. Nenhum diretório funcional foi movido nesta sincronização.
+
 ## Status
 
 Este documento combina arquitetura **confirmada no último snapshot inspecionado** com fronteiras **alvo** para o novo fluxo Sol ↔ Codex. Quando o código completo for sincronizado, atualizar caminhos e nomes exatos com base no repositório real.

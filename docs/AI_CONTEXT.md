@@ -1,5 +1,11 @@
 # AI_CONTEXT.md — Cérebro Canônico do NARULEM
 
+## Reconciliação após importação local — 12/10/2026
+
+O snapshot importado é **Beta 0.4.0**, posterior à Beta 0.3 descrita historicamente abaixo. Implementação atual: TypeScript/Phaser3.90/Vite7, Node24+, **ws8** e SQLite nativo via `PlayerRepository`; não usa Colyseus. Confirmados no código local importado: menu/loading/settings, Lab, perfis gráficos e corpo legado de51faixas. Blender Foundation01 e motion-v2/v3/v4 são candidatos separados; v2 corrida recusada, v4 atlética/humana é o destaque atual, ainda POLISH e sem aprovação estética. Não repetir o overhaul já entregue. Ver PROJECT_STATE e README_GAME.
+
+O estudo de referência de12/10 está em `docs/REFERENCE_VIDEO_STUDY.md`; capturas privadas e MP4 não fazem parte do repositório. A corrida original ART_run_athletic_v4 foi produzida e validada localmente antes da conclusão desta importação; fonte Blender, 16 quadros/24 fps, receitas e galeria estão versionados. Ver ATHLETIC_RUN_REVIEW.md. O MP4 está ausente do caminho original e limita timing fino. A lane Sol continua IDLE; a próxima tarefa visual deve ser escrita na lane Codex.
+
 Atualizado em 2026-10-12.
 
 Este é o cérebro persistente principal do projeto NARULEM para ChatGPT/Sol, Codex e novos chats. Ele existe para que o projeto não dependa da memória de uma conversa específica.

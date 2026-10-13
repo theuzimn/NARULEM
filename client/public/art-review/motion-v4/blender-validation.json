@@ -1,0 +1,1395 @@
+{
+  "version": "art-motion-v2-source-audit",
+  "checkedAtUtc": "2026-10-12T16:24:33.828865+00:00",
+  "status": "PASS",
+  "artisticApproval": "not_assessed",
+  "blender": "5.2.2 LTS",
+  "source": "art/characters/motion-v4/narulem_motion_v4.blend",
+  "sourceSha256": "b58209205783985558bcdac3ced26811e9356502679170b462f90463cc2697ba",
+  "foundationSha256": "c5df723e47eabac88eff11035ed62d33b684b52f1531d1781fe4346338f682b9",
+  "sourceUnchangedByAudit": true,
+  "foundationUnchangedByAudit": true,
+  "scope": "Saved source reopened by Blender; rig, weights, keyed/interpolated leg lengths, real projected joints, evaluated meshes and loop closure. No source save or render command.",
+  "rig": {
+    "name": "NARULEM | Traveler ART01",
+    "bones": 30,
+    "meshObjects": 74,
+    "boneNames": [
+      "root",
+      "pelvis",
+      "spine",
+      "chest",
+      "head",
+      "hair_tip",
+      "hair_near",
+      "hair_far",
+      "upper_arm.L",
+      "forearm.L",
+      "hand.L",
+      "upper_arm.R",
+      "forearm.R",
+      "hand.R",
+      "scarf_a.L",
+      "scarf_b.L",
+      "scarf_a.R",
+      "scarf_b.R",
+      "neck",
+      "thigh.L",
+      "shin.L",
+      "foot.L",
+      "thigh.R",
+      "shin.R",
+      "foot.R",
+      "coat.L",
+      "coat.R",
+      "spine_lower",
+      "spine_upper",
+      "pouch"
+    ],
+    "weights": {
+      "vertices": 3540,
+      "invalidValues": 0,
+      "unweightedVertices": 0,
+      "nonUnitSums": 0,
+      "unknownBoneGroups": 0,
+      "invalidArmatureModifiers": 0,
+      "maxSumError": 2.9802322387695312e-08,
+      "blendedVertices": 136
+    },
+    "constraints": [],
+    "meshInventory": [
+      {
+        "name": "Belt buckle",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "pelvis"
+        ]
+      },
+      {
+        "name": "Boot cuff L",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "shin.L"
+        ]
+      },
+      {
+        "name": "Boot cuff R",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "shin.R"
+        ]
+      },
+      {
+        "name": "Boot shaft L",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "shin.L"
+        ]
+      },
+      {
+        "name": "Boot shaft R",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "shin.R"
+        ]
+      },
+      {
+        "name": "Boot sole L",
+        "vertices": 60,
+        "polygons": 48,
+        "groups": [
+          "foot.L"
+        ]
+      },
+      {
+        "name": "Boot sole R",
+        "vertices": 60,
+        "polygons": 48,
+        "groups": [
+          "foot.R"
+        ]
+      },
+      {
+        "name": "Boot toe L",
+        "vertices": 84,
+        "polygons": 72,
+        "groups": [
+          "foot.L"
+        ]
+      },
+      {
+        "name": "Boot toe R",
+        "vertices": 84,
+        "polygons": 72,
+        "groups": [
+          "foot.R"
+        ]
+      },
+      {
+        "name": "Bracer rim L",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "forearm.L"
+        ]
+      },
+      {
+        "name": "Bracer rim R",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "forearm.R"
+        ]
+      },
+      {
+        "name": "Ear far",
+        "vertices": 70,
+        "polygons": 60,
+        "groups": [
+          "head"
+        ]
+      },
+      {
+        "name": "Ear inner",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "head"
+        ]
+      },
+      {
+        "name": "Ear near",
+        "vertices": 70,
+        "polygons": 60,
+        "groups": [
+          "head"
+        ]
+      },
+      {
+        "name": "Elbow sleeve L",
+        "vertices": 108,
+        "polygons": 96,
+        "groups": [
+          "forearm.L"
+        ]
+      },
+      {
+        "name": "Elbow sleeve R",
+        "vertices": 108,
+        "polygons": 96,
+        "groups": [
+          "forearm.R"
+        ]
+      },
+      {
+        "name": "Face | jaw cheek brow",
+        "vertices": 60,
+        "polygons": 50,
+        "groups": [
+          "head"
+        ]
+      },
+      {
+        "name": "Far brow",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "head"
+        ]
+      },
+      {
+        "name": "Far eye glint",
+        "vertices": 30,
+        "polygons": 24,
+        "groups": [
+          "head"
+        ]
+      },
+      {
+        "name": "Far eye ivory",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "head"
+        ]
+      },
+      {
+        "name": "Far iris",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "head"
+        ]
+      },
+      {
+        "name": "Far swept lock 00",
+        "vertices": 21,
+        "polygons": 16,
+        "groups": [
+          "head",
+          "hair_far"
+        ]
+      },
+      {
+        "name": "Far swept lock 02",
+        "vertices": 21,
+        "polygons": 16,
+        "groups": [
+          "head",
+          "hair_far"
+        ]
+      },
+      {
+        "name": "Far swept lock 03",
+        "vertices": 21,
+        "polygons": 16,
+        "groups": [
+          "head",
+          "hair_far"
+        ]
+      },
+      {
+        "name": "Field pouch",
+        "vertices": 56,
+        "polygons": 48,
+        "groups": [
+          "pouch"
+        ]
+      },
+      {
+        "name": "Forearm sleeve L",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "forearm.L"
+        ]
+      },
+      {
+        "name": "Forearm sleeve R",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "forearm.R"
+        ]
+      },
+      {
+        "name": "Gloved palm L",
+        "vertices": 108,
+        "polygons": 96,
+        "groups": [
+          "hand.L"
+        ]
+      },
+      {
+        "name": "Gloved palm R",
+        "vertices": 108,
+        "polygons": 96,
+        "groups": [
+          "hand.R"
+        ]
+      },
+      {
+        "name": "Hair cap",
+        "vertices": 108,
+        "polygons": 96,
+        "groups": [
+          "head"
+        ]
+      },
+      {
+        "name": "High tunic collar",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "chest"
+        ]
+      },
+      {
+        "name": "Knee L",
+        "vertices": 108,
+        "polygons": 96,
+        "groups": [
+          "shin.L"
+        ]
+      },
+      {
+        "name": "Knee R",
+        "vertices": 108,
+        "polygons": 96,
+        "groups": [
+          "shin.R"
+        ]
+      },
+      {
+        "name": "Leather baldric",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "spine_lower",
+          "spine_upper"
+        ]
+      },
+      {
+        "name": "Leather bracer L",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "forearm.L"
+        ]
+      },
+      {
+        "name": "Leather bracer R",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "forearm.R"
+        ]
+      },
+      {
+        "name": "Mouth",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "head"
+        ]
+      },
+      {
+        "name": "Near brow",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "head"
+        ]
+      },
+      {
+        "name": "Near eye glint",
+        "vertices": 30,
+        "polygons": 24,
+        "groups": [
+          "head"
+        ]
+      },
+      {
+        "name": "Near eye ivory",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "head"
+        ]
+      },
+      {
+        "name": "Near iris",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "head"
+        ]
+      },
+      {
+        "name": "Neck",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "neck"
+        ]
+      },
+      {
+        "name": "Nose plane",
+        "vertices": 4,
+        "polygons": 3,
+        "groups": [
+          "head"
+        ]
+      },
+      {
+        "name": "Pouch clasp",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "pouch"
+        ]
+      },
+      {
+        "name": "Scarf collar",
+        "vertices": 36,
+        "polygons": 26,
+        "groups": [
+          "chest"
+        ]
+      },
+      {
+        "name": "Scarf knot",
+        "vertices": 70,
+        "polygons": 60,
+        "groups": [
+          "chest"
+        ]
+      },
+      {
+        "name": "Scarf tail aL",
+        "vertices": 12,
+        "polygons": 8,
+        "groups": [
+          "scarf_a.L"
+        ]
+      },
+      {
+        "name": "Scarf tail aR",
+        "vertices": 12,
+        "polygons": 8,
+        "groups": [
+          "scarf_a.R"
+        ]
+      },
+      {
+        "name": "Scarf tail bL",
+        "vertices": 12,
+        "polygons": 8,
+        "groups": [
+          "scarf_b.L"
+        ]
+      },
+      {
+        "name": "Scarf tail bR",
+        "vertices": 12,
+        "polygons": 8,
+        "groups": [
+          "scarf_b.R"
+        ]
+      },
+      {
+        "name": "Shoulder sleeve L",
+        "vertices": 108,
+        "polygons": 96,
+        "groups": [
+          "upper_arm.L"
+        ]
+      },
+      {
+        "name": "Shoulder sleeve R",
+        "vertices": 108,
+        "polygons": 96,
+        "groups": [
+          "upper_arm.R"
+        ]
+      },
+      {
+        "name": "Split tunic hem L",
+        "vertices": 16,
+        "polygons": 10,
+        "groups": [
+          "coat.L"
+        ]
+      },
+      {
+        "name": "Split tunic hem R",
+        "vertices": 16,
+        "polygons": 10,
+        "groups": [
+          "coat.R"
+        ]
+      },
+      {
+        "name": "Swept hair lock 00",
+        "vertices": 21,
+        "polygons": 16,
+        "groups": [
+          "head",
+          "hair_near"
+        ]
+      },
+      {
+        "name": "Swept hair lock 01",
+        "vertices": 21,
+        "polygons": 16,
+        "groups": [
+          "head",
+          "hair_near"
+        ]
+      },
+      {
+        "name": "Swept hair lock 02",
+        "vertices": 21,
+        "polygons": 16,
+        "groups": [
+          "head",
+          "hair_near"
+        ]
+      },
+      {
+        "name": "Swept hair lock 03",
+        "vertices": 21,
+        "polygons": 16,
+        "groups": [
+          "head",
+          "hair_near"
+        ]
+      },
+      {
+        "name": "Swept hair lock 04",
+        "vertices": 21,
+        "polygons": 16,
+        "groups": [
+          "head",
+          "hair_near"
+        ]
+      },
+      {
+        "name": "Swept hair lock 05",
+        "vertices": 21,
+        "polygons": 16,
+        "groups": [
+          "head",
+          "hair_near"
+        ]
+      },
+      {
+        "name": "Swept hair lock 06",
+        "vertices": 21,
+        "polygons": 16,
+        "groups": [
+          "hair_tip"
+        ]
+      },
+      {
+        "name": "Thumb L",
+        "vertices": 56,
+        "polygons": 48,
+        "groups": [
+          "hand.L"
+        ]
+      },
+      {
+        "name": "Thumb R",
+        "vertices": 56,
+        "polygons": 48,
+        "groups": [
+          "hand.R"
+        ]
+      },
+      {
+        "name": "Trouser seat",
+        "vertices": 108,
+        "polygons": 96,
+        "groups": [
+          "pelvis"
+        ]
+      },
+      {
+        "name": "Trousers calf L",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "shin.L"
+        ]
+      },
+      {
+        "name": "Trousers calf R",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "shin.R"
+        ]
+      },
+      {
+        "name": "Trousers thigh L",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "thigh.L"
+        ]
+      },
+      {
+        "name": "Trousers thigh R",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "thigh.R"
+        ]
+      },
+      {
+        "name": "Tunic | shaped torso",
+        "vertices": 48,
+        "polygons": 38,
+        "groups": [
+          "spine_lower",
+          "spine_upper"
+        ]
+      },
+      {
+        "name": "Upper sleeve L",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "upper_arm.L"
+        ]
+      },
+      {
+        "name": "Upper sleeve R",
+        "vertices": 40,
+        "polygons": 32,
+        "groups": [
+          "upper_arm.R"
+        ]
+      },
+      {
+        "name": "Visible fingers L",
+        "vertices": 56,
+        "polygons": 48,
+        "groups": [
+          "hand.L"
+        ]
+      },
+      {
+        "name": "Visible fingers R",
+        "vertices": 56,
+        "polygons": 48,
+        "groups": [
+          "hand.R"
+        ]
+      },
+      {
+        "name": "Waist belt",
+        "vertices": 24,
+        "polygons": 14,
+        "groups": [
+          "pelvis"
+        ]
+      }
+    ]
+  },
+  "camera": {
+    "type": "ORTHO",
+    "orthoScale": 2.359999895095825,
+    "location": [
+      4.0,
+      -8.0,
+      1.0700000524520874
+    ],
+    "resolution": [
+      256,
+      320
+    ]
+  },
+  "allSourceActions": [
+    "ART01_idle",
+    "ART01_run",
+    "ART01_walk",
+    "ART_idle_base_v2",
+    "ART_quick_turn_v2",
+    "ART_run_athletic_v4",
+    "ART_run_heroic_v3",
+    "ART_run_intense_v2",
+    "ART_run_start_v2",
+    "ART_run_stop_v2",
+    "ART_turn_180_v2",
+    "ART_walk_start_v2",
+    "ART_walk_stop_v2",
+    "ART_walk_v2"
+  ],
+  "actions": {
+    "ART_run_athletic_v4": {
+      "frames": 16,
+      "fps": 24,
+      "loop": true,
+      "status": "POLISH",
+      "sourceStatus": "POLISH",
+      "curves": 300,
+      "keys": 5100,
+      "frameRange": [
+        1.0,
+        17.0
+      ],
+      "keyedLegLengths": {
+        "thigh.L": {
+          "min": 0.45499991351571445,
+          "max": 0.45500008275568854,
+          "mean": 0.4550000088859553,
+          "range": 1.6923997409046265e-07
+        },
+        "shin.L": {
+          "min": 0.454999806988866,
+          "max": 0.45500004931227395,
+          "mean": 0.4549999388353757,
+          "range": 2.423234079507175e-07
+        },
+        "thigh.R": {
+          "min": 0.45499993054125826,
+          "max": 0.45500013340853473,
+          "mean": 0.45499999851514594,
+          "range": 2.0286727647755853e-07
+        },
+        "shin.R": {
+          "min": 0.45500010119943785,
+          "max": 0.4550003352417335,
+          "mean": 0.45500022241650157,
+          "range": 2.3404229565482382e-07
+        }
+      },
+      "quarterFrameLegLengths": {
+        "thigh.L": {
+          "min": 0.4549998711145117,
+          "max": 0.4550001093389138,
+          "mean": 0.45500000835133037,
+          "range": 2.3822440214926743e-07
+        },
+        "shin.L": {
+          "min": 0.45499966864080416,
+          "max": 0.45500009644208195,
+          "mean": 0.45499990966227166,
+          "range": 4.278012777914064e-07
+        },
+        "thigh.R": {
+          "min": 0.4549998426630598,
+          "max": 0.45500013340853473,
+          "mean": 0.454999987253626,
+          "range": 2.9074547491791947e-07
+        },
+        "shin.R": {
+          "min": 0.4550000391819032,
+          "max": 0.4550003352417335,
+          "mean": 0.45500019210436327,
+          "range": 2.9605983031810723e-07
+        }
+      },
+      "maxJointProjectionErrorPx": 0.0007013764076849527,
+      "worstProjectedJoint": {
+        "frame": 1,
+        "joint": "handL",
+        "actual": [
+          49.65550231933594,
+          28.51550579071045
+        ],
+        "manifest": [
+          49.656,
+          28.516
+        ],
+        "deltaPx": 0.0007013764076849527
+      },
+      "comparedJointSamples": 304,
+      "loopClosure": {
+        "firstFrame": 1,
+        "closingFrame": 17,
+        "maxBoneEndpointDelta": 1.341104507446289e-07,
+        "maxBoneMatrixComponentDelta": 2.682209014892578e-07,
+        "maxEvaluatedMeshVertexDelta": 5.223914427446754e-07
+      },
+      "boneOrientationSteps": {
+        "pelvis": {
+          "successivePoseDegrees": [
+            0.49574442941077185,
+            1.4083114769091687,
+            2.1084969372055222,
+            2.4869652449710906,
+            2.4869652449710906,
+            2.1084969372055222,
+            1.4083114769091687,
+            0.49574442941077185,
+            0.49574442941077185,
+            1.4083114769091687,
+            2.1084969372055222,
+            2.4869652449710906,
+            2.4869652449710906,
+            2.1084969372055222,
+            1.4083114769091687,
+            0.49574442941077185
+          ],
+          "maxDegrees": 2.4869652449710906
+        },
+        "spine_lower": {
+          "successivePoseDegrees": [
+            1.5661940022660832,
+            0.5855044602396909,
+            1.434194970297595,
+            1.1595944093816775,
+            1.512292984824872,
+            1.175016251011301,
+            1.1902382965041831,
+            0.9618396881019148,
+            1.565694171912849,
+            0.5855044602396909,
+            1.4336491230156767,
+            1.1595944093816775,
+            1.5112575071875505,
+            1.1736832652968248,
+            1.189580518621105,
+            0.9618396881019148
+          ],
+          "maxDegrees": 1.5661940022660832
+        },
+        "spine_upper": {
+          "successivePoseDegrees": [
+            1.5591817972100586,
+            1.0784591204739362,
+            2.406669874954811,
+            2.891548552444597,
+            3.3197791661163882,
+            3.043485432338269,
+            2.52878857543709,
+            1.6221655010107126,
+            1.559683714449579,
+            1.0806341823907484,
+            2.406019311811078,
+            2.8907363146328655,
+            3.318128181862856,
+            3.0445140448862604,
+            2.52878857543709,
+            1.6212001974044057
+          ],
+          "maxDegrees": 3.3197791661163882
+        },
+        "chest": {
+          "successivePoseDegrees": [
+            0.7853380482663486,
+            1.0697146492691325,
+            2.186496479886949,
+            2.8382697611451175,
+            3.1699704483917466,
+            2.961360746066418,
+            2.359702669575701,
+            1.3993908548590042,
+            0.7863340424877484,
+            1.068982714589176,
+            2.1861384671455197,
+            2.8443306374462636,
+            3.16922955190389,
+            2.9558046570879855,
+            2.3593709361038955,
+            1.3993908548590042
+          ],
+          "maxDegrees": 3.1699704483917466
+        },
+        "head": {
+          "successivePoseDegrees": [
+            0.8873455088265045,
+            0.8185222430660579,
+            0.47642220175613853,
+            0.7295379187835029,
+            1.0842495897177942,
+            0.9859498326782504,
+            0.5173757893563957,
+            0.5293398373074585,
+            0.8891078739312142,
+            0.8223382346040006,
+            0.48132548254555524,
+            0.7284642752621592,
+            1.0835274733068028,
+            0.9859498326782504,
+            0.5128173158588001,
+            0.5293398373074585
+          ],
+          "maxDegrees": 1.0842495897177942
+        }
+      },
+      "quarterFrameOrientationSteps": {
+        "pelvis": {
+          "maxDegreesPerQuarterFrame": 0.6355037059152633
+        },
+        "spine_lower": {
+          "maxDegreesPerQuarterFrame": 0.5263743194599695
+        },
+        "spine_upper": {
+          "maxDegreesPerQuarterFrame": 0.8485698285405231
+        },
+        "chest": {
+          "maxDegreesPerQuarterFrame": 0.7991690192754047
+        },
+        "head": {
+          "maxDegreesPerQuarterFrame": 0.28803530751893486
+        }
+      },
+      "negativeQuaternionKeyPairs": [],
+      "minInterpolatedLocalQuaternionNorm": 0.9838196232259571,
+      "worldJointRanges": {
+        "pelvis": {
+          "x": {
+            "min": 0.0003730522294063121,
+            "max": 0.02362694963812828,
+            "mean": 0.012000000357147655,
+            "range": 0.02325389740872197
+          },
+          "y": {
+            "min": -0.009999999776482582,
+            "max": 0.010000000707805157,
+            "mean": 2.978172083945019e-10,
+            "range": 0.02000000048428774
+          },
+          "z": {
+            "min": 0.9475170373916626,
+            "max": 1.0106568336486816,
+            "mean": 0.9773745983839035,
+            "range": 0.06313979625701904
+          }
+        },
+        "lumbar": {
+          "x": {
+            "min": 0.03795309364795685,
+            "max": 0.07648870348930359,
+            "mean": 0.05763057107105851,
+            "range": 0.03853560984134674
+          },
+          "y": {
+            "min": -0.010000010952353477,
+            "max": 0.009999989531934261,
+            "mean": -1.5631903216295484e-08,
+            "range": 0.02000000048428774
+          },
+          "z": {
+            "min": 1.181623101234436,
+            "max": 1.2476963996887207,
+            "mean": 1.2129413411021233,
+            "range": 0.06607329845428467
+          }
+        },
+        "chest": {
+          "x": {
+            "min": 0.06723414361476898,
+            "max": 0.1211446225643158,
+            "mean": 0.09500866010785103,
+            "range": 0.053910478949546814
+          },
+          "y": {
+            "min": -0.010000031441450119,
+            "max": 0.010000078938901424,
+            "mean": -2.582020641739291e-08,
+            "range": 0.020000110380351543
+          },
+          "z": {
+            "min": 1.4174320697784424,
+            "max": 1.4859035015106201,
+            "mean": 1.4499576613307,
+            "range": 0.06847143173217773
+          }
+        },
+        "neck": {
+          "x": {
+            "min": 0.07640627026557922,
+            "max": 0.1351655125617981,
+            "mean": 0.10673175938427448,
+            "range": 0.05875924229621887
+          },
+          "y": {
+            "min": -0.009999999776482582,
+            "max": 0.009999999776482582,
+            "mean": -1.1728928939191974e-10,
+            "range": 0.019999999552965164
+          },
+          "z": {
+            "min": 1.5667747259140015,
+            "max": 1.635622501373291,
+            "mean": 1.5994899719953537,
+            "range": 0.06884777545928955
+          }
+        },
+        "head": {
+          "x": {
+            "min": 0.06778356432914734,
+            "max": 0.13320623338222504,
+            "mean": 0.1014401693828404,
+            "range": 0.0654226690530777
+          },
+          "y": {
+            "min": -0.009999331086874008,
+            "max": 0.009999308735132217,
+            "mean": 1.5306511613744078e-09,
+            "range": 0.019998639822006226
+          },
+          "z": {
+            "min": 1.7667651176452637,
+            "max": 1.835436463356018,
+            "mean": 1.7993980199098587,
+            "range": 0.0686713457107544
+          }
+        },
+        "shoulderL": {
+          "x": {
+            "min": 0.05023098737001419,
+            "max": 0.14913342893123627,
+            "mean": 0.09501219121739268,
+            "range": 0.09890244156122208
+          },
+          "y": {
+            "min": 0.22487059235572815,
+            "max": 0.24487052857875824,
+            "mean": 0.23385602980852127,
+            "range": 0.01999993622303009
+          },
+          "z": {
+            "min": 1.4324312210083008,
+            "max": 1.5009031295776367,
+            "mean": 1.4649570807814598,
+            "range": 0.06847190856933594
+          }
+        },
+        "elbowL": {
+          "x": {
+            "min": -0.09183812141418457,
+            "max": 0.23839609324932098,
+            "mean": 0.07124783587642014,
+            "range": 0.33023421466350555
+          },
+          "y": {
+            "min": 0.2429116666316986,
+            "max": 0.2629106938838959,
+            "mean": 0.2518978426232934,
+            "range": 0.019999027252197266
+          },
+          "z": {
+            "min": 1.1521947383880615,
+            "max": 1.2566964626312256,
+            "mean": 1.2000929713249207,
+            "range": 0.10450172424316406
+          }
+        },
+        "handL": {
+          "x": {
+            "min": 0.006041780114173889,
+            "max": 0.4722468852996826,
+            "mean": 0.30264487070962787,
+            "range": 0.46620510518550873
+          },
+          "y": {
+            "min": 0.24987903237342834,
+            "max": 0.2698848843574524,
+            "mean": 0.25884156581014395,
+            "range": 0.020005851984024048
+          },
+          "z": {
+            "min": 0.9605744481086731,
+            "max": 1.4087920188903809,
+            "mean": 1.1455408930778503,
+            "range": 0.44821757078170776
+          }
+        },
+        "hipL": {
+          "x": {
+            "min": -0.014013650827109814,
+            "max": 0.035646867007017136,
+            "mean": 0.01200000586322858,
+            "range": 0.04966051783412695
+          },
+          "y": {
+            "min": 0.14000003039836884,
+            "max": 0.1599999964237213,
+            "mean": 0.14951776526868343,
+            "range": 0.019999966025352478
+          },
+          "z": {
+            "min": 0.9325169324874878,
+            "max": 0.9956569075584412,
+            "mean": 0.962374608963728,
+            "range": 0.06313997507095337
+          }
+        },
+        "kneeL": {
+          "x": {
+            "min": -0.16617630422115326,
+            "max": 0.4878659248352051,
+            "mean": 0.2147709832061082,
+            "range": 0.6540422290563583
+          },
+          "y": {
+            "min": 0.14497199654579163,
+            "max": 0.15499995648860931,
+            "mean": 0.14975713472813368,
+            "range": 0.010027959942817688
+          },
+          "z": {
+            "min": 0.5024579763412476,
+            "max": 0.8823962211608887,
+            "mean": 0.6399874426424503,
+            "range": 0.3799382448196411
+          }
+        },
+        "footL": {
+          "x": {
+            "min": -0.4618358612060547,
+            "max": 0.3573046922683716,
+            "mean": 0.0011845175176858902,
+            "range": 0.8191405534744263
+          },
+          "y": {
+            "min": 0.14994385838508606,
+            "max": 0.1499999612569809,
+            "mean": 0.14999637007713318,
+            "range": 5.6102871894836426e-05
+          },
+          "z": {
+            "min": 0.12000012397766113,
+            "max": 0.6470369696617126,
+            "mean": 0.3168238587677479,
+            "range": 0.5270368456840515
+          }
+        },
+        "scarfL": {
+          "x": {
+            "min": -0.5344212651252747,
+            "max": -0.44189655780792236,
+            "mean": -0.4876820892095566,
+            "range": 0.0925247073173523
+          },
+          "y": {
+            "min": 0.17408300936222076,
+            "max": 0.19408293068408966,
+            "mean": 0.18408158421516418,
+            "range": 0.019999921321868896
+          },
+          "z": {
+            "min": 1.2019857168197632,
+            "max": 1.317486047744751,
+            "mean": 1.2583338543772697,
+            "range": 0.11550033092498779
+          }
+        },
+        "shoulderR": {
+          "x": {
+            "min": 0.05023092404007912,
+            "max": 0.1491333693265915,
+            "mean": 0.0950121758505702,
+            "range": 0.09890244528651237
+          },
+          "y": {
+            "min": -0.2448706030845642,
+            "max": -0.22487063705921173,
+            "mean": -0.23385603819042444,
+            "range": 0.019999966025352478
+          },
+          "z": {
+            "min": 1.4324314594268799,
+            "max": 1.5009030103683472,
+            "mean": 1.4649570733308792,
+            "range": 0.06847155094146729
+          }
+        },
+        "elbowR": {
+          "x": {
+            "min": -0.09182792156934738,
+            "max": 0.23840586841106415,
+            "mean": 0.0712521132081747,
+            "range": 0.33023378998041153
+          },
+          "y": {
+            "min": -0.26291096210479736,
+            "max": -0.24291115999221802,
+            "mean": -0.25190609507262707,
+            "range": 0.019999802112579346
+          },
+          "z": {
+            "min": 1.1521975994110107,
+            "max": 1.2566865682601929,
+            "mean": 1.2000933662056923,
+            "range": 0.10448896884918213
+          }
+        },
+        "handR": {
+          "x": {
+            "min": 0.006070546805858612,
+            "max": 0.47225457429885864,
+            "mean": 0.30265187192708254,
+            "range": 0.46618402749300003
+          },
+          "y": {
+            "min": -0.26990312337875366,
+            "max": -0.2499011754989624,
+            "mean": -0.25886208191514015,
+            "range": 0.02000194787979126
+          },
+          "z": {
+            "min": 0.9605884552001953,
+            "max": 1.4087821245193481,
+            "mean": 1.1455379016697407,
+            "range": 0.44819366931915283
+          }
+        },
+        "hipR": {
+          "x": {
+            "min": -0.014013639651238918,
+            "max": 0.03564683347940445,
+            "mean": 0.011999993163044564,
+            "range": 0.04966047313064337
+          },
+          "y": {
+            "min": -0.1600000262260437,
+            "max": -0.14000001549720764,
+            "mean": -0.14951776899397373,
+            "range": 0.02000001072883606
+          },
+          "z": {
+            "min": 0.9325170516967773,
+            "max": 0.9956569075584412,
+            "mean": 0.9623746536672115,
+            "range": 0.06313985586166382
+          }
+        },
+        "kneeR": {
+          "x": {
+            "min": -0.16617606580257416,
+            "max": 0.48786598443984985,
+            "mean": 0.21477098437026143,
+            "range": 0.654042050242424
+          },
+          "y": {
+            "min": -0.1550000011920929,
+            "max": -0.14497198164463043,
+            "mean": -0.14975716825574636,
+            "range": 0.010028019547462463
+          },
+          "z": {
+            "min": 0.5024580955505371,
+            "max": 0.8823962211608887,
+            "mean": 0.6399874463677406,
+            "range": 0.37993812561035156
+          }
+        },
+        "footR": {
+          "x": {
+            "min": -0.46183618903160095,
+            "max": 0.3573044538497925,
+            "mean": 0.0011842604726552963,
+            "range": 0.8191406428813934
+          },
+          "y": {
+            "min": -0.15000015497207642,
+            "max": -0.14994412660598755,
+            "mean": -0.1499965824186802,
+            "range": 5.602836608886719e-05
+          },
+          "z": {
+            "min": 0.11999982595443726,
+            "max": 0.6470372080802917,
+            "mean": 0.31682373583316803,
+            "range": 0.5270373821258545
+          }
+        },
+        "scarfR": {
+          "x": {
+            "min": -0.5857127904891968,
+            "max": -0.50650954246521,
+            "mean": -0.544461764395237,
+            "range": 0.07920324802398682
+          },
+          "y": {
+            "min": -0.19494666159152985,
+            "max": -0.17494674026966095,
+            "mean": -0.18494222778826952,
+            "range": 0.019999921321868896
+          },
+          "z": {
+            "min": 1.29035222530365,
+            "max": 1.4133515357971191,
+            "mean": 1.3493252992630005,
+            "range": 0.12299931049346924
+          }
+        }
+      },
+      "evaluatedPixelBounds": [
+        [
+          11.759793281555176,
+          4.317960739135742,
+          52.9348258972168,
+          76.54235661029816
+        ],
+        [
+          12.781126022338867,
+          5.145602226257324,
+          53.76811981201172,
+          76.54235273599625
+        ],
+        [
+          13.40949821472168,
+          5.168952941894531,
+          53.690189361572266,
+          76.54125332832336
+        ],
+        [
+          13.34196949005127,
+          4.294552803039551,
+          52.07901382446289,
+          76.39157086610794
+        ],
+        [
+          12.904480934143066,
+          3.84462833404541,
+          51.990760803222656,
+          76.02180004119873
+        ],
+        [
+          11.953156471252441,
+          3.1411170959472656,
+          51.835655212402344,
+          75.341717004776
+        ],
+        [
+          11.17469310760498,
+          2.8111791610717773,
+          51.36281204223633,
+          73.64274621009827
+        ],
+        [
+          11.285344123840332,
+          3.6580896377563477,
+          50.8133430480957,
+          74.869664311409
+        ],
+        [
+          11.759793281555176,
+          4.317927360534668,
+          49.75459671020508,
+          76.54235273599625
+        ],
+        [
+          12.665104866027832,
+          5.145778656005859,
+          46.670082092285156,
+          76.54235273599625
+        ],
+        [
+          13.195127487182617,
+          5.169186592102051,
+          47.50689697265625,
+          76.54124945402145
+        ],
+        [
+          13.06185531616211,
+          4.294676780700684,
+          48.751922607421875,
+          76.39156699180603
+        ],
+        [
+          12.601277351379395,
+          3.84462833404541,
+          48.91435241699219,
+          76.02179199457169
+        ],
+        [
+          11.67303466796875,
+          3.14115047454834,
+          50.391212463378906,
+          75.34171283245087
+        ],
+        [
+          10.960286140441895,
+          2.8113794326782227,
+          51.959686279296875,
+          73.642737865448
+        ],
+        [
+          11.169315338134766,
+          3.658323287963867,
+          52.707794189453125,
+          74.86966848373413
+        ]
+      ],
+      "framesOutsideCamera": [],
+      "renderFilesPresent": 16,
+      "missingRenderFiles": []
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,32 @@
+{
+  "frames": 720,
+  "families": 9,
+  "clips": 45,
+  "maxGripErrorM": 0.00022286658104580896,
+  "clipping": 0,
+  "alpha": "binary",
+  "paletteMax": 32,
+  "approval": "pending",
+  "sources": {
+    "sword": "02723069c3dbe156b75e7cc593e6aa37d3c19d3823b602e351952703b844f3fd",
+    "greatsword": "c663aaf54a4c4e318d1abe6d9a285428b108c8f6ddc89565e4398a1f0a39e402",
+    "dagger": "0b969f3bc6a6aba056e68867be6dfd7ceb2263a10b6aa09a561ae94aef20bd2a",
+    "scythe": "f275af949564d2dffd2098e72ef80d0afa76389ec853ae7559e09570aad1f254",
+    "axe": "dda7624425cf628f303d7dd50f7b1bf208cfb8614ccd2bc8db2e3b43fb21671c",
+    "shovel": "169ba7f5ca53993586768aa282232791da7fac663c23e2cf95b39f555e05f097",
+    "wand": "3bbe1806a4802906f0225a9bcd49f335146d980dce7eae4cee8281c0bb302e92",
+    "staff": "53e7a8f6afca21fbebe67facfc2b3a93dd569667b5dc894e8cb2edd9945cd28f",
+    "gauntlets": "9a3feb2531ad049e05c2cf7a1de87d07d9a9e2ba4a655abf2dbe78dedfc9fb5a"
+  },
+  "pixelAtlasSha256": {
+    "sword": "3a414e1823d05978637e7b99ca5d17a513a501f50b1be77fa87871b520351202",
+    "greatsword": "28b7d4cfb1c3b54c9b1b9950dfcff11fae3fa0df69d9b6df93e80e1f57467f69",
+    "dagger": "46ea7aaa9a02c481452bf8c6978908aaa17c6ef93624616128725f2be83217e5",
+    "scythe": "b2497a95521d2635b3dee0d5bd38397ccd0d18a31d77569c6a7c554da5838394",
+    "axe": "ad06701228cea339d27766de27c7fcf09ba0ef039416c893ed4d2f71dcbbf5fc",
+    "shovel": "69288c082ee9877a79cc44ce5a15226c0921cbbbcb01beb12453b885fd6b8665",
+    "wand": "f4ee34065f3c2184907328df54adbd34bd7be2edc4b7683ba48e3c443f38aec1",
+    "staff": "dfd66153c6cee8c552cf2c7123d169025a8cb537771d0e7453c6c1453b8d8c68",
+    "gauntlets": "738a53bd61a1fda602bbe52b30f9687e6e1614f108f864c2f3cb785200146a85"
+  }
+}

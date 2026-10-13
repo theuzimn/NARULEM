@@ -1,5 +1,11 @@
 # Estado Atual do Narulem
 
+## Weapon Proxy 01 — produção visual concluída; envio em fechamento
+
+Missão da lane Codex: nove proxies graybox originais e 45 clips de corpo + arma, total de 720 quadros. Fontes editáveis em `art/weapons/proxy01/`; galeria pixelada em `client/public/art-review/weapon-proxy01/index.html`; processo e limitações em `docs/WEAPON_PROXY_01_REVIEW.md`. Fontes reabertas no Blender, grips/alpha/paleta/enquadramento conferidos, pranchas inspecionadas e player offline testado. Aprovação estética pendente: BLOCKOUT, sem promoção ao gameplay.
+
+Servidor, regras, arsenal e arte jogável preservados. As nove famílias desta missão não alteram o catálogo canônico; a corrida v4 e o catálogo de 248 entradas anteriores permanecem iguais. Após envio e limpeza verificados, arquivar a missão e deixar a lane Codex IDLE. As seções seguintes registram o histórico anterior.
+
 ## Fluxo vigente — execução local sem acúmulo no SSD (12/10/2026)
 
 O usuário esclareceu a preferência: o notebook está autorizado para programação, edição, testes e renderização. A orientação anterior de trabalho exclusivamente remoto foi substituída. Ao encerrar cada missão, enviar o resultado ao GitHub, verificar o envio e limpar os temporários, caches, artefatos reproduzíveis e cópias redundantes que possam ser removidos com segurança. Manter somente a cópia de trabalho necessária, sem acumular pacotes/exportações a cada versão.

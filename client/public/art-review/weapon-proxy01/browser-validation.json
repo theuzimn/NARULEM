@@ -1,0 +1,10 @@
+{
+  "offline": true,
+  "families": 9,
+  "clips": 45,
+  "framesStepped": 720,
+  "controls": "PASS",
+  "finalPoseHold": "PASS",
+  "mobileOverflow": false,
+  "javascriptErrors": []
+}

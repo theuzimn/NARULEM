@@ -1,0 +1,24 @@
+{
+  "reviewStatus": "BLOCKOUT; aesthetic approval pending",
+  "visualReview": "All 80 authored frames per family inspected in complete pixel contact sheets; Blender/pixel comparisons and browser gallery inspected.",
+  "familiesReviewed": [
+    "sword",
+    "greatsword",
+    "dagger",
+    "scythe",
+    "axe",
+    "shovel",
+    "wand",
+    "staff",
+    "gauntlets"
+  ],
+  "maxGroundedAnkleMovementM": 0,
+  "maxLimbLengthVariationM": 9.999999999732445e-07,
+  "minimumAnkleHeightM": 0.12,
+  "knownLimits": [
+    "Segment-weight rig; no individual fingers or artist IK controllers",
+    "Grip checks are on authored export frames, not arbitrary fractional frames",
+    "No mesh collision solver or gameplay integration"
+  ],
+  "approval": "pending"
+}

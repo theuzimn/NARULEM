@@ -1,0 +1,32 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NARULEM · Proxies de armas</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101721;color:#e4edf5;font:15px system-ui,sans-serif}header,main{max-width:1320px;margin:auto;padding:24px}header{padding-bottom:10px}h1{margin:6px 0;font-size:30px}p{color:#a9bbca;line-height:1.5;max-width:900px}.tag{letter-spacing:.13em;font-size:12px;color:#f5c780}.controls{display:flex;gap:12px;flex-wrap:wrap;align-items:center;position:sticky;top:0;background:#101721f2;padding:14px 0;z-index:2}button,select{background:#253547;border:1px solid #496071;color:#fff;border-radius:7px;padding:10px;font:inherit;min-height:42px;cursor:pointer}button:hover{background:#36506a}label{display:flex;gap:6px;align-items:center}input[type=range]{width:170px}#grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}article{border:1px solid #344457;background:#18202b;border-radius:12px;overflow:hidden}article h2{font-size:18px;margin:16px 16px 0}canvas{display:block;width:100%;image-rendering:pixelated;aspect-ratio:144/128}footer{padding:10px 16px 16px;color:#a6b6c8;font-size:12px;line-height:1.6}a{color:#adcfe6}summary{cursor:pointer}details img{width:100%;image-rendering:pixelated}#error{color:#ffb2a8}output{font-variant-numeric:tabular-nums}@media(max-width:900px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:580px){#grid{grid-template-columns:1fr}header,main{padding:16px}h1{font-size:25px}.controls{position:static}}
+</style>
+<header><div class="tag">NARULEM / ESTUDO DE MOVIMENTO / PROXY 01</div><h1>Corpo e arma em conjunto</h1>
+<p>Nove famílias, cinco estudos por família. Proxies cinza, câmera fixa e saída pixelada. Candidatos <b>BLOCKOUT</b> para aprovação visual; sem alteração de gameplay. Cada cartão toca no FPS autoral. Os ataques seguram a pose final.</p>
+<div class="controls"><select id="clip" aria-label="Animação"></select><button id="play">Pausar</button><button id="restart">Reiniciar</button><button id="back" aria-label="Quadro anterior">◀</button><button id="next" aria-label="Próximo quadro">▶</button>
+<label>Velocidade <select id="speed"><option value=".25">0,25×</option><option value=".5">0,5×</option><option value="1" selected>1×</option></select></label><label><input type="checkbox" id="mirror">Espelho</label><label><input type="checkbox" id="joints">Grips e juntas</label>
+<label>Quadro <input type="range" id="frame" min="0" max="15" value="0"><output id="frameText">01 / 16</output></label></div><p id="error" role="alert"></p></header>
+<main><div id="grid"></div><p>O GIF comparativo alinha fases entre famílias; os tempos autorais estão neste player. Os valores são de autoria visual, não frame data de combate. <a href="validation.json">Validação técnica</a> · <a href="families.gif">Comparativo animado</a></p></main>
+<script>
+const data=__DATA__;const $=id=>document.getElementById(id);let playing=true,elapsed=0,last=0,manual=0;
+const names={stance_idle:'Postura equipada',attack_01:'Ataque 01',attack_02:'Ataque 02',attack_03:'Ataque 03',defend_parry_test:'Defesa / parry visual'};
+Object.entries(names).forEach(([value,label])=>{const o=document.createElement('option');o.value=value;o.textContent=label;$('clip').append(o)});
+const cards=data.families.map(f=>{const article=document.createElement('article');article.innerHTML=`<h2>${f.label}</h2><canvas width="432" height="384" aria-label="${f.label}: animação pixelada"></canvas><footer><div class="readout"></div><details><summary>Blender → pixel</summary><img loading="lazy" src="${f.id}-conversion.png" alt="Comparação do render Blender e export pixelado de ${f.label}"></details></footer>`;$('grid').append(article);const image=new Image();image.src=f.atlas;image.onerror=()=>{$('error').textContent='Falha ao carregar '+f.atlas};return{...f,article,canvas:article.querySelector('canvas'),ctx:article.querySelector('canvas').getContext('2d'),image}});
+function toggle(value){playing=value;$('play').textContent=playing?'Pausar':'Continuar'}
+function reset(){elapsed=0;manual=0;$('frame').value=0;last=0;toggle(true)}
+$('play').onclick=()=>{if(!playing)elapsed=manual/(cards[0]?.clips.find(c=>c.name===$('clip').value).fps||24);toggle(!playing)};
+$('restart').onclick=reset;$('clip').onchange=reset;
+function step(n){toggle(false);manual=Math.max(0,Math.min(15,Number($('frame').value)+n));$('frame').value=manual}
+$('next').onclick=()=>step(1);$('back').onclick=()=>step(-1);$('frame').oninput=()=>{toggle(false);manual=Number($('frame').value)};
+function render(time){if(last&&playing)elapsed+=Math.min(.1,(time-last)/1000)*Number($('speed').value);last=time;
+cards.forEach((f,k)=>{const clip=f.clips.find(c=>c.name===$('clip').value);let index=playing?(clip.loop?Math.floor(elapsed*clip.fps)%16:Math.min(15,Math.floor(elapsed*clip.fps))):manual;
+if(k===0){if(playing){manual=index;$('frame').value=index}$('frameText').textContent=String(index+1).padStart(2,'0')+' / 16'}
+const ctx=f.ctx;ctx.imageSmoothingEnabled=false;ctx.fillStyle='#18202b';ctx.fillRect(0,0,432,384);ctx.save();ctx.scale(3,3);if($('mirror').checked){ctx.translate(144,0);ctx.scale(-1,1)}
+if(f.image.complete&&f.image.naturalWidth)ctx.drawImage(f.image,index*144,clip.row*128,144,128,0,0,144,128);
+if($('joints').checked){const j=clip.joints[index];ctx.lineWidth=.5;ctx.strokeStyle='#76a4bc';for(const [a,b] of [['pelvis','chest'],['shoulderR','elbowR'],['elbowR','handR'],['shoulderL','elbowL'],['elbowL','handL']]){ctx.beginPath();ctx.moveTo(...j[a]);ctx.lineTo(...j[b]);ctx.stroke()}
+for(const name of ['grip_primary','grip_secondary','grip_primary_left','weapon_tip','knuckle_right','knuckle_left'])if(j[name]){ctx.fillStyle=name.includes('grip')?'#7ff5c2':'#f9b85d';ctx.fillRect(j[name][0]-1,j[name][1]-1,2,2)}}ctx.restore();
+f.article.querySelector('.readout').textContent=`${names[clip.name]} · ${clip.fps} FPS · quadro ${index+1}/16 · ${clip.loop?'ciclo':'pose final mantida'}`});requestAnimationFrame(render)}requestAnimationFrame(render);
+window.__WEAPON_REVIEW__={families:cards.length,clips:data.families.reduce((n,f)=>n+f.clips.length,0),status:data.status};
+</script></html>

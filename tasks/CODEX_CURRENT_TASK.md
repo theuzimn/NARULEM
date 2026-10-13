@@ -1,6 +1,6 @@
 # Codex — tarefa atual
 
-Status: **READY**
+Status: **IN_PROGRESS**
 Owner: **CODEX**
 Lane: **VISUAL / 3D WEAPON PROXIES / ANIMATION / PIXEL EXPORT**
 
@@ -212,16 +212,17 @@ Usar inspeção visual como requisito real:
 
 ## Resultado ao concluir
 
-Preencher aqui:
+Produção e revisão técnica concluídas; envio e limpeza em fechamento.
 
-- commit/branch;
-- proxies criados;
-- clips criados por família;
-- caminho das fontes Blender;
-- caminho dos exports pixelados;
-- validações executadas;
-- problemas/limitações;
-- `BLOCKER`, se houver;
-- temporários limpos após envio confirmado.
-
-Depois marcar `Status: DONE` e arquivar a missão. **Não iniciar a modelagem final/colorida das armas na mesma tarefa.**
+- Branch de produção: `codex/weapon-proxies`; entrega destinada a `main`.
+- Nove proxies: espada, espadão, adaga, foice, machado, pá, varinha, cajado e manoplas (par).
+- Cinco clips por família: stance_idle, attack_01/02/03 e defend_parry_test; 45 clips / 720 quadros. Estado artístico BLOCKOUT, aprovação estética pendente.
+- Fontes: `art/weapons/proxy01/<familia>.blend` (nove arquivos comprimidos, ~4,42 MB). Rig/corpo motion-v4 preservado; pivôs, grips e pontas funcionais presentes.
+- Exports e player: `client/public/art-review/weapon-proxy01/` (~6,12 MB), atlas 2304×640 por família, frames 144×128, alpha binário, paleta única de 32 cores. GIFs, comparação render/pixel e player offline com pausa/passo/velocidades/espelho/juntas.
+- Reprodução e limites: `docs/WEAPON_PROXY_01_REVIEW.md`.
+- Validação: Blender 5.2.2 LTS, fontes reabertas, 45 actions exportadas; grips e comprimentos de membros conferidos. Erro máximo de grip: 0,223 mm. Pés sem deslocamento entre amostras de contato contínuo; elevação no avanço/retorno. Sem corte no enquadramento.
+- Inspeção: 80 poses por família nas pranchas completas, comparações Blender/pixel e galeria. Chromium offline percorreu os 720 quadros, controles e pose final; viewport 390 px sem overflow; zero erros JavaScript.
+- Integridade: SHA256 das fontes/atlas conferidos. Sem mudança de servidor, gameplay, arsenal, hitboxes, inventário, mundo, menu/HUD ou assets jogáveis existentes. Não foi repetida a bateria histórica do jogo.
+- Limites: rig por segmentos; sem dedos/IK de artista, solver de colisão de malhas, VFX/som final ou integração jogável. Grips validados nos quadros de export, não em todo subframe arbitrário de futuras edições.
+- BLOCKER: nenhum. Nenhuma arma final/colorida iniciada.
+- Limpeza: pendente somente de confirmar o envio; alvo restrito a `test-results/weapon-proxy01` e caches identificados desta missão, preservando fontes e previews úteis.

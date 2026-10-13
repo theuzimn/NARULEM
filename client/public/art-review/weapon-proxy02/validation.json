@@ -1,0 +1,575 @@
+{
+  "changedClips": {
+    "sword": [
+      "attack_01",
+      "attack_02",
+      "attack_03"
+    ],
+    "greatsword": [
+      "stance_idle",
+      "attack_01",
+      "attack_02",
+      "attack_03",
+      "defend_parry_test"
+    ],
+    "dagger": [
+      "attack_03"
+    ],
+    "scythe": [
+      "attack_01",
+      "attack_02",
+      "attack_03"
+    ],
+    "axe": [
+      "attack_01",
+      "attack_02",
+      "attack_03"
+    ],
+    "shovel": [
+      "attack_01",
+      "attack_03"
+    ],
+    "wand": [
+      "attack_03"
+    ],
+    "staff": [
+      "attack_02",
+      "attack_03"
+    ],
+    "gauntlets": [
+      "attack_02",
+      "attack_03"
+    ]
+  },
+  "frames": 352,
+  "maxGripErrorM": 0.00024372911746805808,
+  "clipping": 0,
+  "binaryAlpha": true,
+  "fixedPaletteColors": 32,
+  "sources": {
+    "sword": "d2c1d4f4d61f29494fba04cecf2a9a33c1f2e8b7b394f97931f7abaec58e790f",
+    "greatsword": "8533fa44b144884df543f0f22f733df6270b7ae9e962b844bec1e613b7c0d6fb",
+    "dagger": "b6a5ef65fb7c5e7790f03f75052f658bcf446acd493b28faaaedc3b30e43fc46",
+    "scythe": "130e3896710170d358928ea0402cc4e772de2959956534f1ab77722df5fa3649",
+    "axe": "26e00cb044c819c95dd78c3166b790f365d4d1f73250a3777e9f1dfac5e1cf58",
+    "shovel": "205a7b2883297c0affd9d113bcaeb4203c866ed2b4f98f7a0e2c4de6183c7088",
+    "wand": "012fd9559655c916565f27f13f25762c7e35fc445a6e4821c64681e59b2611c0",
+    "staff": "310e9f83d2ad784740590f887cd2edb1d1d50cd9da8e9ebe0688531db886b1d9",
+    "gauntlets": "860396dbc01164ff8c05472631fa6d63f7e597a0dda6232614d399c349880b15"
+  },
+  "pixelAtlasSha256": {
+    "sword": "9e284071fef7d91b10fd10c31673c1fd9234beaa61a73dd4f52c5ad47e5506f7",
+    "greatsword": "76228cfc6ea05d4ac46d4918ad8e71b8b46c98706d0827833c2cb31101bcfa20",
+    "dagger": "0f028cb6201baf59fb4cb080b73e39dcefb9f7e914b23977acf0357659d35ddd",
+    "scythe": "a8d4d3d6cfbe52c938c1add80281b81ebd825b4fe852e326111898c9a2a5de5b",
+    "axe": "03483cec6ff518ea4e5c25b11e6c9fec6e011b5d481c3187a4ab2ed670ff3b68",
+    "shovel": "5bcb6bbd775b1d7b428991cfe3845cfaf85e1ac1fb7ee76a287b2df5d6895f64",
+    "wand": "2e74aed6902343a37c2178349cc74879117e77ec2e2f0cd9e5b977103d44e6db",
+    "staff": "9990f2ab1b3a03c7f41aea73132803ce797a9ae9a2706ee2369b739789c313c7",
+    "gauntlets": "db7cf4edfa91915322bd96e072c8ec6fce4b164b955ac9518b24603b667696b9"
+  },
+  "motionComparison": {
+    "sword": {
+      "attack_01": {
+        "pelvisTravelPx": {
+          "before": 5.7,
+          "after": 8.628
+        },
+        "chestTravelPx": {
+          "before": 9.423,
+          "after": 17.887
+        },
+        "gripRTravelPx": {
+          "before": 19.552,
+          "after": 34.07
+        },
+        "shoulderRTravelPx": {
+          "before": 12.258,
+          "after": 26.819
+        },
+        "shoulderLTravelPx": {
+          "before": 6.608,
+          "after": 9.029
+        }
+      },
+      "attack_02": {
+        "pelvisTravelPx": {
+          "before": 4.044,
+          "after": 8.628
+        },
+        "chestTravelPx": {
+          "before": 7.756,
+          "after": 17.887
+        },
+        "gripRTravelPx": {
+          "before": 12.493,
+          "after": 12.885
+        },
+        "shoulderRTravelPx": {
+          "before": 4.732,
+          "after": 10.056
+        },
+        "shoulderLTravelPx": {
+          "before": 10.824,
+          "after": 25.767
+        }
+      },
+      "attack_03": {
+        "pelvisTravelPx": {
+          "before": 6.812,
+          "after": 9.864
+        },
+        "chestTravelPx": {
+          "before": 10.538,
+          "after": 17.673
+        },
+        "gripRTravelPx": {
+          "before": 19.252,
+          "after": 34.915
+        },
+        "shoulderRTravelPx": {
+          "before": 12.196,
+          "after": 25.468
+        },
+        "shoulderLTravelPx": {
+          "before": 8.886,
+          "after": 9.996
+        }
+      }
+    },
+    "greatsword": {
+      "stance_idle": {
+        "pelvisTravelPx": {
+          "before": 0.558,
+          "after": 0.433
+        },
+        "chestTravelPx": {
+          "before": 0.691,
+          "after": 0.498
+        },
+        "gripRTravelPx": {
+          "before": 1.242,
+          "after": 0.949
+        },
+        "shoulderRTravelPx": {
+          "before": 0.967,
+          "after": 0.497
+        },
+        "shoulderLTravelPx": {
+          "before": 0.551,
+          "after": 0.498
+        }
+      },
+      "attack_01": {
+        "pelvisTravelPx": {
+          "before": 5.765,
+          "after": 8.621
+        },
+        "chestTravelPx": {
+          "before": 12.006,
+          "after": 17.895
+        },
+        "gripRTravelPx": {
+          "before": 22.068,
+          "after": 29.452
+        },
+        "shoulderRTravelPx": {
+          "before": 15.625,
+          "after": 26.87
+        },
+        "shoulderLTravelPx": {
+          "before": 8.434,
+          "after": 9.005
+        }
+      },
+      "attack_02": {
+        "pelvisTravelPx": {
+          "before": 4.691,
+          "after": 8.621
+        },
+        "chestTravelPx": {
+          "before": 10.912,
+          "after": 17.895
+        },
+        "gripRTravelPx": {
+          "before": 12.868,
+          "after": 15.756
+        },
+        "shoulderRTravelPx": {
+          "before": 7.254,
+          "after": 10.145
+        },
+        "shoulderLTravelPx": {
+          "before": 14.639,
+          "after": 25.82
+        }
+      },
+      "attack_03": {
+        "pelvisTravelPx": {
+          "before": 4.691,
+          "after": 9.787
+        },
+        "chestTravelPx": {
+          "before": 10.912,
+          "after": 13.185
+        },
+        "gripRTravelPx": {
+          "before": 15.152,
+          "after": 28.629
+        },
+        "shoulderRTravelPx": {
+          "before": 13.858,
+          "after": 21.22
+        },
+        "shoulderLTravelPx": {
+          "before": 8.008,
+          "after": 6.187
+        }
+      },
+      "defend_parry_test": {
+        "pelvisTravelPx": {
+          "before": 1.574,
+          "after": 3.831
+        },
+        "chestTravelPx": {
+          "before": 2.867,
+          "after": 6.533
+        },
+        "gripRTravelPx": {
+          "before": 7.908,
+          "after": 10.351
+        },
+        "shoulderRTravelPx": {
+          "before": 4.561,
+          "after": 8.448
+        },
+        "shoulderLTravelPx": {
+          "before": 1.29,
+          "after": 4.744
+        }
+      }
+    },
+    "dagger": {
+      "attack_03": {
+        "pelvisTravelPx": {
+          "before": 5.579,
+          "after": 6.848
+        },
+        "chestTravelPx": {
+          "before": 7.605,
+          "after": 12.624
+        },
+        "gripRTravelPx": {
+          "before": 15.796,
+          "after": 27.82
+        },
+        "shoulderRTravelPx": {
+          "before": 10.925,
+          "after": 19.855
+        },
+        "shoulderLTravelPx": {
+          "before": 4.303,
+          "after": 5.991
+        }
+      }
+    },
+    "scythe": {
+      "attack_01": {
+        "pelvisTravelPx": {
+          "before": 4.145,
+          "after": 8.535
+        },
+        "chestTravelPx": {
+          "before": 9.309,
+          "after": 17.68
+        },
+        "gripRTravelPx": {
+          "before": 16.938,
+          "after": 27.431
+        },
+        "shoulderRTravelPx": {
+          "before": 13.623,
+          "after": 26.454
+        },
+        "shoulderLTravelPx": {
+          "before": 5.114,
+          "after": 8.985
+        }
+      },
+      "attack_02": {
+        "pelvisTravelPx": {
+          "before": 3.615,
+          "after": 8.535
+        },
+        "chestTravelPx": {
+          "before": 8.76,
+          "after": 17.681
+        },
+        "gripRTravelPx": {
+          "before": 12.607,
+          "after": 15.585
+        },
+        "shoulderRTravelPx": {
+          "before": 4.884,
+          "after": 10.085
+        },
+        "shoulderLTravelPx": {
+          "before": 12.758,
+          "after": 25.331
+        }
+      },
+      "attack_03": {
+        "pelvisTravelPx": {
+          "before": 3.615,
+          "after": 9.097
+        },
+        "chestTravelPx": {
+          "before": 3.508,
+          "after": 16.742
+        },
+        "gripRTravelPx": {
+          "before": 6.771,
+          "after": 19.968
+        },
+        "shoulderRTravelPx": {
+          "before": 3.373,
+          "after": 26.31
+        },
+        "shoulderLTravelPx": {
+          "before": 5.139,
+          "after": 8.354
+        }
+      }
+    },
+    "axe": {
+      "attack_01": {
+        "pelvisTravelPx": {
+          "before": 5.708,
+          "after": 8.618
+        },
+        "chestTravelPx": {
+          "before": 10.866,
+          "after": 17.895
+        },
+        "gripRTravelPx": {
+          "before": 21.194,
+          "after": 34.374
+        },
+        "shoulderRTravelPx": {
+          "before": 13.666,
+          "after": 26.863
+        },
+        "shoulderLTravelPx": {
+          "before": 8.089,
+          "after": 8.995
+        }
+      },
+      "attack_02": {
+        "pelvisTravelPx": {
+          "before": 4.083,
+          "after": 8.618
+        },
+        "chestTravelPx": {
+          "before": 9.219,
+          "after": 17.895
+        },
+        "gripRTravelPx": {
+          "before": 13.438,
+          "after": 12.221
+        },
+        "shoulderRTravelPx": {
+          "before": 5.95,
+          "after": 10.054
+        },
+        "shoulderLTravelPx": {
+          "before": 12.544,
+          "after": 25.832
+        }
+      },
+      "attack_03": {
+        "pelvisTravelPx": {
+          "before": 6.255,
+          "after": 10.033
+        },
+        "chestTravelPx": {
+          "before": 11.417,
+          "after": 20.46
+        },
+        "gripRTravelPx": {
+          "before": 22.025,
+          "after": 39.845
+        },
+        "shoulderRTravelPx": {
+          "before": 15.221,
+          "after": 28.418
+        },
+        "shoulderLTravelPx": {
+          "before": 7.651,
+          "after": 12.908
+        }
+      }
+    },
+    "shovel": {
+      "attack_01": {
+        "pelvisTravelPx": {
+          "before": 2.991,
+          "after": 7.736
+        },
+        "chestTravelPx": {
+          "before": 7.041,
+          "after": 5.636
+        },
+        "gripRTravelPx": {
+          "before": 12.286,
+          "after": 21.064
+        },
+        "shoulderRTravelPx": {
+          "before": 4.898,
+          "after": 9.652
+        },
+        "shoulderLTravelPx": {
+          "before": 9.218,
+          "after": 7.637
+        }
+      },
+      "attack_03": {
+        "pelvisTravelPx": {
+          "before": 4.613,
+          "after": 8.818
+        },
+        "chestTravelPx": {
+          "before": 8.698,
+          "after": 17.326
+        },
+        "gripRTravelPx": {
+          "before": 18.106,
+          "after": 30.022
+        },
+        "shoulderRTravelPx": {
+          "before": 12.028,
+          "after": 24.476
+        },
+        "shoulderLTravelPx": {
+          "before": 5.411,
+          "after": 10.583
+        }
+      }
+    },
+    "wand": {
+      "attack_03": {
+        "pelvisTravelPx": {
+          "before": 1.171,
+          "after": 3.888
+        },
+        "chestTravelPx": {
+          "before": 0.724,
+          "after": 8.388
+        },
+        "gripRTravelPx": {
+          "before": 9.982,
+          "after": 20.947
+        },
+        "shoulderRTravelPx": {
+          "before": 2.559,
+          "after": 14.184
+        },
+        "shoulderLTravelPx": {
+          "before": 2.204,
+          "after": 2.67
+        }
+      }
+    },
+    "staff": {
+      "attack_02": {
+        "pelvisTravelPx": {
+          "before": 3.499,
+          "after": 8.535
+        },
+        "chestTravelPx": {
+          "before": 7.203,
+          "after": 17.681
+        },
+        "gripRTravelPx": {
+          "before": 11.431,
+          "after": 15.98
+        },
+        "shoulderRTravelPx": {
+          "before": 3.665,
+          "after": 10.085
+        },
+        "shoulderLTravelPx": {
+          "before": 10.825,
+          "after": 25.331
+        }
+      },
+      "attack_03": {
+        "pelvisTravelPx": {
+          "before": 4.594,
+          "after": 8.827
+        },
+        "chestTravelPx": {
+          "before": 8.311,
+          "after": 17.692
+        },
+        "gripRTravelPx": {
+          "before": 15.239,
+          "after": 27.912
+        },
+        "shoulderRTravelPx": {
+          "before": 11.647,
+          "after": 26.551
+        },
+        "shoulderLTravelPx": {
+          "before": 5.017,
+          "after": 9.108
+        }
+      }
+    },
+    "gauntlets": {
+      "attack_02": {
+        "pelvisTravelPx": {
+          "before": 5.103,
+          "after": 7.703
+        },
+        "chestTravelPx": {
+          "before": 7.714,
+          "after": 13.079
+        },
+        "gripRTravelPx": {
+          "before": 9.798,
+          "after": 3.705
+        },
+        "shoulderRTravelPx": {
+          "before": 4.096,
+          "after": 6.854
+        },
+        "shoulderLTravelPx": {
+          "before": 11.362,
+          "after": 20.489
+        }
+      },
+      "attack_03": {
+        "pelvisTravelPx": {
+          "before": 3.99,
+          "after": 8.285
+        },
+        "chestTravelPx": {
+          "before": 6.598,
+          "after": 12.381
+        },
+        "gripRTravelPx": {
+          "before": 15.108,
+          "after": 29.995
+        },
+        "shoulderRTravelPx": {
+          "before": 9.606,
+          "after": 20.625
+        },
+        "shoulderLTravelPx": {
+          "before": 3.621,
+          "after": 5.626
+        }
+      }
+    }
+  }
+}

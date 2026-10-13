@@ -1,0 +1,35 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NARULEM · Corpo conduzindo a arma</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101721;color:#e4edf5;font:15px system-ui,sans-serif}header,main{max-width:1440px;margin:auto;padding:24px}h1{font-size:30px;margin:8px 0}p{color:#a9bbca;line-height:1.5;max-width:1000px}.tag{font-size:12px;letter-spacing:.14em;color:#f5c780}.controls{display:flex;gap:12px;flex-wrap:wrap;align-items:center;position:sticky;top:0;background:#101721f5;padding:14px 0;z-index:2}button,select{background:#253547;border:1px solid #496071;color:white;border-radius:7px;padding:10px;font:inherit;min-height:44px;cursor:pointer}label{display:flex;align-items:center;gap:6px}input[type=range]{width:140px}#grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}#grid.single{grid-template-columns:1fr;max-width:1000px;margin:auto}article{border:1px solid #344457;background:#18202b;border-radius:12px;overflow:hidden}article[hidden]{display:none}article h2{margin:16px;font-size:18px}.legend{display:flex;font-size:12px;color:#a9bbca}.legend span{width:50%;padding-left:16px}.legend span+span{color:#a9dfbf}canvas{display:block;width:100%;image-rendering:pixelated;aspect-ratio:864/384}footer{padding:12px 16px;font-size:12px;color:#a9bbca}a{color:#adcfe6}#error{color:#ffb2a8}output{font-variant-numeric:tabular-nums}@media(max-width:800px){#grid{grid-template-columns:1fr}header,main{padding:16px}.controls{position:static}h1{font-size:25px}}
+</style>
+<header><div class="tag">NARULEM / WEAPON PROXY 02 / REVISÃO</div><h1>O corpo conduz a arma</h1>
+<p>Antes e depois com a mesma câmera, paleta e duração. Comece pelo Ataque 03; selecione uma família para ampliar. Candidatos em <b>POLISH, aguardando aprovação estética</b>.</p>
+<div class="controls"><select id="family" aria-label="Família"><option value="all">Todas as famílias</option></select><select id="clip" aria-label="Animação"></select><button id="play">Pausar</button><button id="restart">Reiniciar</button><button id="back" aria-label="Quadro anterior">◀</button><button id="next" aria-label="Próximo quadro">▶</button>
+<label>Velocidade <select id="speed"><option value=".25">0,25×</option><option value=".5">0,5×</option><option value="1" selected>1×</option></select></label><label><input id="mirror" type="checkbox">Espelho</label><label><input id="joints" type="checkbox">Corpo e grips</label><label>Quadro <input id="frame" type="range" min="0" max="15" value="0"><output id="frameText">01 / 16</output></label></div><p id="error" role="alert"></p></header>
+<main><div id="grid"></div><p>Ataques seguram a última pose. Clips preservados são identificados em cada cartão. <a href="validation.json">Validação técnica</a> · <a href="../weapon-proxy01/index.html">Revisão anterior</a></p></main>
+<script>
+const data=__DATA__, $=id=>document.getElementById(id);
+const names={attack_03:'Ataque 03',attack_01:'Ataque 01',attack_02:'Ataque 02',defend_parry_test:'Defesa / parry visual',stance_idle:'Postura equipada'};
+let playing=true,elapsed=0,last=0,manual=0;
+Object.entries(names).forEach(([v,label])=>{const o=new Option(label,v);$('clip').add(o)});
+const images=new Map();function load(src){if(!images.has(src)){const img=new Image();img.src=src;img.onerror=()=>{$('error').textContent='Falha ao carregar '+src};images.set(src,img)}return images.get(src)}
+const cards=data.families.map(f=>{ $('family').add(new Option(f.label,f.id));const el=document.createElement('article');el.innerHTML=`<h2>${f.label}</h2><div class="legend"><span>ANTES · Proxy 01</span><span>DEPOIS · Proxy 02</span></div><canvas width="864" height="384" aria-label="${f.label}: antes e depois pixelados"></canvas><footer class="readout"></footer>`;$('grid').append(el);load(f.beforeAtlas);f.clips.forEach(c=>load(c.atlas));return{...f,el,ctx:el.querySelector('canvas').getContext('2d')}});
+function toggle(v){playing=v;$('play').textContent=v?'Pausar':'Continuar'}
+function reset(){elapsed=manual=last=0;$('frame').value=0;toggle(true)}
+function visible(){return cards.filter(f=>!f.el.hidden)}
+$('family').onchange=()=>{cards.forEach(f=>f.el.hidden=$('family').value!=='all'&&f.id!==$('family').value);$('grid').classList.toggle('single',$('family').value!=='all');reset()};
+$('clip').onchange=reset;$('restart').onclick=reset;
+$('play').onclick=()=>{if(!playing)elapsed=manual/visible()[0].clips.find(c=>c.name===$('clip').value).fps;toggle(!playing)};
+function step(n){toggle(false);manual=Math.max(0,Math.min(15,Number($('frame').value)+n));$('frame').value=manual}
+$('back').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('frame').oninput=()=>{toggle(false);manual=Number($('frame').value)};
+function joints(ctx,j){ctx.strokeStyle='#80bdd0';ctx.lineWidth=.55;for(const [a,b] of [['pelvis','chest'],['chest','head'],['shoulderR','elbowR'],['elbowR','handR'],['shoulderL','elbowL'],['elbowL','handL'],['pelvis','kneeR'],['kneeR','ankleR'],['pelvis','kneeL'],['kneeL','ankleL']]){ctx.beginPath();ctx.moveTo(...j[a]);ctx.lineTo(...j[b]);ctx.stroke()}
+for(const key of ['pelvis','chest','grip_primary','grip_secondary','grip_primary_left','weapon_tip','knuckle_left','knuckle_right'])if(j[key]){ctx.fillStyle=key.includes('grip')?'#7ff5c2':'#f9b85d';ctx.fillRect(j[key][0]-1,j[key][1]-1,2,2)}}
+function render(now){if(last&&playing)elapsed+=Math.min(.1,(now-last)/1000)*Number($('speed').value);last=now;
+visible().forEach((f,k)=>{const c=f.clips.find(c=>c.name===$('clip').value),before=f.beforeClips.find(x=>x.name===c.name);const i=playing?(c.loop?Math.floor(elapsed*c.fps)%16:Math.min(15,Math.floor(elapsed*c.fps))):manual;
+if(k===0){if(playing){manual=i;$('frame').value=i}$('frameText').textContent=String(i+1).padStart(2,'0')+' / 16'}
+const ctx=f.ctx;ctx.imageSmoothingEnabled=false;ctx.fillStyle='#18202b';ctx.fillRect(0,0,864,384);
+for(const [side,clip,src] of [[0,before,f.beforeAtlas],[1,c,c.atlas]]){ctx.save();ctx.translate(side*432,0);ctx.scale(3,3);if($('mirror').checked){ctx.translate(144,0);ctx.scale(-1,1)}const img=load(src);if(img.complete&&img.naturalWidth)ctx.drawImage(img,i*144,clip.row*128,144,128,0,0,144,128);if($('joints').checked)joints(ctx,clip.joints[i]);ctx.restore()}
+f.el.querySelector('.readout').textContent=`${names[c.name]} · ${c.fps} FPS · quadro ${i+1}/16 · ${c.changed?'REVISADO':'PRESERVADO'} · ${c.loop?'ciclo':'pose final mantida'}`});requestAnimationFrame(render)}
+requestAnimationFrame(render);window.__WEAPON_REVIEW__={families:cards.length,clips:cards.length*5,status:data.status};
+</script></html>

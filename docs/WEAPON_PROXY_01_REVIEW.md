@@ -1,5 +1,7 @@
 # Weapon Proxy 01 — revisão de corpo e arma
 
+**Continuidade de 13/10/2026:** as fontes Blender nessa mesma pasta receberam o polish incremental [Weapon Proxy 02](WEAPON_PROXY_02_REVIEW.md). Os pixels e relatórios de Proxy 01 continuam como comparação histórica; seus hashes de fontes referem-se ao commit `805279a21ffd05574c2639c21552d322976fbdf9`, não às fontes atuais já editadas. Não reexecutar o construtor antigo para continuar a revisão 02.
+
 Missão exclusivamente visual, baseada na prancha `docs/references/weapon_proxy_reference_board.webp`. Os modelos são grayboxes originais de silhueta/proporção: uma espada funcional, espadão, adaga, foice, machado, pá, varinha, cajado e duas manoplas formando uma família. Sem textura, raridade, VFX ou som final.
 
 ## Fontes e revisão

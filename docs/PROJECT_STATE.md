@@ -1,5 +1,15 @@
 # Estado Atual do Narulem
 
+## Weapon Proxy 02 — revisão técnica concluída; envio em fechamento (13/10/2026)
+
+Missão visual: 22 clips revisados nas nove famílias, incluindo todos os attack_03, doze secundários e a guarda do espadão. Outros 23 clips preservados com curvas idênticas à entrega 01. Fontes editadas incrementalmente em `art/weapons/proxy01/`; geometria, rig, materiais, câmera e bindings conservados. Personagem inteiro participa da preparação, transferência e recuperação; manoplas incluem impulso pelo calcanhar traseiro com ponta apoiada.
+
+Comparação pixelada em `client/public/art-review/weapon-proxy02/index.html`, com 352 quadros novos e referência direta aos exports anteriores para os clips preservados/antes. Mesmos FPS, 16 quadros e paleta de 32 cores. Estado artístico **POLISH, aprovação estética pendente**, sem integração ao gameplay. Processo/limites: [WEAPON_PROXY_02_REVIEW.md](WEAPON_PROXY_02_REVIEW.md).
+
+Validação passou: fontes reabertas e comparadas ao commit `805279a`; 720 quadros avaliados, grips com erro máximo de 0,244 mm, ponta do pé traseiro com deslocamento máximo de 0,0003 mm; pranchas antes/depois inspecionadas. Player offline percorreu 720 pares, reproduziu attack_03 a 1×/0,5×, verificou controles/filtros/pose final e viewport 390 px, sem erros JavaScript. Não foi repetida a bateria histórica do jogo.
+
+Servidor, arsenal, combate, inventário, mapa, menu/HUD e assets jogáveis permanecem iguais. Branch de produção `codex/weapon-proxy02`, base `3120879`. Envio e limpeza da missão 02 em fechamento; a pendência antiga de limpeza da missão 01 continua registrada abaixo.
+
 ## Weapon Proxy 01 — entrega no GitHub; limpeza local bloqueada (13/10/2026)
 
 Missão da lane Codex: nove proxies graybox originais e 45 clips de corpo + arma, total de 720 quadros. Fontes editáveis em `art/weapons/proxy01/`; galeria pixelada em `client/public/art-review/weapon-proxy01/index.html`; processo e limitações em `docs/WEAPON_PROXY_01_REVIEW.md`. Fontes reabertas no Blender, grips/alpha/paleta/enquadramento conferidos, pranchas inspecionadas e player offline testado. Aprovação estética pendente: BLOCKOUT, sem promoção ao gameplay.

@@ -1,0 +1,137 @@
+{
+  "baselineCommit": "805279a21ffd05574c2639c21552d322976fbdf9",
+  "blender": "5.2.2 LTS",
+  "families": {
+    "sword": {
+      "changed": [
+        "attack_01",
+        "attack_02",
+        "attack_03"
+      ],
+      "preserved": [
+        "defend_parry_test",
+        "stance_idle"
+      ],
+      "sourceSha256": "d2c1d4f4d61f29494fba04cecf2a9a33c1f2e8b7b394f97931f7abaec58e790f",
+      "geometryRigCameraAndBindings": "unchanged",
+      "rearToeTravelM": 2.506763315388668e-07
+    },
+    "greatsword": {
+      "changed": [
+        "attack_01",
+        "attack_02",
+        "attack_03",
+        "defend_parry_test",
+        "stance_idle"
+      ],
+      "preserved": [],
+      "sourceSha256": "8533fa44b144884df543f0f22f733df6270b7ae9e962b844bec1e613b7c0d6fb",
+      "geometryRigCameraAndBindings": "unchanged",
+      "rearToeTravelM": 2.075491588888186e-07
+    },
+    "dagger": {
+      "changed": [
+        "attack_03"
+      ],
+      "preserved": [
+        "attack_01",
+        "attack_02",
+        "defend_parry_test",
+        "stance_idle"
+      ],
+      "sourceSha256": "b6a5ef65fb7c5e7790f03f75052f658bcf446acd493b28faaaedc3b30e43fc46",
+      "geometryRigCameraAndBindings": "unchanged",
+      "rearToeTravelM": 1.9936394930272776e-07
+    },
+    "scythe": {
+      "changed": [
+        "attack_01",
+        "attack_02",
+        "attack_03"
+      ],
+      "preserved": [
+        "defend_parry_test",
+        "stance_idle"
+      ],
+      "sourceSha256": "130e3896710170d358928ea0402cc4e772de2959956534f1ab77722df5fa3649",
+      "geometryRigCameraAndBindings": "unchanged",
+      "rearToeTravelM": 2.669762502188819e-07
+    },
+    "axe": {
+      "changed": [
+        "attack_01",
+        "attack_02",
+        "attack_03"
+      ],
+      "preserved": [
+        "defend_parry_test",
+        "stance_idle"
+      ],
+      "sourceSha256": "26e00cb044c819c95dd78c3166b790f365d4d1f73250a3777e9f1dfac5e1cf58",
+      "geometryRigCameraAndBindings": "unchanged",
+      "rearToeTravelM": 2.8194320095217976e-07
+    },
+    "shovel": {
+      "changed": [
+        "attack_01",
+        "attack_03"
+      ],
+      "preserved": [
+        "attack_02",
+        "defend_parry_test",
+        "stance_idle"
+      ],
+      "sourceSha256": "205a7b2883297c0affd9d113bcaeb4203c866ed2b4f98f7a0e2c4de6183c7088",
+      "geometryRigCameraAndBindings": "unchanged",
+      "rearToeTravelM": 2.6108943623207854e-07
+    },
+    "wand": {
+      "changed": [
+        "attack_03"
+      ],
+      "preserved": [
+        "attack_01",
+        "attack_02",
+        "defend_parry_test",
+        "stance_idle"
+      ],
+      "sourceSha256": "012fd9559655c916565f27f13f25762c7e35fc445a6e4821c64681e59b2611c0",
+      "geometryRigCameraAndBindings": "unchanged",
+      "rearToeTravelM": 1.5997074956881917e-07
+    },
+    "staff": {
+      "changed": [
+        "attack_02",
+        "attack_03"
+      ],
+      "preserved": [
+        "attack_01",
+        "defend_parry_test",
+        "stance_idle"
+      ],
+      "sourceSha256": "310e9f83d2ad784740590f887cd2edb1d1d50cd9da8e9ebe0688531db886b1d9",
+      "geometryRigCameraAndBindings": "unchanged",
+      "rearToeTravelM": 2.871133218407287e-07
+    },
+    "gauntlets": {
+      "changed": [
+        "attack_02",
+        "attack_03"
+      ],
+      "preserved": [
+        "attack_01",
+        "defend_parry_test",
+        "stance_idle"
+      ],
+      "sourceSha256": "860396dbc01164ff8c05472631fa6d63f7e597a0dda6232614d399c349880b15",
+      "geometryRigCameraAndBindings": "unchanged",
+      "rearToeTravelM": 2.991387233120908e-07
+    }
+  },
+  "changedActions": 22,
+  "preservedActions": 23,
+  "evaluatedPixelFrames": 720,
+  "maxGripErrorM": 0.00024372911746805808,
+  "maxRearToeTravelM": 2.991387233120908e-07,
+  "geometryRigCameraAndBindingsPreserved": true
+}

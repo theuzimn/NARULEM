@@ -1,6 +1,6 @@
 # Codex — tarefa atual
 
-Status: **READY**
+Status: **IN_PROGRESS**
 Owner: **CODEX**
 Lane: **VISUAL / WEAPON ANIMATION POLISH**
 
@@ -233,3 +233,19 @@ Registrar:
 - `BLOCKER`, se houver.
 
 Depois marcar `Status: DONE`, arquivar esta missão e deixar a lane Codex `IDLE`. Não iniciar armas finais depois desta tarefa.
+
+## Execução em curso
+
+Branch `codex/weapon-proxy02`, base `3120879`. Fontes Proxy 01 reabertas e alteradas incrementalmente; revisão prioritária de attack_03. Auditoria somente leitura e delimitada dos demais clips em paralelo para evitar regeneração desnecessária; nenhum segundo agente altera os arquivos.
+
+## Resultado de produção e validação
+
+- Branch `codex/weapon-proxy02`, base `3120879`; envio e limpeza em fechamento.
+- 22 clips alterados, 23 preservados; tabela completa em `docs/WEAPON_PROXY_02_REVIEW.md`. Nove attack_03 prioritários, doze clips secundários e stance_idle do espadão.
+- Proxies/rig/câmera/bindings preservados. Nenhum ajuste de proporção ou material; fontes existentes editadas no lugar em `art/weapons/proxy01/`.
+- 352 quadros pixelados novos em `client/public/art-review/weapon-proxy02/`, player antes/depois e nove GIFs pareados attack_03 no FPS autoral. Comparação usa diretamente a revisão 01, sem duplicar os 368 quadros conservados.
+- Blender 5.2.2: reabertura e comparação com a fonte 01, curvas intactas dos 23 clips preservados, 720 quadros avaliados. Desvio máximo de grip 0,244 mm; contato traseiro e comprimento dos pés conferidos.
+- Alpha/paleta/enquadramento/hashes passaram; 22 pranchas comparativas inspecionadas. Player offline: 720 pares de quadros, nove attack_03 a 1×/0,5×, filtros/controles/pose final/mobile 390 px; zero erros JavaScript.
+- Limites: pesos de segmentos, sem IK de artista/dedos/solver de colisão; sobreposição parcial de mãos/cabos em poses altas, varinha pequena. Validação dos quadros inteiros de export, não todo subframe possível. Estado POLISH; aprovação estética pendente.
+- Nenhuma mudança de gameplay, servidor, arsenal, inventário, mapa, menu/HUD, VFX/som ou arma final.
+- BLOCKER de lógica: nenhum. Não contornar o bloqueio de limpeza antigo de weapon-proxy01. Limpeza da missão atual somente após confirmar envio e integridade.

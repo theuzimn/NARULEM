@@ -1,0 +1,18 @@
+{
+  "offline": true,
+  "families": 9,
+  "clips": 45,
+  "changedClips": 22,
+  "preservedClips": 23,
+  "pairedFramesStepped": 720,
+  "attack03Playback": [
+    "1x",
+    "0.5x"
+  ],
+  "controls": "PASS",
+  "finalPoseHold": "PASS",
+  "mobileOverflow": false,
+  "unchangedFpsAndFrameCounts": true,
+  "sourceAndAtlasHashes": "PASS",
+  "javascriptErrors": []
+}

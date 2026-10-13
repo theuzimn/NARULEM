@@ -63,6 +63,8 @@ Limites: rig por segmentos, sem dedos articulados, sem solver de colisão de mal
 
 ## Entrega e limpeza
 
-Branch de produção: `codex/weapon-proxy02`, a partir de `3120879`. Commit de entrega e situação real da limpeza registrados em `tasks/archive/2026-10-13-codex-weapon-proxy02.md` após envio e conferência do remoto.
+Branch de produção: `codex/weapon-proxy02`, a partir de `3120879`, integrada a `main`. Entrega no commit `df815a895e2b3d82e8cf664244828dbd37f2f4b8`; HEAD remoto e hashes das fontes/atlas conferidos depois do envio. Missão arquivada em `tasks/archive/2026-10-13-codex-weapon-proxy02.md`, lane visual IDLE.
 
 Intermediários desta missão ficam em `test-results/weapon-proxy02` e logs `test-results/weapon-proxy02-*.log`; são reproduzíveis. O bloqueio de limpeza da pasta **weapon-proxy01** pertence à missão anterior e não foi contornado. Conservar fontes e prévias úteis no checkout/GitHub, sem ZIPs ou exports paralelos.
+
+A limpeza automática da missão 02 também foi **bloqueada pela política de execução**, antes da remoção, com a resposta `blocked by policy` e sem motivo adicional. Permanecem 387 arquivos / 14.324.272 bytes na pasta temporária, oito logs e o cache da receita (150.483 bytes): **14.474.755 bytes pendentes**. Nenhuma remoção executada e 0 bytes liberados. Não contornar a recusa por outra ferramenta. O resultado útil está preservado no GitHub.

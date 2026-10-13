@@ -1,6 +1,6 @@
 # Estado Atual do Narulem
 
-## Weapon Proxy 02 — revisão técnica concluída; envio em fechamento (13/10/2026)
+## Weapon Proxy 02 — entregue no GitHub; limpeza local bloqueada (13/10/2026)
 
 Missão visual: 22 clips revisados nas nove famílias, incluindo todos os attack_03, doze secundários e a guarda do espadão. Outros 23 clips preservados com curvas idênticas à entrega 01. Fontes editadas incrementalmente em `art/weapons/proxy01/`; geometria, rig, materiais, câmera e bindings conservados. Personagem inteiro participa da preparação, transferência e recuperação; manoplas incluem impulso pelo calcanhar traseiro com ponta apoiada.
 
@@ -8,7 +8,9 @@ Comparação pixelada em `client/public/art-review/weapon-proxy02/index.html`, c
 
 Validação passou: fontes reabertas e comparadas ao commit `805279a`; 720 quadros avaliados, grips com erro máximo de 0,244 mm, ponta do pé traseiro com deslocamento máximo de 0,0003 mm; pranchas antes/depois inspecionadas. Player offline percorreu 720 pares, reproduziu attack_03 a 1×/0,5×, verificou controles/filtros/pose final e viewport 390 px, sem erros JavaScript. Não foi repetida a bateria histórica do jogo.
 
-Servidor, arsenal, combate, inventário, mapa, menu/HUD e assets jogáveis permanecem iguais. Branch de produção `codex/weapon-proxy02`, base `3120879`. Envio e limpeza da missão 02 em fechamento; a pendência antiga de limpeza da missão 01 continua registrada abaixo.
+Servidor, arsenal, combate, inventário, mapa, menu/HUD e assets jogáveis permanecem iguais. Branch de produção `codex/weapon-proxy02`, base `3120879`, integrada a `main` no commit `df815a895e2b3d82e8cf664244828dbd37f2f4b8`. Envio remoto e hashes das fontes/atlas conferidos. [Missão arquivada](../tasks/archive/2026-10-13-codex-weapon-proxy02.md); lane Codex IDLE para produção.
+
+**Pendência operacional / BLOCKED da missão 02:** remoção automática recusada antes da execução com `blocked by policy`, sem motivo adicional. Permanecem 387 arquivos / 14.324.272 bytes em `test-results/weapon-proxy02`, mais oito logs da missão e um cache da receita (150.483 bytes), total **14.474.755 bytes**. Nenhuma limpeza executada, 0 bytes liberados. Não contornar a recusa por outra ferramenta. A pendência antiga da missão 01 continua separada, conforme o registro abaixo.
 
 ## Weapon Proxy 01 — entrega no GitHub; limpeza local bloqueada (13/10/2026)
 

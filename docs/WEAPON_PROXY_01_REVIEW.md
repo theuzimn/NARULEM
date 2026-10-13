@@ -71,3 +71,9 @@ Estado artístico: **BLOCKOUT, aprovação estética pendente**. O rig herdado u
 Não houve necessidade de mudar contratos de lógica. Estas nove famílias são ferramentas de produção e não redefinem o arsenal canônico. Fontes anteriores, corrida v4, catálogo de animações jogáveis, servidor, inventário, mapas, menus e HUD permanecem preservados.
 
 Após o envio verificado ao GitHub, limpar apenas `test-results/weapon-proxy01` e caches desta missão identificados; conservar as nove fontes comprimidas e a pasta única de revisão no checkout. Não apagar saves, referências privadas nem outros resultados históricos para esta missão.
+
+## Entrega e limpeza — 13/10/2026
+
+Arquivos enviados a `theuzimn/NARULEM`, branch `main`, commit `805279a21ffd05574c2639c21552d322976fbdf9`. HEAD remoto e hashes das fontes/atlas reconferidos depois do envio. Resumo da missão em `tasks/archive/2026-10-13-codex-weapon-proxy01.md`; lane visual IDLE, aprovação estética pendente.
+
+**Limpeza local bloqueada:** a política de execução recusou a remoção da pasta temporária, inclusive a tentativa simplificada com caminho literal, retornando apenas `blocked by policy`. A pasta `test-results/weapon-proxy01` foi conferida dentro do checkout, ignorada pelo Git e sem reparse points; permanecem 773 arquivos / 27.514.783 bytes. Permanecem também os caches `motion_rig.cpython-313.pyc` e `pack_foundation01.cpython-312.pyc` em `tools/character_pipeline/__pycache__/`, 46.268 bytes. Nenhuma remoção foi executada e o espaço liberado foi 0 bytes. Não contornar a recusa por outra ferramenta. As fontes editáveis e a prévia útil continuam preservadas no checkout e no GitHub.

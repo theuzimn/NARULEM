@@ -1,10 +1,14 @@
 # Estado Atual do Narulem
 
-## Weapon Proxy 01 — produção visual concluída; envio em fechamento
+## Weapon Proxy 01 — entrega no GitHub; limpeza local bloqueada (13/10/2026)
 
 Missão da lane Codex: nove proxies graybox originais e 45 clips de corpo + arma, total de 720 quadros. Fontes editáveis em `art/weapons/proxy01/`; galeria pixelada em `client/public/art-review/weapon-proxy01/index.html`; processo e limitações em `docs/WEAPON_PROXY_01_REVIEW.md`. Fontes reabertas no Blender, grips/alpha/paleta/enquadramento conferidos, pranchas inspecionadas e player offline testado. Aprovação estética pendente: BLOCKOUT, sem promoção ao gameplay.
 
-Servidor, regras, arsenal e arte jogável preservados. As nove famílias desta missão não alteram o catálogo canônico; a corrida v4 e o catálogo de 248 entradas anteriores permanecem iguais. Após envio e limpeza verificados, arquivar a missão e deixar a lane Codex IDLE. As seções seguintes registram o histórico anterior.
+Entrega confirmada em `main`, commit `805279a21ffd05574c2639c21552d322976fbdf9`; HEAD remoto e hashes de fontes/atlas conferidos depois do envio. Missão e resultado em [tasks/archive/2026-10-13-codex-weapon-proxy01.md](../tasks/archive/2026-10-13-codex-weapon-proxy01.md). Lane Codex IDLE para produção, aguardando feedback estético ou nova missão.
+
+**Pendência operacional / BLOCKED:** a ferramenta recusou a limpeza automática com `blocked by policy`, sem motivo adicional, inclusive na tentativa simplificada por caminho literal. Permanecem 773 arquivos / 27.514.783 bytes em `test-results/weapon-proxy01` e dois caches identificados (46.268 bytes). Alvo local conferido dentro do checkout, ignorado pelo Git e sem reparse points. Nenhuma limpeza executada: 0 bytes liberados. Não contornar a recusa por outra ferramenta. Esta pendência não exige refazer os assets já entregues.
+
+Servidor, regras, arsenal e arte jogável preservados. As nove famílias desta missão não alteram o catálogo canônico; a corrida v4 e o catálogo de 248 entradas anteriores permanecem iguais. As seções seguintes registram o histórico anterior.
 
 ## Fluxo vigente — execução local sem acúmulo no SSD (12/10/2026)
 
@@ -30,7 +34,7 @@ Próxima continuidade visual: ler task Codex, revisar a candidata v4 com o usuá
 
 Validação do bootstrap: `npm run build` e catálogo `--check` passaram. Código/assets conferidos por SHA256; saves e segredos conhecidos excluídos. Lane Codex IDLE; resultado em [tasks/archive/2026-10-12-codex-bootstrap-sync.md](../tasks/archive/2026-10-12-codex-bootstrap-sync.md). Checkout de trabalho: `outputs/narulem-github`, branch `main`; uso local novamente autorizado conforme o esclarecimento acima.
 
-Última atualização deste cérebro: **2026-10-12**.
+Última atualização deste cérebro: **2026-10-13**.
 
 ## Regra de confiança
 

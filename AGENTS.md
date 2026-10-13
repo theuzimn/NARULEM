@@ -2,13 +2,13 @@
 
 **Rotina confirmada pelo usuário em 12/10/2026:** este chat pertence à lane de artes visuais/integração. Após cada missão, consultar o GitHub e os prompts da lane Codex; registrar o que mudou, o que permaneceu e as pendências. Atualizar este guia para mudanças permanentes do fluxo; resultados detalhados ficam na task/arquivo e em PROJECT_STATE. Não depende de vigilância automática em background. A continuidade local anterior foi preservada em `docs/LOCAL_CONTINUITY_2026_10_12.md`; seus caminhos de máquina e resultados históricos não substituem o estado do checkout atual.
 
-**Fluxo vigente solicitado pelo usuário em 12/10/2026 — trabalho remoto:** o repositório `theuzimn/NARULEM`, branch `main`, é a fonte canônica. Esta orientação substitui a indicação anterior de continuar trabalhando no checkout do notebook.
+**Fluxo vigente esclarecido pelo usuário em 12/10/2026 — execução local e entrega no GitHub:** o notebook pode ser usado normalmente para editar, programar, instalar dependências necessárias, testar e renderizar. A restrição anterior de trabalho exclusivamente remoto foi corrigida pelo próprio usuário; o objetivo é evitar acúmulo no SSD, não impedir execução local. Fonte compartilhada: `theuzimn/NARULEM`, branch `main`; checkout de trabalho: `outputs/narulem-github`.
 
-- Fazer alterações diretamente no GitHub pelas ferramentas conectadas; quando uma tarefa exigir execução, usar um ambiente remoto disponível e verificado. Não editar o projeto, clonar, instalar dependências, executar builds/renders ou criar novos pacotes/cópias no notebook do usuário.
-- Entregar alterações pelo GitHub e apresentar as prévias visuais no próprio chat para aprovação, usando mídia remota/inline suportada. Não criar ZIPs nem oferecer downloads por padrão. Não tratar aprovação técnica como aprovação estética.
-- GitHub conectado não significa ambiente de execução em nuvem configurado. Se renderização, testes ou prévias exigirem infraestrutura remota indisponível, explicar o limite e registrar a pendência; não voltar silenciosamente à execução local nem afirmar testes não realizados.
-- As pastas locais anteriores e os saves foram preservados; esta mudança de fluxo não autoriza apagá-los. Saves continuam fora do repositório. Não prometer consumo zero de cache pelo aplicativo.
-- Continuar lendo AGENTS.md, contexto e prompts da lane visual no remoto e registrando alterações/preservações/pendências após cada missão.
+- Ao concluir uma missão, enviar código, fontes editáveis, assets necessários e documentação ao GitHub; conferir o commit remoto e a integridade dos arquivos antes da limpeza local.
+- Depois do envio confirmado, limpar temporários, caches e artefatos reproduzíveis criados pela missão quando não estiverem em uso. Remover cópias redundantes concluídas somente após confirmar que todo conteúdo necessário está recuperável no destino. Manter um checkout de trabalho enxuto; evitar novos clones, ZIPs, backups repetidos e exportações duplicadas sem necessidade.
+- Preservar saves reais, credenciais, referências privadas, alterações não enviadas e qualquer arquivo único sem cópia verificada. Não enviá-los automaticamente ao GitHub para liberar espaço. Não remover arquivos rastreados isoladamente de forma que quebre o checkout; não afetar outros projetos/processos. Antes de remoção recursiva, conferir caminho absoluto e limitar a limpeza aos alvos da missão.
+- Mostrar as prévias no próprio chat para aprovação. Não gerar pacotes/downloads como entrega padrão. Aprovação técnica não substitui aprovação estética.
+- Consultar contexto e prompts da lane visual e registrar alterações/preservações/pendências após cada missão. Informar a limpeza realmente realizada e o espaço liberado quando medido; não prometer armazenamento zero nem alegar envio, limpeza ou testes sem verificação.
 
 Este arquivo é a constituição curta e permanente para qualquer agente que trabalhe no Narulem.
 

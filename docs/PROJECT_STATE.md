@@ -1,12 +1,12 @@
 # Estado Atual do Narulem
 
-## Fluxo vigente — alterações remotas e prévias no chat (12/10/2026)
+## Fluxo vigente — execução local sem acúmulo no SSD (12/10/2026)
 
-Após o bootstrap, o usuário determinou que as próximas alterações sejam feitas no GitHub, sem continuar o desenvolvimento no notebook por falta de espaço. O repositório remoto passa a ser a referência; os caminhos locais abaixo descrevem somente a importação já concluída.
+O usuário esclareceu a preferência: o notebook está autorizado para programação, edição, testes e renderização. A orientação anterior de trabalho exclusivamente remoto foi substituída. Ao encerrar cada missão, enviar o resultado ao GitHub, verificar o envio e limpar os temporários, caches, artefatos reproduzíveis e cópias redundantes que possam ser removidos com segurança. Manter somente a cópia de trabalho necessária, sem acumular pacotes/exportações a cada versão.
 
-A regra permanente está no AGENTS.md: edição pelas ferramentas GitHub, execução em ambiente remoto quando disponível, prévias no chat para aprovação e nenhuma entrega por ZIP/download por padrão. Esta mudança foi registrada diretamente pela API, sem atualizar os checkouts locais. Nenhum arquivo local foi apagado; saves continuam preservados fora do Git.
+AGENTS.md registra a regra permanente e os critérios de limpeza. Prévia no chat para aprovação; ZIPs/downloads não são a entrega padrão. Saves e arquivos únicos não enviados continuam protegidos e fora do Git quando privados. A liberação de espaço depende da verificação de cada alvo, não de apagar indiscriminadamente a pasta do jogo.
 
-**Limite atual confirmado:** edição remota disponível; este chat ainda possui executor local e nenhum ambiente remoto de build/Blender foi configurado ou validado nesta missão. Não executar testes/renders no notebook como alternativa automática. Não alegar que a mudança de documentação migrou a execução para a nuvem. Gameplay e arte permanecem iguais, candidata v4 ainda POLISH e lane Codex IDLE.
+Nesta correção foram atualizadas somente as instruções. Nenhuma limpeza de arquivos antigos ou renderização foi executada; não há espaço liberado a declarar. Gameplay e arte permanecem iguais, candidata v4 ainda POLISH e lane Codex IDLE. Não é necessário configurar execução em nuvem para continuar usando o pipeline local já validado.
 
 ## CONFIRMADO — importação do snapshot local Beta 0.4 em 12/10/2026
 
@@ -22,7 +22,7 @@ Este adendo substitui como estado operacional as seções históricas Beta0.3/PL
 
 Próxima continuidade visual: ler task Codex, revisar a candidata v4 com o usuário e o brief do estudo; limites em ATHLETIC_RUN_REVIEW.md, HEROIC_RUN_REVIEW.md e REFERENCE_VIDEO_STUDY.md. A lane Codex fica IDLE após concluir o bootstrap. Nenhuma feature nova autorizada pela tarefa de bootstrap.
 
-Validação do bootstrap: `npm run build` e catálogo `--check` passaram. Código/assets conferidos por SHA256; saves e segredos conhecidos excluídos. Lane Codex IDLE; resultado em [tasks/archive/2026-10-12-codex-bootstrap-sync.md](../tasks/archive/2026-10-12-codex-bootstrap-sync.md). Checkout usado no bootstrap: `outputs/narulem-github`, branch `main`; tornou-se histórico após a instrução de trabalho remoto acima.
+Validação do bootstrap: `npm run build` e catálogo `--check` passaram. Código/assets conferidos por SHA256; saves e segredos conhecidos excluídos. Lane Codex IDLE; resultado em [tasks/archive/2026-10-12-codex-bootstrap-sync.md](../tasks/archive/2026-10-12-codex-bootstrap-sync.md). Checkout de trabalho: `outputs/narulem-github`, branch `main`; uso local novamente autorizado conforme o esclarecimento acima.
 
 Última atualização deste cérebro: **2026-10-12**.
 

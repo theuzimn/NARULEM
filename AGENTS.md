@@ -2,7 +2,13 @@
 
 **Rotina confirmada pelo usuário em 12/10/2026:** este chat pertence à lane de artes visuais/integração. Após cada missão, consultar o GitHub e os prompts da lane Codex; registrar o que mudou, o que permaneceu e as pendências. Atualizar este guia para mudanças permanentes do fluxo; resultados detalhados ficam na task/arquivo e em PROJECT_STATE. Não depende de vigilância automática em background. A continuidade local anterior foi preservada em `docs/LOCAL_CONTINUITY_2026_10_12.md`; seus caminhos de máquina e resultados históricos não substituem o estado do checkout atual.
 
-**Checkout canônico após a sincronização:** `outputs/narulem-github`, remoto `theuzimn/NARULEM`, branch principal `main`. A pasta anterior `outputs/narulem` foi preservada como cópia histórica; novas alterações devem partir deste repositório. Saves locais não são versionados nem copiados para testes.
+**Fluxo vigente solicitado pelo usuário em 12/10/2026 — trabalho remoto:** o repositório `theuzimn/NARULEM`, branch `main`, é a fonte canônica. Esta orientação substitui a indicação anterior de continuar trabalhando no checkout do notebook.
+
+- Fazer alterações diretamente no GitHub pelas ferramentas conectadas; quando uma tarefa exigir execução, usar um ambiente remoto disponível e verificado. Não editar o projeto, clonar, instalar dependências, executar builds/renders ou criar novos pacotes/cópias no notebook do usuário.
+- Entregar alterações pelo GitHub e apresentar as prévias visuais no próprio chat para aprovação, usando mídia remota/inline suportada. Não criar ZIPs nem oferecer downloads por padrão. Não tratar aprovação técnica como aprovação estética.
+- GitHub conectado não significa ambiente de execução em nuvem configurado. Se renderização, testes ou prévias exigirem infraestrutura remota indisponível, explicar o limite e registrar a pendência; não voltar silenciosamente à execução local nem afirmar testes não realizados.
+- As pastas locais anteriores e os saves foram preservados; esta mudança de fluxo não autoriza apagá-los. Saves continuam fora do repositório. Não prometer consumo zero de cache pelo aplicativo.
+- Continuar lendo AGENTS.md, contexto e prompts da lane visual no remoto e registrando alterações/preservações/pendências após cada missão.
 
 Este arquivo é a constituição curta e permanente para qualquer agente que trabalhe no Narulem.
 

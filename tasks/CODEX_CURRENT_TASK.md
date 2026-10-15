@@ -29,10 +29,52 @@ Esta missão continua SOMENTE no espadão. Não propagar para outras famílias e
 4. `docs/ART_PIPELINE.md`
 5. `docs/CHARACTER_ARTICULATION_DIRECTION.md`
 6. `docs/MOTION_REFERENCE_STUDY_2026_10_15.md`
-7. `docs/WEAPON_PROXY_04_REVIEW.md`
-8. este arquivo
+7. `docs/references/weapon_proxy05_motion_board.svg`
+8. `docs/WEAPON_PROXY_04_REVIEW.md`
+9. este arquivo
 
 Não fazer varredura ampla do repositório.
+
+## Referência visual obrigatória
+
+Antes de editar qualquer animação, **abra e inspecione visualmente**:
+
+`docs/references/weapon_proxy05_motion_board.svg`
+
+Não basta ler o arquivo como texto/base64. Renderize/abra a imagem para revisão visual.
+
+Essa prancha é uma referência de movimento para o Proxy 05. Ela mostra, de forma estilizada, uma biblioteca maior de poses e transições para espadão, incluindo:
+
+- neutral stance;
+- guarded stance;
+- low/loaded stance;
+- step-in/wind-up;
+- horizontal slash;
+- rising slash;
+- diagonal high-to-low slash;
+- overhead slash;
+- descending strike;
+- heavy lunge/thrust;
+- advancing step slash;
+- spinning/rotational variant;
+- parry/deflect;
+- guarded recovery;
+- follow-through;
+- reset to neutral.
+
+A imagem **não é spritesheet final, não é autorização para copiar literalmente cada pose e não substitui os vídeos reais**. Use-a para compreender:
+
+- variedade de silhuetas;
+- amplitude das pernas e do tronco;
+- direção dos arcos;
+- posição relativa do espadão em cada fase;
+- transferência de peso;
+- preparação, ação, follow-through e recuperação;
+- como um espadão deve ser segurado com as duas mãos de forma legível.
+
+A prancha foi gerada como referência conceitual e pode conter pequenas imperfeições visuais. **Não reproduzir defeitos da imagem.** O rig 3D, clearance, anatomia e biomecânica validada têm prioridade.
+
+O usuário quer conseguir olhar a nova animação e reconhecer claramente a influência combinada do estudo de baseball/golfe/tênis e da prancha visual, mas o resultado final deve permanecer original do Narulem.
 
 ## Objetivo
 
@@ -186,6 +228,8 @@ Não refazer novamente as direções aprovadas. O foco é peso, timing, torção
 
 A stance/defesa só devem ser ajustadas se necessário para manter continuidade do novo corpo articulado.
 
+A prancha visual contém movimentos extras além dos três ataques do piloto. **Eles servem como vocabulário de pose/movimento e como referência futura; não expandir o escopo desta missão para implementar todos os 16 movimentos.** Nesta missão, absorver as melhores ideias da prancha nos três ataques existentes.
+
 ## Referências externas
 
 Pode usar o princípio geral de overlap/secondary motion observado em jogos com personagens muito articulados e as referências esportivas já resumidas no estudo, mas NÃO copiar poses, animações, timing, personagem, rig ou estilo de outra obra.
@@ -213,6 +257,7 @@ Não usar VFX, shake, blur ou trails nesta prévia principal. Precisamos julgar 
 
 ## Critérios de aceitação
 
+- Codex confirma que abriu e inspecionou visualmente `docs/references/weapon_proxy05_motion_board.svg` antes da autoria;
 - espadão deixa de parecer leve/isopor/leque;
 - preparação comunica esforço e massa;
 - arco possui aceleração e desaceleração legíveis;
@@ -241,7 +286,8 @@ Não usar VFX, shake, blur ou trails nesta prévia principal. Precisamos julgar 
 - não mascarar peso ruim diminuindo apenas o playback global;
 - não transformar o personagem em ragdoll/mola exagerada;
 - não reconstruir o personagem inteiro;
-- não copiar os vídeos privados ou frames para o repositório.
+- não copiar os vídeos privados ou frames para o repositório;
+- não copiar cegamente defeitos visuais ou poses impossíveis da prancha.
 
 ## Próxima etapa planejada, fora desta missão
 
@@ -255,6 +301,7 @@ Parar quando o espadão Proxy 05 estiver renderizado/pixelado, os três ataques 
 2. torção e articulação do corpo;
 3. overlap/secondary motion controlado;
 4. pequena melhoria de leitura corporal, se aplicada;
-5. preservação do clearance e das trajetórias aprovadas.
+5. preservação do clearance e das trajetórias aprovadas;
+6. influência visual da prancha e do estudo esportivo sem cópia literal.
 
 Mostrar a prévia e aguardar aprovação estética do usuário antes de qualquer propagação ou passe de efeitos.

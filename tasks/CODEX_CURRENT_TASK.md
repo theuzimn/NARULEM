@@ -12,10 +12,12 @@ O Weapon Proxy 04 resolveu o problema estrutural principal: três ataques distin
 
 O usuário aprovou essa fundação como suficientemente boa para continuar, mas identificou dois problemas estéticos importantes:
 
-1. **o espadão ainda parece leve demais, como um pedaço de isopor**;
+1. **o espadão ainda parece leve demais, como um pedaço de isopor/leque grande**: a arma parece oferecer quase só resistência do ar, sem massa/inércia real;
 2. **o corpo ainda parece articulado de menos**, especialmente no tronco. O movimento da arma precisa produzir consequência visível em pelve, coluna, peito, ombros e cabeça, com overlap/defasagem controlados.
 
 A referência conceitual dada pelo usuário é o comportamento de uma régua/tira metálica flexível: um impulso em uma ponta provoca balanço e resposta no restante. No Narulem isso deve ser MUITO mais contido, humanoide e pesado — não um corpo cartunesco de borracha.
+
+O usuário também forneceu sete vídeos privados em slow motion/compilações de baseball, golfe e tênis. A análise/timestamps e conclusões estão em `docs/MOTION_REFERENCE_STUDY_2026_10_15.md`. Os vídeos/frames não estão no repositório e não devem ser copiados para ele.
 
 Esta missão continua SOMENTE no espadão. Não propagar para outras famílias e não adicionar o pacote final de VFX ainda. Primeiro provar que o movimento cru, graybox/pixel, já comunica massa e articulação.
 
@@ -26,8 +28,9 @@ Esta missão continua SOMENTE no espadão. Não propagar para outras famílias e
 3. `docs/PROJECT_STATE.md`
 4. `docs/ART_PIPELINE.md`
 5. `docs/CHARACTER_ARTICULATION_DIRECTION.md`
-6. `docs/WEAPON_PROXY_04_REVIEW.md`
-7. este arquivo
+6. `docs/MOTION_REFERENCE_STUDY_2026_10_15.md`
+7. `docs/WEAPON_PROXY_04_REVIEW.md`
+8. este arquivo
 
 Não fazer varredura ampla do repositório.
 
@@ -46,6 +49,20 @@ Preservar tudo que já foi conquistado no Proxy 04:
 - stance baixa/lateral;
 - nenhuma alteração de gameplay.
 
+## Grounding obrigatório no estudo de movimento real
+
+Antes de reautorizar os ataques, usar `docs/MOTION_REFERENCE_STUDY_2026_10_15.md` como referência biomecânica.
+
+Prioridade:
+
+1. Ref A / baseball: load, plant, separação pelve–peito, atraso das mãos, aceleração e follow-through;
+2. Ref D / golfe em dois ângulos: contrarrotação, atraso entre segmentos, grande arco e continuação do corpo;
+3. Ref G / tênis próximo: clavícula/ombro, braço livre/contrapeso, punho e recovery.
+
+Não copiar pose/performance frame a frame nem tentar transformar espadão em taco/raquete. Extrair **relações de timing e cadeia corporal** e adaptar à massa, comprimento e gramática já aprovada do espadão.
+
+A animação deve mostrar que o personagem está acelerando e depois freando uma massa grande. O objetivo é eliminar a sensação de objeto leve movimentado lentamente por resistência do ar.
+
 ## Problema que deve desaparecer
 
 Reprovar qualquer versão em que:
@@ -59,7 +76,8 @@ Reprovar qualquer versão em que:
 - o golpe mantenha velocidade quase uniforme do começo ao fim;
 - a arma pare seca no final do arco;
 - o recovery pareça apenas “voltar para a pose”;
-- o personagem pareça mole/cartunesco em vez de articulado e pesado.
+- o personagem pareça mole/cartunesco em vez de articulado e pesado;
+- o espadão continue lembrando um leque/bloco de isopor grande movido no ar.
 
 ## Direção de peso/inércia
 
@@ -111,6 +129,27 @@ Os braços atuais são uma base aceitável, mas podem ganhar um pouco mais de le
 
 Não é necessário criar dedos individuais se não houver ganho visual real.
 
+## Pequeno passe de forma/silhueta do personagem
+
+O usuário autorizou um refinamento discreto do corpo para melhorar a leitura de articulação no 3D e no sprite final.
+
+Permitido, apenas se necessário e incremental:
+
+- separação visual melhor de clavícula/ombro em relação ao tórax;
+- braço/antebraço/punho um pouco mais legíveis;
+- cintura/pelve mais clara para a torção aparecer;
+- joelho/tornozelo mais legíveis se ajudarem a base;
+- silhueta corporal esbelta/atlética estilizada, com definição anatômica discreta suficiente para ler volumes e articulações.
+
+Regras:
+
+- não reconstruir o personagem inteiro;
+- não perseguir microdetalhe que desaparece na pixelização;
+- não alterar proporções centrais só por estética;
+- preservar comprimentos dos membros, grips, rig funcional e envelopes de clearance;
+- se a malha mudar, revalidar os pontos de self-collision/clearance relevantes;
+- comparar 3D vs pixel para comprovar que o refinamento realmente sobrevive ao downscale.
+
 ## Rig / articulações auxiliares
 
 Se o rig atual impedir a torção e o overlap necessários, é permitido adicionar **controles ou ossos auxiliares de autoria**, somente no piloto e de forma incremental.
@@ -149,7 +188,7 @@ A stance/defesa só devem ser ajustadas se necessário para manter continuidade 
 
 ## Referências externas
 
-Pode usar o princípio geral de overlap/secondary motion observado em jogos com personagens muito articulados, inclusive a referência verbal do usuário a Fall Guys, mas NÃO copiar poses, animações, timing, personagem, rig ou estilo de outra obra.
+Pode usar o princípio geral de overlap/secondary motion observado em jogos com personagens muito articulados e as referências esportivas já resumidas no estudo, mas NÃO copiar poses, animações, timing, personagem, rig ou estilo de outra obra.
 
 O resultado precisa continuar sendo original do Narulem.
 
@@ -165,7 +204,8 @@ Mostrar:
 - identificação clara do clip;
 - spritesheet/prancha equivalente;
 - se possível, visualização simples da velocidade da ponta/grip ao longo do tempo;
-- comparação em que seja possível perceber pelve, peito, ombros e cabeça, não apenas a arma.
+- comparação em que seja possível perceber pelve, peito, ombros e cabeça, não apenas a arma;
+- se houver passe de malha/silhueta, comparação simples 04/05 em pose neutra e numa pose de ataque.
 
 Se forem adicionados controles/ossos auxiliares, incluir uma captura/diagnóstico simples da cadeia do rig para revisão técnica.
 
@@ -173,7 +213,7 @@ Não usar VFX, shake, blur ou trails nesta prévia principal. Precisamos julgar 
 
 ## Critérios de aceitação
 
-- espadão deixa de parecer leve/isopor;
+- espadão deixa de parecer leve/isopor/leque;
 - preparação comunica esforço e massa;
 - arco possui aceleração e desaceleração legíveis;
 - mudanças de direção não são instantâneas;
@@ -184,6 +224,7 @@ Não usar VFX, shake, blur ou trails nesta prévia principal. Precisamos julgar 
 - braços e mãos ganham pequena melhora de articulação sem comprometer o grip;
 - follow-through é convincente;
 - recovery comunica amortecimento e retomada de controle;
+- pequena melhoria de silhueta/anatomia ajuda a ler articulações sem mudar a identidade do personagem;
 - nenhuma colisão/auto-interseção é reintroduzida;
 - três ataques continuam distintos;
 - personagem não fica borrachudo/cartunesco;
@@ -199,11 +240,12 @@ Não usar VFX, shake, blur ou trails nesta prévia principal. Precisamos julgar 
 - não sacrificar clearance para poses mais dramáticas;
 - não mascarar peso ruim diminuindo apenas o playback global;
 - não transformar o personagem em ragdoll/mola exagerada;
-- não reconstruir o personagem inteiro.
+- não reconstruir o personagem inteiro;
+- não copiar os vídeos privados ou frames para o repositório.
 
 ## Próxima etapa planejada, fora desta missão
 
-Depois de o usuário aprovar o peso cru e a articulação corporal do espadão, uma missão separada poderá testar game feel visual original do Narulem: trails, partículas, impacto, shake, timing visual e outros efeitos, mantendo sincronização com os contratos de combate.
+Depois de o usuário aprovar o peso cru, a articulação corporal e a leitura da silhueta do espadão, uma missão separada poderá testar game feel visual original do Narulem: trails, partículas, impacto, shake, timing visual e outros efeitos, mantendo sincronização com os contratos de combate.
 
 ## Stop condition
 
@@ -212,6 +254,7 @@ Parar quando o espadão Proxy 05 estiver renderizado/pixelado, os três ataques 
 1. peso/inércia da arma;
 2. torção e articulação do corpo;
 3. overlap/secondary motion controlado;
-4. preservação do clearance e das trajetórias aprovadas.
+4. pequena melhoria de leitura corporal, se aplicada;
+5. preservação do clearance e das trajetórias aprovadas.
 
 Mostrar a prévia e aguardar aprovação estética do usuário antes de qualquer propagação ou passe de efeitos.

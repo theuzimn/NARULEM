@@ -1,0 +1,44 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NARULEM · Espadão Proxy 04</title>
+<style>
+:root{color-scheme:dark;font:16px/1.5 system-ui;background:#111820;color:#e8edf2}body{max-width:1120px;margin:auto;padding:24px}h1{font-size:30px;margin-bottom:4px}h2{margin:0}p{color:#b9c5d0}nav{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}a{color:#8edaca}button,select{font:inherit;background:#263745;color:white;border:1px solid #506271;padding:8px 14px;border-radius:6px;cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #e9c26b}article{margin:24px 0 44px;padding:20px;border:1px solid #35434e;border-radius:12px;scroll-margin-top:12px}canvas{display:block;width:100%;height:auto;image-rendering:pixelated;background:#18202b;border-radius:6px}.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:16px}.timeline{width:100%}output{font-variant-numeric:tabular-nums}.note{font-size:14px}.tag{color:#e9c26b}label{cursor:pointer}header{display:flex;justify-content:space-between;align-items:center;gap:16px}.error{color:#ffa7a7}@media(max-width:600px){body{padding:12px}article{padding:12px}h1{font-size:24px}header{display:block}}
+</style>
+<h1>NARULEM · Espadão Proxy 04</h1><span class="tag">POLISH · Aprovação estética pendente</span>
+<p>Três golpes, três trajetórias: corte lateral, corte ascendente oblíquo e corte descendente diagonal. Cada painel tem seus próprios controles. A reprodução usa os FPS de autoria em <strong>1×</strong>.</p>
+<p class="note">À esquerda: Proxy 03, referência histórica com interseções. À direita: candidato 04. A comparação usa o mesmo tempo decorrido; o clip mais curto segura sua última pose. Os volumes de clearance são exclusivos da autoria 3D e não alteram hitboxes do jogo.</p>
+<nav id="links"></nav><main id="clips"></main>
+<details><summary>Trajetórias e volumes em 3D</summary><p class="note">Diagnóstico da fonte salva: vistas superior, lateral e oblíqua. Os guias ficam fora do render pixelado.</p><a href="clearance-3d.png"><img src="clearance-3d.png" alt="Trajetórias completas das mãos e volumes corporais do espadão" style="width:100%;height:auto"></a></details>
+<script>
+const DATA=__DATA__;
+const descriptors={attack_01:'Corte lateral amplo',attack_02:'Corte ascendente oblíquo',attack_03:'Corte descendente diagonal',stance_idle:'Guarda baixa lateral',defend_parry_test:'Defesa e absorção'};
+const order=['attack_01','attack_02','attack_03','stance_idle','defend_parry_test'];
+const imageCache=new Map();function load(url){if(!imageCache.has(url))imageCache.set(url,new Promise((resolve,reject)=>{const im=new Image();im.onload=()=>resolve(im);im.onerror=()=>reject(Error('Não foi possível abrir '+url));im.src=url}));return imageCache.get(url)}
+window.__PROXY04_REVIEW__={panels:{},ready:false};
+Promise.all(order.map(async name=>{
+ const entry=DATA.clips.find(c=>c.name===name);if(!entry)return;
+ const nav=document.createElement('a');nav.href='#'+name;nav.textContent=name;document.querySelector('#links').append(nav);
+ const panel=document.createElement('article');panel.id=name;
+ panel.innerHTML=`<header><div><h2>${name}</h2><p>${descriptors[name]}</p></div><a href="${entry.after.atlas}" target="_blank">Spritesheet completo ↗</a></header><canvas width="864" height="442" aria-label="Comparação pixelada de ${name}"></canvas><div class="controls"><button data-action="play">Reproduzir 1×</button><button data-action="restart">Reiniciar</button><button data-action="previous" aria-label="Quadro anterior">◀ Quadro</button><button data-action="next" aria-label="Próximo quadro">Quadro ▶</button><label><input type="checkbox" data-action="guides"> Juntas e trajetória</label><output></output></div><input class="timeline" type="range" min="0" max="${entry.after.frames-1}" value="0" step="1" aria-label="Quadro de ${name}"><p class="note">${entry.after.frames} quadros · ${entry.after.fps} FPS · ${(entry.after.frames/entry.after.fps).toFixed(2)} s. Anterior/próximo e a barra pausam neste quadro. <a href="${name}.gif">Prévia animada individual</a></p>`;
+ document.querySelector('#clips').append(panel);
+ const state={frame:0,playing:false,elapsed:0,last:0,ready:false};window.__PROXY04_REVIEW__.panels[name]=state;
+ const canvas=panel.querySelector('canvas'),ctx=canvas.getContext('2d'),slider=panel.querySelector('.timeline'),output=panel.querySelector('output'),play=panel.querySelector('[data-action=play]'),guides=panel.querySelector('[data-action=guides]');
+ try{
+ const images=await Promise.all([load(entry.before.atlas),load(entry.after.atlas)]);state.ready=true;
+ function draw(){ctx.fillStyle='#18202b';ctx.fillRect(0,0,864,442);ctx.imageSmoothingEnabled=false;ctx.font='16px system-ui';
+  [entry.before,entry.after].forEach((clip,i)=>{const f=i?state.frame:Math.min(clip.frames-1,Math.floor(state.frame/entry.after.fps*clip.fps));const x=i*432;
+   ctx.fillStyle=i?'#8edaca':'#b9c5d0';ctx.fillText((i?'CANDIDATO 04':'ANTES 03')+' · '+(f+1)+' / '+clip.frames,x+14,24);
+   const col=f%clip.cols,row=Math.floor(f/clip.cols)+(clip.offsetRow||0);ctx.drawImage(images[i],col*144,row*128,144,128,x,48,432,384);
+   if(guides.checked){ctx.save();ctx.translate(x,48);ctx.scale(3,3);ctx.lineWidth=.65;
+    ctx.strokeStyle='#f4c96a';ctx.beginPath();clip.joints.forEach((j,k)=>{const p=j.gripR;k?ctx.lineTo(...p):ctx.moveTo(...p)});ctx.stroke();
+    const j=clip.joints[f];for(const side of ['R','L']){ctx.strokeStyle=side==='R'?'#f4c96a':'#8cdaed';ctx.beginPath();['shoulder','elbow','hand','grip'].forEach((k,n)=>{const p=j[k+side];n?ctx.lineTo(...p):ctx.moveTo(...p)});ctx.stroke()}ctx.restore()}
+  });slider.value=state.frame;output.textContent=`Quadro ${state.frame+1}/${entry.after.frames} · ${(state.frame/entry.after.fps).toFixed(3)} s`;play.textContent=state.playing?'Pausar':'Reproduzir 1×';
+ }
+ function pause(){state.playing=false;state.elapsed=state.frame/entry.after.fps;draw()}
+ play.onclick=()=>{if(state.playing)pause();else{if(state.frame===entry.after.frames-1){state.frame=0;state.elapsed=0}state.playing=true;state.last=performance.now();draw()}};
+ panel.querySelector('[data-action=restart]').onclick=()=>{state.frame=0;state.elapsed=0;state.last=performance.now();draw()};
+ panel.querySelector('[data-action=previous]').onclick=()=>{state.frame=Math.max(0,state.frame-1);pause()};panel.querySelector('[data-action=next]').onclick=()=>{state.frame=Math.min(entry.after.frames-1,state.frame+1);pause()};
+ slider.oninput=()=>{state.frame=Number(slider.value);pause()};guides.onchange=draw;
+ function tick(now){if(state.playing){state.elapsed+=(now-state.last)/1000;state.last=now;let f=Math.floor(state.elapsed*entry.after.fps);if(f>=entry.after.frames){if(entry.after.loop){state.elapsed%=entry.after.frames/entry.after.fps;f=Math.floor(state.elapsed*entry.after.fps)}else{f=entry.after.frames-1;state.playing=false}}state.frame=f;draw()}requestAnimationFrame(tick)}draw();requestAnimationFrame(tick);
+ }catch(error){panel.insertAdjacentHTML('beforeend',`<p class="error">${error.message}</p>`);state.error=error.message}
+})).then(()=>window.__PROXY04_REVIEW__.ready=Object.values(window.__PROXY04_REVIEW__.panels).every(p=>p.ready));
+</script></html>

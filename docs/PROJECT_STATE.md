@@ -1,5 +1,15 @@
 # Estado Atual do Narulem
 
+## Weapon Proxy 04 — espadão validado; aprovação estética pendente (15/10/2026)
+
+Somente o piloto do espadão foi alterado: ataque 01 lateral, 02 ascendente oblíquo, 03 descendente diagonal, com recuperação por fora do corpo. Guarda e defesa usam a mesma base baixa lateral. Amplitude 3D das mãos relativa ao peito preservada/ampliada; braços, ombros, quadril, tronco e apoios acompanham. Não houve propagação para outras famílias ou integração ao gameplay.
+
+Fonte editável `art/weapons/proxy01/greatsword.blend`; cinco atlas/196 quadros e player com cinco painéis independentes, reprodução 1×, stepping, pranchas e GIFs em `client/public/art-review/weapon-proxy04/`. Fonte salva/reaberta passou em 1.541 amostras a cada 1/8 de quadro, mais 66 amostras locais a 1/64, sem colisões reprovadas. Detector passou em 228 casos adversariais. Os volumes são ferramentas de autoria, com costuras anatômicas locais explícitas; não são hitboxes do jogo nem prova matemática de colisão contínua.
+
+Malhas/pesos, materiais, câmera, ossos de repouso e outras oito fontes preservados. Pranchas pixeladas e diagnóstico 3D inspecionados; Chromium percorreu 196 quadros e validou controles/1×/390 px sem erros JS. Gameplay, servidor, dano, stamina, hitboxes, combo, saves e catálogo intactos. [Revisão e evidências](WEAPON_PROXY_04_REVIEW.md), [missão arquivada](../tasks/archive/2026-10-15-codex-weapon-proxy04.md). **POLISH: parar no piloto e aguardar aprovação estética.**
+
+Branch de produção `codex/weapon-proxy04`, base `132acb9`. Envio remoto e limpeza aguardam confirmação operacional. As pendências antigas de limpeza 01/02/03 abaixo permanecem separadas e não foram repetidas.
+
 ## Weapon Proxy 03 — entregue; aprovação estética pendente; limpeza bloqueada (13/10/2026)
 
 Resposta ao feedback de mãos comprimidas perto do peito: guarda baixa, trajetórias amplas das mãos e extensão real dos braços. Somente o espadão foi alterado, incluindo stance_idle, attack_01/02/03 e defesa coerente com a nova guarda. Ataques de 1,67–1,83 s com preparação e recuperação maiores; tempos apenas visuais. **POLISH, aprovação estética pendente. Parar no piloto.**
@@ -58,7 +68,7 @@ Próxima continuidade visual: ler task Codex, revisar a candidata v4 com o usuá
 
 Validação do bootstrap: `npm run build` e catálogo `--check` passaram. Código/assets conferidos por SHA256; saves e segredos conhecidos excluídos. Lane Codex IDLE; resultado em [tasks/archive/2026-10-12-codex-bootstrap-sync.md](../tasks/archive/2026-10-12-codex-bootstrap-sync.md). Checkout de trabalho: `outputs/narulem-github`, branch `main`; uso local novamente autorizado conforme o esclarecimento acima.
 
-Última atualização deste cérebro: **2026-10-13**.
+Última atualização deste cérebro: **2026-10-15**.
 
 ## Regra de confiança
 

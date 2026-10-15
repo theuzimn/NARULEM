@@ -1,0 +1,35 @@
+{
+  "sourceSha256": "81f04b30fdc785b618d817383a5404e9daa4a215b80566e7d47a425e774cd84a",
+  "sampleStepFrames": 0.015625,
+  "clips": {
+    "attack_02": {
+      "focusedPair": [
+        "neck",
+        "upper_arm.R"
+      ],
+      "coarseMinimumM": 0.00017398790200717773,
+      "coarseFrame": 16.25,
+      "refinedFrames": [
+        16,
+        16.5
+      ],
+      "samples": 33,
+      "minimumClearanceM": 0.00017398790200717773
+    },
+    "attack_03": {
+      "focusedPair": [
+        "forearm.L",
+        "weapon.pommel"
+      ],
+      "coarseMinimumM": 0.00008607951959660465,
+      "coarseFrame": 29,
+      "refinedFrames": [
+        28.75,
+        29.25
+      ],
+      "samples": 33,
+      "minimumClearanceM": 0.000007579591864592672
+    }
+  },
+  "errors": []
+}

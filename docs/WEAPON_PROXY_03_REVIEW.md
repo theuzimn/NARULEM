@@ -1,5 +1,7 @@
 # Weapon Proxy 03 — espadão piloto
 
+**Histórico:** o usuário reprovou a auto-interseção e a repetição espacial desta candidata. A fonte atual foi incrementada pelo [Proxy 04](WEAPON_PROXY_04_REVIEW.md); para reproduzir exatamente o 03, usar o commit `12d3defbdfd6cec9168bbbf3706accf5a2264100`. Os exports 03 continuam preservados para comparação. A validação antiga abaixo não verificava a auto-interseção volumétrica introduzida na missão 04.
+
 **POLISH — aprovação estética pendente.** Esta missão responde ao feedback de que as mãos do Proxy 02 continuavam comprimidas perto do peito. O piloto altera somente o espadão; a propagação depende de aprovação explícita e de outra missão.
 
 ## Mudança

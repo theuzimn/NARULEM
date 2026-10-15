@@ -1,0 +1,245 @@
+{
+  "frames": 196,
+  "paletteColors": 32,
+  "maxGripErrorM": 6.208618478774923e-07,
+  "sourceSha256": "81f04b30fdc785b618d817383a5404e9daa4a215b80566e7d47a425e774cd84a",
+  "source": "art/weapons/proxy01/greatsword.blend",
+  "clearance": {
+    "savedSourceReopened": true,
+    "sampleStepFrames": 0.125,
+    "samples": 1541,
+    "collisionCount": 0,
+    "maxGripErrorM": 6.48157691089259e-07,
+    "continuousCollisionProof": false,
+    "method": "Saved actions sampled at every eighth frame; evaluated convex anatomy/weapon; bounded anatomical seam contacts",
+    "volumeCount": 21,
+    "pairsPerSample": 204,
+    "clips": {
+      "stance_idle": {
+        "samples": 193,
+        "collisions": 0,
+        "minimumClearanceM": 0.009543960716934363,
+        "nearestPair": [
+          "hand.R",
+          "weapon.guard"
+        ],
+        "maxGripErrorM": 5.339525004377638e-07
+      },
+      "attack_01": {
+        "samples": 345,
+        "collisions": 0,
+        "minimumClearanceM": 0.0026835382244749795,
+        "nearestPair": [
+          "forearm.L",
+          "weapon.pommel"
+        ],
+        "maxGripErrorM": 6.258487701416016e-07
+      },
+      "attack_02": {
+        "samples": 345,
+        "collisions": 0,
+        "minimumClearanceM": 0.00017398790200717773,
+        "nearestPair": [
+          "neck",
+          "upper_arm.R"
+        ],
+        "maxGripErrorM": 6.48157691089259e-07
+      },
+      "attack_03": {
+        "samples": 377,
+        "collisions": 0,
+        "minimumClearanceM": 1.2313654735418567e-05,
+        "nearestPair": [
+          "forearm.L",
+          "weapon.pommel"
+        ],
+        "maxGripErrorM": 6.336060650786549e-07
+      },
+      "defend_parry_test": {
+        "samples": 281,
+        "collisions": 0,
+        "minimumClearanceM": 0.009542700557265915,
+        "nearestPair": [
+          "hand.R",
+          "weapon.guard"
+        ],
+        "maxGripErrorM": 6.138482667221421e-07
+      }
+    },
+    "errors": [],
+    "guides": [
+      "CLEARANCE04 | foot.L",
+      "CLEARANCE04 | foot.R",
+      "CLEARANCE04 | forearm.L",
+      "CLEARANCE04 | forearm.R",
+      "CLEARANCE04 | hand.L",
+      "CLEARANCE04 | hand.R",
+      "CLEARANCE04 | head",
+      "CLEARANCE04 | neck",
+      "CLEARANCE04 | pelvis",
+      "CLEARANCE04 | shin.L",
+      "CLEARANCE04 | shin.R",
+      "CLEARANCE04 | thigh.L",
+      "CLEARANCE04 | thigh.R",
+      "CLEARANCE04 | torso (thorax + abdomen)",
+      "CLEARANCE04 | upper_arm.L",
+      "CLEARANCE04 | upper_arm.R",
+      "CLEARANCE04 | weapon.blade",
+      "CLEARANCE04 | weapon.guard",
+      "CLEARANCE04 | weapon.handle",
+      "CLEARANCE04 | weapon.pommel"
+    ]
+  },
+  "authoringSha256": {
+    "weapon_proxy04.py": "40c8f7843fd4fa24160e38c6ce2494da982b7f271e466b4e8bd74bba5f045213",
+    "weapon_proxy04_poses.json": "6d6f4701f039e3a105f45f58b5426bdb6528922b928cbcd7c013c0b907fa1c99",
+    "weapon_proxy04_clearance.py": "4ff4b4677977961f18e4c283f1dc7ab8942e70ddc94f6e0d708c74f0db193af9"
+  },
+  "pixelAtlasSha256": {
+    "stance_idle": "5850bcabbe67f8555d7d7dd52acfadafd9b940def63de488c2cf94d9458e3005",
+    "attack_01": "01704e963a116a10283be7a799bcd3aa2120012a8ed682e9ce061fe7fa87f19f",
+    "attack_02": "3e319625f94d5b10abc03734d9c1999445af78c558f65f2121c54b5f7bbd3366",
+    "attack_03": "4020a4b82451eec88fe06e926d3485a9b7cf472a9e4d9a888dfe280129a39185",
+    "defend_parry_test": "7b9d77fb907c416c8c50801ebd9cd329c673289d2d512936528b91373d886150"
+  },
+  "comparison": {
+    "stance_idle": {
+      "before": {
+        "handTravelPx": 0.37,
+        "handVsChestTravelPx": 0.19,
+        "handVsChestHorizontalPx": 0.19
+      },
+      "after": {
+        "handTravelPx": 0.33,
+        "handVsChestTravelPx": 0.06,
+        "handVsChestHorizontalPx": 0.06
+      },
+      "handVsChestTravelM": 0.002603177481463774,
+      "handVsChestPathLengthM": 0.004870447340871118,
+      "gripWorldRangesM": {
+        "X": 0.004885999999999946,
+        "Y": 0.0022940000000000182,
+        "Z": 0.010000000000000009
+      },
+      "durationBeforeS": 2.0,
+      "durationAfterS": 2.0,
+      "maxElbowDegrees": {
+        "R": 136.19424525762105,
+        "L": 89.53383526343562
+      }
+    },
+    "attack_01": {
+      "before": {
+        "handTravelPx": 42.33,
+        "handVsChestTravelPx": 30.39,
+        "handVsChestHorizontalPx": 22.41
+      },
+      "after": {
+        "handTravelPx": 41.25,
+        "handVsChestTravelPx": 30.51,
+        "handVsChestHorizontalPx": 30.51
+      },
+      "handVsChestTravelM": 1.0490327433088065,
+      "handVsChestPathLengthM": 3.429040578654574,
+      "gripWorldRangesM": {
+        "X": 1.1942650000000001,
+        "Y": 0.8292790000000001,
+        "Z": 0.3489659999999999
+      },
+      "durationBeforeS": 1.6666666666666667,
+      "durationAfterS": 1.8333333333333333,
+      "maxElbowDegrees": {
+        "R": 155.52869396760792,
+        "L": 110.81345354715043
+      },
+      "beforeHandVsChestTravelM": 1.0212661774150653,
+      "beforeSourceSha256": "1cec119b2d5528ad6e8619bb742c8bc23fdd77c0b1a11b226909eb2f50e105db"
+    },
+    "attack_02": {
+      "before": {
+        "handTravelPx": 33.53,
+        "handVsChestTravelPx": 30.62,
+        "handVsChestHorizontalPx": 19.44
+      },
+      "after": {
+        "handTravelPx": 37.11,
+        "handVsChestTravelPx": 31.74,
+        "handVsChestHorizontalPx": 27.79
+      },
+      "handVsChestTravelM": 1.0285328843551869,
+      "handVsChestPathLengthM": 2.9602332427712437,
+      "gripWorldRangesM": {
+        "X": 1.016069,
+        "Y": 0.489488,
+        "Z": 0.5096259999999999
+      },
+      "durationBeforeS": 1.8333333333333333,
+      "durationAfterS": 1.8333333333333333,
+      "maxElbowDegrees": {
+        "R": 153.49179495332672,
+        "L": 137.6861498176486
+      },
+      "beforeHandVsChestTravelM": 1.0232828331182946,
+      "beforeSourceSha256": "1cec119b2d5528ad6e8619bb742c8bc23fdd77c0b1a11b226909eb2f50e105db"
+    },
+    "attack_03": {
+      "before": {
+        "handTravelPx": 42.24,
+        "handVsChestTravelPx": 27.43,
+        "handVsChestHorizontalPx": 27.43
+      },
+      "after": {
+        "handTravelPx": 41.98,
+        "handVsChestTravelPx": 29.83,
+        "handVsChestHorizontalPx": 27.44
+      },
+      "handVsChestTravelM": 0.9948497675382952,
+      "handVsChestPathLengthM": 3.2749942557751166,
+      "gripWorldRangesM": {
+        "X": 1.169504,
+        "Y": 0.717195,
+        "Z": 0.5099829999999999
+      },
+      "durationBeforeS": 1.8333333333333333,
+      "durationAfterS": 2.0,
+      "maxElbowDegrees": {
+        "R": 150.23517441744298,
+        "L": 114.86523104582872
+      },
+      "beforeHandVsChestTravelM": 0.9854575584005701,
+      "beforeSourceSha256": "1cec119b2d5528ad6e8619bb742c8bc23fdd77c0b1a11b226909eb2f50e105db"
+    },
+    "defend_parry_test": {
+      "before": {
+        "handTravelPx": 19.58,
+        "handVsChestTravelPx": 21.48,
+        "handVsChestHorizontalPx": 15.65
+      },
+      "after": {
+        "handTravelPx": 8.96,
+        "handVsChestTravelPx": 8.53,
+        "handVsChestHorizontalPx": 6.05
+      },
+      "handVsChestTravelM": 0.2893157930324578,
+      "handVsChestPathLengthM": 0.8384845433186059,
+      "gripWorldRangesM": {
+        "X": 0.17413700000000004,
+        "Y": 0.19612300000000002,
+        "Z": 0.2098009999999999
+      },
+      "durationBeforeS": 1.3333333333333333,
+      "durationAfterS": 1.5,
+      "maxElbowDegrees": {
+        "R": 136.13225446071402,
+        "L": 102.26189961194356
+      }
+    }
+  },
+  "postBakeFormatting": {
+    "file": "weapon_proxy04.py",
+    "originalSha256": "780072bb9038f50d58c1920dd9500c0833993371609f06e4f03d0bc56f14a542",
+    "currentSha256": "40c8f7843fd4fa24160e38c6ce2494da982b7f271e466b4e8bd74bba5f045213",
+    "samePythonAst": true,
+    "change": "Normalize line endings and remove trailing blank lines only"
+  }
+}

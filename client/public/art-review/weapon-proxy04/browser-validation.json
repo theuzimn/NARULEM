@@ -1,0 +1,12 @@
+{
+  "offline": true,
+  "visibleIndependentPanels": 5,
+  "pixelFramesStepped": 196,
+  "native1xTiming": "PASS",
+  "independentPlayback": "PASS",
+  "frameStepping": "PASS",
+  "finalPoseHold": "PASS",
+  "mobileOverflow": false,
+  "sourceAndPixelHashes": "PASS",
+  "javascriptErrors": []
+}

@@ -1,0 +1,1365 @@
+{
+  "sourceSha256": "81f04b30fdc785b618d817383a5404e9daa4a215b80566e7d47a425e774cd84a",
+  "detectorSha256": "4ff4b4677977961f18e4c283f1dc7ab8942e70ddc94f6e0d708c74f0db193af9",
+  "syntheticCaseCount": 228,
+  "cases": [
+    {
+      "case": "weapon.blade inside abdomen",
+      "expectedCollision": true,
+      "clearanceM": -0.1833192890133768,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade separated abdomen",
+      "expectedCollision": false,
+      "clearanceM": 14.230650878881136,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard inside abdomen",
+      "expectedCollision": true,
+      "clearanceM": -0.17765765854305127,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard separated abdomen",
+      "expectedCollision": false,
+      "clearanceM": 14.291860377221704,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle inside abdomen",
+      "expectedCollision": true,
+      "clearanceM": -0.18763922543100353,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle separated abdomen",
+      "expectedCollision": false,
+      "clearanceM": 14.45380905411033,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel inside abdomen",
+      "expectedCollision": true,
+      "clearanceM": -0.15917886799501269,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel separated abdomen",
+      "expectedCollision": false,
+      "clearanceM": 14.48024870884659,
+      "pass": true
+    },
+    {
+      "case": "hand.R inside abdomen",
+      "expectedCollision": true,
+      "clearanceM": -0.16570385219560158,
+      "pass": true
+    },
+    {
+      "case": "hand.R separated abdomen",
+      "expectedCollision": false,
+      "clearanceM": 16.728867066458147,
+      "pass": true
+    },
+    {
+      "case": "forearm.L inside abdomen",
+      "expectedCollision": true,
+      "clearanceM": -0.20517601524499596,
+      "pass": true
+    },
+    {
+      "case": "forearm.L separated abdomen",
+      "expectedCollision": false,
+      "clearanceM": 16.859754364437684,
+      "pass": true
+    },
+    {
+      "case": "fully contained cube abdomen",
+      "expectedCollision": true,
+      "clearanceM": -0.12047035153549368,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade inside foot.L",
+      "expectedCollision": true,
+      "clearanceM": -0.11024683892014464,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade separated foot.L",
+      "expectedCollision": false,
+      "clearanceM": 16.0812419701578,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard inside foot.L",
+      "expectedCollision": true,
+      "clearanceM": -0.11732877453305193,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard separated foot.L",
+      "expectedCollision": false,
+      "clearanceM": 16.083998043280506,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle inside foot.L",
+      "expectedCollision": true,
+      "clearanceM": -0.12024684488605439,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle separated foot.L",
+      "expectedCollision": false,
+      "clearanceM": 16.212876531133478,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel inside foot.L",
+      "expectedCollision": true,
+      "clearanceM": -0.1082065908600435,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel separated foot.L",
+      "expectedCollision": false,
+      "clearanceM": 16.236452767870176,
+      "pass": true
+    },
+    {
+      "case": "hand.R inside foot.L",
+      "expectedCollision": true,
+      "clearanceM": -0.11768958784015728,
+      "pass": true
+    },
+    {
+      "case": "hand.R separated foot.L",
+      "expectedCollision": false,
+      "clearanceM": 16.831153751093076,
+      "pass": true
+    },
+    {
+      "case": "forearm.L inside foot.L",
+      "expectedCollision": true,
+      "clearanceM": -0.14332509087252776,
+      "pass": true
+    },
+    {
+      "case": "forearm.L separated foot.L",
+      "expectedCollision": false,
+      "clearanceM": 16.97730608932107,
+      "pass": true
+    },
+    {
+      "case": "fully contained cube foot.L",
+      "expectedCollision": true,
+      "clearanceM": -0.07068554140051579,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade inside foot.R",
+      "expectedCollision": true,
+      "clearanceM": -0.11024679127558581,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade separated foot.R",
+      "expectedCollision": false,
+      "clearanceM": 16.08124292820924,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard inside foot.R",
+      "expectedCollision": true,
+      "clearanceM": -0.11732891876599558,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard separated foot.R",
+      "expectedCollision": false,
+      "clearanceM": 16.083997720546744,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle inside foot.R",
+      "expectedCollision": true,
+      "clearanceM": -0.12024686190062565,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle separated foot.R",
+      "expectedCollision": false,
+      "clearanceM": 16.212876149416697,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel inside foot.R",
+      "expectedCollision": true,
+      "clearanceM": -0.10820658075046466,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel separated foot.R",
+      "expectedCollision": false,
+      "clearanceM": 16.23645240344019,
+      "pass": true
+    },
+    {
+      "case": "hand.R inside foot.R",
+      "expectedCollision": true,
+      "clearanceM": -0.11768960981631611,
+      "pass": true
+    },
+    {
+      "case": "hand.R separated foot.R",
+      "expectedCollision": false,
+      "clearanceM": 16.831153785954303,
+      "pass": true
+    },
+    {
+      "case": "forearm.L inside foot.R",
+      "expectedCollision": true,
+      "clearanceM": -0.14332506706217307,
+      "pass": true
+    },
+    {
+      "case": "forearm.L separated foot.R",
+      "expectedCollision": false,
+      "clearanceM": 16.977306111612414,
+      "pass": true
+    },
+    {
+      "case": "fully contained cube foot.R",
+      "expectedCollision": true,
+      "clearanceM": -0.07068554558618283,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade inside forearm.L",
+      "expectedCollision": true,
+      "clearanceM": -0.10785559389845978,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade separated forearm.L",
+      "expectedCollision": false,
+      "clearanceM": 17.038048747364755,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard inside forearm.L",
+      "expectedCollision": true,
+      "clearanceM": -0.12081468931102579,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard separated forearm.L",
+      "expectedCollision": false,
+      "clearanceM": 16.95047945069554,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle inside forearm.L",
+      "expectedCollision": true,
+      "clearanceM": -0.11099186670013395,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle separated forearm.L",
+      "expectedCollision": false,
+      "clearanceM": 17.09350194721869,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel inside forearm.L",
+      "expectedCollision": true,
+      "clearanceM": -0.10880570396163947,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel separated forearm.L",
+      "expectedCollision": false,
+      "clearanceM": 17.100772363667694,
+      "pass": true
+    },
+    {
+      "case": "hand.R inside forearm.L",
+      "expectedCollision": true,
+      "clearanceM": -0.11629274764308373,
+      "pass": true
+    },
+    {
+      "case": "hand.R separated forearm.L",
+      "expectedCollision": false,
+      "clearanceM": 17.087912417516705,
+      "pass": true
+    },
+    {
+      "case": "forearm.L inside forearm.L",
+      "expectedCollision": true,
+      "clearanceM": -0.14870710990417169,
+      "pass": true
+    },
+    {
+      "case": "forearm.L separated forearm.L",
+      "expectedCollision": false,
+      "clearanceM": 16.99586404922765,
+      "pass": true
+    },
+    {
+      "case": "fully contained cube forearm.L",
+      "expectedCollision": true,
+      "clearanceM": -0.06994584511656887,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade inside forearm.R",
+      "expectedCollision": true,
+      "clearanceM": -0.09809892595880632,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade separated forearm.R",
+      "expectedCollision": false,
+      "clearanceM": 16.738233335890087,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard inside forearm.R",
+      "expectedCollision": true,
+      "clearanceM": -0.11059889879365525,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard separated forearm.R",
+      "expectedCollision": false,
+      "clearanceM": 16.671927115432265,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle inside forearm.R",
+      "expectedCollision": true,
+      "clearanceM": -0.1080989106674839,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle separated forearm.R",
+      "expectedCollision": false,
+      "clearanceM": 16.830734701824312,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel inside forearm.R",
+      "expectedCollision": true,
+      "clearanceM": -0.10728237151278974,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel separated forearm.R",
+      "expectedCollision": false,
+      "clearanceM": 16.84754558452118,
+      "pass": true
+    },
+    {
+      "case": "hand.R inside forearm.R",
+      "expectedCollision": true,
+      "clearanceM": -0.12265522924264771,
+      "pass": true
+    },
+    {
+      "case": "hand.R separated forearm.R",
+      "expectedCollision": false,
+      "clearanceM": 16.82812905482056,
+      "pass": true
+    },
+    {
+      "case": "forearm.L inside forearm.R",
+      "expectedCollision": true,
+      "clearanceM": -0.14618002966682986,
+      "pass": true
+    },
+    {
+      "case": "forearm.L separated forearm.R",
+      "expectedCollision": false,
+      "clearanceM": 16.944419234599422,
+      "pass": true
+    },
+    {
+      "case": "fully contained cube forearm.R",
+      "expectedCollision": true,
+      "clearanceM": -0.07295531390169763,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade inside hand.L",
+      "expectedCollision": true,
+      "clearanceM": -0.06942069219860292,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade separated hand.L",
+      "expectedCollision": false,
+      "clearanceM": 17.120359721455184,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard inside hand.L",
+      "expectedCollision": true,
+      "clearanceM": -0.08192066504269868,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard separated hand.L",
+      "expectedCollision": false,
+      "clearanceM": 17.042319070253356,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle inside hand.L",
+      "expectedCollision": true,
+      "clearanceM": -0.07942068513481093,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle separated hand.L",
+      "expectedCollision": false,
+      "clearanceM": 17.18731308546573,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel inside hand.L",
+      "expectedCollision": true,
+      "clearanceM": -0.0788286811592262,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel separated hand.L",
+      "expectedCollision": false,
+      "clearanceM": 17.197897617987724,
+      "pass": true
+    },
+    {
+      "case": "hand.R inside hand.L",
+      "expectedCollision": true,
+      "clearanceM": -0.09111337379331297,
+      "pass": true
+    },
+    {
+      "case": "hand.R separated hand.L",
+      "expectedCollision": false,
+      "clearanceM": 17.18394251690936,
+      "pass": true
+    },
+    {
+      "case": "forearm.L inside hand.L",
+      "expectedCollision": true,
+      "clearanceM": -0.12043964594785161,
+      "pass": true
+    },
+    {
+      "case": "forearm.L separated hand.L",
+      "expectedCollision": false,
+      "clearanceM": 17.0846440278473,
+      "pass": true
+    },
+    {
+      "case": "fully contained cube hand.L",
+      "expectedCollision": true,
+      "clearanceM": -0.043913471110886615,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade inside hand.R",
+      "expectedCollision": true,
+      "clearanceM": -0.06942066665488023,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade separated hand.R",
+      "expectedCollision": false,
+      "clearanceM": 16.8145588958304,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard inside hand.R",
+      "expectedCollision": true,
+      "clearanceM": -0.08192063624102053,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard separated hand.R",
+      "expectedCollision": false,
+      "clearanceM": 16.74129617167263,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle inside hand.R",
+      "expectedCollision": true,
+      "clearanceM": -0.07942065123761899,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle separated hand.R",
+      "expectedCollision": false,
+      "clearanceM": 16.882006295676725,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel inside hand.R",
+      "expectedCollision": true,
+      "clearanceM": -0.07882864220731,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel separated hand.R",
+      "expectedCollision": false,
+      "clearanceM": 16.884139850236743,
+      "pass": true
+    },
+    {
+      "case": "hand.R inside hand.R",
+      "expectedCollision": true,
+      "clearanceM": -0.09441243346567596,
+      "pass": true
+    },
+    {
+      "case": "hand.R separated hand.R",
+      "expectedCollision": false,
+      "clearanceM": 16.872919582725547,
+      "pass": true
+    },
+    {
+      "case": "forearm.L inside hand.R",
+      "expectedCollision": true,
+      "clearanceM": -0.11629274764308373,
+      "pass": true
+    },
+    {
+      "case": "forearm.L separated hand.R",
+      "expectedCollision": false,
+      "clearanceM": 17.014106554552807,
+      "pass": true
+    },
+    {
+      "case": "fully contained cube hand.R",
+      "expectedCollision": true,
+      "clearanceM": -0.043831115343739846,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade inside head",
+      "expectedCollision": true,
+      "clearanceM": -0.2287921892958904,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade separated head",
+      "expectedCollision": false,
+      "clearanceM": 16.901742734083413,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard inside head",
+      "expectedCollision": true,
+      "clearanceM": -0.2412922951628791,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard separated head",
+      "expectedCollision": false,
+      "clearanceM": 16.864318160979654,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle inside head",
+      "expectedCollision": true,
+      "clearanceM": -0.2327645420826054,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle separated head",
+      "expectedCollision": false,
+      "clearanceM": 17.001917381661112,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel inside head",
+      "expectedCollision": true,
+      "clearanceM": -0.22535925121376865,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel separated head",
+      "expectedCollision": false,
+      "clearanceM": 17.02340600235416,
+      "pass": true
+    },
+    {
+      "case": "hand.R inside head",
+      "expectedCollision": true,
+      "clearanceM": -0.2431331513319852,
+      "pass": true
+    },
+    {
+      "case": "hand.R separated head",
+      "expectedCollision": false,
+      "clearanceM": 17.00931135002631,
+      "pass": true
+    },
+    {
+      "case": "forearm.L inside head",
+      "expectedCollision": true,
+      "clearanceM": -0.2684011049943966,
+      "pass": true
+    },
+    {
+      "case": "forearm.L separated head",
+      "expectedCollision": false,
+      "clearanceM": 16.895333195823522,
+      "pass": true
+    },
+    {
+      "case": "fully contained cube head",
+      "expectedCollision": true,
+      "clearanceM": -0.17700234291397143,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade inside neck",
+      "expectedCollision": true,
+      "clearanceM": -0.16908556410201236,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade separated neck",
+      "expectedCollision": false,
+      "clearanceM": 16.9408070693996,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard inside neck",
+      "expectedCollision": true,
+      "clearanceM": -0.15069637843527195,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard separated neck",
+      "expectedCollision": false,
+      "clearanceM": 16.88419201948652,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle inside neck",
+      "expectedCollision": true,
+      "clearanceM": -0.17908556963292588,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle separated neck",
+      "expectedCollision": false,
+      "clearanceM": 17.024197837812967,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel inside neck",
+      "expectedCollision": true,
+      "clearanceM": -0.13885986529227834,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel separated neck",
+      "expectedCollision": false,
+      "clearanceM": 17.04032613518726,
+      "pass": true
+    },
+    {
+      "case": "hand.R inside neck",
+      "expectedCollision": true,
+      "clearanceM": -0.15267065719667516,
+      "pass": true
+    },
+    {
+      "case": "hand.R separated neck",
+      "expectedCollision": false,
+      "clearanceM": 17.026673674847824,
+      "pass": true
+    },
+    {
+      "case": "forearm.L inside neck",
+      "expectedCollision": true,
+      "clearanceM": -0.18107534463097807,
+      "pass": true
+    },
+    {
+      "case": "forearm.L separated neck",
+      "expectedCollision": false,
+      "clearanceM": 16.920766973087638,
+      "pass": true
+    },
+    {
+      "case": "fully contained cube neck",
+      "expectedCollision": true,
+      "clearanceM": -0.09931763683374095,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade inside pelvis",
+      "expectedCollision": true,
+      "clearanceM": -0.165377416747285,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade separated pelvis",
+      "expectedCollision": false,
+      "clearanceM": 16.898664970553597,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard inside pelvis",
+      "expectedCollision": true,
+      "clearanceM": -0.16535934645349357,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard separated pelvis",
+      "expectedCollision": false,
+      "clearanceM": 16.809452264496393,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle inside pelvis",
+      "expectedCollision": true,
+      "clearanceM": -0.1753774012813455,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle separated pelvis",
+      "expectedCollision": false,
+      "clearanceM": 16.950785275552445,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel inside pelvis",
+      "expectedCollision": true,
+      "clearanceM": -0.15785936486756516,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel separated pelvis",
+      "expectedCollision": false,
+      "clearanceM": 16.957208228586556,
+      "pass": true
+    },
+    {
+      "case": "hand.R inside pelvis",
+      "expectedCollision": true,
+      "clearanceM": -0.18073353508822676,
+      "pass": true
+    },
+    {
+      "case": "hand.R separated pelvis",
+      "expectedCollision": false,
+      "clearanceM": 16.94492095562658,
+      "pass": true
+    },
+    {
+      "case": "forearm.L inside pelvis",
+      "expectedCollision": true,
+      "clearanceM": -0.2006213204565538,
+      "pass": true
+    },
+    {
+      "case": "forearm.L separated pelvis",
+      "expectedCollision": false,
+      "clearanceM": 16.888721808799612,
+      "pass": true
+    },
+    {
+      "case": "fully contained cube pelvis",
+      "expectedCollision": true,
+      "clearanceM": -0.1244120942012964,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade inside shin.L",
+      "expectedCollision": true,
+      "clearanceM": -0.19647221105593696,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade separated shin.L",
+      "expectedCollision": false,
+      "clearanceM": 17.034270878510405,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard inside shin.L",
+      "expectedCollision": true,
+      "clearanceM": -0.1604343346923259,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard separated shin.L",
+      "expectedCollision": false,
+      "clearanceM": 16.951978578206017,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle inside shin.L",
+      "expectedCollision": true,
+      "clearanceM": -0.1316100021328289,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle separated shin.L",
+      "expectedCollision": false,
+      "clearanceM": 17.101010186611695,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel inside shin.L",
+      "expectedCollision": true,
+      "clearanceM": -0.12356439258280918,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel separated shin.L",
+      "expectedCollision": false,
+      "clearanceM": 17.11110032425313,
+      "pass": true
+    },
+    {
+      "case": "hand.R inside shin.L",
+      "expectedCollision": true,
+      "clearanceM": -0.14529829172455536,
+      "pass": true
+    },
+    {
+      "case": "hand.R separated shin.L",
+      "expectedCollision": false,
+      "clearanceM": 17.096134876567778,
+      "pass": true
+    },
+    {
+      "case": "forearm.L inside shin.L",
+      "expectedCollision": true,
+      "clearanceM": -0.1652534227094714,
+      "pass": true
+    },
+    {
+      "case": "forearm.L separated shin.L",
+      "expectedCollision": false,
+      "clearanceM": 16.994995349217557,
+      "pass": true
+    },
+    {
+      "case": "fully contained cube shin.L",
+      "expectedCollision": true,
+      "clearanceM": -0.08914934940822786,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade inside shin.R",
+      "expectedCollision": true,
+      "clearanceM": -0.21367354233399688,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade separated shin.R",
+      "expectedCollision": false,
+      "clearanceM": 16.990788309753025,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard inside shin.R",
+      "expectedCollision": true,
+      "clearanceM": -0.13216867510470587,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard separated shin.R",
+      "expectedCollision": false,
+      "clearanceM": 16.92982705272411,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle inside shin.R",
+      "expectedCollision": true,
+      "clearanceM": -0.14968926849452846,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle separated shin.R",
+      "expectedCollision": false,
+      "clearanceM": 17.07185969730189,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel inside shin.R",
+      "expectedCollision": true,
+      "clearanceM": -0.12035042217310263,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel separated shin.R",
+      "expectedCollision": false,
+      "clearanceM": 17.08706640848817,
+      "pass": true
+    },
+    {
+      "case": "hand.R inside shin.R",
+      "expectedCollision": true,
+      "clearanceM": -0.1514207525222852,
+      "pass": true
+    },
+    {
+      "case": "hand.R separated shin.R",
+      "expectedCollision": false,
+      "clearanceM": 17.073042219030082,
+      "pass": true
+    },
+    {
+      "case": "forearm.L inside shin.R",
+      "expectedCollision": true,
+      "clearanceM": -0.16854683973257886,
+      "pass": true
+    },
+    {
+      "case": "forearm.L separated shin.R",
+      "expectedCollision": false,
+      "clearanceM": 16.967427990834715,
+      "pass": true
+    },
+    {
+      "case": "fully contained cube shin.R",
+      "expectedCollision": true,
+      "clearanceM": -0.08987556163108784,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade inside thigh.L",
+      "expectedCollision": true,
+      "clearanceM": -0.15926883206509757,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade separated thigh.L",
+      "expectedCollision": false,
+      "clearanceM": 16.43309003203654,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard inside thigh.L",
+      "expectedCollision": true,
+      "clearanceM": -0.1420409154465394,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard separated thigh.L",
+      "expectedCollision": false,
+      "clearanceM": 16.39807478091216,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle inside thigh.L",
+      "expectedCollision": true,
+      "clearanceM": -0.1506556237340939,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle separated thigh.L",
+      "expectedCollision": false,
+      "clearanceM": 16.551936278134495,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel inside thigh.L",
+      "expectedCollision": true,
+      "clearanceM": -0.13272439261566715,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel separated thigh.L",
+      "expectedCollision": false,
+      "clearanceM": 16.57719427506188,
+      "pass": true
+    },
+    {
+      "case": "hand.R inside thigh.L",
+      "expectedCollision": true,
+      "clearanceM": -0.1456277116500896,
+      "pass": true
+    },
+    {
+      "case": "hand.R separated thigh.L",
+      "expectedCollision": false,
+      "clearanceM": 16.8388017482126,
+      "pass": true
+    },
+    {
+      "case": "forearm.L inside thigh.L",
+      "expectedCollision": true,
+      "clearanceM": -0.18118022474577722,
+      "pass": true
+    },
+    {
+      "case": "forearm.L separated thigh.L",
+      "expectedCollision": false,
+      "clearanceM": 16.9913722153254,
+      "pass": true
+    },
+    {
+      "case": "fully contained cube thigh.L",
+      "expectedCollision": true,
+      "clearanceM": -0.09501085148119714,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade inside thigh.R",
+      "expectedCollision": true,
+      "clearanceM": -0.2031220463411647,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade separated thigh.R",
+      "expectedCollision": false,
+      "clearanceM": 15.068816308696038,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard inside thigh.R",
+      "expectedCollision": true,
+      "clearanceM": -0.1800765828150466,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard separated thigh.R",
+      "expectedCollision": false,
+      "clearanceM": 14.974435644773095,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle inside thigh.R",
+      "expectedCollision": true,
+      "clearanceM": -0.13443998682057118,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle separated thigh.R",
+      "expectedCollision": false,
+      "clearanceM": 15.165146022489937,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel inside thigh.R",
+      "expectedCollision": true,
+      "clearanceM": -0.1311602685954498,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel separated thigh.R",
+      "expectedCollision": false,
+      "clearanceM": 15.167398631136736,
+      "pass": true
+    },
+    {
+      "case": "hand.R inside thigh.R",
+      "expectedCollision": true,
+      "clearanceM": -0.149514478429563,
+      "pass": true
+    },
+    {
+      "case": "hand.R separated thigh.R",
+      "expectedCollision": false,
+      "clearanceM": 16.758340518112284,
+      "pass": true
+    },
+    {
+      "case": "forearm.L inside thigh.R",
+      "expectedCollision": true,
+      "clearanceM": -0.1741126007745966,
+      "pass": true
+    },
+    {
+      "case": "forearm.L separated thigh.R",
+      "expectedCollision": false,
+      "clearanceM": 16.90096048668241,
+      "pass": true
+    },
+    {
+      "case": "fully contained cube thigh.R",
+      "expectedCollision": true,
+      "clearanceM": -0.09501887683644206,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade inside thorax",
+      "expectedCollision": true,
+      "clearanceM": -0.18555256673119458,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade separated thorax",
+      "expectedCollision": false,
+      "clearanceM": 15.278862895500364,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard inside thorax",
+      "expectedCollision": true,
+      "clearanceM": -0.18967928702183223,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard separated thorax",
+      "expectedCollision": false,
+      "clearanceM": 15.194671138742672,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle inside thorax",
+      "expectedCollision": true,
+      "clearanceM": -0.19555262215116298,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle separated thorax",
+      "expectedCollision": false,
+      "clearanceM": 15.371567895956591,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel inside thorax",
+      "expectedCollision": true,
+      "clearanceM": -0.16803018361571054,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel separated thorax",
+      "expectedCollision": false,
+      "clearanceM": 15.386065634669617,
+      "pass": true
+    },
+    {
+      "case": "hand.R inside thorax",
+      "expectedCollision": true,
+      "clearanceM": -0.17391928867688256,
+      "pass": true
+    },
+    {
+      "case": "hand.R separated thorax",
+      "expectedCollision": false,
+      "clearanceM": 16.700229642521805,
+      "pass": true
+    },
+    {
+      "case": "forearm.L inside thorax",
+      "expectedCollision": true,
+      "clearanceM": -0.21154184290522604,
+      "pass": true
+    },
+    {
+      "case": "forearm.L separated thorax",
+      "expectedCollision": false,
+      "clearanceM": 16.83479463067693,
+      "pass": true
+    },
+    {
+      "case": "fully contained cube thorax",
+      "expectedCollision": true,
+      "clearanceM": -0.12933403939457055,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade inside upper_arm.L",
+      "expectedCollision": true,
+      "clearanceM": -0.1250106349245068,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade separated upper_arm.L",
+      "expectedCollision": false,
+      "clearanceM": 16.778206939294442,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard inside upper_arm.L",
+      "expectedCollision": true,
+      "clearanceM": -0.1375106074567689,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard separated upper_arm.L",
+      "expectedCollision": false,
+      "clearanceM": 16.776346093264056,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle inside upper_arm.L",
+      "expectedCollision": true,
+      "clearanceM": -0.13501063710648764,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle separated upper_arm.L",
+      "expectedCollision": false,
+      "clearanceM": 16.891658163008042,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel inside upper_arm.L",
+      "expectedCollision": true,
+      "clearanceM": -0.13428032218364772,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel separated upper_arm.L",
+      "expectedCollision": false,
+      "clearanceM": 16.9200762023461,
+      "pass": true
+    },
+    {
+      "case": "hand.R inside upper_arm.L",
+      "expectedCollision": true,
+      "clearanceM": -0.14481737199537914,
+      "pass": true
+    },
+    {
+      "case": "hand.R separated upper_arm.L",
+      "expectedCollision": false,
+      "clearanceM": 16.910466970436307,
+      "pass": true
+    },
+    {
+      "case": "forearm.L inside upper_arm.L",
+      "expectedCollision": true,
+      "clearanceM": -0.18017769346348422,
+      "pass": true
+    },
+    {
+      "case": "forearm.L separated upper_arm.L",
+      "expectedCollision": false,
+      "clearanceM": 16.945577081473747,
+      "pass": true
+    },
+    {
+      "case": "fully contained cube upper_arm.L",
+      "expectedCollision": true,
+      "clearanceM": -0.0965439477218486,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade inside upper_arm.R",
+      "expectedCollision": true,
+      "clearanceM": -0.12414733125803523,
+      "pass": true
+    },
+    {
+      "case": "weapon.blade separated upper_arm.R",
+      "expectedCollision": false,
+      "clearanceM": 16.940448969421894,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard inside upper_arm.R",
+      "expectedCollision": true,
+      "clearanceM": -0.13664731719412893,
+      "pass": true
+    },
+    {
+      "case": "weapon.guard separated upper_arm.R",
+      "expectedCollision": false,
+      "clearanceM": 16.85753987424699,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle inside upper_arm.R",
+      "expectedCollision": true,
+      "clearanceM": -0.1341473451632702,
+      "pass": true
+    },
+    {
+      "case": "weapon.handle separated upper_arm.R",
+      "expectedCollision": false,
+      "clearanceM": 17.010173279745132,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel inside upper_arm.R",
+      "expectedCollision": true,
+      "clearanceM": -0.13414733552693847,
+      "pass": true
+    },
+    {
+      "case": "weapon.pommel separated upper_arm.R",
+      "expectedCollision": false,
+      "clearanceM": 17.028196714367503,
+      "pass": true
+    },
+    {
+      "case": "hand.R inside upper_arm.R",
+      "expectedCollision": true,
+      "clearanceM": -0.15059282764639992,
+      "pass": true
+    },
+    {
+      "case": "hand.R separated upper_arm.R",
+      "expectedCollision": false,
+      "clearanceM": 17.010466493498928,
+      "pass": true
+    },
+    {
+      "case": "forearm.L inside upper_arm.R",
+      "expectedCollision": true,
+      "clearanceM": -0.17372316295082557,
+      "pass": true
+    },
+    {
+      "case": "forearm.L separated upper_arm.R",
+      "expectedCollision": false,
+      "clearanceM": 16.981213372005435,
+      "pass": true
+    },
+    {
+      "case": "fully contained cube upper_arm.R",
+      "expectedCollision": true,
+      "clearanceM": -0.09980829726219542,
+      "pass": true
+    },
+    {
+      "case": "proxy shrinking rejected",
+      "pass": true
+    },
+    {
+      "case": "whole upper_arm.R inside thorax is not exempt",
+      "pass": true
+    },
+    {
+      "case": "whole forearm.R inside thorax is not exempt",
+      "pass": true
+    },
+    {
+      "case": "whole hand.R inside thorax is not exempt",
+      "pass": true
+    },
+    {
+      "case": "whole thigh.L inside pelvis is not exempt",
+      "pass": true
+    },
+    {
+      "case": "one external elbow witness rejects local seam R",
+      "radiusM": 0.115,
+      "pass": true
+    },
+    {
+      "case": "one external elbow witness rejects local seam L",
+      "radiusM": 0.115,
+      "pass": true
+    }
+  ],
+  "sourceUnchanged": true,
+  "pass": true
+}

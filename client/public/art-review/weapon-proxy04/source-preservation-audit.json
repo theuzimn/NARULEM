@@ -1,0 +1,310 @@
+{
+  "structuralAuditOnly": true,
+  "collisionAuditRequiredSeparately": true,
+  "baselineCommit": "12d3defbdfd6cec9168bbbf3706accf5a2264100",
+  "baselineSourceSha256": "1cec119b2d5528ad6e8619bb742c8bc23fdd77c0b1a11b226909eb2f50e105db",
+  "candidate": "art/weapons/proxy01/greatsword.blend",
+  "candidateSourceSha256": "81f04b30fdc785b618d817383a5404e9daa4a215b80566e7d47a425e774cd84a",
+  "allowedChanges": [
+    "five greatsword actions",
+    "weapon_root grip bind",
+    "inherit_scale NONE",
+    "20 render-hidden authoring guides"
+  ],
+  "otherWeaponSources": [
+    {
+      "path": "art/weapons/proxy01/axe.blend",
+      "byteIdentical": true,
+      "baselineSha256": "26e00cb044c819c95dd78c3166b790f365d4d1f73250a3777e9f1dfac5e1cf58",
+      "currentSha256": "26e00cb044c819c95dd78c3166b790f365d4d1f73250a3777e9f1dfac5e1cf58"
+    },
+    {
+      "path": "art/weapons/proxy01/dagger.blend",
+      "byteIdentical": true,
+      "baselineSha256": "b6a5ef65fb7c5e7790f03f75052f658bcf446acd493b28faaaedc3b30e43fc46",
+      "currentSha256": "b6a5ef65fb7c5e7790f03f75052f658bcf446acd493b28faaaedc3b30e43fc46"
+    },
+    {
+      "path": "art/weapons/proxy01/gauntlets.blend",
+      "byteIdentical": true,
+      "baselineSha256": "860396dbc01164ff8c05472631fa6d63f7e597a0dda6232614d399c349880b15",
+      "currentSha256": "860396dbc01164ff8c05472631fa6d63f7e597a0dda6232614d399c349880b15"
+    },
+    {
+      "path": "art/weapons/proxy01/scythe.blend",
+      "byteIdentical": true,
+      "baselineSha256": "130e3896710170d358928ea0402cc4e772de2959956534f1ab77722df5fa3649",
+      "currentSha256": "130e3896710170d358928ea0402cc4e772de2959956534f1ab77722df5fa3649"
+    },
+    {
+      "path": "art/weapons/proxy01/shovel.blend",
+      "byteIdentical": true,
+      "baselineSha256": "205a7b2883297c0affd9d113bcaeb4203c866ed2b4f98f7a0e2c4de6183c7088",
+      "currentSha256": "205a7b2883297c0affd9d113bcaeb4203c866ed2b4f98f7a0e2c4de6183c7088"
+    },
+    {
+      "path": "art/weapons/proxy01/staff.blend",
+      "byteIdentical": true,
+      "baselineSha256": "310e9f83d2ad784740590f887cd2edb1d1d50cd9da8e9ebe0688531db886b1d9",
+      "currentSha256": "310e9f83d2ad784740590f887cd2edb1d1d50cd9da8e9ebe0688531db886b1d9"
+    },
+    {
+      "path": "art/weapons/proxy01/sword.blend",
+      "byteIdentical": true,
+      "baselineSha256": "d2c1d4f4d61f29494fba04cecf2a9a33c1f2e8b7b394f97931f7abaec58e790f",
+      "currentSha256": "d2c1d4f4d61f29494fba04cecf2a9a33c1f2e8b7b394f97931f7abaec58e790f"
+    },
+    {
+      "path": "art/weapons/proxy01/wand.blend",
+      "byteIdentical": true,
+      "baselineSha256": "012fd9559655c916565f27f13f25762c7e35fc445a6e4821c64681e59b2611c0",
+      "currentSha256": "012fd9559655c916565f27f13f25762c7e35fc445a6e4821c64681e59b2611c0"
+    }
+  ],
+  "errors": [],
+  "checks": {
+    "meshes": {
+      "equal": true,
+      "beforeSha256": "a1b9075de15ddd8a0b69fb023310db814cebc4ff58da2c38045342cd68962f1f",
+      "afterSha256": "a1b9075de15ddd8a0b69fb023310db814cebc4ff58da2c38045342cd68962f1f",
+      "changedEntries": []
+    },
+    "restBones": {
+      "equal": true,
+      "beforeSha256": "4aa279550fa66cf87772a4e99e9ea95164d0470348899b617338d19d4f19147b",
+      "afterSha256": "4aa279550fa66cf87772a4e99e9ea95164d0470348899b617338d19d4f19147b",
+      "changedEntries": []
+    },
+    "materials": {
+      "equal": true,
+      "beforeSha256": "1cd0137603deec474ce11770982a72444ede19c42c41c15323862cab78af7a04",
+      "afterSha256": "1cd0137603deec474ce11770982a72444ede19c42c41c15323862cab78af7a04",
+      "changedEntries": []
+    },
+    "camera": {
+      "equal": true,
+      "beforeSha256": "9400ceeda8e2c735b9f1631e87282a10d8c432e82a9ad7b0e10aa8e792721c59",
+      "afterSha256": "9400ceeda8e2c735b9f1631e87282a10d8c432e82a9ad7b0e10aa8e792721c59",
+      "changedEntries": []
+    },
+    "presentation": {
+      "equal": true,
+      "beforeSha256": "28a0695ce9b18cd7bff31183c4de5d303df4714baf30ce5f093ce7189bdcfe48",
+      "afterSha256": "28a0695ce9b18cd7bff31183c4de5d303df4714baf30ce5f093ce7189bdcfe48",
+      "changedEntries": []
+    },
+    "actions": {
+      "equal": true,
+      "beforeSha256": "ec2c36f40ed4257756da45ad2fd7f194a843fd218647569a7b92a2363df1da99",
+      "afterSha256": "ec2c36f40ed4257756da45ad2fd7f194a843fd218647569a7b92a2363df1da99"
+    }
+  },
+  "meshDifferences": {},
+  "inheritScale": {
+    "root": "NONE",
+    "pelvis": "NONE",
+    "spine": "NONE",
+    "chest": "NONE",
+    "head": "NONE",
+    "hair_tip": "NONE",
+    "hair_near": "NONE",
+    "hair_far": "NONE",
+    "upper_arm.L": "NONE",
+    "forearm.L": "NONE",
+    "hand.L": "NONE",
+    "upper_arm.R": "NONE",
+    "forearm.R": "NONE",
+    "hand.R": "NONE",
+    "scarf_a.L": "NONE",
+    "scarf_b.L": "NONE",
+    "scarf_a.R": "NONE",
+    "scarf_b.R": "NONE",
+    "neck": "NONE",
+    "thigh.L": "NONE",
+    "shin.L": "NONE",
+    "foot.L": "NONE",
+    "thigh.R": "NONE",
+    "shin.R": "NONE",
+    "foot.R": "NONE",
+    "coat.L": "NONE",
+    "coat.R": "NONE",
+    "spine_lower": "NONE",
+    "spine_upper": "NONE",
+    "pouch": "NONE"
+  },
+  "handTravel": {
+    "before": {
+      "attack_01": {
+        "excursionM": 1.0212661774150653,
+        "pathLengthM": 3.4087172322899018
+      },
+      "attack_02": {
+        "excursionM": 1.0232828331182946,
+        "pathLengthM": 3.3679216311028153
+      },
+      "attack_03": {
+        "excursionM": 0.9854575584005701,
+        "pathLengthM": 2.8212376420698746
+      }
+    },
+    "after": {
+      "attack_01": {
+        "excursionM": 1.049032710365899,
+        "pathLengthM": 3.4290397913278396
+      },
+      "attack_02": {
+        "excursionM": 1.0285335439243175,
+        "pathLengthM": 2.960234523675627
+      },
+      "attack_03": {
+        "excursionM": 0.9948503475290982,
+        "pathLengthM": 3.2749951336609975
+      }
+    },
+    "method": "Maximum 3D primary grip excursion relative to chest, exported integer frames"
+  },
+  "guides": [
+    {
+      "name": "CLEARANCE04 | foot.L",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "NARULEM | Traveler ART01"
+    },
+    {
+      "name": "CLEARANCE04 | foot.R",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "NARULEM | Traveler ART01"
+    },
+    {
+      "name": "CLEARANCE04 | forearm.L",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "NARULEM | Traveler ART01"
+    },
+    {
+      "name": "CLEARANCE04 | forearm.R",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "NARULEM | Traveler ART01"
+    },
+    {
+      "name": "CLEARANCE04 | hand.L",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "NARULEM | Traveler ART01"
+    },
+    {
+      "name": "CLEARANCE04 | hand.R",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "NARULEM | Traveler ART01"
+    },
+    {
+      "name": "CLEARANCE04 | head",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "NARULEM | Traveler ART01"
+    },
+    {
+      "name": "CLEARANCE04 | neck",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "NARULEM | Traveler ART01"
+    },
+    {
+      "name": "CLEARANCE04 | pelvis",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "NARULEM | Traveler ART01"
+    },
+    {
+      "name": "CLEARANCE04 | shin.L",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "NARULEM | Traveler ART01"
+    },
+    {
+      "name": "CLEARANCE04 | shin.R",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "NARULEM | Traveler ART01"
+    },
+    {
+      "name": "CLEARANCE04 | thigh.L",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "NARULEM | Traveler ART01"
+    },
+    {
+      "name": "CLEARANCE04 | thigh.R",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "NARULEM | Traveler ART01"
+    },
+    {
+      "name": "CLEARANCE04 | torso (thorax + abdomen)",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "NARULEM | Traveler ART01"
+    },
+    {
+      "name": "CLEARANCE04 | upper_arm.L",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "NARULEM | Traveler ART01"
+    },
+    {
+      "name": "CLEARANCE04 | upper_arm.R",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "NARULEM | Traveler ART01"
+    },
+    {
+      "name": "CLEARANCE04 | weapon.blade",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "weapon_root"
+    },
+    {
+      "name": "CLEARANCE04 | weapon.guard",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "weapon_root"
+    },
+    {
+      "name": "CLEARANCE04 | weapon.handle",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "weapon_root"
+    },
+    {
+      "name": "CLEARANCE04 | weapon.pommel",
+      "type": "MESH",
+      "hiddenInRender": true,
+      "authoringOnly": true,
+      "parent": "weapon_root"
+    }
+  ],
+  "sourceUnchangedByAudit": true,
+  "pass": true
+}

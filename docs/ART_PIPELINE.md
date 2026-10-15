@@ -1,5 +1,11 @@
 # Pipeline de Arte e Animação — Narulem
 
+## Espadão Proxy 04 — autoria 3D validada (15/10/2026)
+
+O piloto atual usa `art/weapons/proxy01/greatsword.blend`, editado incrementalmente, e a receita `tools/character_pipeline/weapon_proxy04.py`. Os três ataques têm rotas espaciais distintas. O pipeline valida envelopes convexos das malhas avaliadas antes de renderizar: 21 volumes, 204 pares e regiões locais explícitas de costura das articulações. Os guias ficam ocultos no render e não são hitboxes de gameplay.
+
+Fonte salva/reaberta → checagem a cada 1/8 de quadro → render 288×256 → nearest-neighbor 144×128, alpha binário e paleta anterior de 32 cores → cinco atlas e revisão individual em `client/public/art-review/weapon-proxy04/index.html`. São 196 quadros; gameplay e outras famílias permanecem preservados. Aprovação estética pendente. Resultados, reprodução e limites em [WEAPON_PROXY_04_REVIEW.md](WEAPON_PROXY_04_REVIEW.md). O texto PLANEJADO abaixo permanece como histórico da concepção do pipeline.
+
 ## Atualização confirmada — 12/10/2026
 
 A Foundation01 e as versões motion-v2/v3/v4 já possuem fontes Blender reais e exports separados do gameplay. Portanto, PLANEJADO no texto histórico abaixo não significa que a fundação ainda precise ser recriada. Detalhes técnicos locais preservados em [ART_PIPELINE_LOCAL.md](ART_PIPELINE_LOCAL.md), [CHARACTER_FOUNDATION_01.md](CHARACTER_FOUNDATION_01.md) e [HEROIC_RUN_REVIEW.md](HEROIC_RUN_REVIEW.md). O runtime Beta0.4 conserva os sprites TypeScript existentes. V4 é a candidata atual em revisão estética, produzida na missão artística anterior; ver [ATHLETIC_RUN_REVIEW.md](ATHLETIC_RUN_REVIEW.md). A importação não alterou clips.

@@ -1,5 +1,9 @@
 # Estado Atual do Narulem
 
+## Weapon Proxy 05 — BLOCKED por referência visual corrompida (15/10/2026)
+
+Missão atual de peso/inércia/articulação do espadão lida, incluindo direção corporal e estudo esportivo. O SVG obrigatório `docs/references/weapon_proxy05_motion_board.svg` foi aberto/renderizado antes da autoria, mas exibe imagem quebrada: há `[... ELLIPSIZATION ...]` no JPEG/base64 embutido, confirmado no remoto `faf8bfb`. A prancha precisa ser substituída por uma imagem completa e visualmente inspecionada antes de editar as animações. Task Codex permanece BLOCKED e aberta; nenhuma animação, malha, rig, export, outra família ou gameplay alterados nesta tentativa. A entrega Proxy 04 abaixo permanece preservada.
+
 ## Weapon Proxy 04 — espadão validado; aprovação estética pendente (15/10/2026)
 
 Somente o piloto do espadão foi alterado: ataque 01 lateral, 02 ascendente oblíquo, 03 descendente diagonal, com recuperação por fora do corpo. Guarda e defesa usam a mesma base baixa lateral. Amplitude 3D das mãos relativa ao peito preservada/ampliada; braços, ombros, quadril, tronco e apoios acompanham. Não houve propagação para outras famílias ou integração ao gameplay.

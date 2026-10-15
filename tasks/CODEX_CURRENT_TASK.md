@@ -1,10 +1,18 @@
 # Codex — tarefa atual
 
-Status: **READY**
+Status: **BLOCKED — referência visual obrigatória corrompida**
 Owner: **CODEX**
 Lane: **VISUAL / WEAPON ANIMATION POLISH**
 
 # Missão: Weapon Proxy 05 — peso, inércia e articulação corporal do espadão
+
+## Bloqueio confirmado — 15/10/2026
+
+O SVG obrigatório foi aberto e renderizado no Chromium antes de qualquer autoria. O navegador exibiu uma imagem quebrada. A inspeção do arquivo encontrou o texto literal `[... ELLIPSIZATION ...]` dentro do JPEG/base64 embutido; a decodificação estrita falha. O conteúdo corrompido foi confirmado também em `origin/main` (`faf8bfb`), não apenas no checkout. Não é possível recuperar os bytes omitidos a partir desse SVG.
+
+É necessário substituir `docs/references/weapon_proxy05_motion_board.svg` por uma referência completa e renderizável, ou fornecer a prancha original em PNG/JPEG/SVG. Após a substituição, abrir e inspecionar visualmente a prancha e retomar esta mesma missão. As animações, malhas, rig, fontes e exports do Proxy 04 permanecem intactos. Espadão SHA256: `81f04b30fdc785b618d817383a5404e9daa4a215b80566e7d47a425e774cd84a`.
+
+Nenhuma animação Proxy 05 foi produzida ou aprovada. A leitura textual do estudo esportivo foi feita, mas não substitui a referência visual obrigatória. A tarefa permanece aberta; não arquivar como concluída nem avançar para outra família.
 
 ## Contexto
 

@@ -4,15 +4,20 @@ Status: **READY**
 Owner: **CODEX**
 Lane: **VISUAL / WEAPON ANIMATION POLISH**
 
-# Missão: Weapon Proxy 05 — peso, inércia e impacto visual do espadão
+# Missão: Weapon Proxy 05 — peso, inércia e articulação corporal do espadão
 
 ## Contexto
 
 O Weapon Proxy 04 resolveu o problema estrutural principal: três ataques distintos, trajetória contornando o corpo, volumes de clearance/self-collision e ausência de interpenetrações reprovadas na validação técnica.
 
-O usuário agora aprovou essa fundação como suficientemente boa para continuar, mas identificou um problema estético importante: **o espadão ainda parece leve demais, como se fosse um pedaço de isopor**. A arma é grande, porém sua massa aparente não está sendo vendida pela animação.
+O usuário aprovou essa fundação como suficientemente boa para continuar, mas identificou dois problemas estéticos importantes:
 
-Esta missão é um passe de peso/inércia SOMENTE no espadão. Não propagar para outras famílias e não adicionar o pacote final de VFX ainda. Primeiro provar que o movimento cru, graybox/pixel, já comunica massa.
+1. **o espadão ainda parece leve demais, como um pedaço de isopor**;
+2. **o corpo ainda parece articulado de menos**, especialmente no tronco. O movimento da arma precisa produzir consequência visível em pelve, coluna, peito, ombros e cabeça, com overlap/defasagem controlados.
+
+A referência conceitual dada pelo usuário é o comportamento de uma régua/tira metálica flexível: um impulso em uma ponta provoca balanço e resposta no restante. No Narulem isso deve ser MUITO mais contido, humanoide e pesado — não um corpo cartunesco de borracha.
+
+Esta missão continua SOMENTE no espadão. Não propagar para outras famílias e não adicionar o pacote final de VFX ainda. Primeiro provar que o movimento cru, graybox/pixel, já comunica massa e articulação.
 
 ## Leia primeiro
 
@@ -20,14 +25,15 @@ Esta missão é um passe de peso/inércia SOMENTE no espadão. Não propagar par
 2. `docs/AI_CONTEXT.md`
 3. `docs/PROJECT_STATE.md`
 4. `docs/ART_PIPELINE.md`
-5. `docs/WEAPON_PROXY_04_REVIEW.md`
-6. este arquivo
+5. `docs/CHARACTER_ARTICULATION_DIRECTION.md`
+6. `docs/WEAPON_PROXY_04_REVIEW.md`
+7. este arquivo
 
 Não fazer varredura ampla do repositório.
 
 ## Objetivo
 
-Fazer o espadão parecer realmente pesado sem depender de VFX para esconder animação fraca.
+Fazer o espadão parecer realmente pesado e fazer o personagem reagir a esse peso com uma cadeia corporal mais rica.
 
 Preservar tudo que já foi conquistado no Proxy 04:
 
@@ -46,44 +52,106 @@ Reprovar qualquer versão em que:
 
 - a lâmina mude de direção instantaneamente como um objeto sem massa;
 - o personagem consiga iniciar/parar o espadão sem esforço visual;
-- mãos, braços e torso acompanhem tudo em sincronia perfeita, sem sensação de inércia;
+- quadril, torso, ombros, cabeça e mãos acompanhem tudo em sincronia perfeita;
+- pelve e peito pareçam uma peça única rígida;
+- o tronco quase não torça apesar de um arco amplo de espadão;
+- a cabeça fique congelada no eixo enquanto o corpo descarrega força;
 - o golpe mantenha velocidade quase uniforme do começo ao fim;
 - a arma pare seca no final do arco;
-- o recovery pareça simplesmente “voltar para a pose” em vez de recuperar controle de um objeto pesado;
-- o espadão pareça tão fácil de mover quanto uma espada leve.
+- o recovery pareça apenas “voltar para a pose”;
+- o personagem pareça mole/cartunesco em vez de articulado e pesado.
 
 ## Direção de peso/inércia
 
-Não resolver apenas diminuindo o FPS ou deixando tudo lento.
+Não resolver apenas diminuindo FPS ou deixando tudo lento.
 
 A sensação de peso deve nascer do **timing desigual e da relação corpo ↔ arma**:
 
-- antecipação perceptível antes do movimento principal;
-- início com resistência/inércia, como se o corpo precisasse colocar a massa em movimento;
+- antecipação perceptível;
+- início com resistência/inércia;
 - aceleração clara durante o arco;
-- fase ativa mais rápida que a preparação, sem transformar a arma em objeto leve;
-- desaceleração/follow-through depois do ponto de maior velocidade;
-- o corpo deve absorver e controlar o final do arco;
-- pequenas defasagens entre quadril, torso, ombros, mãos e ponta da arma quando visualmente úteis;
-- centro de massa e apoio dos pés devem compensar a massa aparente;
-- mudança de direção precisa exigir preparação: evitar reversão imediata;
-- recovery longo o bastante para vender controle do peso, mas sem tornar a animação cansativamente lenta.
+- fase ativa mais rápida que a preparação;
+- desaceleração/follow-through depois do pico;
+- corpo absorvendo o final;
+- centro de massa e pés compensando a massa aparente;
+- mudança de direção exigindo nova preparação;
+- recovery suficiente para vender retomada de controle.
 
-O objetivo é que, mesmo sem cor, partículas, shake ou trail, o observador pense: “isso é pesado”.
+Mesmo sem cor, partículas, shake ou trail, a leitura deve ser: **“isso é pesado”**.
+
+## Direção de articulação corporal
+
+Aplicar `docs/CHARACTER_ARTICULATION_DIRECTION.md` neste piloto.
+
+A cadeia visual desejada é aproximadamente:
+
+`pés/base -> joelhos -> pelve/quadril -> coluna/abdômen -> peito -> clavículas/ombros -> braços -> antebraços -> punhos/mãos -> arma`
+
+Requisitos:
+
+- criar contrarrotação perceptível entre pelve e peito quando o golpe pedir;
+- adicionar torção progressiva do tronco, não apenas rotação do corpo inteiro como bloco;
+- permitir inclinação frontal/lateral controlada;
+- usar pequena defasagem entre quadril, peito, ombros e cabeça;
+- fazer a cabeça acompanhar com atraso e recuperação sutis, sem efeito de mola exagerado;
+- fazer o torso continuar um pouco após a fase ativa e amortecer no recovery;
+- o corpo deve parecer receber e devolver a energia do espadão;
+- preservar anatomia, volumes de clearance e legibilidade pixelada.
+
+### Braços e mãos — pequeno passe adicional
+
+Os braços atuais são uma base aceitável, mas podem ganhar um pouco mais de leitura se isso sobreviver ao downscale:
+
+- clavícula/ombro participando do alcance;
+- rotação de braço/antebraço coerente com o grip;
+- punhos menos “soldados”;
+- pequena diferença de fase ombro -> cotovelo -> mão;
+- mão principal e apoio mais legíveis no cabo;
+- detalhe adicional somente se melhorar a silhueta pixelada.
+
+Não é necessário criar dedos individuais se não houver ganho visual real.
+
+## Rig / articulações auxiliares
+
+Se o rig atual impedir a torção e o overlap necessários, é permitido adicionar **controles ou ossos auxiliares de autoria**, somente no piloto e de forma incremental.
+
+Pode considerar, se realmente necessário:
+
+- um ou mais controles adicionais de coluna/peito;
+- clavículas/ombros mais independentes;
+- controle de pescoço/cabeça;
+- forearm twist/punho;
+- controles auxiliares que produzam overlap sem alterar o runtime.
+
+Regras obrigatórias:
+
+- não reconstruir o personagem do zero;
+- não quebrar clips existentes sem necessidade;
+- não alterar contratos de gameplay/runtime;
+- registrar exatamente qualquer osso/controle novo;
+- preservar comprimentos dos membros;
+- atualizar/validar os volumes de clearance caso o rig mude;
+- controles de autoria NÃO são hitboxes nem física de gameplay.
 
 ## Ataques
 
 Revisar `attack_01`, `attack_02` e `attack_03` do Proxy 04.
 
-Cada um deve manter sua direção atual:
+Cada um deve manter sua gramática espacial atual:
 
 - `attack_01`: arco lateral pesado;
 - `attack_02`: ascendente oblíquo;
 - `attack_03`: descendente diagonal.
 
-Não trocar novamente a gramática espacial aprovada. O foco é timing, aceleração, inércia, follow-through e recuperação corporal.
+Não refazer novamente as direções aprovadas. O foco é peso, timing, torção corporal, overlap, follow-through e recovery.
 
-A stance/defesa só devem ser ajustadas se necessário para manter continuidade de peso com os ataques.
+A stance/defesa só devem ser ajustadas se necessário para manter continuidade do novo corpo articulado.
+
+## Referências externas
+
+Pode usar o princípio geral de overlap/secondary motion observado em jogos com personagens muito articulados, inclusive a referência verbal do usuário a Fall Guys, mas NÃO copiar poses, animações, timing, personagem, rig ou estilo de outra obra.
+
+O resultado precisa continuar sendo original do Narulem.
 
 ## Comparação obrigatória
 
@@ -96,9 +164,12 @@ Mostrar:
 - pausa e frame stepping;
 - identificação clara do clip;
 - spritesheet/prancha equivalente;
-- se possível, uma visualização simples da velocidade da ponta ou do grip ao longo do tempo para confirmar que o movimento não ficou com velocidade uniforme.
+- se possível, visualização simples da velocidade da ponta/grip ao longo do tempo;
+- comparação em que seja possível perceber pelve, peito, ombros e cabeça, não apenas a arma.
 
-Não usar VFX, shake, blur ou trilhas nesta prévia principal. Precisamos julgar o peso da animação em estado cru.
+Se forem adicionados controles/ossos auxiliares, incluir uma captura/diagnóstico simples da cadeia do rig para revisão técnica.
+
+Não usar VFX, shake, blur ou trails nesta prévia principal. Precisamos julgar a massa e a articulação em estado cru.
 
 ## Critérios de aceitação
 
@@ -107,12 +178,15 @@ Não usar VFX, shake, blur ou trilhas nesta prévia principal. Precisamos julgar
 - arco possui aceleração e desaceleração legíveis;
 - mudanças de direção não são instantâneas;
 - corpo inteiro absorve o final do golpe;
+- pelve e peito não se comportam como bloco único;
+- torção do tronco é perceptível no 3D e ainda legível no pixel;
+- cabeça/ombros têm overlap controlado, não movimento perfeitamente síncrono;
+- braços e mãos ganham pequena melhora de articulação sem comprometer o grip;
 - follow-through é convincente;
-- recovery comunica retomada de controle da arma;
-- pés/quadril/tronco/ombros/mãos continuam participando;
-- nenhuma colisão/auto-interseção reintroduzida;
+- recovery comunica amortecimento e retomada de controle;
+- nenhuma colisão/auto-interseção é reintroduzida;
 - três ataques continuam distintos;
-- saída pixelada continua legível;
+- personagem não fica borrachudo/cartunesco;
 - nenhuma mudança em dano, stamina, hitbox, cooldown, combo, servidor ou saves.
 
 ## Não fazer
@@ -122,15 +196,22 @@ Não usar VFX, shake, blur ou trilhas nesta prévia principal. Precisamos julgar
 - não mexer nas outras oito famílias;
 - não criar arma final/texturizada;
 - não alterar lógica de combate;
-- não sacrificar os volumes de clearance para conseguir poses mais dramáticas;
-- não mascarar peso ruim diminuindo apenas o playback global.
+- não sacrificar clearance para poses mais dramáticas;
+- não mascarar peso ruim diminuindo apenas o playback global;
+- não transformar o personagem em ragdoll/mola exagerada;
+- não reconstruir o personagem inteiro.
 
 ## Próxima etapa planejada, fora desta missão
 
-Depois de o usuário aprovar o peso cru do espadão, uma missão separada poderá testar game feel visual original do Narulem: trail, partículas, impacto, shake, timing visual e outros efeitos, mantendo sincronização com os contratos de combate.
+Depois de o usuário aprovar o peso cru e a articulação corporal do espadão, uma missão separada poderá testar game feel visual original do Narulem: trails, partículas, impacto, shake, timing visual e outros efeitos, mantendo sincronização com os contratos de combate.
 
 ## Stop condition
 
-Parar quando o espadão Proxy 05 estiver renderizado/pixelado, os três ataques puderem ser comparados individualmente com o Proxy 04 e a sensação de peso puder ser avaliada sem VFX.
+Parar quando o espadão Proxy 05 estiver renderizado/pixelado, os três ataques puderem ser comparados individualmente com o Proxy 04 e o usuário puder avaliar claramente:
+
+1. peso/inércia da arma;
+2. torção e articulação do corpo;
+3. overlap/secondary motion controlado;
+4. preservação do clearance e das trajetórias aprovadas.
 
 Mostrar a prévia e aguardar aprovação estética do usuário antes de qualquer propagação ou passe de efeitos.

@@ -1,0 +1,7 @@
+{
+  "detectorSha256": "4ff4b4677977961f18e4c283f1dc7ab8942e70ddc94f6e0d708c74f0db193af9",
+  "unchanged": true,
+  "priorCases": 228,
+  "priorReport": "../weapon-proxy04/detector-validation.json",
+  "rerunThisMission": false
+}

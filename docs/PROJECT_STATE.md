@@ -1,10 +1,14 @@
 # Estado Atual do Narulem
 
-## Weapon Proxy 05 — READY; referência visual desbloqueada (15/10/2026)
+## Weapon Proxy 05 — piloto renderizado; aprovação estética pendente (15/10/2026)
 
-O SVG corrompido foi removido. A referência oficial agora é `docs/references/weapon_proxy05_motion_board.png`, recebida como anexo do usuário, validada como PNG e aberta/inspecionada visualmente antes de qualquer edição das animações. A prancha válida contém oito painéis: ready stance, backswing/load, rising diagonal slash, heavy lateral sweep, descending finisher, follow-through/recovery, guarded stance e spinning heavy strike (variant). Mostra base baixa e ampla, carga na perna traseira, avanço/plantio, extensão dos braços, arcos distintos e absorção corporal no recovery. Os movimentos extras são vocabulário de referência, não expansão de escopo.
+Bloqueio resolvido: SVG corrompido removido e substituído por `docs/references/weapon_proxy05_motion_board.png` válido (1448×1086), aberto e conferido visualmente antes da autoria. Desbloqueio confirmado em `main`, commit `b3e9739`. Escopo técnico da missão preservado.
 
-Bloqueio removido; task Codex READY e Proxy 05 pode continuar. Escopo técnico inalterado: somente peso/inércia/articulação dos três ataques do espadão, preservando trajetórias, grips e clearance. Nenhuma animação, malha, rig, outra família ou gameplay alterados neste commit de desbloqueio. Proxy 04 preservado. PNG 1448×1086; SHA256: `695a91c238a72e62f03bf75dea0939e1aee787088fac6bd50014cfd367131d76`.
+Somente os três ataques do espadão foram reautorados: carga sustentada, aceleração tardia, pelve antecipada, plantio antes da descarga e absorção lombar/tórax/cabeça. Arcos lateral, ascendente oblíquo e descendente diagonal mantidos. Mãos conservam amplitude em 401 fases equivalentes. Fonte `art/weapons/proxy01/greatsword.blend`, SHA256 `f813b12135a757a2e9786fe6a171c7cccde8833961f2ac2fad29960c02f9ef96`; cinco clips/228 quadros em `client/public/art-review/weapon-proxy05/index.html`. Prévia04/05 por ataque,1×/0,5×, pausa/stepping/pranchas/curvas de velocidade.
+
+Fonte reaberta passou em 1.797 amostras a 1/8 de quadro, mais 66 a 1/64 nas passagens próximas, sem colisões reprovadas. Mesmos 21 volumes/204 pares e costuras anatômicas locais do04; não é prova matemática contínua. Malhas, rig de 30 ossos, materiais, câmera, guarda/defesa e outras oito fontes preservados. Nenhuma mudança de gameplay, servidor, dano, stamina, hitboxes, combo, saves ou catálogo. Sem VFX ou propagação.
+
+Pranchas pixeladas e diagnóstico 3D inspecionados; navegador validou196 quadros do04 + 228 quadros do05, controles,1×/0,5×, hashes e 390 px sem erros JS/overflow. [Revisão e reprodução](WEAPON_PROXY_05_REVIEW.md). **POLISH, aguardando aprovação estética; parar no piloto.** Limpeza dos temporários05 somente após envio e conferência no GitHub. Pendências antigas de limpeza01/02/03/04 não foram repetidas.
 
 ## Weapon Proxy 04 — espadão validado; aprovação estética pendente (15/10/2026)
 

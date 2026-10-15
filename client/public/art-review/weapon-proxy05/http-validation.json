@@ -1,0 +1,90 @@
+{
+  "pass": true,
+  "url": "http://127.0.0.1:5173/art-review/weapon-proxy05/index.html",
+  "status": 200,
+  "title": "NARULEM · Espadão Proxy 05",
+  "sourceSha256": "f813b12135a757a2e9786fe6a171c7cccde8833961f2ac2fad29960c02f9ef96",
+  "atlasChecks": 10,
+  "assets": [
+    {
+      "clip": "stance_idle",
+      "side": "before",
+      "url": "http://127.0.0.1:5173/art-review/weapon-proxy04/stance_idle.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 19687
+    },
+    {
+      "clip": "stance_idle",
+      "side": "after",
+      "url": "http://127.0.0.1:5173/art-review/weapon-proxy05/stance_idle.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 19687
+    },
+    {
+      "clip": "attack_01",
+      "side": "before",
+      "url": "http://127.0.0.1:5173/art-review/weapon-proxy04/attack_01.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 70754
+    },
+    {
+      "clip": "attack_01",
+      "side": "after",
+      "url": "http://127.0.0.1:5173/art-review/weapon-proxy05/attack_01.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 83985
+    },
+    {
+      "clip": "attack_02",
+      "side": "before",
+      "url": "http://127.0.0.1:5173/art-review/weapon-proxy04/attack_02.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 70394
+    },
+    {
+      "clip": "attack_02",
+      "side": "after",
+      "url": "http://127.0.0.1:5173/art-review/weapon-proxy05/attack_02.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 80470
+    },
+    {
+      "clip": "attack_03",
+      "side": "before",
+      "url": "http://127.0.0.1:5173/art-review/weapon-proxy04/attack_03.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 77821
+    },
+    {
+      "clip": "attack_03",
+      "side": "after",
+      "url": "http://127.0.0.1:5173/art-review/weapon-proxy05/attack_03.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 94187
+    },
+    {
+      "clip": "defend_parry_test",
+      "side": "before",
+      "url": "http://127.0.0.1:5173/art-review/weapon-proxy04/defend_parry_test.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 55449
+    },
+    {
+      "clip": "defend_parry_test",
+      "side": "after",
+      "url": "http://127.0.0.1:5173/art-review/weapon-proxy05/defend_parry_test.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 55449
+    }
+  ]
+}

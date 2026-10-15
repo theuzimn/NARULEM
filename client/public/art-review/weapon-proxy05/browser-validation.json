@@ -1,0 +1,15 @@
+{
+  "offline": true,
+  "visibleIndependentPanels": 5,
+  "beforePixelFramesStepped": 196,
+  "afterPixelFramesStepped": 228,
+  "native1xTiming": "PASS",
+  "halfSpeedTiming": "PASS",
+  "independentPlayback": "PASS",
+  "frameSteppingBothVersions": "PASS",
+  "finalPoseHoldBothVersions": "PASS",
+  "mobileOverflow": false,
+  "sourceAndPixelHashes": "PASS",
+  "speedCurveUnits": "projected px/s; fixed camera; no mass/force inference",
+  "javascriptErrors": []
+}

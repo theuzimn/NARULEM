@@ -1,5 +1,11 @@
 # Pipeline de Arte e Animação — Narulem
 
+## Espadão Proxy 05 — peso e articulação (15/10/2026)
+
+Piloto incremental sobre o Proxy 04: mesma fonte `art/weapons/proxy01/greatsword.blend`, receita `tools/character_pipeline/weapon_proxy05.py`, referência oficial PNG conferida antes da autoria. Três ataques com preparação/carga, aceleração tardia, pelve antecipada e absorção lombar/tórax/cabeça. Malhas, rig de 30 ossos, detector e volumes do04 preservados; guarda/defesa idênticas. Não houve integração ao gameplay.
+
+Fonte salva/reaberta validada em 1.797 amostras, mais 66 nas passagens próximas. Render 288×256 → nearest 144×128/32 cores, cinco clips/228 quadros. Comparação04/05 por ataque com1×/0,5×, pause, stepping, pranchas e curvas de velocidade projetada em `client/public/art-review/weapon-proxy05/index.html`. **POLISH; aprovação estética pendente.** Processo, limites e reprodução em [WEAPON_PROXY_05_REVIEW.md](WEAPON_PROXY_05_REVIEW.md).
+
 ## Espadão Proxy 04 — autoria 3D validada (15/10/2026)
 
 O piloto atual usa `art/weapons/proxy01/greatsword.blend`, editado incrementalmente, e a receita `tools/character_pipeline/weapon_proxy04.py`. Os três ataques têm rotas espaciais distintas. O pipeline valida envelopes convexos das malhas avaliadas antes de renderizar: 21 volumes, 204 pares e regiões locais explícitas de costura das articulações. Os guias ficam ocultos no render e não são hitboxes de gameplay.

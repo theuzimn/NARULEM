@@ -1,0 +1,51 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NARULEM · Espadão Proxy 05</title>
+<style>
+:root{color-scheme:dark;font:16px/1.5 system-ui;background:#111820;color:#e8edf2}*{box-sizing:border-box}body{max-width:1240px;margin:auto;padding:24px}h1{font-size:30px;margin-bottom:4px}h2,h3{margin:0}h3{font-size:17px}p{color:#b9c5d0}nav{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}a{color:#8edaca}button,select{font:inherit;background:#263745;color:white;border:1px solid #506271;padding:8px 12px;border-radius:6px;cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e9c26b}article{margin:24px 0 44px;padding:20px;border:1px solid #35434e;border-radius:12px;scroll-margin-top:12px}canvas{display:block;width:100%;height:auto;background:#18202b;border-radius:6px}.pose{image-rendering:pixelated}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}figure{min-width:0;margin:0}.controls,.step-controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0}.timeline{display:block;width:100%;margin:14px 0}output{font-variant-numeric:tabular-nums}.note,figcaption{font-size:14px}.tag{color:#e9c26b}label,summary{cursor:pointer}.candidate h3{color:#8edaca}.error{color:#ffa7a7}.legend{display:flex;gap:20px;flex-wrap:wrap}.grip{color:#e9c26b}.tip{color:#8cd7ed}details{margin-top:20px}details p{margin-bottom:8px}figcaption{color:#b9c5d0}.clip-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}@media(max-width:700px){body{padding:12px}article{padding:12px}h1{font-size:24px}.pair{grid-template-columns:1fr;gap:24px}.controls button{flex-grow:1}.speed-chart{min-height:125px}}
+</style>
+<h1>NARULEM · Espadão Proxy 05</h1><span class="tag">POLISH · Aprovação estética pendente</span>
+<p>Peso, preparação, aceleração e recuperação. Compare cada golpe com o Proxy 04 em <strong>1×</strong> ou inspecione em <strong>0,5×</strong>. Os corpos usam o mesmo enquadramento e escala.</p>
+<p class="note">Os dois lados avançam pelo mesmo tempo decorrido, sem ajustar a duração de um ao outro. O clip mais curto segura a última pose. Cada ataque tem controles próprios; as barras e os botões de quadro pausam a comparação. Saída pixelada, sem efeitos.</p>
+<nav id="links"></nav><main id="clips"></main>
+<script>
+const DATA=__DATA__;
+const descriptors={attack_01:'Arco lateral pesado',attack_02:'Corte ascendente oblíquo',attack_03:'Corte descendente diagonal',stance_idle:'Guarda baixa lateral',defend_parry_test:'Defesa e absorção'};
+const order=['attack_01','attack_02','attack_03','stance_idle','defend_parry_test'];
+const imageCache=new Map();function load(url){if(!imageCache.has(url))imageCache.set(url,new Promise((resolve,reject)=>{const im=new Image();im.onload=()=>resolve(im);im.onerror=()=>reject(Error('Não foi possível abrir '+url));im.src=url}));return imageCache.get(url)}
+const review=window.__PROXY05_REVIEW__={panels:{},ready:false};
+Promise.all(order.map(async name=>{
+ const entry=DATA.clips.find(c=>c.name===name);if(!entry)return;
+ const versions=[entry.before,entry.after],duration=Math.max(...versions.map(c=>c.frames/c.fps));
+ const nav=document.createElement('a');nav.href='#'+name;nav.textContent=name;document.querySelector('#links').append(nav);
+ const panel=document.createElement('article');panel.id=name;
+ panel.innerHTML=`<h2>${name}</h2><p>${descriptors[name]}</p><div class="controls"><button data-action="play">Reproduzir 1×</button><button data-action="restart">Reiniciar</button><label>Velocidade <select data-action="speed" aria-label="Velocidade de ${name}"><option value="1">1× · autoria</option><option value="0.5">0,5× · inspeção</option></select></label><label><input type="checkbox" data-action="guides"> Juntas do corpo</label><output data-role="time"></output></div><div class="pair">${versions.map((c,i)=>`<figure class="${i?'candidate':'baseline'}" data-version="${i?'after':'before'}"><h3>${i?'CANDIDATO 05':'ANTES · PROXY 04'}</h3><canvas class="pose" width="576" height="512" aria-label="${i?'Proxy 05':'Proxy 04'} ${name}"></canvas><div class="step-controls"><button data-action="previous" aria-label="Quadro anterior ${i?'05':'04'}">◀ Quadro</button><button data-action="next" aria-label="Próximo quadro ${i?'05':'04'}">Quadro ▶</button><output data-role="frame"></output></div><input class="timeline" type="range" min="0" max="${c.frames-1}" value="0" step="1" aria-label="Quadro Proxy ${i?'05':'04'} ${name}"><figcaption>${c.frames} quadros · ${c.fps} FPS · ${(c.frames/c.fps).toFixed(2)} s</figcaption><div class="clip-links"><a href="${c.atlas}" target="_blank">Spritesheet ↗</a><a href="${c.board}" target="_blank">Prancha de poses ↗</a></div></figure>`).join('')}</div><details open><summary>Velocidade da ponta e das mãos</summary><p class="note">Deslocamento entre quadros na câmera fixa, em pixels por segundo. Linhas tracejadas: 04; contínuas: 05. A curva ajuda a observar o timing; não mede massa ou força. Sem normalizar a duração dos golpes.</p><div class="legend note"><span class="grip">— Mão principal / grip</span><span class="tip">— Ponta da lâmina</span></div><canvas class="speed-chart" width="1120" height="260" aria-label="Curvas de velocidade projetada de ${name}"></canvas></details><p class="note"><a href="${name}.gif">Prévia animada individual 05</a> · GIF repete por conveniência; o player mantém o fim dos golpes.</p>`;
+ document.querySelector('#clips').append(panel);
+ const state={frame:0,beforeFrame:0,afterFrame:0,playing:false,elapsed:0,last:0,speed:1,duration,ready:false};review.panels[name]=state;
+ const figures=[...panel.querySelectorAll('figure')],play=panel.querySelector('[data-action=play]'),guides=panel.querySelector('[data-action=guides]'),speed=panel.querySelector('[data-action=speed]');
+ try{
+ const images=await Promise.all(versions.map(c=>load(c.atlas)));state.ready=true;
+ function chart(){const canvas=panel.querySelector('.speed-chart'),ctx=canvas.getContext('2d'),w=Math.max(280,Math.round(canvas.getBoundingClientRect().width)),h=w<600?220:260,left=w<600?44:60,right=w-12,top=22,bottom=h-40;
+  if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}ctx.clearRect(0,0,w,h);ctx.font=(w<600?'13':'16')+'px system-ui';const peak=Math.max(1,...versions.flatMap(c=>[...c.speed.grip,...c.speed.tip]));const ymax=Math.ceil(peak/20)*20;
+  ctx.strokeStyle='#344450';ctx.fillStyle='#aab9c6';ctx.lineWidth=1;ctx.setLineDash([]);
+  for(let i=0;i<=4;i++){const y=bottom-(bottom-top)*i/4;ctx.beginPath();ctx.moveTo(left,y);ctx.lineTo(right,y);ctx.stroke();ctx.fillText(String(Math.round(ymax*i/4)),4,y+5)}
+  const ticks=w<600?3:4;for(let i=0;i<=ticks;i++){const t=duration*i/ticks,x=left+(right-left)*i/ticks;ctx.fillText(t.toFixed(2)+' s',Math.min(right-50,x-12),h-10)}
+  versions.forEach((c,i)=>{ctx.setLineDash(i?[]:[6,5]);ctx.lineWidth=i?2.8:1.8;for(const [key,color] of [['grip','#e9c26b'],['tip','#8cd7ed']]){ctx.strokeStyle=color;ctx.beginPath();c.speed.seconds.forEach((t,j)=>{const x=left+(right-left)*t/duration,y=bottom-(bottom-top)*c.speed[key][j]/ymax;j?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.stroke()}});
+  ctx.setLineDash([]);ctx.strokeStyle='#f4f0e7';ctx.lineWidth=1;const x=left+(right-left)*Math.min(duration,state.elapsed)/duration;ctx.beginPath();ctx.moveTo(x,top);ctx.lineTo(x,bottom);ctx.stroke();
+ }
+ function draw(){versions.forEach((clip,i)=>{const f=Math.min(clip.frames-1,Math.max(0,Math.floor(state.elapsed*clip.fps+1e-7)));state[i?'afterFrame':'beforeFrame']=f;if(i)state.frame=f;
+   const figure=figures[i],canvas=figure.querySelector('canvas'),ctx=canvas.getContext('2d');ctx.fillStyle='#18202b';ctx.fillRect(0,0,576,512);ctx.imageSmoothingEnabled=false;
+   ctx.drawImage(images[i],f%clip.cols*144,(Math.floor(f/clip.cols)+(clip.offsetRow||0))*128,144,128,0,0,576,512);
+   if(guides.checked){ctx.save();ctx.scale(4,4);ctx.lineWidth=.65;const j=clip.joints[f];const chains=[['#d7aadf',['pelvis','chest','head']],['#f4c96a',['shoulderR','elbowR','handR','gripR']],['#8cdaed',['shoulderL','elbowL','handL','gripL']],['#f4c96a',['pelvis','kneeR','ankleR']],['#8cdaed',['pelvis','kneeL','ankleL']]];for(const [color,keys] of chains){ctx.strokeStyle=color;ctx.beginPath();keys.forEach((key,n)=>{const p=j[key];n?ctx.lineTo(...p):ctx.moveTo(...p)});ctx.stroke()}ctx.restore()}
+   figure.querySelector('.timeline').value=f;figure.querySelector('[data-role=frame]').textContent=`${f+1} / ${clip.frames}`;
+  });panel.querySelector('[data-role=time]').textContent=`${state.elapsed.toFixed(3)} s / ${duration.toFixed(2)} s`;play.textContent=state.playing?'Pausar':`Reproduzir ${state.speed===1?'1':'0,5'}×`;chart();
+ }
+ function pause(){state.playing=false;draw()}
+ function jump(i,f){state.elapsed=Math.max(0,Math.min(versions[i].frames-1,f))/versions[i].fps;pause()}
+ play.onclick=()=>{if(state.playing)pause();else{if(state.elapsed>=duration){state.elapsed=0}state.playing=true;state.last=performance.now();draw()}};
+ panel.querySelector('[data-action=restart]').onclick=()=>{state.elapsed=0;state.last=performance.now();draw()};
+ figures.forEach((figure,i)=>{figure.querySelector('[data-action=previous]').onclick=()=>jump(i,state[i?'afterFrame':'beforeFrame']-1);figure.querySelector('[data-action=next]').onclick=()=>jump(i,state[i?'afterFrame':'beforeFrame']+1);figure.querySelector('.timeline').oninput=e=>jump(i,Number(e.target.value))});
+ speed.onchange=()=>{state.speed=Number(speed.value);state.last=performance.now();draw()};guides.onchange=draw;window.addEventListener('resize',draw);
+ function tick(now){if(state.playing){state.elapsed+=(now-state.last)/1000*state.speed;state.last=now;if(state.elapsed>=duration){if(versions.every(c=>c.loop)){state.elapsed%=duration}else{state.elapsed=duration;state.playing=false}}draw()}requestAnimationFrame(tick)}draw();requestAnimationFrame(tick);
+ }catch(error){const message=document.createElement('p');message.className='error';message.textContent=error.message;panel.append(message);state.error=error.message;state.ready=false}
+})).then(()=>review.ready=Object.values(review.panels).every(p=>p.ready));
+</script></html>

@@ -202,3 +202,7 @@ Base `132acb9`, branch `codex/weapon-proxy04`. Produção somente do espadão. A
 ## Resultado — 15/10/2026
 
 Espadão Proxy 04 produzido e validado: cinco clips/196 quadros, três trajetórias distintas, 1.541 amostras da fonte reaberta e 66 amostras locais adicionais sem colisões reprovadas. Detector: 228 controles. Outras oito armas, gameplay e saves preservados. Prévia individual 1×/stepping em `client/public/art-review/weapon-proxy04/index.html`. Detalhes e evidências em `docs/WEAPON_PROXY_04_REVIEW.md`. Parar neste piloto; aprovação estética pendente.
+
+## Entrega e pendência operacional
+
+Produção enviada a main no commit `3f0bd3b57191daf5257f3300e2c78841648fcd85` e verificada pelo HEAD remoto e pelos hashes dos 17 binários. Limpeza bloqueada pela revisão automática (`blocked by policy`, sem motivo adicional): 539 arquivos / 20.808.032 bytes ainda locais; 0 bytes liberados. Não houve nova tentativa nem remoção de temporários históricos. Aprovação estética continua pendente; não iniciar outras famílias.

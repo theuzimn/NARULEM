@@ -1,0 +1,103 @@
+{
+  "productionCommit": "3f0bd3b57191daf5257f3300e2c78841648fcd85",
+  "verifiedRemoteMain": "3f0bd3b57191daf5257f3300e2c78841648fcd85",
+  "binaryFilesVerified": 17,
+  "files": [
+    {
+      "path": "art/weapons/proxy01/greatsword.blend",
+      "sha256": "81f04b30fdc785b618d817383a5404e9daa4a215b80566e7d47a425e774cd84a",
+      "bytes": 5510642
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy04/attack_01-poses.png",
+      "sha256": "477d1ecdc6612219ca0307d49bcd96c2f6585f42a7f12f6ff4615dca05513d4b",
+      "bytes": 154918
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy04/attack_01.gif",
+      "sha256": "fd289ac8749df4b2ec27b4236b9a257563953407df1e00d55d9390c13377dac6",
+      "bytes": 235127
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy04/attack_01.png",
+      "sha256": "01704e963a116a10283be7a799bcd3aa2120012a8ed682e9ce061fe7fa87f19f",
+      "bytes": 70754
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy04/attack_02-poses.png",
+      "sha256": "f672eda402fa49f95377ee8dfd3c2f0392a27401c9611c9c6e66d278f8a87c46",
+      "bytes": 151776
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy04/attack_02.gif",
+      "sha256": "8db846b27704c1d4b1cef501297807078c6e2aed319a7c9c75ef9c511991f3cf",
+      "bytes": 225194
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy04/attack_02.png",
+      "sha256": "3e319625f94d5b10abc03734d9c1999445af78c558f65f2121c54b5f7bbd3366",
+      "bytes": 70394
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy04/attack_03-poses.png",
+      "sha256": "cf166aa6866e03c9f9500d6279b91a8df60f01a7624fcc62334e1adcc53954fc",
+      "bytes": 168556
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy04/attack_03.gif",
+      "sha256": "6369cf572d6f5a4a789cc857ccbd62a7b87e252f083cdddc73897983198d9111",
+      "bytes": 262702
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy04/attack_03.png",
+      "sha256": "4020a4b82451eec88fe06e926d3485a9b7cf472a9e4d9a888dfe280129a39185",
+      "bytes": 77821
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy04/clearance-3d.png",
+      "sha256": "df520f40f5203c9acb879d4104b5d4378a6abf3b42784f56cda4c5694ea1ae73",
+      "bytes": 48103
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy04/defend_parry_test-poses.png",
+      "sha256": "2b376ca86d2790820f27c27d514fc93babfd05b658cb13fa297998e5f97fd4a6",
+      "bytes": 120390
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy04/defend_parry_test.gif",
+      "sha256": "a9c8b231d3af3e5ed9bfdf5a9b5e12484689be9a3c0fcf31c4d3944c60396481",
+      "bytes": 159885
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy04/defend_parry_test.png",
+      "sha256": "7b9d77fb907c416c8c50801ebd9cd329c673289d2d512936528b91373d886150",
+      "bytes": 55449
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy04/stance_idle-poses.png",
+      "sha256": "6545a9f51d381578ba3ed64dd1bd0b55507fcd4b2331f70f91b60bf04ba84549",
+      "bytes": 44166
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy04/stance_idle.gif",
+      "sha256": "d73cdbbe99ec4767a581ebc4e11a166dd0562ac598bb5fad06ced7888001712e",
+      "bytes": 52606
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy04/stance_idle.png",
+      "sha256": "5850bcabbe67f8555d7d7dd52acfadafd9b940def63de488c2cf94d9458e3005",
+      "bytes": 19687
+    }
+  ],
+  "pass": true,
+  "cleanup": {
+    "status": "BLOCKED",
+    "reason": "Automatic approval review: blocked by policy; no additional reason returned",
+    "deletionExecuted": false,
+    "filesRemaining": 539,
+    "bytesRemaining": 20808032,
+    "bytesFreed": 0,
+    "activePreviewLogsExcluded": 2,
+    "previousMissionsUntouched": true
+  }
+}

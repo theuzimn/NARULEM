@@ -8,7 +8,9 @@ Fonte editável `art/weapons/proxy01/greatsword.blend`; cinco atlas/196 quadros 
 
 Malhas/pesos, materiais, câmera, ossos de repouso e outras oito fontes preservados. Pranchas pixeladas e diagnóstico 3D inspecionados; Chromium percorreu 196 quadros e validou controles/1×/390 px sem erros JS. Gameplay, servidor, dano, stamina, hitboxes, combo, saves e catálogo intactos. [Revisão e evidências](WEAPON_PROXY_04_REVIEW.md), [missão arquivada](../tasks/archive/2026-10-15-codex-weapon-proxy04.md). **POLISH: parar no piloto e aguardar aprovação estética.**
 
-Branch de produção `codex/weapon-proxy04`, base `132acb9`. Envio remoto e limpeza aguardam confirmação operacional. As pendências antigas de limpeza 01/02/03 abaixo permanecem separadas e não foram repetidas.
+Branch de produção `codex/weapon-proxy04`, base `132acb9`; entrega integrada a `main` no commit `3f0bd3b57191daf5257f3300e2c78841648fcd85`. HEAD remoto e os hashes dos 17 binários conferidos após o push. Lane Codex IDLE.
+
+**Limpeza local BLOCKED:** revisão automática recusou a remoção antes de executar, com `blocked by policy`, sem motivo adicional. Restam **539 arquivos / 20.808.032 bytes**: temporários 439 / 20.521.042 bytes, logs 98 / 235.222 bytes e caches 2 / 51.768 bytes. Nenhuma limpeza realizada; 0 bytes liberados. Dois logs do preview ativo foram preservados fora dessa contagem. Não contornar a recusa. As pendências antigas 01/02/03 abaixo permanecem separadas e não foram repetidas.
 
 ## Weapon Proxy 03 — entregue; aprovação estética pendente; limpeza bloqueada (13/10/2026)
 

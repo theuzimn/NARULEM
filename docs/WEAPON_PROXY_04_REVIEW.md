@@ -65,4 +65,6 @@ Fonte oficial atualizada: SHA256 `81f04b30fdc785b618d817383a5404e9daa4a215b80566
 
 Evidências versionadas junto da galeria: `validation.json`, `source-preservation-audit.json`, `detector-validation.json`, `close-passes-validation.json`, `browser-validation.json` e `geometry-evidence.json`. O modelo ainda é o proxy segmentado/graybox; testes técnicos não aprovam estética. Parar neste piloto e aguardar avaliação do usuário.
 
-Envio remoto e limpeza local: pendentes de confirmação operacional.
+Entrega de produção confirmada em `main` e `codex/weapon-proxy04`, commit `3f0bd3b57191daf5257f3300e2c78841648fcd85`. HEAD remoto conferido após o push; 17 binários (fonte, atlas, GIFs, pranchas e diagnóstico) comparados byte a byte/SHA256 com os blobs de `origin/main`. `delivery-validation.json` registra o envio. Lane Codex IDLE, aguardando somente avaliação estética.
+
+**Limpeza local BLOCKED:** revisão automática recusou a remoção antes da execução com `blocked by policy`, sem motivo adicional. Nenhuma exclusão realizada: 0 bytes liberados. Permanecem 439 arquivos / 20.521.042 bytes em `test-results/weapon-proxy04`, 98 logs / 235.222 bytes e dois caches / 51.768 bytes: **539 arquivos / 20.808.032 bytes**. Os dois logs do Vite em uso foram excluídos da lista de limpeza. Alvos foram conferidos dentro do checkout, sem reparse points; não contornar a recusa. Pendências 01/02/03 continuam separadas. Fontes, prévia e saves preservados.

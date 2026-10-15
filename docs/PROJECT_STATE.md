@@ -1,8 +1,10 @@
 # Estado Atual do Narulem
 
-## Weapon Proxy 05 — BLOCKED por referência visual corrompida (15/10/2026)
+## Weapon Proxy 05 — READY; referência visual desbloqueada (15/10/2026)
 
-Missão atual de peso/inércia/articulação do espadão lida, incluindo direção corporal e estudo esportivo. O SVG obrigatório `docs/references/weapon_proxy05_motion_board.svg` foi aberto/renderizado antes da autoria, mas exibe imagem quebrada: há `[... ELLIPSIZATION ...]` no JPEG/base64 embutido, confirmado no remoto `faf8bfb`. A prancha precisa ser substituída por uma imagem completa e visualmente inspecionada antes de editar as animações. Task Codex permanece BLOCKED e aberta; nenhuma animação, malha, rig, export, outra família ou gameplay alterados nesta tentativa. A entrega Proxy 04 abaixo permanece preservada.
+O SVG corrompido foi removido. A referência oficial agora é `docs/references/weapon_proxy05_motion_board.png`, recebida como anexo do usuário, validada como PNG e aberta/inspecionada visualmente antes de qualquer edição das animações. A prancha válida contém oito painéis: ready stance, backswing/load, rising diagonal slash, heavy lateral sweep, descending finisher, follow-through/recovery, guarded stance e spinning heavy strike (variant). Mostra base baixa e ampla, carga na perna traseira, avanço/plantio, extensão dos braços, arcos distintos e absorção corporal no recovery. Os movimentos extras são vocabulário de referência, não expansão de escopo.
+
+Bloqueio removido; task Codex READY e Proxy 05 pode continuar. Escopo técnico inalterado: somente peso/inércia/articulação dos três ataques do espadão, preservando trajetórias, grips e clearance. Nenhuma animação, malha, rig, outra família ou gameplay alterados neste commit de desbloqueio. Proxy 04 preservado. PNG 1448×1086; SHA256: `695a91c238a72e62f03bf75dea0939e1aee787088fac6bd50014cfd367131d76`.
 
 ## Weapon Proxy 04 — espadão validado; aprovação estética pendente (15/10/2026)
 

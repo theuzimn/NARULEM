@@ -1,18 +1,10 @@
 # Codex — tarefa atual
 
-Status: **BLOCKED — referência visual obrigatória corrompida**
+Status: **READY**
 Owner: **CODEX**
 Lane: **VISUAL / WEAPON ANIMATION POLISH**
 
 # Missão: Weapon Proxy 05 — peso, inércia e articulação corporal do espadão
-
-## Bloqueio confirmado — 15/10/2026
-
-O SVG obrigatório foi aberto e renderizado no Chromium antes de qualquer autoria. O navegador exibiu uma imagem quebrada. A inspeção do arquivo encontrou o texto literal `[... ELLIPSIZATION ...]` dentro do JPEG/base64 embutido; a decodificação estrita falha. O conteúdo corrompido foi confirmado também em `origin/main` (`faf8bfb`), não apenas no checkout. Não é possível recuperar os bytes omitidos a partir desse SVG.
-
-É necessário substituir `docs/references/weapon_proxy05_motion_board.svg` por uma referência completa e renderizável, ou fornecer a prancha original em PNG/JPEG/SVG. Após a substituição, abrir e inspecionar visualmente a prancha e retomar esta mesma missão. As animações, malhas, rig, fontes e exports do Proxy 04 permanecem intactos. Espadão SHA256: `81f04b30fdc785b618d817383a5404e9daa4a215b80566e7d47a425e774cd84a`.
-
-Nenhuma animação Proxy 05 foi produzida ou aprovada. A leitura textual do estudo esportivo foi feita, mas não substitui a referência visual obrigatória. A tarefa permanece aberta; não arquivar como concluída nem avançar para outra família.
 
 ## Contexto
 
@@ -37,7 +29,7 @@ Esta missão continua SOMENTE no espadão. Não propagar para outras famílias e
 4. `docs/ART_PIPELINE.md`
 5. `docs/CHARACTER_ARTICULATION_DIRECTION.md`
 6. `docs/MOTION_REFERENCE_STUDY_2026_10_15.md`
-7. `docs/references/weapon_proxy05_motion_board.svg`
+7. `docs/references/weapon_proxy05_motion_board.png`
 8. `docs/WEAPON_PROXY_04_REVIEW.md`
 9. este arquivo
 
@@ -47,7 +39,7 @@ Não fazer varredura ampla do repositório.
 
 Antes de editar qualquer animação, **abra e inspecione visualmente**:
 
-`docs/references/weapon_proxy05_motion_board.svg`
+`docs/references/weapon_proxy05_motion_board.png`
 
 Não basta ler o arquivo como texto/base64. Renderize/abra a imagem para revisão visual.
 
@@ -265,7 +257,7 @@ Não usar VFX, shake, blur ou trails nesta prévia principal. Precisamos julgar 
 
 ## Critérios de aceitação
 
-- Codex confirma que abriu e inspecionou visualmente `docs/references/weapon_proxy05_motion_board.svg` antes da autoria;
+- Codex confirma que abriu e inspecionou visualmente `docs/references/weapon_proxy05_motion_board.png` antes da autoria;
 - espadão deixa de parecer leve/isopor/leque;
 - preparação comunica esforço e massa;
 - arco possui aceleração e desaceleração legíveis;

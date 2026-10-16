@@ -1,0 +1,289 @@
+(Transcrito por TurboScribe. Atualize para Ilimitado para remover esta mensagem.)
+
+Hi everyone, welcome to this full body action shot. My name is Alex and I'm using the Bakir character rig from Agora websites. I'm going to leave a link in the description to the rig.
+
+This video is all about body mechanics. How to set it up and take the scene to completion. There are two main principles of animation that we'll be using for this exercise.
+
+Posing and timing. We'll talk about those as we block out the scene. Another important principle that is underrated is staging.
+
+We'll look at staging now as we set up the scene together. Here's what we have going on in the scene. We have Bakir and we have two platforms.
+
+One that he's standing on and then this gap that he's going to jump over and then this landing area. So that's what's going on in the scene. Nice and simple.
+
+Bakir, this rig is a new rig to me so I'll be discovering it a little bit in this demonstration. Let's talk a little bit about staging now so we have a better idea what goes into it. To me there are three aspects of staging.
+
+The first and the most common one is the relationship of objects to each other. So in this case this character in relationship to this platform in relationship to this other platform in the gap. Really it's your character in relationship to the set and the main elements in that set.
+
+The other two aspects of staging that I've come to group all under staging is framing. Once we have the character in the right spot and we understand what the action is going to be is we have to start to think about the different cameras we're going to place. Is it one camera, two cameras, five cameras and are the cameras stationary or moving.
+
+We start to build a little blueprint in our mind of what the scene could be. So in this scene I'm going to have Bakir antic back, take a big step forward, jump over this gap and roll. And I'm thinking two shots is what I need to tell the story.
+
+The first shot is going to be a full body, something where we can show off our action. He's going to exit screen. I might even pull the camera back a little bit.
+
+See the character or I might even make it three shots. Just show the over the shoulder, show what's happening as an establishing shot. Cut to the front full body so we can see our action.
+
+I'll leave a little gap here so we understand he's jumping over. And then the third shot I'm thinking is nice on the other platform already. See the finishing of the action jumping through there, landing, rolling and ending up in a very nice close up in the camera and then taking off.
+
+Maybe three shots is what we'll do for this scene together. So we talked about two aspects of staging, the relationship of objects to each other, the framing and the last aspect that I put under staging is composition. Once I've decided what the framing is and what I want to show and not show the viewer, I work within that framing now and compose different elements of the picture to direct the viewer's eye or to make things more clear.
+
+So composition to me also lands under the principle of staging. Let's start blocking out our scene. Before I do note that I'm in the animation workspace.
+
+I find that very useful. I have my three windows, this left panel, this right one and in the graph editor. Once you're in the animation workspace, if you don't see the graph editor, you can either control tab to swap between the dope sheet and the graph editor or you can come to this corner and go graph editor.
+
+The timeline typically is like this. So I just pull it up. I'm not going to use the properties for now.
+
+So I'm just going to pull that this way in the right panel here. What I like to do is just turn these things off. So I'm only focusing on the picture itself.
+
+And then on the left side, I'll turn everything on so I can work with my rig. I'm going to select the rig control tab takes me to pose mode, a to select all and I'm going to frame for it. I've started with a very simple pose for character and basically is just looking across the gap.
+
+Like I said before, I think the best framing first shot is just the silver the shoulder, something simple that allows everyone to understand what the what the scenes about. And it's about this character overlooking this gap. So I'm just going to go ahead and set that first camera, then work on the next camera and start blocking the scene.
+
+So actually, yeah, let's go out of pose mode. I'm going to go shift a and let's create a camera, camera, camera over here in this window, I'm going to hit zero on a numpad. And that takes us into this camera view, I'm just going to frame in a little bit, I'm going to make my framing window larger, I'm going to hit n this property under view, camera to view, I'm going to click that on.
+
+Now what I can do is frame out of this window. That's very powerful, pull this properties a little bit, I have my camera selected. And under viewport display, this passport out, I'm going to just go point nine nine.
+
+This allows us to focus in on our framing, yet still see elements of the set outside this framing area. What I like about framing in this window, so I can select any object here, or even here, you just, I just don't see it. But you can see I still select it, then I can hit F to frame for it takes you right there nice and quick.
+
+For this first framing, all I'm thinking is screen direction and just trying to show things as clearly as possible. So screen direction is this character standing, and I'm on the right side of this character. So when I cut, I'll still be on the right side of this character, this character is always going to be looking screen left to right, doesn't matter if I'm in front or behind him, this character is always looking in that one screen direction.
+
+So I'll maintain that throughout. Okay, something like this, I can always change it after. Cool.
+
+I like that the character is in this nice negative space here. And I'm leaving a nice gap here. For screen direction, I'm just going to go back to n turn off this camera to view.
+
+So now I can't accidentally bump it, I can always go back with zero on the numpad. And here's that camera, I'm going to select it, I'm going to go to frame one. And I'm just thinking now how long the shot should be, and probably about a second, maybe a second and a bit.
+
+So seconds 24 frames. So let me give it a second and a third. So I'm going to go to frame 32.
+
+And I think that's a good amount of time. So I'm just going to hit I and that sets a key. You saw that when I hit I don't get that menu.
+
+And how that happens is if I go over here, I have to be in object mode to do that, go to object, animation, and change the key set. Once I do that, I can pick what I want. And I leave it at location rotation.
+
+And every time I hit I, it's always going to key those two things. So I select my camera, I hit I sets a key frame there, I'm also going to just key my my focal length, I'm actually going to widen it out a little bit 35. And by widening my lens, all I'm doing is making that gap feel wider just with affecting that focal length, I'm going to have a little bit of a crane up move just to add a little bit of parallax parallax just helps to find different depths.
+
+So I'm going to hit n one more time, just come out of this framing window. Let's say I to update that location rotation. Perfect.
+
+Let's come over to our next frame frame 33. And let's already frame for the next shot. So I'm going to select that character, hit F. And I'm going to frame for that character.
+
+Nice hero upshot. I do want to see the foot plants. So I'm not going to be underneath that platform.
+
+So I can't see anything. I like seeing a little bit of the gap there. And what this character is, I'm going to over the cut, I'm going to move this character a little bit more screen left.
+
+So I have more, more distance to play with here. I'm leaving enough gap here. So we can show that jump out of frame, I'm going to hit n one more time get out of this camera view.
+
+So again, now I can't bump the camera, select the camera, and you can select the camera from the view or from your outliner here. Cool. Hit I to insert a key.
+
+You saw that update here. And let's adjust our end framing for now. I'll just make it 60 frames.
+
+And without having laid a key on our character, or at least any animation, let's see if the story is communicating. So we have that first shot, we have the second shot. Cool.
+
+So I like it. I think what I'll do is I'll actually frame a little tighter on this first shot there. So then when we come to the second shot, it's a little wider, the contrast is greater.
+
+So that's the only change I'll make. I'm going to select the camera, I'm just going to actually increase that focal length a little bit, not much, just cutting off the body a little bit. Awesome.
+
+And let's go ahead and add a little bit of a camera move. And then we can start blocking our character. I to insert a key coming over here, frame 32.
+
+And I'm just going to pull it up just a little bit, insert a key. And I'm also going to pan down while I crane up just a little bit. Insert a key, I might go back to the beginning and also just pushing closer to our character.
+
+So what that camera move is doing is not only craning up and panning down, but I'm also pulling out. Adding more than one direction on a camera move can help with depth. So that's what I'm doing there by pulling that camera back as well.
+
+With the camera selected, I'm going to hit A, select my keyframes, period numpad, just frame for it. A to select all my keyframes in here. And I'm going to go V and make that vector, make that linear.
+
+So let's go ahead and watch that now. Cool. So we see the gap a little more.
+
+And I could probably use another eight frames, just so the shot doesn't cut too quickly. But I'll leave it for now. Let's start blocking our character.
+
+I'm going to select the rig, control tab. I'm in pose mode now. A to select all.
+
+So when we cut to a new shot, typically you want to give about eight frames, one third of a second, just so the viewer has enough time to gather new information. And then we can start presenting additional information on top of that. So we cut to this new shot on frame 33 here.
+
+I'm going to give six to eight frames of nothing. There might be a little camera drift or whatever, but in terms of movement on the character, I'm going to give a little pause and then start my animation. Okay, so I'm going to start maybe on frame 39.
+
+I'm going to lay a key there. I to insert a key. Okay, I've selected the character's Rudolph.
+
+I'm just going to pull him back a little and maybe a little more screen left. Really giving myself more screen real estate to play with. I might have a little bit of a camera pull out, maybe a pan as the action happens.
+
+I'm not sure yet. But just giving myself enough distance here that I can imagine a little antic back, kind of a big little leap forward, a big anticipation here, and then that stretch forward. Insert a key and let's start posing.
+
+So I'm going to go to frame 39. Insert a key again. So all this is is frame 33 is a keyframe.
+
+It's just a physical change in location from the move on or on the move on. And now this is a hold. And now I'm going to start that anticipation.
+
+So I'm on frame 39. Typically, a move is either six frames, eight frames, 10 frames, 12 frames, I keep my key frames evenly spaced. So for this antic, let's go eight frames here.
+
+Insert a key. And I'm going to start to affect this pose. And really what the pose changes, he's standing here observing, and he's just going to come back a little bit, building, building that tension.
+
+So then we can go in the direction we want. So let's do that together. I'm going to pull this leg back.
+
+And we're just going to start posing that idea. And at the beginning, I think moving quickly, just to see if your idea is working is better. So I'm not going to spend too much time on each pose.
+
+And then I'm going to see how it plays together. And then I'm going to go back, refine the pose, and then refine the timing and everything else. So here's that antic back, nice and simple for now.
+
+I'm going to spend more time on the second pose here. But let's keep going. Let's keep going and seeing if our idea is working.
+
+So we're going from one idea, one pose, I like to call my poses typically ideas, or even my framings ideas, because what I'm doing when I'm saying an idea is I'm communicating something to the audience. This pose, this framing is an idea. By moving my pose, by changing the pose, I'm inserting a new idea.
+
+And I find that when you're creating shots from scratch, or even if you're following storyboards or anything, what you're doing is you're communicating an idea. And typically a shot has one idea. In this case, this shot, the only purpose of this shot is to have that character jump out of frame.
+
+That's the idea. That's the point of the shot. And the more information I put into the shot, I have to make sure that it's communicating that one idea.
+
+This character is jumping out of this shot. And then this idea within the greater span of the shot is an anticipation. Am I selling the idea that this body, this character is trying to build some tension to go the other way? So that's why I call, to me, everything is an idea.
+
+This pose change. Am I communicating the right idea? So you'll see me go back and forth between those two words, posing idea, framing idea. I'm going to insert a key.
+
+So I'm going from one pose to another, one idea to another. And then I need a hold, need a little bit of a hold. And in that time, we're going to have a settle.
+
+This hold just allows the viewer to see your idea, your posing, so we can read it. And all this is is six frames right here. And then we're going to go into another movement, another idea.
+
+Okay. So and then you can see once I refine the pose, I'm just going to copy it to the other one. And then I'm going to work on my breakdown keys, then the settle into this last key here.
+
+We have the beginnings of an anticipation. Now we got to start going forward. Now what I'm doing is I'm going to go, I'm going to switch up my workflow a little bit and work straight ahead.
+
+So here over these two keyframes, I was just going pose to pose one idea to another. Now I'm still doing that one idea to another, but I'm working straight ahead, it's going to be easier to get that character into that squash and out. So let's do that together and see what that looks like.
+
+I'm on frame 53. I'm going to go to frame 61, eight frames, and start moving my character forward. He's going to take a little bit of a step forward here, and I'm going to be nice and rough.
+
+Again, it's more is everything working together. And when I when I pose things, definitely the COG usually is the control that's working the hardest. And even on a small move, I'll move the COG, because you can see when I move the COG, it moves everything in the body.
+
+So even on a small pose change, I'll move the COG a little bit, that ensures every part of the body has a bit of movement, then I can focus in on other parts of the body that need attention for that pose change. But the COG always has a little bit of movement, at least. Okay, we have this antic, he's holding, he's going to come forward.
+
+And already that forward movement, I want to come a bit lower, just by scrubbing, I can see the path. So I'm just going to come forward, more back and down. He's building a little bit of antic, even again.
+
+And now I'm going to go four frames, insert a key. I'm going to be very rough at this stage. He pushes off that leg, something like this.
+
+This leg is now going to come off. Come on. And I'm just being very rough about my blocking.
+
+You can see how strange it might even look. Insert a key on everything. I insert a key on everything all the time.
+
+Well, not all the time. But when I'm blocking, I'll select everything, insert a key. Okay, let's go four more frames.
+
+A to select all. Another nice reason for just kind of the straight ahead is I find it a little more organic as well. Working rough and straight ahead to build some action sometimes.
+
+Okay, let's again pull that COG. And now he's going to start to contact its other main jumping off spot. I'm thinking about my posing.
+
+I'm also thinking about spacing, but in a rough way. Spacing is just the distance between the controls or the different body parts over time. The nice thing about working rough is you haven't committed much time.
+
+So if it's not something that's working for you, you don't feel like you've sunk an hour into your work or two hours. And then the idea of redoing it is harder to swallow. So working rough and maybe spending eight minutes, 10 minutes blocking out a whole action, seeing if it has, if it's valid, is a better use of your time.
+
+Oh, come on. Come on. Cool.
+
+By now, these arms are going to start to swing back. And you can see even though I'm laying keys pretty close to each other, once I go back in, if one of the keys, this middle one isn't working for my arms, I can delete those and rework the arc. So that's why I'm not too precious.
+
+But here I can already tell that the arms are going to start to swing back in preparation for that final anticipation. Four more frames. 73.
+
+And this is my main contact pose now. This leg is going to go on the ground. So what I'm going to do is Alt-R, reset the rotation and Alt-G.
+
+Just so it's on the ground. And I'll slide it forward. Cool.
+
+I'm going to get this leg close to the platform or the edge of the platform. This is going to be the leg that's really going to push off at the end. I'm going to Alt-R.
+
+I like to reset values quite a bit sometimes, especially over bigger pose changes. And thinking about it now, maybe the opposite leg would have been nice. So his back leg, his left leg to be forward, right leg to be back, just so we get a better silhouette from this angle.
+
+But all that tells me is maybe I'll change the camera. I'm not going to go ahead and change the pose. It's easier to change the camera.
+
+I've committed to my pose for now, because I don't want to go back. But you can see from this angle, this leg is blocking the back leg. By orbiting the camera even a little bit, we get that silhouette.
+
+So that's an easy fix there. But I'm aware of it just even at this stage, looking at it from this camera angle. And now I'm going to spend a little more time on this pose.
+
+This pose is important. Nice and rough. I'm going to move this leg.
+
+I'm not worried about that it might slip from the other one, because I'll affect that other keyframe. But yeah, this frame really is important. So let's take a look here.
+
+I want a nice C curve. That's the goal here, a C curve. So when I go into that next pose, it's a nice straight pose.
+
+And that contrast is going to look good. And then we just play with the timing. Once we have two nice poses to work with, I'm going to select the camera, hit F. And even maybe coming more forward on the line is nice.
+
+Already that that looks better. So I'm going to do that. I was thinking I'd do more profile and profile could be cool.
+
+Yeah, profile could be actually really cool. Because we're going to see that action more clearly. Nice profile angle.
+
+And then when we cut to the third one, we can be more on the line. And that'll be a nice change. Instead of being on the line here, although I like that, jumping out, and essentially just pulling back.
+
+Yeah, let's keep it profile for now. This gap is definitely exaggerated just by seeing this empty space. So I like that better.
+
+Okay, let's do that. What we've done up to this point is we've added two cameras. And we're starting to block the character's action.
+
+And just even at this stage, I feel like this toy is going to work the idea the block and the physicality is going to work. So without even committing now to the third shot, I have an idea what the third shot is going to be what the action is going to look like. But I'm going to just refine the blocking of this action first and then the jump out before I move to the third shot.
+
+So I have everything selected a to select all insert a key and let's refine the pose. And I have this pose here. It's the same.
+
+It's just a hold just going to come over one frame, insert a key. What I'm going to do now with these two keys is I'm going to refine one of them refine the pose and improve it any which way mainly for clarity. Is it selling whatever idea I want to sell? In this case, him just looking at the gap, and hopefully looking a little heroic.
+
+So I'm going to work on that idea, refine the pose, and then I'm going to flip back and forth between these two ideas, these two poses. And if this pose is better, I'll keep this one, delete this one, or just replace it. So pull him forward a little bit.
+
+And I really like that. And this gap can increase a little bit. And maybe what I'll even do is have the back foot more on its toes, like he's really looking at how big that gap is.
+
+Cool. I'm going to select my spine controls here. So I already added some values there.
+
+I'm going to just pull that chest back a little bit. Awesome. And then the head as well.
+
+Just going to have it. Do I want to look down? And don't be afraid to translate controls as well. Just because our bones can't physically translate, they can pivot, they can rotate.
+
+But don't be afraid, especially for shoulders, when you need to, especially the back shoulder that's not viewed from that camera angle, you can really pull that shoulder back, rotate it. So then you get that nice silhouette from that angle on certain parts of the body. So hopefully your character rig is able to translate.
+
+This is all I'm doing is refining the idea. So I've done the blocking pass. I now know it's working.
+
+Now I'm going to clean up the poses. So I might speed through this part, you can just see the time lapse essentially. But all I'm doing is refining the poses at this point, cleaning up those ideas.
+
+Cool. So I've just cleaned up my, my pose a little bit. And here's what I'm going to do.
+
+Use my arrow key. And you can see just going back and forth between those two poses. And already one is stronger.
+
+This was my original. This is the updated one. It's stronger because it's more clear.
+
+Okay. So I'm selecting A, inserting a key on all. And all I'm doing now is copying that key, Ctrl C, Ctrl V. And again, now I can refine it even more.
+
+So you can see how long posing can take. But when you block it, I think in the way that I was doing at the beginning, is I spent five minutes on about six, seven, eight poses, something like that. Are they working together? So I'm going to leave that pose where it is.
+
+I'm not going to spend more time on that now. Okay, so let's also paste it to this keyframe here. And I'll delete this one now, just like I did over here.
+
+All I'm going to do now is go to this pose, copy this pose, paste this pose, and I will find it just like I did for here. So again, a bit of a time lapse here. Alright, so I refined this anticipation pose.
+
+And here's what it looks like. So it's a little cleaner than before. And that's the whole idea.
+
+The idea is working. Now can we make it stronger? So here's what that looks like. Just flipping between them.
+
+If you hit up and down on your arrows, you go from keyframe to keyframe. If you go left and right, you just go frame by frame. So the next pose I'm going to work on is that final anticipation.
+
+This one is really important. This one I really want to exaggerate. And then I'll refine these little ones as I go.
+
+Like I said, these other ones aren't important. These poses, I refine the silhouettes and everything. But it's the movement, it's the arc, it's the timing, that's more important about these poses here as we move through the movement.
+
+But the pose that we land on, that's the one we're going to refine. Let's do this one together. I'm going to hit A, select all, insert a key just to make sure.
+
+And I go over one frame. And all I'm doing is copying that pose. Now I have something, even if I ever mess this pose up, basically, I save a copy.
+
+But if I improve the pose, then I replace it. Okay, so you can just have a look at the action that hands are by the side, he's looking over, I'm leaning back, hands are forward. And by the time I come in over here, I really want the hands up in this negative space.
+
+I want those hands looking like they're just about to swing forward and really help propel him forward. So I know I want that look. I want a stronger shape, visually in the legs.
+
+And I really want that curve in the back and the spine. And then as for the head, I'm going to have it looking straightforward. That's where he's jumping.
+
+And maybe even the tail, the tail, I'll leave for a second pass after I'm done with everything. But I can even imagine the tail maybe curling up somehow. And also looking like it's holding tension.
+
+When you have an idea in your head. Like I said, this one, I know I want the hands here. I'm not sure quite how I'm going to do it.
+
+But they have to be there, because I think it's going to be stronger. So don't be shy about it. And just do it.
+
+Just be like, boop, just pose it in those ideas. And while you're doing it, you're thinking about, okay, I'm crashing, I'm doing this, how am I getting in that shape. But the idea is more important than right now, how it's hooking up.
+
+You're thinking about how it's hooking up. So you don't get any gimbal lock or any weird rotations. You're thinking about that.
+
+But like I said, the idea is more important than not doing it. So you can see how aggressive I'm being with the shoulders. And at this distance and the cloth material, the fabric, you just don't see that tearing.
+
+So that's why I'm not shy about it. Okay. And I'm probably going to move those papers out of the way.
+
+This hand's too high. I can see it being in this area. That shoulder really plays such an important part in having that hand in the screen space that I wanted.
+
+Cool. I'm getting where I want to. So that's better.
+
+Right now, leave it for now. I'm going to think about that spine as well. So I work on one spot, get it to roughly where I want.
+
+And I work on different aspects of the body that to me are important. And I kind of refine them all at once instead of focusing in this case on the one arm. And then what if I make changes to the spine or the legs, all of a sudden that one arm I spent maybe 10 minutes on isn't working with the rest of the body.
+
+So I move something in the direction it needs to. And I refine other key areas of the body so that it's all working together. So I really want a nice C curve.
+
+And then I like how low he is to the ground. This hip control plays a big role. So you can see if I rotate it here, it kind of breaks that C, that shape.
+
+So I know I'm going to roll it down this way. And I feel like it also has to come back out.
+
+(Este arquivo tem mais de 30 minutos. Atualize para Ilimitado em https://turboscribe.ai/pt/ para transcrever arquivos de até 10 horas.)

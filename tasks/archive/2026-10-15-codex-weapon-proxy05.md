@@ -4,7 +4,7 @@
 
 Fonte editável: `art/weapons/proxy01/greatsword.blend`, SHA256 `f813b12135a757a2e9786fe6a171c7cccde8833961f2ac2fad29960c02f9ef96`. Prévia pixelada04/05 em `client/public/art-review/weapon-proxy05/index.html`: 228 quadros, 1×/0,5×, pausa/stepping/pranchas/curvas. Fonte reaberta: 1.797 amostras, mais 66 nas passagens próximas, sem colisões reprovadas. Amplitude preservada em 401 fases equivalentes; guarda/defesa e outras oito armas preservadas. Browser offline/HTTP e 390 px passaram; pranchas/capturas/diagnóstico 3D inspecionados.
 
-Detalhes, limites e reprodução: `docs/WEAPON_PROXY_05_REVIEW.md`. Amostragem não é prova matemática contínua, e testes não aprovam estética. Parar no piloto e aguardar feedback; nenhuma propagação ou passe de VFX. Temporários05 serão limpos após confirmação do envio; pendências antigas de limpeza não foram repetidas.
+Detalhes, limites e reprodução: `docs/WEAPON_PROXY_05_REVIEW.md`. Amostragem não é prova matemática contínua, e testes não aprovam estética. Parar no piloto e aguardar feedback; nenhuma propagação ou passe de VFX. A tentativa de limpeza dos temporários05 foi bloqueada; registro no fechamento abaixo. Pendências antigas não foram repetidas.
 
 ---
 
@@ -317,3 +317,7 @@ Parar quando o espadão Proxy 05 estiver renderizado/pixelado, os três ataques 
 6. influência visual da prancha e do estudo esportivo sem cópia literal.
 
 Mostrar a prévia e aguardar aprovação estética do usuário antes de qualquer propagação ou passe de efeitos.
+
+**Fechamento remoto — 16/10/2026:** produção enviada a `main` e `codex/weapon-proxy05`, commit `864554ea46c49a274eef2a8b5e5e4e1cd92a9f07`. HEAD remoto e conteúdo dos 40 arquivos conferidos, incluindo 18 binários e a referência PNG; SVG corrompido ausente. `delivery-validation.json` registra hashes e verificação. Lane Codex IDLE, aguardando aprovação estética.
+
+**Limpeza local BLOCKED:** revisão automática recusou a exclusão antes da execução com `blocked by policy`, sem motivo adicional. Nenhum arquivo removido; **0 bytes liberados**. Permanecem 303 arquivos / 42.686.979 bytes em `test-results/weapon-proxy05`, nove logs / 71.741 bytes e um cache / 35.259 bytes: **313 arquivos / 42.793.979 bytes**. Levantamento somente leitura confirmou pasta dentro do checkout e zero reparse points. Não contornar a recusa. Preview, fontes e saves preservados; pendências antigas 01/02/03/04 não foram repetidas.

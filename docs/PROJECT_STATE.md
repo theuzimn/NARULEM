@@ -8,7 +8,9 @@ Somente os três ataques do espadão foram reautorados: carga sustentada, aceler
 
 Fonte reaberta passou em 1.797 amostras a 1/8 de quadro, mais 66 a 1/64 nas passagens próximas, sem colisões reprovadas. Mesmos 21 volumes/204 pares e costuras anatômicas locais do04; não é prova matemática contínua. Malhas, rig de 30 ossos, materiais, câmera, guarda/defesa e outras oito fontes preservados. Nenhuma mudança de gameplay, servidor, dano, stamina, hitboxes, combo, saves ou catálogo. Sem VFX ou propagação.
 
-Pranchas pixeladas e diagnóstico 3D inspecionados; navegador validou196 quadros do04 + 228 quadros do05, controles,1×/0,5×, hashes e 390 px sem erros JS/overflow. [Revisão e reprodução](WEAPON_PROXY_05_REVIEW.md). **POLISH, aguardando aprovação estética; parar no piloto.** Limpeza dos temporários05 somente após envio e conferência no GitHub. Pendências antigas de limpeza01/02/03/04 não foram repetidas.
+Pranchas pixeladas e diagnóstico 3D inspecionados; navegador validou196 quadros do04 + 228 quadros do05, controles,1×/0,5×, hashes e 390 px sem erros JS/overflow. [Revisão e reprodução](WEAPON_PROXY_05_REVIEW.md). **POLISH, aguardando aprovação estética; parar no piloto.** Entrega confirmada em `main` e `codex/weapon-proxy05`, commit `864554e`; 40 arquivos (18 binários) conferidos com o remoto. Lane Codex IDLE.
+
+**Fechamento 16/10 — limpeza local BLOCKED:** revisão automática recusou a exclusão antes de executar (`blocked by policy`, sem motivo adicional). Nenhum arquivo removido, 0 bytes liberados. Restam 313 arquivos / 42.793.979 bytes entre temporários05, nove logs e um cache. Caminho conferido dentro do checkout, sem reparse points; não contornar a recusa. Preview/fontes/saves preservados. Pendências antigas 01/02/03/04 não foram repetidas.
 
 ## Weapon Proxy 04 — espadão validado; aprovação estética pendente (15/10/2026)
 

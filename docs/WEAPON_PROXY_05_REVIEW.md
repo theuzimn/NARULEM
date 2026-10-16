@@ -59,3 +59,7 @@ node tools/character_pipeline/check_weapon_proxy05.mjs
 ```
 
 Para preservar edição manual, usar `--export-only --render` no lugar de `--bake --render`. Temporários da missão em `test-results/weapon-proxy05`; nenhuma operação usa saves. Outras oito famílias, servidor, gameplay, dano, stamina, hitboxes e combo permanecem fora do escopo. Parar após apresentar o piloto; aprovação estética continua sendo do usuário.
+
+**Fechamento remoto — 16/10/2026:** produção enviada a `main` e `codex/weapon-proxy05`, commit `864554ea46c49a274eef2a8b5e5e4e1cd92a9f07`. HEAD remoto e conteúdo dos 40 arquivos conferidos, incluindo 18 binários e a referência PNG; SVG corrompido ausente. `delivery-validation.json` registra hashes e verificação. Lane Codex IDLE, aguardando aprovação estética.
+
+**Limpeza local BLOCKED:** revisão automática recusou a exclusão antes da execução com `blocked by policy`, sem motivo adicional. Nenhum arquivo removido; **0 bytes liberados**. Permanecem 303 arquivos / 42.686.979 bytes em `test-results/weapon-proxy05`, nove logs / 71.741 bytes e um cache / 35.259 bytes: **313 arquivos / 42.793.979 bytes**. Levantamento somente leitura confirmou pasta dentro do checkout e zero reparse points. Não contornar a recusa. Preview, fontes e saves preservados; pendências antigas 01/02/03/04 não foram repetidas.

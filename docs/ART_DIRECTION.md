@@ -51,6 +51,23 @@ Meta visual:
 - silhueta marcante;
 - integração de shading/outline/iluminação com o cenário.
 
+### Base corporal 3D canônica — direção aprovada em 16/10/2026
+
+O personagem base **não deve ser chibi** e não deve ser modelado como uma coleção aparente de cilindros, esferas e blocos simples. A base 3D pode ter proporção humana estilizada completa e permanecer grande/legível durante a autoria; o tamanho percebido no jogo será resolvido por câmera, escala de render e sprite, não achatando a anatomia do modelo.
+
+Direção formal:
+- proporções humanas estilizadas completas, sem cabeça excessivamente grande;
+- volumes corporais definidos por **planos e formas facetadas suaves**, com leitura clara de tórax, cintura, pelve, ombros, braços, antebraços, coxas e pernas;
+- aparência semi-realista estilizada, mais próxima de concept art/3D cinematográfico do que de manequim geométrico;
+- superfícies podem ser simplificadas e angulares para sobreviver à redução para pixel, mas não devem parecer primitivas de modelagem expostas;
+- silhueta deve continuar limpa em frente, 3/4, lado e costas;
+- articulações precisam ter volume suficiente para animar sem parecer tubos conectados;
+- corpo masculino e feminino podem compartilhar o mesmo princípio de construção, mantendo diferenças de silhueta e proporção de forma neutra e funcional;
+- cabelo, rosto, roupa e equipamentos são camadas posteriores; primeiro validar o corpo-base e a leitura no tamanho real do jogo;
+- a redução para o sprite final deve preservar a sensação de personagem completo, apenas menor em tela.
+
+A referência visual aprovada pelo usuário é o tipo de modelagem facetada/planar estilizada visto em personagens 3D de animação cinematográfica. Referências externas servem apenas para princípio de forma e acabamento; o modelo final do Narulem deve ser original.
+
 ## Animação
 
 Qualidade > quantidade.

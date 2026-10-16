@@ -4,121 +4,176 @@ Status: **READY**
 Owner: **CODEX**
 Lane: **VISUAL / WEAPON ANIMATION POLISH**
 
-# Missão: Weapon Proxy 05b — parry instantâneo + calibrar peso dos ataques 01/02
+# Missão: Weapon Proxy 05c — parry instantâneo + primeiro passe pose-to-pose dos três ataques
 
 ## Contexto confirmado
 
-O Proxy 05 foi renderizado e validado tecnicamente. O usuário avaliou a prévia e deu feedback estético claro:
+O Proxy 05 foi renderizado e validado tecnicamente, mas a avaliação estética mostrou um limite do método atual:
 
-- `attack_03` foi o primeiro golpe que comunicou uma melhora grande de peso: preparação alta sustentada por ~1–1,5 s, seguida de descarga rápida/forte e impacto legível. **Preservar esse ataque como referência positiva.** Não reautorá-lo nesta missão salvo necessidade mínima de comparação/empacotamento.
-- `attack_01` e `attack_02` ainda parecem um objeto leve/isopor sendo balançado de forma reta. O problema não é simplesmente falta de lentidão; falta contraste entre carga, aceleração, descarga e absorção corporal.
-- a animação visual de parry/defesa está lenta demais: hoje parece gastar ~1–2 s levantando a espada. Para parry isso está errado. A resposta deve parecer praticamente instantânea, com a lâmina chegando à frente do corpo muito cedo.
+- `attack_03` chegou mais perto do objetivo porque tem carga perceptível e uma descarga mais forte, porém o usuário avalia que ele chegou a aproximadamente **45%** do resultado desejado; a fase ativa ainda está lenta demais e a espada não ganha velocidade suficiente para parecer um golpe de verdade;
+- `attack_01` e `attack_02` continuam parecendo um objeto leve/isopor balançado com interpolação uniforme;
+- o parry/defesa visual continua lento demais e precisa chegar à guarda quase instantaneamente;
+- o usuário decidiu adotar uma estratégia permanente híbrida: movimentos básicos continuam no pipeline atual; **ataques terrestres e aéreos devem receber acabamento pose-to-pose/quadro por quadro por família de arma**.
 
-Base atual: `docs/WEAPON_PROXY_05_REVIEW.md` e `client/public/art-review/weapon-proxy05/index.html`.
+Leia também `docs/ANIMATION_PRODUCTION_STRATEGY.md` e trate-a como regra ativa.
+
+Base atual:
+
+- `docs/WEAPON_PROXY_05_REVIEW.md`
+- `client/public/art-review/weapon-proxy05/index.html`
+- `docs/ANIMATION_PRODUCTION_STRATEGY.md`
 
 ## Objetivo
 
-Fazer uma micro-iteração somente no espadão:
+Fazer a primeira aplicação real da nova estratégia no espadão:
 
-1. regravar/refinar a animação visual de parry/defesa para resposta imediata;
-2. recalibrar `attack_01` e `attack_02` usando os princípios de timing que funcionaram em `attack_03`;
-3. preservar `attack_03` como benchmark positivo;
+1. tornar o parry visual praticamente instantâneo;
+2. reautorizar `attack_01`, `attack_02` e a fase ativa de `attack_03` com controle pose-to-pose/quadro por quadro;
+3. preservar a ideia positiva do `attack_03` — carga alta + descarga — mas **não preservar seu timing atual como intocável**;
 4. manter gameplay, hitboxes e regras lógicas intocados.
 
-## Parry / defesa — regra principal
+## Regra de autoria para os ataques
 
-O parry não deve ter wind-up longo.
+Não usar a interpolação automática como acabamento final da fase ativa.
 
-Direção visual:
+O Blender/rig continua sendo usado para anatomia, grip, trajetória, clearance e blocagem, mas o movimento final deve ser construído e julgado como sequência de poses fortes.
 
-- no input visual, a espada deve **snapar** para a posição defensiva à frente do personagem;
-- pouca ou nenhuma antecipação: 0–2 quadros de preparação, se necessária para não parecer erro de pose;
-- alvo preferido em 24 FPS: atingir a pose defensiva principal em aproximadamente **3–6 quadros (0,125–0,25 s)**;
-- limite duro: **até 12 quadros / 0,5 s** para a espada já estar claramente à frente e pronta visualmente;
-- depois da chegada rápida pode existir settle/hold/recovery curto, mas a proteção visual não pode depender desse tempo posterior;
-- evitar arco bonito porém lento, pose teatral ou preparação de ataque antes do bloqueio;
-- a sensação desejada é quase de “teleporte controlado” da arma para a guarda, sem literalmente quebrar rig/clearance.
+Estrutura desejada:
 
-### Pose-alvo visual enviada pelo usuário
+```text
+LOAD / ANTICIPAÇÃO
+→ HOLD quando fizer sentido
+→ RELEASE
+→ poucas poses fortes na fase ativa
+→ IMPACT / OVERSHOOT
+→ FOLLOW-THROUGH
+→ RECOVERY
+```
 
-A referência visual mais recente do usuário define melhor a intenção do parry:
-
-- personagem firme, levemente abaixado e com base aberta;
-- espadão **já atravessado na frente do tronco**, em diagonal ascendente;
-- mãos próximas da linha central do corpo, sem o cabo ficar jogado muito para trás;
-- lâmina cobrindo visualmente peito/ombro e criando uma barreira imediata;
-- cotovelos flexionados para absorção, não braços totalmente estendidos;
-- tronco compacto e preparado para receber impacto;
-- sem grande arco preparatório antes de chegar nessa guarda;
-- a leitura no primeiro instante deve ser claramente “defesa/parry”, não “começo de ataque”.
-
-Não copiar detalhes cosméticos/personagem da imagem; usar somente composição corporal, orientação da lâmina e leitura defensiva.
-
-IMPORTANTE: isto é **somente animação/apresentação**. Não alterar janela lógica de parry, perfect parry, cooldown, stamina, hitbox, servidor ou regras de combate. Se o clip visual estiver acoplado a timing lógico que impeça a mudança, registrar `BLOCKER` para a lane Sol em vez de mudar gameplay.
-
-## Ataque 03 = benchmark positivo
-
-Usar `attack_03` do Proxy 05 como exemplo interno do que o usuário aprovou em princípio:
-
-- preparação perceptível;
-- energia acumulada antes da fase ativa;
-- forte diferença de velocidade entre preparação e descarga;
-- aceleração tardia;
-- sensação de o corpo inteiro liberar a energia;
-- impacto com consequência corporal;
-- follow-through/recovery que absorve a massa.
-
-Não copiar a trajetória espacial do ataque 03 para os outros. Copiar apenas a **gramática temporal e corporal**.
-
-## Ataque 01 e ataque 02 — correção
-
-Ambos ainda parecem “isopor reto”. Corrigir sem mascarar o problema reduzindo playback global.
+Para este piloto, começar testando **3–4 poses/quadros principais na fase explosiva do corte** de cada ataque. Isto não é um limite absoluto: se 5 forem necessários para leitura, use 5; se 3 forem suficientes, não adicionar intermediários só para suavizar.
 
 Requisitos:
 
-- aumentar o contraste `load -> release`;
-- permitir um pequeno momento de arma atrasada enquanto base/pelve começam;
-- tornar a fase ativa nitidamente mais rápida que a preparação;
-- mostrar pés/base estabilizando antes da descarga;
-- pelve iniciar e peito/ombros responderem com defasagem controlada;
-- braços/mãos não moverem a lâmina em velocidade quase uniforme;
-- evitar sensação de arrastar a espada no ar como um leque;
-- depois do pico, torso/ombros/pelve devem absorver e reorganizar o equilíbrio;
-- mudanças de direção não podem ocorrer instantaneamente sem custo corporal;
-- preservar as trajetórias aprovadas: `attack_01` lateral pesado, `attack_02` ascendente oblíquo;
-- preservar clearance/self-collision e grips.
+- spacing manual claro entre poses;
+- grande diferença de velocidade entre preparação e descarga;
+- menos in-betweens na parte rápida;
+- a lâmina pode viajar muito espaço entre dois frames se isso melhorar impacto e continuar legível;
+- preservar anatomia, grip e clearance;
+- validar em 1× e stepping;
+- não usar VFX para mascarar motion fraco.
+
+## Parry / defesa
+
+O parry não precisa virar um ataque frame-by-frame completo. Ele continua como movimento funcional de resposta rápida, mas pode usar sparse/stepped keys.
+
+Direção visual:
+
+- 0–2 quadros de preparação no máximo se realmente necessário;
+- alvo preferido em 24 FPS: pose defensiva principal em **3–6 quadros (0,125–0,25 s)**;
+- limite duro: **12 quadros / 0,5 s** para a espada já estar claramente à frente;
+- depois da chegada rápida pode existir settle/hold/recovery curto;
+- sem arco teatral, sem longa levantada de espada;
+- leitura imediata: “defesa/parry”.
+
+### Pose-alvo do parry
+
+- base firme e levemente abaixada;
+- espadão atravessado na frente do tronco, em diagonal;
+- mãos próximas da linha central;
+- cotovelos flexionados;
+- tronco compacto;
+- lâmina funcionando visualmente como barreira;
+- sem wind-up de ataque antes da guarda.
+
+IMPORTANTE: isto é somente apresentação. Não alterar parry window, perfect parry, cooldown, stamina, hitbox, servidor ou regras de combate. Se houver acoplamento lógico que impeça a mudança visual, registrar `BLOCKER` para a lane Sol.
+
+## Attack 01 — lateral
+
+Problema atual: movimento uniforme e leve.
+
+Correção:
+
+- carga legível;
+- base/pelve iniciam antes da lâmina;
+- breve atraso da arma;
+- fase ativa curta e muito mais rápida;
+- 3–4 poses fortes como ponto de partida para o corte principal;
+- follow-through e recovery absorvem a massa;
+- preservar a trajetória lateral já aprovada estruturalmente.
+
+## Attack 02 — ascendente oblíquo
+
+Problema atual: ainda parece a arma sendo arrastada pelo ar.
+
+Correção:
+
+- preparar baixo;
+- apoio firme antes da descarga;
+- subida da lâmina em poucos frames fortes;
+- maior spacing no trecho rápido;
+- pelve/peito/ombros com defasagem controlada;
+- recovery reorganiza a base;
+- preservar a trajetória ascendente oblíqua.
+
+## Attack 03 — descendente diagonal
+
+O conceito atual é parcialmente positivo, mas não está aprovado como final.
+
+Preservar:
+
+- preparação alta;
+- hold/carga perceptível;
+- sensação de energia acumulada;
+- descarga corporal forte.
+
+Corrigir:
+
+- **aumentar claramente a velocidade da espada na fase ativa**;
+- reduzir intermediários do corte;
+- usar 3–4 poses fortes como ponto de partida para o trecho explosivo;
+- tornar o impacto mais seco e imediato;
+- manter follow-through/recovery depois da descarga;
+- não transformar a preparação em lenta demais só para vender peso.
+
+O objetivo é que a sequência pareça `carregou -> soltou -> bateu`, e não `carregou -> deslizou a espada -> terminou`.
+
+## Regra de custo / reutilização
+
+Este é o conjunto do **espadão como família**, não de um item específico.
+
+Quando aprovado, os ataques poderão ser reutilizados pelos espadões normais do jogo. Armas híbridas ou realmente especiais podem ganhar animações extras em tarefa futura. Não propagar agora.
 
 ## Não fazer
 
-- não alterar `attack_03` artisticamente nesta missão;
-- não mexer nas outras famílias;
-- não adicionar VFX, shake, blur, trail ou hit-stop para esconder motion fraco;
+- não mexer em outras famílias;
+- não adicionar VFX, shake, blur, trail ou hit-stop;
 - não alterar gameplay/parry window/dano/stamina/cooldown/hitbox/combo/servidor/saves;
 - não reconstruir personagem/arma/rig;
-- não propagar o resultado automaticamente.
+- não produzir biblioteca completa do jogo nesta missão.
 
 ## Prévia obrigatória
 
 Criar comparação clara:
 
-- parry/defesa antes vs depois, em 1× e stepping;
-- `attack_01` Proxy 05 vs 05b;
-- `attack_02` Proxy 05 vs 05b;
-- `attack_03` Proxy 05 exibido como **referência positiva preservada**, sem reautoria;
-- mostrar tempo até a pose principal do parry em frames e segundos;
-- manter saída sem VFX para julgar movimento cru.
+- parry antes vs depois, 1× + stepping;
+- `attack_01` Proxy 05 vs 05c;
+- `attack_02` Proxy 05 vs 05c;
+- `attack_03` Proxy 05 vs 05c;
+- mostrar visualmente as poses-chave/frames usados na fase ativa de cada ataque;
+- mostrar duração da carga, fase ativa e recovery em frames/segundos;
+- manter saída sem VFX.
 
 ## Critérios de aceitação
 
-- parry chega à guarda visual muito cedo e não parece um ataque sendo preparado;
-- em no máximo 0,5 s a espada já está claramente posicionada à frente;
-- a pose principal do parry lê visualmente como uma barreira diagonal à frente do tronco, com corpo compacto e base firme;
-- attack_01/02 mostram carga, aceleração, descarga e absorção com contraste semelhante ao princípio que funcionou no attack_03;
-- attack_01/02 deixam de parecer espada leve/isopor movida em velocidade quase constante;
-- attack_03 permanece visualmente idêntico como benchmark;
+- parry chega à guarda em no máximo 0,5 s e idealmente muito antes;
+- a pose de parry lê como barreira imediata;
+- os três ataques mostram key poses fortes e spacing intencional;
+- a fase ativa de cada golpe é nitidamente mais rápida que a preparação;
+- `attack_03` mantém a boa ideia de carga, mas agora a lâmina realmente dispara;
+- `attack_01/02` deixam de parecer isopor/leque;
 - clearance e grips continuam válidos;
 - nenhuma regra de gameplay muda.
 
 ## Stop condition
 
-Parar após publicar a prévia comparativa e aguardar avaliação estética do usuário. Não propagar para outras armas nem iniciar VFX.
+Parar após publicar a prévia comparativa e aguardar avaliação estética do usuário. Não propagar para outras armas, inimigos ou bosses ainda.

@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "sourceSha256": "6ddbb4c4e32c40060ce89dc6f2b7ac46d5f6d49c8bd7a524861f2725a9daf680",
+  "sampleCount": 864,
+  "socketRestErrorMeters": {
+    "head": 0.0,
+    "hair": 0.0,
+    "hat": 0.0,
+    "torso": 0.0,
+    "waist": 0.0,
+    "hand.L": 6.064333243705223e-08,
+    "hand.R": 6.064333243705223e-08,
+    "back": 0.0,
+    "side.L": 0.0,
+    "side.R": 0.0,
+    "tool": 0.0
+  },
+  "maxArticulatedSeamMeters": 1.3244651335761838e-06,
+  "minWristTorsoEnvelopeClearanceMeters": 0.1559866535138659,
+  "supportRangeMeters": [
+    0.021696172654628754,
+    0.022000104188919067
+  ],
+  "attachments": {
+    "blacksmith": {
+      "rig": "NARULEM | shared NPC rig",
+      "bodyTopology": "aacdf3c55421daa3c288b7c872e13cde1b8dad957eef3b25893ab7cda1de5645",
+      "shape": 0.0,
+      "actions": [
+        "NPC01_idle",
+        "NPC01_gesture",
+        "NPC01_walk"
+      ]
+    },
+    "merchant": {
+      "rig": "NARULEM | shared NPC rig",
+      "bodyTopology": "aacdf3c55421daa3c288b7c872e13cde1b8dad957eef3b25893ab7cda1de5645",
+      "shape": 1.0,
+      "actions": [
+        "NPC01_idle",
+        "NPC01_gesture",
+        "NPC01_walk"
+      ]
+    },
+    "guard": {
+      "rig": "NARULEM | shared NPC rig",
+      "bodyTopology": "aacdf3c55421daa3c288b7c872e13cde1b8dad957eef3b25893ab7cda1de5645",
+      "shape": 1.0,
+      "actions": [
+        "NPC01_idle",
+        "NPC01_gesture",
+        "NPC01_walk"
+      ]
+    },
+    "farmer": {
+      "rig": "NARULEM | shared NPC rig",
+      "bodyTopology": "aacdf3c55421daa3c288b7c872e13cde1b8dad957eef3b25893ab7cda1de5645",
+      "shape": 0.0,
+      "actions": [
+        "NPC01_idle",
+        "NPC01_gesture",
+        "NPC01_walk"
+      ]
+    },
+    "traveler": {
+      "rig": "NARULEM | shared NPC rig",
+      "bodyTopology": "aacdf3c55421daa3c288b7c872e13cde1b8dad957eef3b25893ab7cda1de5645",
+      "shape": 1.0,
+      "actions": [
+        "NPC01_idle",
+        "NPC01_gesture",
+        "NPC01_walk"
+      ]
+    },
+    "civilian": {
+      "rig": "NARULEM | shared NPC rig",
+      "bodyTopology": "aacdf3c55421daa3c288b7c872e13cde1b8dad957eef3b25893ab7cda1de5645",
+      "shape": 0.0,
+      "actions": [
+        "NPC01_idle",
+        "NPC01_gesture",
+        "NPC01_walk"
+      ]
+    }
+  },
+  "errors": [],
+  "limits": [
+    "Three exported clips, six presets, samples every half frame.",
+    "Wrist clearance is a torso-envelope sanity check, not full surface/continuous cloth collision.",
+    "All garment/body masking and full-frame boards must also be visually reviewed."
+  ]
+}

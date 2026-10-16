@@ -2,6 +2,10 @@
 
 Status: **ATIVO COMO DIREÇÃO DE PRODUÇÃO**
 
+## Piloto confirmado — 16/10/2026
+
+O NPC modular01 implementa uma malha corporal com duas formas, um rig de 25 ossos, 11 sockets, 33 módulos e seis composições. A prévia está em `client/public/art-review/npc-modular01/index.html`; fonte, montagem, validações e limitações em [NPC_MODULAR_01_REVIEW.md](NPC_MODULAR_01_REVIEW.md). Estado **POLISH**, aprovação estética pendente. Não integrado ao gameplay; não equivale a uma população pronta ou compatibilidade automática com qualquer combinação de peças. A direção canônica abaixo permanece vigente.
+
 ## Objetivo
 
 NPCs comuns do Narulem devem ser baratos de produzir sem parecer cópias exatas entre si. A estratégia é compartilhar corpo-base, rig e animações, e variar principalmente aparência externa, silhueta secundária e materiais.

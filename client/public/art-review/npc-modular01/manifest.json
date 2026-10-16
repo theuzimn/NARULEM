@@ -1,0 +1,1170 @@
+{
+  "title": "NARULEM · NPCs modulares 01",
+  "status": "POLISH",
+  "approval": "pending",
+  "frameWidth": 96,
+  "frameHeight": 128,
+  "columns": 8,
+  "palette": [
+    [
+      33,
+      24,
+      21
+    ],
+    [
+      25,
+      28,
+      35
+    ],
+    [
+      33,
+      31,
+      31
+    ],
+    [
+      28,
+      33,
+      38
+    ],
+    [
+      28,
+      34,
+      40
+    ],
+    [
+      44,
+      32,
+      27
+    ],
+    [
+      29,
+      36,
+      43
+    ],
+    [
+      51,
+      36,
+      30
+    ],
+    [
+      44,
+      38,
+      37
+    ],
+    [
+      55,
+      37,
+      30
+    ],
+    [
+      67,
+      34,
+      26
+    ],
+    [
+      59,
+      28,
+      41
+    ],
+    [
+      60,
+      29,
+      42
+    ],
+    [
+      41,
+      44,
+      51
+    ],
+    [
+      51,
+      43,
+      42
+    ],
+    [
+      35,
+      46,
+      59
+    ],
+    [
+      43,
+      45,
+      52
+    ],
+    [
+      63,
+      46,
+      36
+    ],
+    [
+      54,
+      52,
+      46
+    ],
+    [
+      66,
+      46,
+      40
+    ],
+    [
+      41,
+      51,
+      62
+    ],
+    [
+      40,
+      60,
+      60
+    ],
+    [
+      71,
+      50,
+      39
+    ],
+    [
+      79,
+      57,
+      42
+    ],
+    [
+      87,
+      42,
+      61
+    ],
+    [
+      88,
+      59,
+      44
+    ],
+    [
+      87,
+      66,
+      40
+    ],
+    [
+      52,
+      65,
+      78
+    ],
+    [
+      45,
+      68,
+      83
+    ],
+    [
+      62,
+      66,
+      74
+    ],
+    [
+      67,
+      73,
+      68
+    ],
+    [
+      76,
+      61,
+      71
+    ],
+    [
+      93,
+      68,
+      48
+    ],
+    [
+      95,
+      70,
+      51
+    ],
+    [
+      72,
+      76,
+      73
+    ],
+    [
+      82,
+      83,
+      66
+    ],
+    [
+      59,
+      88,
+      87
+    ],
+    [
+      102,
+      75,
+      59
+    ],
+    [
+      72,
+      81,
+      85
+    ],
+    [
+      120,
+      60,
+      61
+    ],
+    [
+      104,
+      77,
+      61
+    ],
+    [
+      85,
+      78,
+      81
+    ],
+    [
+      112,
+      54,
+      78
+    ],
+    [
+      65,
+      86,
+      96
+    ],
+    [
+      104,
+      80,
+      79
+    ],
+    [
+      109,
+      87,
+      69
+    ],
+    [
+      109,
+      95,
+      74
+    ],
+    [
+      96,
+      100,
+      91
+    ],
+    [
+      77,
+      114,
+      112
+    ],
+    [
+      82,
+      111,
+      110
+    ],
+    [
+      139,
+      100,
+      72
+    ],
+    [
+      118,
+      122,
+      93
+    ],
+    [
+      142,
+      112,
+      81
+    ],
+    [
+      102,
+      116,
+      121
+    ],
+    [
+      126,
+      132,
+      114
+    ],
+    [
+      166,
+      133,
+      99
+    ],
+    [
+      153,
+      154,
+      110
+    ],
+    [
+      134,
+      150,
+      150
+    ],
+    [
+      132,
+      149,
+      156
+    ],
+    [
+      167,
+      145,
+      127
+    ],
+    [
+      189,
+      173,
+      144
+    ]
+  ],
+  "clips": [
+    {
+      "id": "idle",
+      "frames": 24,
+      "fps": 12
+    },
+    {
+      "id": "gesture",
+      "frames": 24,
+      "fps": 12
+    },
+    {
+      "id": "walk",
+      "frames": 24,
+      "fps": 24
+    }
+  ],
+  "npcs": [
+    {
+      "id": "blacksmith",
+      "name": "Ferreiro · Oren",
+      "base": "male",
+      "modules": {
+        "head": "head_broad",
+        "hair": "hair_short",
+        "facial": "beard_full",
+        "torso": "shirt_rolled",
+        "outer": "apron",
+        "lower": "trousers",
+        "feet": "boots",
+        "waist": "belt",
+        "accessory": [
+          "hammer",
+          "gloves"
+        ]
+      },
+      "palette": {
+        "skin": "ae795c",
+        "hair": "382d2a",
+        "cloth": "849894",
+        "accent": "845039",
+        "pants": "394855",
+        "leather": "49332c",
+        "metal": "889b9f"
+      },
+      "clips": {
+        "idle": {
+          "id": "idle",
+          "frames": 24,
+          "fps": 12,
+          "atlas": "atlases/blacksmith-idle.png",
+          "board": "boards/blacksmith-idle.png",
+          "gif": "blacksmith-idle.gif",
+          "loop": true
+        },
+        "gesture": {
+          "id": "gesture",
+          "frames": 24,
+          "fps": 12,
+          "atlas": "atlases/blacksmith-gesture.png",
+          "board": "boards/blacksmith-gesture.png",
+          "gif": "blacksmith-gesture.gif",
+          "loop": true
+        },
+        "walk": {
+          "id": "walk",
+          "frames": 24,
+          "fps": 24,
+          "atlas": "atlases/blacksmith-walk.png",
+          "board": "boards/blacksmith-walk.png",
+          "gif": "blacksmith-walk.gif",
+          "loop": true
+        }
+      },
+      "stills": {
+        "front": "stills/blacksmith-front.png",
+        "threequarter": "stills/blacksmith-threequarter.png",
+        "side": "stills/blacksmith-side.png",
+        "back": "stills/blacksmith-back.png"
+      }
+    },
+    {
+      "id": "merchant",
+      "name": "Comerciante · Nália",
+      "base": "female",
+      "modules": {
+        "head": "head_oval",
+        "hair": "hair_tied",
+        "facial": "none",
+        "torso": "shirt_long",
+        "outer": "vest",
+        "lower": "skirt",
+        "feet": "shoes",
+        "waist": "belt",
+        "accessory": [
+          "pouch",
+          "pendant"
+        ]
+      },
+      "palette": {
+        "skin": "cf9e7c",
+        "hair": "292b31",
+        "cloth": "ddc7a1",
+        "accent": "7d3c57",
+        "pants": "4f3c54",
+        "leather": "634539",
+        "metal": "c7a76a"
+      },
+      "clips": {
+        "idle": {
+          "id": "idle",
+          "frames": 24,
+          "fps": 12,
+          "atlas": "atlases/merchant-idle.png",
+          "board": "boards/merchant-idle.png",
+          "gif": "merchant-idle.gif",
+          "loop": true
+        },
+        "gesture": {
+          "id": "gesture",
+          "frames": 24,
+          "fps": 12,
+          "atlas": "atlases/merchant-gesture.png",
+          "board": "boards/merchant-gesture.png",
+          "gif": "merchant-gesture.gif",
+          "loop": true
+        },
+        "walk": {
+          "id": "walk",
+          "frames": 24,
+          "fps": 24,
+          "atlas": "atlases/merchant-walk.png",
+          "board": "boards/merchant-walk.png",
+          "gif": "merchant-walk.gif",
+          "loop": true
+        }
+      },
+      "stills": {
+        "front": "stills/merchant-front.png",
+        "threequarter": "stills/merchant-threequarter.png",
+        "side": "stills/merchant-side.png",
+        "back": "stills/merchant-back.png"
+      }
+    },
+    {
+      "id": "guard",
+      "name": "Guarda · Íria",
+      "base": "female",
+      "modules": {
+        "head": "head_angular",
+        "hair": "hair_short",
+        "facial": "none",
+        "torso": "shirt_long",
+        "outer": "cuirass",
+        "lower": "trousers",
+        "feet": "boots",
+        "waist": "belt",
+        "accessory": [
+          "helmet",
+          "gloves",
+          "tabard"
+        ]
+      },
+      "palette": {
+        "skin": "976c54",
+        "hair": "30262b",
+        "cloth": "445e7c",
+        "accent": "c3a164",
+        "pants": "303b4d",
+        "leather": "493e39",
+        "metal": "92a6ad"
+      },
+      "clips": {
+        "idle": {
+          "id": "idle",
+          "frames": 24,
+          "fps": 12,
+          "atlas": "atlases/guard-idle.png",
+          "board": "boards/guard-idle.png",
+          "gif": "guard-idle.gif",
+          "loop": true
+        },
+        "gesture": {
+          "id": "gesture",
+          "frames": 24,
+          "fps": 12,
+          "atlas": "atlases/guard-gesture.png",
+          "board": "boards/guard-gesture.png",
+          "gif": "guard-gesture.gif",
+          "loop": true
+        },
+        "walk": {
+          "id": "walk",
+          "frames": 24,
+          "fps": 24,
+          "atlas": "atlases/guard-walk.png",
+          "board": "boards/guard-walk.png",
+          "gif": "guard-walk.gif",
+          "loop": true
+        }
+      },
+      "stills": {
+        "front": "stills/guard-front.png",
+        "threequarter": "stills/guard-threequarter.png",
+        "side": "stills/guard-side.png",
+        "back": "stills/guard-back.png"
+      }
+    },
+    {
+      "id": "farmer",
+      "name": "Trabalhador · Tavo",
+      "base": "male",
+      "modules": {
+        "head": "head_oval",
+        "hair": "hair_medium",
+        "facial": "moustache",
+        "torso": "shirt_rolled",
+        "outer": "none",
+        "lower": "breeches",
+        "feet": "sandals",
+        "waist": "belt",
+        "accessory": [
+          "straw_hat",
+          "pouch",
+          "sickle"
+        ]
+      },
+      "palette": {
+        "skin": "c48d65",
+        "hair": "766049",
+        "cloth": "a9ab7a",
+        "accent": "b38951",
+        "pants": "6e6958",
+        "leather": "694a32",
+        "metal": "778482"
+      },
+      "clips": {
+        "idle": {
+          "id": "idle",
+          "frames": 24,
+          "fps": 12,
+          "atlas": "atlases/farmer-idle.png",
+          "board": "boards/farmer-idle.png",
+          "gif": "farmer-idle.gif",
+          "loop": true
+        },
+        "gesture": {
+          "id": "gesture",
+          "frames": 24,
+          "fps": 12,
+          "atlas": "atlases/farmer-gesture.png",
+          "board": "boards/farmer-gesture.png",
+          "gif": "farmer-gesture.gif",
+          "loop": true
+        },
+        "walk": {
+          "id": "walk",
+          "frames": 24,
+          "fps": 24,
+          "atlas": "atlases/farmer-walk.png",
+          "board": "boards/farmer-walk.png",
+          "gif": "farmer-walk.gif",
+          "loop": true
+        }
+      },
+      "stills": {
+        "front": "stills/farmer-front.png",
+        "threequarter": "stills/farmer-threequarter.png",
+        "side": "stills/farmer-side.png",
+        "back": "stills/farmer-back.png"
+      }
+    },
+    {
+      "id": "traveler",
+      "name": "Viajante · Sera",
+      "base": "female",
+      "modules": {
+        "head": "head_angular",
+        "hair": "hair_long",
+        "facial": "none",
+        "torso": "shirt_long",
+        "outer": "coat",
+        "lower": "trousers",
+        "feet": "boots",
+        "waist": "belt",
+        "accessory": [
+          "backpack",
+          "scarf"
+        ]
+      },
+      "palette": {
+        "skin": "c7a084",
+        "hair": "8b4635",
+        "cloth": "557e7c",
+        "accent": "304e59",
+        "pants": "3b4752",
+        "leather": "a3734d",
+        "metal": "b99b68"
+      },
+      "clips": {
+        "idle": {
+          "id": "idle",
+          "frames": 24,
+          "fps": 12,
+          "atlas": "atlases/traveler-idle.png",
+          "board": "boards/traveler-idle.png",
+          "gif": "traveler-idle.gif",
+          "loop": true
+        },
+        "gesture": {
+          "id": "gesture",
+          "frames": 24,
+          "fps": 12,
+          "atlas": "atlases/traveler-gesture.png",
+          "board": "boards/traveler-gesture.png",
+          "gif": "traveler-gesture.gif",
+          "loop": true
+        },
+        "walk": {
+          "id": "walk",
+          "frames": 24,
+          "fps": 24,
+          "atlas": "atlases/traveler-walk.png",
+          "board": "boards/traveler-walk.png",
+          "gif": "traveler-walk.gif",
+          "loop": true
+        }
+      },
+      "stills": {
+        "front": "stills/traveler-front.png",
+        "threequarter": "stills/traveler-threequarter.png",
+        "side": "stills/traveler-side.png",
+        "back": "stills/traveler-back.png"
+      }
+    },
+    {
+      "id": "civilian",
+      "name": "Civil · Beren",
+      "base": "male",
+      "modules": {
+        "head": "head_broad",
+        "hair": "hair_medium",
+        "facial": "beard_short",
+        "torso": "shirt_rolled",
+        "outer": "vest",
+        "lower": "trousers",
+        "feet": "shoes",
+        "waist": "belt",
+        "accessory": [
+          "pouch"
+        ]
+      },
+      "palette": {
+        "skin": "795640",
+        "hair": "b7b0a1",
+        "cloth": "a9a2ba",
+        "accent": "6e596a",
+        "pants": "595d6b",
+        "leather": "594232",
+        "metal": "bea077"
+      },
+      "clips": {
+        "idle": {
+          "id": "idle",
+          "frames": 24,
+          "fps": 12,
+          "atlas": "atlases/civilian-idle.png",
+          "board": "boards/civilian-idle.png",
+          "gif": "civilian-idle.gif",
+          "loop": true
+        },
+        "gesture": {
+          "id": "gesture",
+          "frames": 24,
+          "fps": 12,
+          "atlas": "atlases/civilian-gesture.png",
+          "board": "boards/civilian-gesture.png",
+          "gif": "civilian-gesture.gif",
+          "loop": true
+        },
+        "walk": {
+          "id": "walk",
+          "frames": 24,
+          "fps": 24,
+          "atlas": "atlases/civilian-walk.png",
+          "board": "boards/civilian-walk.png",
+          "gif": "civilian-walk.gif",
+          "loop": true
+        }
+      },
+      "stills": {
+        "front": "stills/civilian-front.png",
+        "threequarter": "stills/civilian-threequarter.png",
+        "side": "stills/civilian-side.png",
+        "back": "stills/civilian-back.png"
+      }
+    }
+  ],
+  "bases": [
+    {
+      "id": "base_male",
+      "name": "Base masculina",
+      "stills": {
+        "front": "stills/base_male-front.png",
+        "threequarter": "stills/base_male-threequarter.png",
+        "side": "stills/base_male-side.png",
+        "back": "stills/base_male-back.png"
+      }
+    },
+    {
+      "id": "base_female",
+      "name": "Base feminina",
+      "stills": {
+        "front": "stills/base_female-front.png",
+        "threequarter": "stills/base_female-threequarter.png",
+        "side": "stills/base_female-side.png",
+        "back": "stills/base_female-back.png"
+      }
+    }
+  ],
+  "modules": [
+    {
+      "id": "head_broad",
+      "slot": "head",
+      "label": "Rosto amplo",
+      "usedBy": [
+        "blacksmith",
+        "civilian"
+      ],
+      "image": "modules/head_broad.png"
+    },
+    {
+      "id": "head_oval",
+      "slot": "head",
+      "label": "Rosto oval",
+      "usedBy": [
+        "merchant",
+        "farmer"
+      ],
+      "image": "modules/head_oval.png"
+    },
+    {
+      "id": "head_angular",
+      "slot": "head",
+      "label": "Rosto angular",
+      "usedBy": [
+        "guard",
+        "traveler"
+      ],
+      "image": "modules/head_angular.png"
+    },
+    {
+      "id": "hair_short",
+      "slot": "hair",
+      "label": "Cabelo curto",
+      "usedBy": [
+        "blacksmith",
+        "guard"
+      ],
+      "image": "modules/hair_short.png"
+    },
+    {
+      "id": "hair_medium",
+      "slot": "hair",
+      "label": "Cabelo médio",
+      "usedBy": [
+        "farmer",
+        "civilian"
+      ],
+      "image": "modules/hair_medium.png"
+    },
+    {
+      "id": "hair_long",
+      "slot": "hair",
+      "label": "Cabelo longo",
+      "usedBy": [
+        "traveler"
+      ],
+      "image": "modules/hair_long.png"
+    },
+    {
+      "id": "hair_tied",
+      "slot": "hair",
+      "label": "Cabelo preso",
+      "usedBy": [
+        "merchant"
+      ],
+      "image": "modules/hair_tied.png"
+    },
+    {
+      "id": "beard_short",
+      "slot": "facial",
+      "label": "Barba curta",
+      "usedBy": [
+        "civilian"
+      ],
+      "image": "modules/beard_short.png"
+    },
+    {
+      "id": "beard_full",
+      "slot": "facial",
+      "label": "Barba longa",
+      "usedBy": [
+        "blacksmith"
+      ],
+      "image": "modules/beard_full.png"
+    },
+    {
+      "id": "moustache",
+      "slot": "facial",
+      "label": "Bigode",
+      "usedBy": [
+        "farmer"
+      ],
+      "image": "modules/moustache.png"
+    },
+    {
+      "id": "shirt_rolled",
+      "slot": "torso",
+      "label": "Camisa · mangas enroladas",
+      "usedBy": [
+        "blacksmith",
+        "farmer",
+        "civilian"
+      ],
+      "image": "modules/shirt_rolled.png"
+    },
+    {
+      "id": "shirt_long",
+      "slot": "torso",
+      "label": "Camisa · mangas longas",
+      "usedBy": [
+        "merchant",
+        "guard",
+        "traveler"
+      ],
+      "image": "modules/shirt_long.png"
+    },
+    {
+      "id": "vest",
+      "slot": "outer",
+      "label": "Colete com lapelas",
+      "usedBy": [
+        "merchant",
+        "civilian"
+      ],
+      "image": "modules/vest.png"
+    },
+    {
+      "id": "apron",
+      "slot": "outer",
+      "label": "Avental de couro",
+      "usedBy": [
+        "blacksmith"
+      ],
+      "image": "modules/apron.png"
+    },
+    {
+      "id": "cuirass",
+      "slot": "outer",
+      "label": "Peitoral facetado e ombreiras",
+      "usedBy": [
+        "guard"
+      ],
+      "image": "modules/cuirass.png"
+    },
+    {
+      "id": "coat",
+      "slot": "outer",
+      "label": "Casaco aberto com abas",
+      "usedBy": [
+        "traveler"
+      ],
+      "image": "modules/coat.png"
+    },
+    {
+      "id": "trousers",
+      "slot": "lower",
+      "label": "Calça de tecido",
+      "usedBy": [
+        "blacksmith",
+        "guard",
+        "traveler",
+        "civilian"
+      ],
+      "image": "modules/trousers.png"
+    },
+    {
+      "id": "breeches",
+      "slot": "lower",
+      "label": "Calça curta de trabalho",
+      "usedBy": [
+        "farmer"
+      ],
+      "image": "modules/breeches.png"
+    },
+    {
+      "id": "skirt",
+      "slot": "lower",
+      "label": "Saia dividida para caminhada",
+      "usedBy": [
+        "merchant"
+      ],
+      "image": "modules/skirt.png"
+    },
+    {
+      "id": "boots",
+      "slot": "feet",
+      "label": "Botas altas",
+      "usedBy": [
+        "blacksmith",
+        "guard",
+        "traveler"
+      ],
+      "image": "modules/boots.png"
+    },
+    {
+      "id": "shoes",
+      "slot": "feet",
+      "label": "Sapatos simples",
+      "usedBy": [
+        "merchant",
+        "civilian"
+      ],
+      "image": "modules/shoes.png"
+    },
+    {
+      "id": "sandals",
+      "slot": "feet",
+      "label": "Sandálias de trabalho",
+      "usedBy": [
+        "farmer"
+      ],
+      "image": "modules/sandals.png"
+    },
+    {
+      "id": "belt",
+      "slot": "waist",
+      "label": "Cinto universal",
+      "usedBy": [
+        "blacksmith",
+        "merchant",
+        "guard",
+        "farmer",
+        "traveler",
+        "civilian"
+      ],
+      "image": "modules/belt.png"
+    },
+    {
+      "id": "pouch",
+      "slot": "side.L",
+      "label": "Bolsa lateral",
+      "usedBy": [
+        "merchant",
+        "farmer",
+        "civilian"
+      ],
+      "image": "modules/pouch.png"
+    },
+    {
+      "id": "backpack",
+      "slot": "back",
+      "label": "Mochila pequena",
+      "usedBy": [
+        "traveler"
+      ],
+      "image": "modules/backpack.png"
+    },
+    {
+      "id": "hammer",
+      "slot": "tool",
+      "label": "Martelo de profissão no cinto",
+      "usedBy": [
+        "blacksmith"
+      ],
+      "image": "modules/hammer.png"
+    },
+    {
+      "id": "sickle",
+      "slot": "tool",
+      "label": "Foice no cinto",
+      "usedBy": [
+        "farmer"
+      ],
+      "image": "modules/sickle.png"
+    },
+    {
+      "id": "gloves",
+      "slot": "hands",
+      "label": "Luvas e braçadeiras",
+      "usedBy": [
+        "blacksmith",
+        "guard"
+      ],
+      "image": "modules/gloves.png"
+    },
+    {
+      "id": "straw_hat",
+      "slot": "hat",
+      "label": "Chapéu de palha",
+      "usedBy": [
+        "farmer"
+      ],
+      "image": "modules/straw_hat.png"
+    },
+    {
+      "id": "helmet",
+      "slot": "hat",
+      "label": "Capacete aberto",
+      "usedBy": [
+        "guard"
+      ],
+      "image": "modules/helmet.png"
+    },
+    {
+      "id": "scarf",
+      "slot": "torso",
+      "label": "Lenço e ponta traseira",
+      "usedBy": [
+        "traveler"
+      ],
+      "image": "modules/scarf.png"
+    },
+    {
+      "id": "pendant",
+      "slot": "torso",
+      "label": "Medalhão do comércio",
+      "usedBy": [
+        "merchant"
+      ],
+      "image": "modules/pendant.png"
+    },
+    {
+      "id": "tabard",
+      "slot": "waist",
+      "label": "Tabardo dividido",
+      "usedBy": [
+        "guard"
+      ],
+      "image": "modules/tabard.png"
+    }
+  ],
+  "source": "art\\characters\\npc-modular01\\narulem_npc_modular01.blend",
+  "sourceSha256": "6ddbb4c4e32c40060ce89dc6f2b7ac46d5f6d49c8bd7a524861f2725a9daf680",
+  "shared": {
+    "rig": "Rig humano compartilhado",
+    "bones": 25,
+    "sockets": {
+      "head": {
+        "bone": "head",
+        "restPosition": [
+          0,
+          0,
+          1.63
+        ]
+      },
+      "hair": {
+        "bone": "head",
+        "restPosition": [
+          0,
+          0,
+          1.8
+        ]
+      },
+      "hat": {
+        "bone": "head",
+        "restPosition": [
+          0,
+          0,
+          1.86
+        ]
+      },
+      "torso": {
+        "bone": "chest",
+        "restPosition": [
+          0,
+          0,
+          1.42
+        ]
+      },
+      "waist": {
+        "bone": "pelvis",
+        "restPosition": [
+          0,
+          0,
+          1.02
+        ]
+      },
+      "hand.L": {
+        "bone": "hand.L",
+        "restPosition": [
+          0.51,
+          -0.015,
+          0.92
+        ]
+      },
+      "hand.R": {
+        "bone": "hand.R",
+        "restPosition": [
+          -0.51,
+          -0.015,
+          0.92
+        ]
+      },
+      "back": {
+        "bone": "chest",
+        "restPosition": [
+          0,
+          0.17,
+          1.37
+        ]
+      },
+      "side.L": {
+        "bone": "pelvis",
+        "restPosition": [
+          0.2,
+          0,
+          1.02
+        ]
+      },
+      "side.R": {
+        "bone": "pelvis",
+        "restPosition": [
+          -0.2,
+          0,
+          1.02
+        ]
+      },
+      "tool": {
+        "bone": "pelvis",
+        "restPosition": [
+          0.22,
+          0,
+          1.02
+        ]
+      }
+    }
+  },
+  "library": [
+    "idle",
+    "shift",
+    "look",
+    "gesture",
+    "hand",
+    "wave",
+    "bow",
+    "walk"
+  ],
+  "limits": [
+    "Protótipo modular: pesos, matrizes, escala, fechamento dos ciclos e apoio foram medidos; não é uma prova contínua de auto-colisão de toda a roupa.",
+    "Máscaras internas de oclusão ocultam o corpo coberto pela roupa. Membros expostos continuam sendo geometria real ponderada.",
+    "Cabelo e roupas usam ossos auxiliares compartilhados; sem simulação física de tecido ou rig facial.",
+    "Rig próprio deste piloto, sem retarget ou substituição do personagem jogável."
+  ]
+}

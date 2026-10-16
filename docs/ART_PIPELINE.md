@@ -1,5 +1,9 @@
 # Pipeline de Arte e Animação — Narulem
 
+## NPC modular 01 — piloto compartilhado (16/10/2026)
+
+Fonte Blender dedicada, uma malha corporal/duas formas,25 ossos/11 sockets/33 módulos; seis composições com biblioteca comum. Cycles CPU 192×256 → nearest 96×128/até 64 cores,432 quadros de idle/gesto/caminhada, mais vistas e catálogo. Prévia isolada em `client/public/art-review/npc-modular01/index.html`. Fonte, reprodução e limites em [NPC_MODULAR_01_REVIEW.md](NPC_MODULAR_01_REVIEW.md). **POLISH**, sem integração ao jogo ou aprovação estética implícita.
+
 ## Espadão Proxy 05 — peso e articulação (15/10/2026)
 
 Piloto incremental sobre o Proxy 04: mesma fonte `art/weapons/proxy01/greatsword.blend`, receita `tools/character_pipeline/weapon_proxy05.py`, referência oficial PNG conferida antes da autoria. Três ataques com preparação/carga, aceleração tardia, pelve antecipada e absorção lombar/tórax/cabeça. Malhas, rig de 30 ossos, detector e volumes do04 preservados; guarda/defesa idênticas. Não houve integração ao gameplay.

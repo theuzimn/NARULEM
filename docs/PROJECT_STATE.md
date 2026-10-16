@@ -1,5 +1,17 @@
 # Estado Atual do Narulem
 
+## NPC modular 01 — piloto visual para aprovação (16/10/2026)
+
+Missão explícita do usuário substituiu a prioridade do espadão 05c; seu prompt foi preservado em `tasks/pending/weapon-proxy05c.md`, sem execução. Sol permanece IDLE. Piloto isolado, sem substituir NPCs do jogo.
+
+CONFIRMADO: uma malha corporal facetada com variantes masculina/feminina na mesma topologia; rig compartilhado de 25 ossos, 11 sockets, 33 módulos e nove materiais reutilizados. Seis composições originais: ferreiro, comerciante, guarda, trabalhador, viajante e civil. Fonte `art/characters/npc-modular01/narulem_npc_modular01.blend`, SHA256 `6ddbb4c4e32c40060ce89dc6f2b7ac46d5f6d49c8bd7a524861f2725a9daf680`.
+
+Oito actions comuns na fonte; três renderizadas para todos os seis NPCs: idle/gesto a 12 fps e caminhada a 24 fps, 24 quadros cada, total432 quadros/18 atlas 96×128. Prévia `client/public/art-review/npc-modular01/index.html` mostra seis lado a lado, bases M/F, quatro vistas, catálogo real de peças, 1×/0,5× e stepping. Proporção adulta preservada; saída pixelada candidata, escala de gameplay ainda não integrada.
+
+Reabertura/pesos/escala/fechamento em 2.352 amostras passaram. Auditoria adicional de 864 amostras: sockets com erro máximo 0,000061 mm, continuidade dos membros com erro máximo 0,001325 mm, punhos fora do envelope do torso e apoio consistente. Um excesso de alcance das pernas foi corrigido na autoria, sem relaxar a validação. Máscara interna de roupas ajustada para preservar canelas sob saia/calça curta. Não é prova contínua de todas as colisões de tecido. Limites: rosto/mãos simples, marcha econômica, sem simulação de roupa e cinco actions ainda sem revisão pixelada completa.
+
+Gameplay, servidor, IA, diálogo, quests, mapas, saves, herói, arsenal e combate intactos. **POLISH, aprovação estética pendente. Parar nos seis NPCs.** Processo/reprodução: [NPC_MODULAR_01_REVIEW.md](NPC_MODULAR_01_REVIEW.md). Não promover automaticamente ao runtime nem expandir população. Navegador final: 432 quadros percorridos, controles 1×/0,5×/stepping, 390 px e desktop sem overflow, HTTP200 e zero erros JS. Export final com 61 cores globais e alpha binário.
+
 ## Weapon Proxy 05 — piloto renderizado; aprovação estética pendente (15/10/2026)
 
 Bloqueio resolvido: SVG corrompido removido e substituído por `docs/references/weapon_proxy05_motion_board.png` válido (1448×1086), aberto e conferido visualmente antes da autoria. Desbloqueio confirmado em `main`, commit `b3e9739`. Escopo técnico da missão preservado.

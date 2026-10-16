@@ -1,0 +1,17 @@
+{
+  "offline": true,
+  "npcs": 6,
+  "clips": 3,
+  "framesStepped": 432,
+  "sharedPlayback": "PASS",
+  "nativeTiming": "PASS",
+  "halfSpeedTiming": "PASS",
+  "pauseAndFrameStepping": "PASS",
+  "loopWrap": "PASS",
+  "moduleFilter": "PASS",
+  "imageAndSourceHashes": "PASS",
+  "desktopAnd390pxBothScales": "PASS",
+  "javascriptErrors": [],
+  "failedRequests": [],
+  "httpPreview": 200
+}

@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "sourceSha256": "6ddbb4c4e32c40060ce89dc6f2b7ac46d5f6d49c8bd7a524861f2725a9daf680",
+  "rigCount": 1,
+  "bones": 25,
+  "bodyMeshes": 1,
+  "shapeKeys": [
+    "Basis",
+    "Female"
+  ],
+  "samples": 2352,
+  "actionReuse": "the same 8 Blender Action datablocks for all six presets",
+  "closureMax": {
+    "idle": 3.429011054889572e-18,
+    "shift": 6.613092689631274e-18,
+    "look": 1.9594349475926563e-18,
+    "gesture": 1.9594349475926563e-18,
+    "hand": 1.9594349475926563e-18,
+    "wave": 1.9594349475926563e-18,
+    "bow": 1.9594349475926563e-18,
+    "walk": 1.9594349475926563e-18
+  },
+  "groundEvaluatedMin": 0.021696172654628754,
+  "groundEvaluatedMax": 0.20588064193725586,
+  "errors": [],
+  "limits": [
+    "Skin weights, finite matrices, fixed scale, loop closure and ground measured. This is not continuous full cloth self-collision proof.",
+    "Garment interior body mask is a standard modular occlusion mask; visible limbs remain real weighted geometry.",
+    "Hair and garments use shared auxiliary bones; no cloth simulation or facial rig."
+  ]
+}

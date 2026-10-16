@@ -10,6 +10,19 @@
 - Mostrar as prévias no próprio chat para aprovação. Não gerar pacotes/downloads como entrega padrão. Aprovação técnica não substitui aprovação estética.
 - Consultar contexto e prompts da lane visual e registrar alterações/preservações/pendências após cada missão. Informar a limpeza realmente realizada e o espaço liberado quando medido; não prometer armazenamento zero nem alegar envio, limpeza ou testes sem verificação.
 
+### Regra permanente — GitHub-first / não acumular no computador
+
+O computador local é área de trabalho temporária; o GitHub é o destino persistente do projeto.
+
+- Não deixar trabalho útil apenas no computador. Todo arquivo persistente criado ou alterado para o projeto — código, `.blend`/fonte editável, asset final necessário, script, configuração, documentação, manifesto, página de review e evidência final necessária — deve entrar no Git e ser enviado ao remoto em um checkpoint coerente e obrigatoriamente antes de encerrar ou entregar a missão.
+- Fazer `commit` + `push` em checkpoints significativos; não é necessário criar um commit por tecla ou por frame, mas nenhuma alteração útil pode depender somente do disco local ao fim da etapa.
+- Antes de outra pessoa/agente assumir a tarefa, enviar primeiro o estado atual ao GitHub e informar branch/commit. O próximo agente sincroniza o remoto antes de trabalhar.
+- Temporários, caches, renders intermediários reproduzíveis, logs, downloads, builds e backups duplicados NÃO devem ser versionados só para “guardar tudo”. Manter somente o que for necessário como fonte, entrega ou evidência final.
+- Após confirmar no remoto que fontes e entregas necessárias estão íntegras, remover com segurança temporários e duplicatas que não estiverem em uso. Não manter ZIPs, clones, exports repetidos ou backups locais por conveniência quando forem totalmente reproduzíveis.
+- Nunca enviar credenciais, tokens, saves privados, referências privadas/licenciadas ou outros segredos ao GitHub para economizar espaço. Esses itens seguem suas regras próprias de segurança e preservação.
+- Se a limpeza for bloqueada por política/ferramenta, registrar `BLOCKED`; não contornar a proteção. O fato de um arquivo estar no GitHub não autoriza apagar algo único sem verificar a recuperação.
+- Sempre diferenciar `local salvo`, `commit criado` e `push remoto verificado`. Só afirmar “está no GitHub” depois de evidência remota.
+
 Este arquivo é a constituição curta e permanente para qualquer agente que trabalhe no Narulem.
 
 ## 1. Ordem obrigatória de leitura

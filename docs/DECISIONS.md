@@ -94,6 +94,18 @@ Parry/guard permanece como movimento funcional de resposta rápida e não exige 
 
 Detalhes operacionais: `docs/ANIMATION_PRODUCTION_STRATEGY.md`.
 
+## D-014 — Corpo-base full-scale facetado, não chibi
+
+Status: ATIVA
+
+O personagem-base do Narulem usa proporções humanas estilizadas completas durante a autoria 3D. Ele não deve ser chibi nem construído visualmente como uma soma evidente de cilindros/esferas/blocos simples.
+
+A direção é um corpo original com volumes anatômicos simplificados em planos/facetas suaves, silhueta limpa e articulações legíveis. O modelo pode permanecer relativamente grande e detalhado no 3D; a escala percebida no jogo será reduzida por câmera/render/sprite, preservando a leitura do corpo em vez de deformar suas proporções para caber na tela.
+
+O mesmo princípio vale para bases masculina e feminina. Referências de animação 3D cinematográfica podem orientar acabamento e construção de formas, sem copiar personagens existentes.
+
+Detalhes: `docs/ART_DIRECTION.md`.
+
 ## Como adicionar decisão
 
 Adicionar uma entrada `D-XXX` com:

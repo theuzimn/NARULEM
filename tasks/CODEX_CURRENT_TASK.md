@@ -39,6 +39,21 @@ Direção visual:
 - evitar arco bonito porém lento, pose teatral ou preparação de ataque antes do bloqueio;
 - a sensação desejada é quase de “teleporte controlado” da arma para a guarda, sem literalmente quebrar rig/clearance.
 
+### Pose-alvo visual enviada pelo usuário
+
+A referência visual mais recente do usuário define melhor a intenção do parry:
+
+- personagem firme, levemente abaixado e com base aberta;
+- espadão **já atravessado na frente do tronco**, em diagonal ascendente;
+- mãos próximas da linha central do corpo, sem o cabo ficar jogado muito para trás;
+- lâmina cobrindo visualmente peito/ombro e criando uma barreira imediata;
+- cotovelos flexionados para absorção, não braços totalmente estendidos;
+- tronco compacto e preparado para receber impacto;
+- sem grande arco preparatório antes de chegar nessa guarda;
+- a leitura no primeiro instante deve ser claramente “defesa/parry”, não “começo de ataque”.
+
+Não copiar detalhes cosméticos/personagem da imagem; usar somente composição corporal, orientação da lâmina e leitura defensiva.
+
 IMPORTANTE: isto é **somente animação/apresentação**. Não alterar janela lógica de parry, perfect parry, cooldown, stamina, hitbox, servidor ou regras de combate. Se o clip visual estiver acoplado a timing lógico que impeça a mudança, registrar `BLOCKER` para a lane Sol em vez de mudar gameplay.
 
 ## Ataque 03 = benchmark positivo
@@ -97,6 +112,7 @@ Criar comparação clara:
 
 - parry chega à guarda visual muito cedo e não parece um ataque sendo preparado;
 - em no máximo 0,5 s a espada já está claramente posicionada à frente;
+- a pose principal do parry lê visualmente como uma barreira diagonal à frente do tronco, com corpo compacto e base firme;
 - attack_01/02 mostram carga, aceleração, descarga e absorção com contraste semelhante ao princípio que funcionou no attack_03;
 - attack_01/02 deixam de parecer espada leve/isopor movida em velocidade quase constante;
 - attack_03 permanece visualmente idêntico como benchmark;

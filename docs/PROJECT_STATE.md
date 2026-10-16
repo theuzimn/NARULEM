@@ -12,6 +12,8 @@ Reabertura/pesos/escala/fechamento em 2.352 amostras passaram. Auditoria adicion
 
 Gameplay, servidor, IA, diálogo, quests, mapas, saves, herói, arsenal e combate intactos. **POLISH, aprovação estética pendente. Parar nos seis NPCs.** Processo/reprodução: [NPC_MODULAR_01_REVIEW.md](NPC_MODULAR_01_REVIEW.md). Não promover automaticamente ao runtime nem expandir população. Navegador final: 432 quadros percorridos, controles 1×/0,5×/stepping, 390 px e desktop sem overflow, HTTP200 e zero erros JS. Export final com 61 cores globais e alpha binário.
 
+**Entrega NPC01 verificada:** commit de produção `f46acff`, 142 arquivos/124 binários conferidos em `main`. **Limpeza BLOCKED:** revisão automática recusou antes da execução (`blocked by policy`, sem motivo adicional); zero arquivos removidos/zero bytes liberados. Permanecem 519 arquivos/18.413.387 bytes de temporários, logs, cache e backup reproduzível. Não contornar a recusa. Lane Codex IDLE, aprovação estética pendente.
+
 ## Weapon Proxy 05 — piloto renderizado; aprovação estética pendente (15/10/2026)
 
 Bloqueio resolvido: SVG corrompido removido e substituído por `docs/references/weapon_proxy05_motion_board.png` válido (1448×1086), aberto e conferido visualmente antes da autoria. Desbloqueio confirmado em `main`, commit `b3e9739`. Escopo técnico da missão preservado.

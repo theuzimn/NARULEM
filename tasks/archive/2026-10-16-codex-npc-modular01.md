@@ -359,3 +359,9 @@ NÃO expandir automaticamente para todos os NPCs do jogo.
 STOP CONDITION:
 piloto modular funcional + 6 NPCs distintos + preview pixelizado + validação do rig compartilhado.
 Depois disso, PARE.
+
+## Entrega verificada e limpeza
+
+Produção enviada a `main` e `codex/npc-modular01`, commit `f46acff5377cf9ddb955d456ee2be5619436dd67`. HEAD remoto confirmado; 142 arquivos (124 binários) comparados ao remoto, com igualdade byte a byte nos binários e equivalência de finais de linha nos textos. Manifesto em `client/public/art-review/npc-modular01/delivery-validation.json`.
+
+**Limpeza local BLOCKED:** revisão automática recusou a exclusão antes da execução com `blocked by policy`, sem motivo adicional. Nenhum arquivo removido, zero bytes liberados. Permanecem 519 arquivos / 18.413.387 bytes de renders temporários, cinco logs, um cache próprio e backup Blender reproduzível. Alvos conferidos dentro do checkout e sem reparse points. Não houve tentativa de contornar o bloqueio; pendências de limpeza das missões anteriores não foram repetidas. Fontes, prévia e saves preservados.

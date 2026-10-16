@@ -1,0 +1,873 @@
+{
+  "date": "2026-10-16",
+  "productionCommit": "f46acff5377cf9ddb955d456ee2be5619436dd67",
+  "remoteMainVerified": true,
+  "filesVerified": 142,
+  "binariesVerified": 124,
+  "files": [
+    {
+      "path": "art/characters/npc-modular01/narulem_npc_modular01.blend",
+      "bytes": 615310,
+      "sha256": "6ddbb4c4e32c40060ce89dc6f2b7ac46d5f6d49c8bd7a524861f2725a9daf680",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/atlases/blacksmith-gesture.png",
+      "bytes": 25722,
+      "sha256": "64392d4ba79ebe97c86fb353e6bda73cb3f5be5e1e3ce9f58f63fb4d480e12fa",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/atlases/blacksmith-idle.png",
+      "bytes": 26780,
+      "sha256": "276a63fdac6d03d5175f6505be965aa95e5c4220be01715eb386f2d182ee36da",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/atlases/blacksmith-walk.png",
+      "bytes": 36188,
+      "sha256": "323ce9f64f18d390df6fc69e0a9bbdd446fd915c6c2db686d4ca327a257bb8a8",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/atlases/civilian-gesture.png",
+      "bytes": 20422,
+      "sha256": "a4ec1ff948b7ea6da2ad085900e172dc4d37d1ccf5dd35760c388900557b3048",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/atlases/civilian-idle.png",
+      "bytes": 20892,
+      "sha256": "9f2fe75b727adcf8d8fed941b74d747e3c2097194df7cad4f1d9e2f6b84a3b26",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/atlases/civilian-walk.png",
+      "bytes": 26853,
+      "sha256": "3c7eada594387287367b1502794db4362847df17f13f5d2c3dba18c3dcb6eac5",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/atlases/farmer-gesture.png",
+      "bytes": 21357,
+      "sha256": "2b814ba33b8083abb3c51f8404a624ea2ec36f618640a7338d85fb3a385452ba",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/atlases/farmer-idle.png",
+      "bytes": 21628,
+      "sha256": "2cf5f4474a7971320f1d866ef35a3794c94fe7f5af1e26827d30d595fa8e7e09",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/atlases/farmer-walk.png",
+      "bytes": 28543,
+      "sha256": "79208e051e012a7db69b72692c736dcffbd986cf259d998fe722c86bca08c3d4",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/atlases/guard-gesture.png",
+      "bytes": 23413,
+      "sha256": "fb41a942ced55a57b7597c33d55b158d4515615925328447ca7bc3a80cdeba4c",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/atlases/guard-idle.png",
+      "bytes": 23226,
+      "sha256": "ec40db44334ef4d567fe9b78939e27ce162482b5507503901a2c8ab3cfb33b95",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/atlases/guard-walk.png",
+      "bytes": 32554,
+      "sha256": "1e1372a5898f8ef6cc7e0db2127dbb09814d9adef4b0de49da6d110058736734",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/atlases/merchant-gesture.png",
+      "bytes": 20580,
+      "sha256": "b7ec02727da93acd28ee892df2c7ca4bc9cca3f35915a8e56dd29667a17ad939",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/atlases/merchant-idle.png",
+      "bytes": 20814,
+      "sha256": "5c7b453ab24f11a71e809fd4ab1e63de99cfab539282f2934de08e129a7f2848",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/atlases/merchant-walk.png",
+      "bytes": 28550,
+      "sha256": "7ff930638afa581badddc7d5f18cd34fa401c9a91f9279c41c13a96993021168",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/atlases/traveler-gesture.png",
+      "bytes": 22268,
+      "sha256": "6100ca78af283c10ca13892674d0e9a5f2f50c4a8c188c04696970269377002f",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/atlases/traveler-idle.png",
+      "bytes": 23099,
+      "sha256": "c8be0e2259607054f0d0007ce239edb1dbef3eb354350bce729b02c2f9156890",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/atlases/traveler-walk.png",
+      "bytes": 31176,
+      "sha256": "df4ea26db2f0b669a3b31b0824b97120599264d1b00f2f42c03ccc81432bf973",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/attachment-validation.json",
+      "bytes": 2620,
+      "sha256": "468725c0dbb24b05121cc0aab74e5e7b9d99ba260b03aa501bac99f69dae9940",
+      "binary": false
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/blacksmith-gesture.gif",
+      "bytes": 79742,
+      "sha256": "2646d6755ebb88e54b1e0392f0e6f08bb25a73d022c28739b01787d44460ce1a",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/blacksmith-idle.gif",
+      "bytes": 82418,
+      "sha256": "a8c722530f9b39626cce6dc8d90c78a72f28c235abe601d091c6ab636423261f",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/blacksmith-walk.gif",
+      "bytes": 80049,
+      "sha256": "75f54188962adf7950e9ee8992af0f511725b70804a404e9e0e4dc2bee660c9a",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/boards/blacksmith-gesture.png",
+      "bytes": 32986,
+      "sha256": "8600cd95e81bfe48370af4338e19b4cbb9f78aa4408509b06dd0701c71b04f4d",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/boards/blacksmith-idle.png",
+      "bytes": 33855,
+      "sha256": "c0bd04dd73d3490822271bc7bf8e0b624059255538e5cdaf0d20eca724522d56",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/boards/blacksmith-walk.png",
+      "bytes": 42858,
+      "sha256": "7951e4f2c05e47e22768ad0836dff8464c21e38e455c49ed97bd265a0d64b153",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/boards/civilian-gesture.png",
+      "bytes": 28376,
+      "sha256": "a3b8bb4e729dfa6d70ed51cc4ab2777dc0821110a66ac105e3ae7c7fd92b4f12",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/boards/civilian-idle.png",
+      "bytes": 28245,
+      "sha256": "d779b32eeb81688a52a3a072c21e2efc6dbb7599cd94243c682a6d8b5b776fff",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/boards/civilian-walk.png",
+      "bytes": 34240,
+      "sha256": "c42344ac81d7e32c0bc5fc69ef0c743330c9487f5446629b740966a58af2ffef",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/boards/farmer-gesture.png",
+      "bytes": 29255,
+      "sha256": "890f154390ae8387a94c00fc447e459a8a65115c2811a1e38e6467dfb5683ee0",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/boards/farmer-idle.png",
+      "bytes": 29528,
+      "sha256": "1c229df04f52d9548b598c689ef86646d3634fa4dcab6438a82142c680d031e1",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/boards/farmer-walk.png",
+      "bytes": 35331,
+      "sha256": "e1a5b326fe26fa4e04a3cb0042697ce3b3bf940136e544ec7bad1cfa49f853c8",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/boards/guard-gesture.png",
+      "bytes": 30946,
+      "sha256": "465cdd15348e3046934c53cb0b2052a935571a940a583c7612af1b17827db95a",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/boards/guard-idle.png",
+      "bytes": 30320,
+      "sha256": "61c8a35be41f44750188b0ca5a50dff8c15c80a9d8bc3c2639b32798b5196ddd",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/boards/guard-walk.png",
+      "bytes": 39371,
+      "sha256": "781eb34d50b4d23b30106d816029b566977bbeddc6e8788239625aca76d8cc2d",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/boards/merchant-gesture.png",
+      "bytes": 28683,
+      "sha256": "91a7a0385b229bcdabb5d63094240a8c2b90101e1eeefc2ce23aca891c9b7ca9",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/boards/merchant-idle.png",
+      "bytes": 28658,
+      "sha256": "0899627ddbf958cd758eec251b47e4e76520f273bdfc47c5587c7be67351b41f",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/boards/merchant-walk.png",
+      "bytes": 35818,
+      "sha256": "e72268d8acfc902ef9a8d8a1796c4011cf2b5851c4cda6fbefd460a4d512dd71",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/boards/traveler-gesture.png",
+      "bytes": 30197,
+      "sha256": "af0e76b19f23ce00f789e41c13c33a8ae87b862ef4c75ef6bb58f687cae07520",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/boards/traveler-idle.png",
+      "bytes": 30533,
+      "sha256": "a847bd41d9a2e0d3432cbf2b1e07d2421234937d7af76a083a54739ba36e09eb",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/boards/traveler-walk.png",
+      "bytes": 38233,
+      "sha256": "dc2e64baa60125d4bff02be5e4bd90bbe45fcaa0e988c31e6e14786b0647c353",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/browser-validation.json",
+      "bytes": 384,
+      "sha256": "bd50e062d998764ec2ec9a8081ef7be3f671a8d7252ab88eec43ef14b7b901a7",
+      "binary": false
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/civilian-gesture.gif",
+      "bytes": 69093,
+      "sha256": "68b2dd7a7f2b638909bf55a2e9a908e27d6b5fd286a67a7047fd54f30f93f7ff",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/civilian-idle.gif",
+      "bytes": 70654,
+      "sha256": "bc5a089a46e94df050c9364ec099397fc1250d221fbc5cddacfcafaf79c0b186",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/civilian-walk.gif",
+      "bytes": 68791,
+      "sha256": "ced2363804151655a80de47c1cc1151d27b7f54aac12ce6d02e54bc1062c3ac9",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/comparison-gesture.gif",
+      "bytes": 652850,
+      "sha256": "6dd8b912269b98a76314f6da7c9166e43b870161b32cfb878c1bd9a4558d96fb",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/comparison-idle.gif",
+      "bytes": 658866,
+      "sha256": "47ade33b1b4427162d74b80482a0d46ebac9f8e0dbc2703d6a62438ae6871ad7",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/comparison-walk.gif",
+      "bytes": 639899,
+      "sha256": "22c5c42e9fa374fbaa5932e3cf61097dcada2da7d6979331a1b43ef7ef8560d3",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/comparison.png",
+      "bytes": 26764,
+      "sha256": "32c4212577fa1d07c99433479f403d064160d6a504bf8967b0d7de3dc7e00176",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/export-validation.json",
+      "bytes": 302212,
+      "sha256": "8d2bed27d180d7de005cc4e8190f7e3559720f5cf2e8f100036d6a97c99a2ead",
+      "binary": false
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/farmer-gesture.gif",
+      "bytes": 69657,
+      "sha256": "dfdbf12413fc6c79b244e4a10ce5368dfb174e149c53dd838cc24327884868b6",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/farmer-idle.gif",
+      "bytes": 71224,
+      "sha256": "6936dca18604838301f48b710d430ccb3e4f2b485680d0f3459a46ed90a6f8ce",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/farmer-walk.gif",
+      "bytes": 69439,
+      "sha256": "33d0c655bb39d60a7deab780a1d9ede92c118a6b497acf6ac2bd1f7e0fbc7d9a",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/guard-gesture.gif",
+      "bytes": 74936,
+      "sha256": "084cb376dfe9ebd590386cbc38822b92155c99d5e83b5beb594bcf9961b7e6a8",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/guard-idle.gif",
+      "bytes": 77344,
+      "sha256": "ba1ce999a62fd6c5402a20507ba63946951e0cf0714833722251eeb27915f704",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/guard-walk.gif",
+      "bytes": 75177,
+      "sha256": "1eae88cbddcc409a480e11f92b7cedc567cad5534f0e645f2707648d0b4eca76",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/index.html",
+      "bytes": 32621,
+      "sha256": "1add4e34fd3f16631dac6b376a9495b014340c9a0747ff41fa70727ca667e1bf",
+      "binary": false
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/manifest.json",
+      "bytes": 23414,
+      "sha256": "8fec48a2b79b1e5a344b746b18b66476a7d682217f334cef6c65c6ca4abdcd66",
+      "binary": false
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/merchant-gesture.gif",
+      "bytes": 67477,
+      "sha256": "7942226c37d712667766e6ec5241c6159b73c26dc89e2cf8cd3dacc1950ac310",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/merchant-idle.gif",
+      "bytes": 69419,
+      "sha256": "b57c34bca5a931d3a71e05ef22f54bfbe5e07f61b2acb194556dd1d0415dbe3f",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/merchant-walk.gif",
+      "bytes": 68624,
+      "sha256": "4110ea7df33d42382dbcbb634cfb0c37209e9e9f93c68e6a3fd26af6b4ffa664",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/apron.png",
+      "bytes": 15953,
+      "sha256": "4bb992ab7b4031fbfa3df3bf0b673deb054a452dde04e06077dacdbe87cd7dc8",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/backpack.png",
+      "bytes": 19579,
+      "sha256": "8881332a62f4d625436b0ae136e2c1e3440789280c0fad789e7a68b9e7a5ba5e",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/beard_full.png",
+      "bytes": 13435,
+      "sha256": "bcd69cde2bc1b6f49b1e6fe46fa87199f2fc879b2598d21a83c77f73134a8343",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/beard_short.png",
+      "bytes": 10591,
+      "sha256": "b56b7f07ceba677fd4e4302cc0d55eea3b3d72f13ae7229f2f73a3d3eae348ad",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/belt.png",
+      "bytes": 8848,
+      "sha256": "e10993915c648a470991ae9622e2fe5a887abb3e31204de5cc1da194b92f3751",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/boots.png",
+      "bytes": 14603,
+      "sha256": "f6984299b64350efcfba04af8d9410085caea8be3218f7771ec63cd874344a54",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/breeches.png",
+      "bytes": 19951,
+      "sha256": "d3c02348b62fbdc9a0177ca65744622da5b9f0780fef721205f47575c7954912",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/coat.png",
+      "bytes": 18255,
+      "sha256": "571529a3bae3a493d6c268b11ec2b52b51b4c039fc46a562fab564be2f02c7c1",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/cuirass.png",
+      "bytes": 12314,
+      "sha256": "45e5fd340bb4e4162647da2124ec21ddd6e685929e17f04c4ff9ee2a5e532cd9",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/gloves.png",
+      "bytes": 6564,
+      "sha256": "9bd1c546cc971fabc7b70c4e82e4f0f25c4dbe7c6bc26c30b566eb6626d38297",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/hair_long.png",
+      "bytes": 16182,
+      "sha256": "ed03f1af4a5429591ea90d68b0c7aa956e77d4ba0f50ee3209031b5e3fa92c3e",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/hair_medium.png",
+      "bytes": 14479,
+      "sha256": "7f27b99edb2bef24bbe575b1606b9953f50552e63f6b9c6de8adfa7c6d2612f2",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/hair_short.png",
+      "bytes": 13345,
+      "sha256": "bfac2cc99ee2407bc0327dc2258a7b39f9cf4a52ec21eaef37535ea72ff171a9",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/hair_tied.png",
+      "bytes": 13729,
+      "sha256": "c20b22efced91a54ea4f28b1d19b3177e2ff2ab4d3edf50f015d820f8f61eb4e",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/hammer.png",
+      "bytes": 14184,
+      "sha256": "fc4096fb33cfd2339dd0e36abcd2928fd1fe60eb1cf630ec7eed2af770043dab",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/head_angular.png",
+      "bytes": 16887,
+      "sha256": "516e5bce122faa56b179a63a490a8b97efedabb1cf3d2d70d8c177ee53bde370",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/head_broad.png",
+      "bytes": 16478,
+      "sha256": "81cae1547cdc856dfb68ad436a6287ad7bd7c3674f1b77bfb97bb63927078e0b",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/head_oval.png",
+      "bytes": 17422,
+      "sha256": "cb68f6f847b2ebadf99a68ad2af59565e47a29fe93d8aa7e46a55cd497228832",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/helmet.png",
+      "bytes": 15320,
+      "sha256": "4f47f22064fe94c50e723d6b50fd45da042fbb21216b1d937cd79670832a7b96",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/moustache.png",
+      "bytes": 6335,
+      "sha256": "f1c22e8c21e940f4e84587400af375d21445fe64fabe2c81a07555af0d7e24b1",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/pendant.png",
+      "bytes": 7063,
+      "sha256": "54092e50d68311ca4b6ae549a9163cfeb031e4e3abd5f0bfa9eb187e8ac26df0",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/pouch.png",
+      "bytes": 19499,
+      "sha256": "1a474bfbcdd4cde6dae2b4b86c9b97a2471ee1671a01693cc0a4d84b34a99f28",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/sandals.png",
+      "bytes": 9298,
+      "sha256": "e2bc67e5380a007d1b828e76618ef9e355e359c2f9d468817b4dea90f7e5d8eb",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/scarf.png",
+      "bytes": 13549,
+      "sha256": "7de9d94cff8cece0a23ba11931066bd91c9e870f0589d48184d0bf85aa6ae18b",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/shirt_long.png",
+      "bytes": 11820,
+      "sha256": "f5ec74748ffc4330540441126702f8b52249ba46e05be6b4b6eac0d8ab9b14f1",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/shirt_rolled.png",
+      "bytes": 12299,
+      "sha256": "f8d90e8b7832b9abedc732b8fa4c171ab3c3ff976d06f3ae693eebeb611e9f2b",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/shoes.png",
+      "bytes": 9729,
+      "sha256": "c9e76409335fe1b924c4af769630d32f848d9f64bea93208847d7e2741f2c1d1",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/sickle.png",
+      "bytes": 13266,
+      "sha256": "b3e8af2414b17d50838109373b12cc83daeb89cb992826eae352dd1baa46432e",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/skirt.png",
+      "bytes": 17298,
+      "sha256": "f974184fd86a939e7af5881e11411e9dcd68fb1d7b7dc9878529b511016203de",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/straw_hat.png",
+      "bytes": 10345,
+      "sha256": "ad3c8f8cd1c9b16806cf239c045447561a8b697a760a7a2bc79489e13a560c3a",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/tabard.png",
+      "bytes": 20036,
+      "sha256": "cd7d795e67d027d2e0456931aac7db93152147b7117e351af641d27809f16156",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/trousers.png",
+      "bytes": 19012,
+      "sha256": "0335d44cf8ec7a5242706fff9970ef371a2b4c7b0c7b6772f1f4820cdb28e915",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/modules/vest.png",
+      "bytes": 18937,
+      "sha256": "22973098429fd594394af71bb6cfea2435a1053bae3190b305fe25410977753e",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/base_female-back.png",
+      "bytes": 57189,
+      "sha256": "0c78264d34aed6742614632ff8d70a51c682b66305b6e96c3174af358b170118",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/base_female-front.png",
+      "bytes": 59036,
+      "sha256": "cefae19bdf152b48873ce3f8698968196a72bbdb0f343797a13f7ab7facefd1f",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/base_female-side.png",
+      "bytes": 46300,
+      "sha256": "92866b901b91fd5ad48610d96ba19026ce065df146f6ec1824155fc04130a1f9",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/base_female-threequarter.png",
+      "bytes": 58735,
+      "sha256": "ec5bb98eaa1f2142a3a0bdaaf3b703ae3f906a3c8d4b524f52d38ad3cc276c3e",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/base_male-back.png",
+      "bytes": 56950,
+      "sha256": "ce7310c03c3a3c986995bf9d9a9f5e11cdbee1398e6383f28c50d81d01c3aae5",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/base_male-front.png",
+      "bytes": 58351,
+      "sha256": "f0a6f2ea4064521189d6b960225c4ed9c3d81d857f5ba26472c7b47d663e8781",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/base_male-side.png",
+      "bytes": 46112,
+      "sha256": "bd41307068312faf67284a67de12f5c067717be973f005d5da3c826d74e6a436",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/base_male-threequarter.png",
+      "bytes": 58269,
+      "sha256": "eb929a22dfb650d37d2899cfb40e34bb71c62cad14ad97c1db784d3b3e20c1a1",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/blacksmith-back.png",
+      "bytes": 60818,
+      "sha256": "ffd18bbbc76135366ae42257382c367b7727cc3d751b877d8b3d77808d576c5e",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/blacksmith-front.png",
+      "bytes": 63149,
+      "sha256": "568b5c7dc5e20d695eab1a96f35498b3abf00202975b4ce584056a58b3fcae62",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/blacksmith-side.png",
+      "bytes": 50240,
+      "sha256": "c4751b86166803da26546eb4755659bdc2244240b8fcacce2ee41938dbcf3142",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/blacksmith-threequarter.png",
+      "bytes": 64007,
+      "sha256": "3ffbe3db4d17b1d8bd40fb30230ec23845c1715b43e36026aeb7bba15343bcbc",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/civilian-back.png",
+      "bytes": 59911,
+      "sha256": "863a77c93438b2461668aa98d61fc38d1fedabfa5d35cece0e645dfbf6cfd12f",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/civilian-front.png",
+      "bytes": 65088,
+      "sha256": "251c25ff376a15a502c0341282f536622260b1c8e4a851505bc16c2b51ce877c",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/civilian-side.png",
+      "bytes": 50078,
+      "sha256": "16b5350dc06f73bec72466122b0f9671fc2f3c06c08e31b69b9ec4dc76bfa140",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/civilian-threequarter.png",
+      "bytes": 64649,
+      "sha256": "438e5f0270a6e5886281cbbaa3b9e0d9da7dad4d208de66a0ed517e09ac1868c",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/farmer-back.png",
+      "bytes": 62352,
+      "sha256": "9aa2b20bf56fb38d301d0aab96fdd852dd1cf71bdd865a7185641f8753d18f55",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/farmer-front.png",
+      "bytes": 65944,
+      "sha256": "ead22c336189d00fe7f5598cc9a9de02c73161656bf34e2631e169ffc2863c92",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/farmer-side.png",
+      "bytes": 51362,
+      "sha256": "baa779a5bbaf019587e2e074496ee0a52d8b28e5af52493484d3cc13ecd03a2d",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/farmer-threequarter.png",
+      "bytes": 65933,
+      "sha256": "ac65cf6732c383a38089b932f0205da7d95733edc9ee75d71a3377ac4c68ce3b",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/guard-back.png",
+      "bytes": 62424,
+      "sha256": "327212b10788f830f561b24805bc0052ce44f5c7c7ed52c504c833f458731c5a",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/guard-front.png",
+      "bytes": 64778,
+      "sha256": "1a8dfc7be5946d1bc5f0dd839eb907b1dbb881f0cb8cc7d8c736e95038f076e7",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/guard-side.png",
+      "bytes": 50945,
+      "sha256": "05186b4d32d602c9402cac3e4a4dfd5a6ecb194dca17ba1b290b8d8274a423df",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/guard-threequarter.png",
+      "bytes": 64857,
+      "sha256": "9bcaf0014f572fedc4b3ad722949170bc787d0b5153ceb8c274856f5b1e40976",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/merchant-back.png",
+      "bytes": 60726,
+      "sha256": "12cce69259d22c92179a062611043cfafe576c88081d534197c1fc0d6c43fa68",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/merchant-front.png",
+      "bytes": 65233,
+      "sha256": "50ee82e2b36bcc5b4375ef27ff91c635f04ec5c72555809f7e046c6ece58f69e",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/merchant-side.png",
+      "bytes": 50787,
+      "sha256": "217198fcc238a30ba28489d918d8f40cf4a00427531029e426a7b63a092ae1b6",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/merchant-threequarter.png",
+      "bytes": 64659,
+      "sha256": "17d339b3ff04f231a172465f74da4e8d6947fd32a7cbc39ea3985a438b85e6eb",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/traveler-back.png",
+      "bytes": 62391,
+      "sha256": "bdb413e85aaadf58ff4dea5176b227647125380775058018418d53b28fb1713c",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/traveler-front.png",
+      "bytes": 66836,
+      "sha256": "9f8f01ca75702ad198d295585a2a53380eb808f933012947529348f92ea341e4",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/traveler-side.png",
+      "bytes": 53134,
+      "sha256": "5079e75a8e333b6207fc657c67e9c879d312706086c330693d37e9994f4d4274",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/stills/traveler-threequarter.png",
+      "bytes": 65906,
+      "sha256": "3e23db2b18a5a9808cda4f2cb4673d56d344e564e8115a2755092823feec6afc",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/traveler-gesture.gif",
+      "bytes": 78486,
+      "sha256": "4c8b111e3c2d260ebbce1ad7c2333e931c0a49a8bf3f82b9dccf683e11631501",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/traveler-idle.gif",
+      "bytes": 80314,
+      "sha256": "8a296bb11ae17843c82c15eaba62f57e63a8cb5346fbb74f9cf6b501514c3562",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/traveler-walk.gif",
+      "bytes": 77540,
+      "sha256": "3387ad63d3c02d88297739d0a2ba15b30b5f7cc642e1e35039ae9ffdb235f204",
+      "binary": true
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/validation.json",
+      "bytes": 1115,
+      "sha256": "69325f354268d30d7f34c215f3a15871b109120aa5f808057701369bfe81ae46",
+      "binary": false
+    },
+    {
+      "path": "docs/ART_PIPELINE.md",
+      "bytes": 12267,
+      "sha256": "6f5f91a08f00ed3ac6ce3fa873be2d108357ad25144b1c07f353078c3c5cabfc",
+      "binary": false
+    },
+    {
+      "path": "docs/NPC_MODULAR_01_REVIEW.md",
+      "bytes": 7767,
+      "sha256": "e8737f587a68fae9ee0b944dd5aada70ae5599901ad19b49446b3f4323c58658",
+      "binary": false
+    },
+    {
+      "path": "docs/NPC_VISUAL_SYSTEM.md",
+      "bytes": 3762,
+      "sha256": "c943ae8b509a0f4f2e2c3d0418a5e2d52a1c3da0a91383b12c475ad64c08c243",
+      "binary": false
+    },
+    {
+      "path": "docs/PROJECT_STATE.md",
+      "bytes": 22198,
+      "sha256": "3ec1c91021b6b00e8a8378f48da1313c473fddee08b202b770309a0ab2828bb3",
+      "binary": false
+    },
+    {
+      "path": "tasks/CODEX_CURRENT_TASK.md",
+      "bytes": 752,
+      "sha256": "b77fefbae7d101c107939610d0b94293540d6e9b581bca821c9657934dc5ee20",
+      "binary": false
+    },
+    {
+      "path": "tasks/archive/2026-10-16-codex-npc-modular01.md",
+      "bytes": 10297,
+      "sha256": "2a2c2994c049bc26e3d10de44efb1f1875cc8e01cfc08bec80fbcab4bf560501",
+      "binary": false
+    },
+    {
+      "path": "tasks/pending/weapon-proxy05c.md",
+      "bytes": 7280,
+      "sha256": "8273da2a2a6782c2149b33259b2bb4a1d0e4e5a25c071c06ce829d1ac852aa63",
+      "binary": false
+    },
+    {
+      "path": "tools/character_pipeline/audit_npc_modular01.py",
+      "bytes": 3950,
+      "sha256": "204f6c366fd712a0d396076eabf6e4a5df3b2c46fab13d2ca4a350fca2dde7f1",
+      "binary": false
+    },
+    {
+      "path": "tools/character_pipeline/check_npc_modular01.mjs",
+      "bytes": 6001,
+      "sha256": "b213eb69626fd5c216f0c6af41d2b350fd9eb862666b69c0d3b4f7ce4349409e",
+      "binary": false
+    },
+    {
+      "path": "tools/character_pipeline/npc-modular01-review.html",
+      "bytes": 18502,
+      "sha256": "621f2cfdf54aafce608b45b0c13617b16e087041e5e6593159da0b366636a37c",
+      "binary": false
+    },
+    {
+      "path": "tools/character_pipeline/npc_modular01.py",
+      "bytes": 37463,
+      "sha256": "0890b2f3bbc90b830d6f5353cc439078c876df2b9c2d1b0fdd5f261225403cc2",
+      "binary": false
+    },
+    {
+      "path": "tools/character_pipeline/pack_npc_modular01.py",
+      "bytes": 10927,
+      "sha256": "0574b7523ae1c1509419dbd1a28b5c9116977768997e3e76a20d8aea5cb18343",
+      "binary": false
+    }
+  ],
+  "cleanup": {
+    "status": "BLOCKED",
+    "reason": "Automatic approval review rejected exec_command before execution: blocked by policy; no further reason supplied",
+    "filesRemoved": 0,
+    "bytesFreed": 0,
+    "filesRemaining": 519,
+    "bytesRemaining": 18413387,
+    "targetWithinCheckoutVerified": true,
+    "reparsePoints": 0,
+    "olderBlockedCleanupsRetried": false,
+    "scope": "Only reproducible npc-modular01 renders/logs/cache/Blender backup; no deletion attempted after rejection"
+  }
+}

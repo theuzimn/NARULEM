@@ -1,6 +1,6 @@
 # DECISIONS.md — Registro de decisões do NARULEM
 
-Atualizado em 2026-10-12.
+Atualizado em 2026-10-16.
 
 Este documento registra decisões que novos chats/agentes não devem rediscutir do zero sem motivo novo.
 
@@ -79,6 +79,20 @@ Todo chat/agente deve consultar o cérebro persistente. Trabalho simultâneo na 
 Status: ATIVA
 
 Sol expõe IDs/eventos/estados claros. Codex consome esses contratos para apresentação. Se faltar contrato, Codex registra BLOCKER em vez de duplicar regra.
+
+## D-013 — Pipeline híbrido de animação: ataques pose-to-pose por família
+
+Status: ATIVA
+
+Movimentos básicos continuam usando o pipeline 3D/rig/interpolação com polimento quando necessário. Ataques terrestres e aéreos do personagem, inimigos e bosses passam a ser tratados como pose-to-pose/quadro por quadro na fase final de autoria, com controle manual de key poses, spacing e timing.
+
+Cada família de arma recebe uma biblioteca canônica de ataques reutilizada pelas armas normais daquela família. Armas híbridas ou realmente especiais podem ganhar clips próprios quando sua forma/função exigir outra leitura.
+
+NPCs comuns permanecem econômicos, usando idles e gestos reutilizáveis. Bosses recebem atenção extra e podem ter ataques específicos com mais polimento manual.
+
+Parry/guard permanece como movimento funcional de resposta rápida e não exige frame-by-frame universal; pode usar poucos key poses/stepped keys para obter snap. Gameplay e timing lógico continuam separados da apresentação visual.
+
+Detalhes operacionais: `docs/ANIMATION_PRODUCTION_STRATEGY.md`.
 
 ## Como adicionar decisão
 

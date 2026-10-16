@@ -1,0 +1,385 @@
+{
+  "status": "PASS",
+  "sourceSha256": "c9d3ebff7451f875c6de143534a23d37a4bae6e40dd18e0eb4ac3170694c7ad8",
+  "npcSourceUnchanged": true,
+  "bodyVertices": 2930,
+  "bodyPolygons": 5168,
+  "rigBones": 23,
+  "evaluatedSamples": 72,
+  "maxBoneScaleError": 5.602836608886719e-06,
+  "maxJointSeparationMeters": 1.990518507897442e-06,
+  "idleClosureMeters": 0.0,
+  "bodyVolumeRatioRange": [
+    0.9726697404304936,
+    1.0310580988532934
+  ],
+  "surfaceTests": {
+    "male/neutral": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/arms_up": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/cross_front": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/lateral": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/counter_twist": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/forward_bend": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/low_stance": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/wide_step": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/greatsword_load": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/diagonal_guard": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/follow_through": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/01": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/02": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/03": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/04": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/05": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/06": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/07": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/08": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/09": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/10": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/11": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/12": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/13": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/14": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/15": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/16": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/17": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/18": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/19": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/20": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/21": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/22": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/23": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/24": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "male/idle/25": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/neutral": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/arms_up": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/cross_front": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/lateral": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/counter_twist": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/forward_bend": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/low_stance": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/wide_step": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/greatsword_load": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/diagonal_guard": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/follow_through": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/01": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/02": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/03": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/04": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/05": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/06": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/07": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/08": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/09": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/10": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/11": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/12": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/13": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/14": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/15": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/16": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/17": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/18": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/19": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/20": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/21": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/22": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/23": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/24": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    },
+    "female/idle/25": {
+      "nonAdjacentIntersections": 0,
+      "headIntersectionsOutsideNeckJoin": 0,
+      "pairs": []
+    }
+  },
+  "errors": [],
+  "limits": [
+    "72 discrete samples including neutral,10 extreme poses and25 idle keys per base; not continuous collision proof.",
+    "Self-surface test excludes triangles sharing vertices. Body/head collisions exempt only the anatomical neck join (rest z>1.52m and |x|<0.10m).",
+    "One locally smoothed shoulder correction is keyed for the compressed load pose; new clips require new review.",
+    "Review poses and idle only; no attacks, final weapon grip or runtime retarget."
+  ]
+}

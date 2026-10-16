@@ -106,6 +106,16 @@ O mesmo princípio vale para bases masculina e feminina. Referências de animaç
 
 Detalhes: `docs/ART_DIRECTION.md`.
 
+## D-015 — NPCs modulares sobre bases compartilhadas
+
+Status: ATIVA
+
+NPCs comuns devem reutilizar corpo-base, rig e biblioteca de movimentos sempre que possível. A identidade de cada NPC vem principalmente de módulos de cabeça/rosto, cabelo/pelos faciais, roupa, calçado, acessórios, ferramentas, materiais, paleta e pequenas variações controladas de postura/escala compatíveis com o mesmo esqueleto.
+
+O objetivo é permitir muitos NPCs visualmente distintos sem criar um corpo, rig e conjunto de animações do zero para cada personagem. NPCs narrativos ou muito importantes podem receber peças e animações exclusivas quando isso trouxer identidade real.
+
+Detalhes operacionais: `docs/NPC_VISUAL_SYSTEM.md`.
+
 ## Como adicionar decisão
 
 Adicionar uma entrada `D-XXX` com:

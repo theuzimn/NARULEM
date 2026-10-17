@@ -49,11 +49,14 @@ def main():
         blob = git('rev-parse', commit+':'+path)
         content = base64.b64decode(github('/git/blobs/'+blob)['content'])
         remote_hash = hashlib.sha256(content).hexdigest()
-        if remote_hash != hashlib.sha256((ROOT/path).read_bytes()).hexdigest():
+        local = (ROOT/path).read_bytes()
+        text_normalized = Path(path).suffix in ('.json','.html','.md')
+        expected = local.replace(b'\r\n',b'\n') if text_normalized else local
+        if remote_hash != hashlib.sha256(expected).hexdigest():
             raise RuntimeError('Remote content differs from local delivery')
-        verified[path] = {'blob': blob, 'sha256': remote_hash, 'bytes': len(content)}
+        verified[path] = {'blob': blob, 'sha256': remote_hash, 'bytes': len(content), 'gitTextLfNormalization': text_normalized}
     record = {'status': 'PASS', 'repository': REPO, 'branch': 'main',
-        'verifiedCommit': commit, 'method': 'Remote GitHub ref plus eight downloaded Git blobs; SHA256 compared with delivery',
+        'verifiedCommit': commit, 'method': 'Remote GitHub ref plus eight downloaded Git blobs; SHA256 compared with delivery, Git LF normalization for text',
         'files': verified, 'aestheticApproval': 'pending', 'proxy05cExecuted': False}
     (ROOT/'art/characters/hero-foundation02/remote-verification.json').write_text(
         json.dumps(record, indent=2)+'\n', encoding='utf-8')

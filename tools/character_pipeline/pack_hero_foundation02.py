@@ -34,7 +34,7 @@ def sha(path):
 
 
 def write_json(path, data):
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
 
 
 def raw_image(relative, dimensions, full_body=True):
@@ -197,7 +197,7 @@ def main():
     save_asset(board,'weight-study-board.png')
     write_json(OUT/'manifest.json', manifest)
     template = (ROOT/'tools/character_pipeline/hero-foundation02-review.html').read_text(encoding='utf-8')
-    (OUT/'index.html').write_text(template.replace('__HERO_MANIFEST__', json.dumps(manifest, ensure_ascii=False)), encoding='utf-8')
+    (OUT/'index.html').write_text(template.replace('__HERO_MANIFEST__', json.dumps(manifest, ensure_ascii=False)), encoding='utf-8', newline='\n')
     deliverables={'comparison.png','comparison-idle.gif','weight-study-board.png','male-deformation-board.png','female-deformation-board.png','index.html'}
     for group in ('views','poses','details'):
         for entry in manifest[group].values():deliverables.update(entry.values())

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "repository": "theuzimn/NARULEM",
+  "branch": "main",
+  "verifiedCommit": "a64a886aceb238ccba222dbc2e30e90f58ea9a41",
+  "path": "docs/references/motion/full_body_action_shot_2026-10-16.mp4",
+  "remotePointerBlob": "a9a9b8810d19fa8920019cdace1e105f0bd537b2",
+  "remoteLfsSha256": "c3edea8817ca552c440a514dd6c3485b0816341ec53b85bde1be2bfa31779d41",
+  "remoteBytesRead": 126904855,
+  "method": "GitHub API remote ref/blob plus complete HTTPS LFS object streamed into SHA256; no extra local video copy",
+  "source": "User supplied original, unmodified; no proxy encode"
+}

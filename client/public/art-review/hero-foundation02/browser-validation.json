@@ -1,0 +1,19 @@
+{
+  "offlinePlaybackAndPoseSelection": "PASS",
+  "viewStates": 8,
+  "poseStates": 80,
+  "clipFramesStepped": 96,
+  "pixelComparisons": 384,
+  "sourceAndAssetHashes": "PASS",
+  "pixelCanvasMatchesExports": "PASS",
+  "nativeAndHalfSpeed": "PASS",
+  "pauseAndFrameStepping": "PASS",
+  "loopWrap": "PASS",
+  "fourViewsAndTenPoses": "PASS",
+  "detailsPerBase": 6,
+  "nativePixelsAndThreeZooms": "PASS",
+  "desktopAnd390pxNoOverflow": "PASS",
+  "javascriptErrors": [],
+  "failedRequests": [],
+  "httpPreview": 200
+}

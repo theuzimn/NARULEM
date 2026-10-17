@@ -1,0 +1,976 @@
+{
+  "title": "NARULEM · Hero Foundation 02",
+  "status": "POLISH",
+  "approval": "pending",
+  "source": "art\\characters\\hero-foundation02\\narulem_hero_foundation02.blend",
+  "sourceSha256": "787db580a271a0c658816a287d82b13474aff36ce32120dce19f7ecb93e67c86",
+  "bases": [
+    "male",
+    "female"
+  ],
+  "palette": [
+    [
+      52,
+      67,
+      83
+    ],
+    [
+      53,
+      68,
+      84
+    ],
+    [
+      60,
+      76,
+      93
+    ],
+    [
+      77,
+      96,
+      113
+    ],
+    [
+      82,
+      101,
+      118
+    ],
+    [
+      82,
+      101,
+      119
+    ],
+    [
+      83,
+      101,
+      119
+    ],
+    [
+      83,
+      102,
+      120
+    ],
+    [
+      104,
+      122,
+      137
+    ],
+    [
+      106,
+      124,
+      139
+    ],
+    [
+      123,
+      141,
+      155
+    ],
+    [
+      124,
+      142,
+      156
+    ],
+    [
+      124,
+      142,
+      157
+    ],
+    [
+      128,
+      142,
+      155
+    ],
+    [
+      129,
+      146,
+      159
+    ],
+    [
+      143,
+      158,
+      170
+    ],
+    [
+      147,
+      161,
+      170
+    ],
+    [
+      158,
+      171,
+      181
+    ],
+    [
+      159,
+      172,
+      181
+    ],
+    [
+      159,
+      172,
+      182
+    ],
+    [
+      161,
+      174,
+      183
+    ],
+    [
+      179,
+      189,
+      195
+    ],
+    [
+      181,
+      191,
+      196
+    ],
+    [
+      196,
+      204,
+      207
+    ],
+    [
+      196,
+      205,
+      208
+    ],
+    [
+      197,
+      205,
+      208
+    ],
+    [
+      198,
+      206,
+      209
+    ],
+    [
+      213,
+      217,
+      214
+    ],
+    [
+      228,
+      229,
+      219
+    ],
+    [
+      228,
+      229,
+      220
+    ],
+    [
+      229,
+      230,
+      221
+    ]
+  ],
+  "historicalPalette": [
+    [
+      23,
+      31,
+      41
+    ],
+    [
+      24,
+      33,
+      45
+    ],
+    [
+      42,
+      31,
+      37
+    ],
+    [
+      43,
+      32,
+      38
+    ],
+    [
+      44,
+      33,
+      40
+    ],
+    [
+      29,
+      40,
+      54
+    ],
+    [
+      22,
+      47,
+      56
+    ],
+    [
+      32,
+      42,
+      55
+    ],
+    [
+      26,
+      47,
+      58
+    ],
+    [
+      22,
+      51,
+      59
+    ],
+    [
+      23,
+      53,
+      61
+    ],
+    [
+      55,
+      40,
+      47
+    ],
+    [
+      26,
+      54,
+      63
+    ],
+    [
+      56,
+      41,
+      48
+    ],
+    [
+      71,
+      46,
+      49
+    ],
+    [
+      35,
+      63,
+      75
+    ],
+    [
+      53,
+      66,
+      79
+    ],
+    [
+      97,
+      60,
+      50
+    ],
+    [
+      35,
+      84,
+      95
+    ],
+    [
+      36,
+      85,
+      96
+    ],
+    [
+      127,
+      73,
+      54
+    ],
+    [
+      96,
+      84,
+      76
+    ],
+    [
+      88,
+      96,
+      87
+    ],
+    [
+      141,
+      79,
+      55
+    ],
+    [
+      142,
+      82,
+      57
+    ],
+    [
+      128,
+      96,
+      67
+    ],
+    [
+      55,
+      114,
+      123
+    ],
+    [
+      143,
+      94,
+      63
+    ],
+    [
+      89,
+      119,
+      115
+    ],
+    [
+      167,
+      128,
+      89
+    ],
+    [
+      192,
+      168,
+      119
+    ]
+  ],
+  "sizes": {
+    "current": [
+      64,
+      80
+    ],
+    "coarse": [
+      56,
+      70
+    ]
+  },
+  "views": {
+    "male-front": {
+      "raw": "raw/views/male-front.png",
+      "current": "current/views/male-front.png",
+      "coarse": "coarse/views/male-front.png"
+    },
+    "male-threequarter": {
+      "raw": "raw/views/male-threequarter.png",
+      "current": "current/views/male-threequarter.png",
+      "coarse": "coarse/views/male-threequarter.png"
+    },
+    "male-side": {
+      "raw": "raw/views/male-side.png",
+      "current": "current/views/male-side.png",
+      "coarse": "coarse/views/male-side.png"
+    },
+    "male-back": {
+      "raw": "raw/views/male-back.png",
+      "current": "current/views/male-back.png",
+      "coarse": "coarse/views/male-back.png"
+    },
+    "female-front": {
+      "raw": "raw/views/female-front.png",
+      "current": "current/views/female-front.png",
+      "coarse": "coarse/views/female-front.png"
+    },
+    "female-threequarter": {
+      "raw": "raw/views/female-threequarter.png",
+      "current": "current/views/female-threequarter.png",
+      "coarse": "coarse/views/female-threequarter.png"
+    },
+    "female-side": {
+      "raw": "raw/views/female-side.png",
+      "current": "current/views/female-side.png",
+      "coarse": "coarse/views/female-side.png"
+    },
+    "female-back": {
+      "raw": "raw/views/female-back.png",
+      "current": "current/views/female-back.png",
+      "coarse": "coarse/views/female-back.png"
+    },
+    "foundation01-front": {
+      "raw": "raw/views/foundation01-front.png",
+      "current": "current/views/foundation01-front.png",
+      "coarse": "coarse/views/foundation01-front.png"
+    },
+    "foundation01-threequarter": {
+      "raw": "raw/views/foundation01-threequarter.png",
+      "current": "current/views/foundation01-threequarter.png",
+      "coarse": "coarse/views/foundation01-threequarter.png"
+    },
+    "foundation01-side": {
+      "raw": "raw/views/foundation01-side.png",
+      "current": "current/views/foundation01-side.png",
+      "coarse": "coarse/views/foundation01-side.png"
+    },
+    "foundation01-back": {
+      "raw": "raw/views/foundation01-back.png",
+      "current": "current/views/foundation01-back.png",
+      "coarse": "coarse/views/foundation01-back.png"
+    }
+  },
+  "poses": {
+    "male-arms_up-front": {
+      "raw": "raw/poses/male-arms_up-front.png",
+      "current": "current/poses/male-arms_up-front.png",
+      "coarse": "coarse/poses/male-arms_up-front.png"
+    },
+    "male-arms_up-threequarter": {
+      "raw": "raw/poses/male-arms_up-threequarter.png",
+      "current": "current/poses/male-arms_up-threequarter.png",
+      "coarse": "coarse/poses/male-arms_up-threequarter.png"
+    },
+    "male-arms_up-side": {
+      "raw": "raw/poses/male-arms_up-side.png",
+      "current": "current/poses/male-arms_up-side.png",
+      "coarse": "coarse/poses/male-arms_up-side.png"
+    },
+    "male-arms_up-back": {
+      "raw": "raw/poses/male-arms_up-back.png",
+      "current": "current/poses/male-arms_up-back.png",
+      "coarse": "coarse/poses/male-arms_up-back.png"
+    },
+    "male-cross_front-front": {
+      "raw": "raw/poses/male-cross_front-front.png",
+      "current": "current/poses/male-cross_front-front.png",
+      "coarse": "coarse/poses/male-cross_front-front.png"
+    },
+    "male-cross_front-threequarter": {
+      "raw": "raw/poses/male-cross_front-threequarter.png",
+      "current": "current/poses/male-cross_front-threequarter.png",
+      "coarse": "coarse/poses/male-cross_front-threequarter.png"
+    },
+    "male-cross_front-side": {
+      "raw": "raw/poses/male-cross_front-side.png",
+      "current": "current/poses/male-cross_front-side.png",
+      "coarse": "coarse/poses/male-cross_front-side.png"
+    },
+    "male-cross_front-back": {
+      "raw": "raw/poses/male-cross_front-back.png",
+      "current": "current/poses/male-cross_front-back.png",
+      "coarse": "coarse/poses/male-cross_front-back.png"
+    },
+    "male-lateral-front": {
+      "raw": "raw/poses/male-lateral-front.png",
+      "current": "current/poses/male-lateral-front.png",
+      "coarse": "coarse/poses/male-lateral-front.png"
+    },
+    "male-lateral-threequarter": {
+      "raw": "raw/poses/male-lateral-threequarter.png",
+      "current": "current/poses/male-lateral-threequarter.png",
+      "coarse": "coarse/poses/male-lateral-threequarter.png"
+    },
+    "male-lateral-side": {
+      "raw": "raw/poses/male-lateral-side.png",
+      "current": "current/poses/male-lateral-side.png",
+      "coarse": "coarse/poses/male-lateral-side.png"
+    },
+    "male-lateral-back": {
+      "raw": "raw/poses/male-lateral-back.png",
+      "current": "current/poses/male-lateral-back.png",
+      "coarse": "coarse/poses/male-lateral-back.png"
+    },
+    "male-counter_twist-front": {
+      "raw": "raw/poses/male-counter_twist-front.png",
+      "current": "current/poses/male-counter_twist-front.png",
+      "coarse": "coarse/poses/male-counter_twist-front.png"
+    },
+    "male-counter_twist-threequarter": {
+      "raw": "raw/poses/male-counter_twist-threequarter.png",
+      "current": "current/poses/male-counter_twist-threequarter.png",
+      "coarse": "coarse/poses/male-counter_twist-threequarter.png"
+    },
+    "male-counter_twist-side": {
+      "raw": "raw/poses/male-counter_twist-side.png",
+      "current": "current/poses/male-counter_twist-side.png",
+      "coarse": "coarse/poses/male-counter_twist-side.png"
+    },
+    "male-counter_twist-back": {
+      "raw": "raw/poses/male-counter_twist-back.png",
+      "current": "current/poses/male-counter_twist-back.png",
+      "coarse": "coarse/poses/male-counter_twist-back.png"
+    },
+    "male-forward_bend-front": {
+      "raw": "raw/poses/male-forward_bend-front.png",
+      "current": "current/poses/male-forward_bend-front.png",
+      "coarse": "coarse/poses/male-forward_bend-front.png"
+    },
+    "male-forward_bend-threequarter": {
+      "raw": "raw/poses/male-forward_bend-threequarter.png",
+      "current": "current/poses/male-forward_bend-threequarter.png",
+      "coarse": "coarse/poses/male-forward_bend-threequarter.png"
+    },
+    "male-forward_bend-side": {
+      "raw": "raw/poses/male-forward_bend-side.png",
+      "current": "current/poses/male-forward_bend-side.png",
+      "coarse": "coarse/poses/male-forward_bend-side.png"
+    },
+    "male-forward_bend-back": {
+      "raw": "raw/poses/male-forward_bend-back.png",
+      "current": "current/poses/male-forward_bend-back.png",
+      "coarse": "coarse/poses/male-forward_bend-back.png"
+    },
+    "male-low_stance-front": {
+      "raw": "raw/poses/male-low_stance-front.png",
+      "current": "current/poses/male-low_stance-front.png",
+      "coarse": "coarse/poses/male-low_stance-front.png"
+    },
+    "male-low_stance-threequarter": {
+      "raw": "raw/poses/male-low_stance-threequarter.png",
+      "current": "current/poses/male-low_stance-threequarter.png",
+      "coarse": "coarse/poses/male-low_stance-threequarter.png"
+    },
+    "male-low_stance-side": {
+      "raw": "raw/poses/male-low_stance-side.png",
+      "current": "current/poses/male-low_stance-side.png",
+      "coarse": "coarse/poses/male-low_stance-side.png"
+    },
+    "male-low_stance-back": {
+      "raw": "raw/poses/male-low_stance-back.png",
+      "current": "current/poses/male-low_stance-back.png",
+      "coarse": "coarse/poses/male-low_stance-back.png"
+    },
+    "male-wide_step-front": {
+      "raw": "raw/poses/male-wide_step-front.png",
+      "current": "current/poses/male-wide_step-front.png",
+      "coarse": "coarse/poses/male-wide_step-front.png"
+    },
+    "male-wide_step-threequarter": {
+      "raw": "raw/poses/male-wide_step-threequarter.png",
+      "current": "current/poses/male-wide_step-threequarter.png",
+      "coarse": "coarse/poses/male-wide_step-threequarter.png"
+    },
+    "male-wide_step-side": {
+      "raw": "raw/poses/male-wide_step-side.png",
+      "current": "current/poses/male-wide_step-side.png",
+      "coarse": "coarse/poses/male-wide_step-side.png"
+    },
+    "male-wide_step-back": {
+      "raw": "raw/poses/male-wide_step-back.png",
+      "current": "current/poses/male-wide_step-back.png",
+      "coarse": "coarse/poses/male-wide_step-back.png"
+    },
+    "male-greatsword_load-front": {
+      "raw": "raw/poses/male-greatsword_load-front.png",
+      "current": "current/poses/male-greatsword_load-front.png",
+      "coarse": "coarse/poses/male-greatsword_load-front.png"
+    },
+    "male-greatsword_load-threequarter": {
+      "raw": "raw/poses/male-greatsword_load-threequarter.png",
+      "current": "current/poses/male-greatsword_load-threequarter.png",
+      "coarse": "coarse/poses/male-greatsword_load-threequarter.png"
+    },
+    "male-greatsword_load-side": {
+      "raw": "raw/poses/male-greatsword_load-side.png",
+      "current": "current/poses/male-greatsword_load-side.png",
+      "coarse": "coarse/poses/male-greatsword_load-side.png"
+    },
+    "male-greatsword_load-back": {
+      "raw": "raw/poses/male-greatsword_load-back.png",
+      "current": "current/poses/male-greatsword_load-back.png",
+      "coarse": "coarse/poses/male-greatsword_load-back.png"
+    },
+    "male-diagonal_guard-front": {
+      "raw": "raw/poses/male-diagonal_guard-front.png",
+      "current": "current/poses/male-diagonal_guard-front.png",
+      "coarse": "coarse/poses/male-diagonal_guard-front.png"
+    },
+    "male-diagonal_guard-threequarter": {
+      "raw": "raw/poses/male-diagonal_guard-threequarter.png",
+      "current": "current/poses/male-diagonal_guard-threequarter.png",
+      "coarse": "coarse/poses/male-diagonal_guard-threequarter.png"
+    },
+    "male-diagonal_guard-side": {
+      "raw": "raw/poses/male-diagonal_guard-side.png",
+      "current": "current/poses/male-diagonal_guard-side.png",
+      "coarse": "coarse/poses/male-diagonal_guard-side.png"
+    },
+    "male-diagonal_guard-back": {
+      "raw": "raw/poses/male-diagonal_guard-back.png",
+      "current": "current/poses/male-diagonal_guard-back.png",
+      "coarse": "coarse/poses/male-diagonal_guard-back.png"
+    },
+    "male-follow_through-front": {
+      "raw": "raw/poses/male-follow_through-front.png",
+      "current": "current/poses/male-follow_through-front.png",
+      "coarse": "coarse/poses/male-follow_through-front.png"
+    },
+    "male-follow_through-threequarter": {
+      "raw": "raw/poses/male-follow_through-threequarter.png",
+      "current": "current/poses/male-follow_through-threequarter.png",
+      "coarse": "coarse/poses/male-follow_through-threequarter.png"
+    },
+    "male-follow_through-side": {
+      "raw": "raw/poses/male-follow_through-side.png",
+      "current": "current/poses/male-follow_through-side.png",
+      "coarse": "coarse/poses/male-follow_through-side.png"
+    },
+    "male-follow_through-back": {
+      "raw": "raw/poses/male-follow_through-back.png",
+      "current": "current/poses/male-follow_through-back.png",
+      "coarse": "coarse/poses/male-follow_through-back.png"
+    },
+    "female-arms_up-front": {
+      "raw": "raw/poses/female-arms_up-front.png",
+      "current": "current/poses/female-arms_up-front.png",
+      "coarse": "coarse/poses/female-arms_up-front.png"
+    },
+    "female-arms_up-threequarter": {
+      "raw": "raw/poses/female-arms_up-threequarter.png",
+      "current": "current/poses/female-arms_up-threequarter.png",
+      "coarse": "coarse/poses/female-arms_up-threequarter.png"
+    },
+    "female-arms_up-side": {
+      "raw": "raw/poses/female-arms_up-side.png",
+      "current": "current/poses/female-arms_up-side.png",
+      "coarse": "coarse/poses/female-arms_up-side.png"
+    },
+    "female-arms_up-back": {
+      "raw": "raw/poses/female-arms_up-back.png",
+      "current": "current/poses/female-arms_up-back.png",
+      "coarse": "coarse/poses/female-arms_up-back.png"
+    },
+    "female-cross_front-front": {
+      "raw": "raw/poses/female-cross_front-front.png",
+      "current": "current/poses/female-cross_front-front.png",
+      "coarse": "coarse/poses/female-cross_front-front.png"
+    },
+    "female-cross_front-threequarter": {
+      "raw": "raw/poses/female-cross_front-threequarter.png",
+      "current": "current/poses/female-cross_front-threequarter.png",
+      "coarse": "coarse/poses/female-cross_front-threequarter.png"
+    },
+    "female-cross_front-side": {
+      "raw": "raw/poses/female-cross_front-side.png",
+      "current": "current/poses/female-cross_front-side.png",
+      "coarse": "coarse/poses/female-cross_front-side.png"
+    },
+    "female-cross_front-back": {
+      "raw": "raw/poses/female-cross_front-back.png",
+      "current": "current/poses/female-cross_front-back.png",
+      "coarse": "coarse/poses/female-cross_front-back.png"
+    },
+    "female-lateral-front": {
+      "raw": "raw/poses/female-lateral-front.png",
+      "current": "current/poses/female-lateral-front.png",
+      "coarse": "coarse/poses/female-lateral-front.png"
+    },
+    "female-lateral-threequarter": {
+      "raw": "raw/poses/female-lateral-threequarter.png",
+      "current": "current/poses/female-lateral-threequarter.png",
+      "coarse": "coarse/poses/female-lateral-threequarter.png"
+    },
+    "female-lateral-side": {
+      "raw": "raw/poses/female-lateral-side.png",
+      "current": "current/poses/female-lateral-side.png",
+      "coarse": "coarse/poses/female-lateral-side.png"
+    },
+    "female-lateral-back": {
+      "raw": "raw/poses/female-lateral-back.png",
+      "current": "current/poses/female-lateral-back.png",
+      "coarse": "coarse/poses/female-lateral-back.png"
+    },
+    "female-counter_twist-front": {
+      "raw": "raw/poses/female-counter_twist-front.png",
+      "current": "current/poses/female-counter_twist-front.png",
+      "coarse": "coarse/poses/female-counter_twist-front.png"
+    },
+    "female-counter_twist-threequarter": {
+      "raw": "raw/poses/female-counter_twist-threequarter.png",
+      "current": "current/poses/female-counter_twist-threequarter.png",
+      "coarse": "coarse/poses/female-counter_twist-threequarter.png"
+    },
+    "female-counter_twist-side": {
+      "raw": "raw/poses/female-counter_twist-side.png",
+      "current": "current/poses/female-counter_twist-side.png",
+      "coarse": "coarse/poses/female-counter_twist-side.png"
+    },
+    "female-counter_twist-back": {
+      "raw": "raw/poses/female-counter_twist-back.png",
+      "current": "current/poses/female-counter_twist-back.png",
+      "coarse": "coarse/poses/female-counter_twist-back.png"
+    },
+    "female-forward_bend-front": {
+      "raw": "raw/poses/female-forward_bend-front.png",
+      "current": "current/poses/female-forward_bend-front.png",
+      "coarse": "coarse/poses/female-forward_bend-front.png"
+    },
+    "female-forward_bend-threequarter": {
+      "raw": "raw/poses/female-forward_bend-threequarter.png",
+      "current": "current/poses/female-forward_bend-threequarter.png",
+      "coarse": "coarse/poses/female-forward_bend-threequarter.png"
+    },
+    "female-forward_bend-side": {
+      "raw": "raw/poses/female-forward_bend-side.png",
+      "current": "current/poses/female-forward_bend-side.png",
+      "coarse": "coarse/poses/female-forward_bend-side.png"
+    },
+    "female-forward_bend-back": {
+      "raw": "raw/poses/female-forward_bend-back.png",
+      "current": "current/poses/female-forward_bend-back.png",
+      "coarse": "coarse/poses/female-forward_bend-back.png"
+    },
+    "female-low_stance-front": {
+      "raw": "raw/poses/female-low_stance-front.png",
+      "current": "current/poses/female-low_stance-front.png",
+      "coarse": "coarse/poses/female-low_stance-front.png"
+    },
+    "female-low_stance-threequarter": {
+      "raw": "raw/poses/female-low_stance-threequarter.png",
+      "current": "current/poses/female-low_stance-threequarter.png",
+      "coarse": "coarse/poses/female-low_stance-threequarter.png"
+    },
+    "female-low_stance-side": {
+      "raw": "raw/poses/female-low_stance-side.png",
+      "current": "current/poses/female-low_stance-side.png",
+      "coarse": "coarse/poses/female-low_stance-side.png"
+    },
+    "female-low_stance-back": {
+      "raw": "raw/poses/female-low_stance-back.png",
+      "current": "current/poses/female-low_stance-back.png",
+      "coarse": "coarse/poses/female-low_stance-back.png"
+    },
+    "female-wide_step-front": {
+      "raw": "raw/poses/female-wide_step-front.png",
+      "current": "current/poses/female-wide_step-front.png",
+      "coarse": "coarse/poses/female-wide_step-front.png"
+    },
+    "female-wide_step-threequarter": {
+      "raw": "raw/poses/female-wide_step-threequarter.png",
+      "current": "current/poses/female-wide_step-threequarter.png",
+      "coarse": "coarse/poses/female-wide_step-threequarter.png"
+    },
+    "female-wide_step-side": {
+      "raw": "raw/poses/female-wide_step-side.png",
+      "current": "current/poses/female-wide_step-side.png",
+      "coarse": "coarse/poses/female-wide_step-side.png"
+    },
+    "female-wide_step-back": {
+      "raw": "raw/poses/female-wide_step-back.png",
+      "current": "current/poses/female-wide_step-back.png",
+      "coarse": "coarse/poses/female-wide_step-back.png"
+    },
+    "female-greatsword_load-front": {
+      "raw": "raw/poses/female-greatsword_load-front.png",
+      "current": "current/poses/female-greatsword_load-front.png",
+      "coarse": "coarse/poses/female-greatsword_load-front.png"
+    },
+    "female-greatsword_load-threequarter": {
+      "raw": "raw/poses/female-greatsword_load-threequarter.png",
+      "current": "current/poses/female-greatsword_load-threequarter.png",
+      "coarse": "coarse/poses/female-greatsword_load-threequarter.png"
+    },
+    "female-greatsword_load-side": {
+      "raw": "raw/poses/female-greatsword_load-side.png",
+      "current": "current/poses/female-greatsword_load-side.png",
+      "coarse": "coarse/poses/female-greatsword_load-side.png"
+    },
+    "female-greatsword_load-back": {
+      "raw": "raw/poses/female-greatsword_load-back.png",
+      "current": "current/poses/female-greatsword_load-back.png",
+      "coarse": "coarse/poses/female-greatsword_load-back.png"
+    },
+    "female-diagonal_guard-front": {
+      "raw": "raw/poses/female-diagonal_guard-front.png",
+      "current": "current/poses/female-diagonal_guard-front.png",
+      "coarse": "coarse/poses/female-diagonal_guard-front.png"
+    },
+    "female-diagonal_guard-threequarter": {
+      "raw": "raw/poses/female-diagonal_guard-threequarter.png",
+      "current": "current/poses/female-diagonal_guard-threequarter.png",
+      "coarse": "coarse/poses/female-diagonal_guard-threequarter.png"
+    },
+    "female-diagonal_guard-side": {
+      "raw": "raw/poses/female-diagonal_guard-side.png",
+      "current": "current/poses/female-diagonal_guard-side.png",
+      "coarse": "coarse/poses/female-diagonal_guard-side.png"
+    },
+    "female-diagonal_guard-back": {
+      "raw": "raw/poses/female-diagonal_guard-back.png",
+      "current": "current/poses/female-diagonal_guard-back.png",
+      "coarse": "coarse/poses/female-diagonal_guard-back.png"
+    },
+    "female-follow_through-front": {
+      "raw": "raw/poses/female-follow_through-front.png",
+      "current": "current/poses/female-follow_through-front.png",
+      "coarse": "coarse/poses/female-follow_through-front.png"
+    },
+    "female-follow_through-threequarter": {
+      "raw": "raw/poses/female-follow_through-threequarter.png",
+      "current": "current/poses/female-follow_through-threequarter.png",
+      "coarse": "coarse/poses/female-follow_through-threequarter.png"
+    },
+    "female-follow_through-side": {
+      "raw": "raw/poses/female-follow_through-side.png",
+      "current": "current/poses/female-follow_through-side.png",
+      "coarse": "coarse/poses/female-follow_through-side.png"
+    },
+    "female-follow_through-back": {
+      "raw": "raw/poses/female-follow_through-back.png",
+      "current": "current/poses/female-follow_through-back.png",
+      "coarse": "coarse/poses/female-follow_through-back.png"
+    }
+  },
+  "details": {
+    "male-head": {
+      "raw": "raw/details/male-head.png"
+    },
+    "male-shoulder": {
+      "raw": "raw/details/male-shoulder.png"
+    },
+    "male-torso": {
+      "raw": "raw/details/male-torso.png"
+    },
+    "male-hand": {
+      "raw": "raw/details/male-hand.png"
+    },
+    "male-pelvis": {
+      "raw": "raw/details/male-pelvis.png"
+    },
+    "male-leg": {
+      "raw": "raw/details/male-leg.png"
+    },
+    "female-head": {
+      "raw": "raw/details/female-head.png"
+    },
+    "female-shoulder": {
+      "raw": "raw/details/female-shoulder.png"
+    },
+    "female-torso": {
+      "raw": "raw/details/female-torso.png"
+    },
+    "female-hand": {
+      "raw": "raw/details/female-hand.png"
+    },
+    "female-pelvis": {
+      "raw": "raw/details/female-pelvis.png"
+    },
+    "female-leg": {
+      "raw": "raw/details/female-leg.png"
+    }
+  },
+  "idle": {
+    "male": {
+      "frames": 24,
+      "fps": 12,
+      "columns": 8,
+      "loop": true,
+      "atlases": {
+        "raw": {
+          "path": "atlases/idle-male-raw.png",
+          "size": [
+            256,
+            320
+          ]
+        },
+        "current": {
+          "path": "atlases/idle-male-current.png",
+          "size": [
+            64,
+            80
+          ]
+        },
+        "coarse": {
+          "path": "atlases/idle-male-coarse.png",
+          "size": [
+            56,
+            70
+          ]
+        }
+      }
+    },
+    "female": {
+      "frames": 24,
+      "fps": 12,
+      "columns": 8,
+      "loop": true,
+      "atlases": {
+        "raw": {
+          "path": "atlases/idle-female-raw.png",
+          "size": [
+            256,
+            320
+          ]
+        },
+        "current": {
+          "path": "atlases/idle-female-current.png",
+          "size": [
+            64,
+            80
+          ]
+        },
+        "coarse": {
+          "path": "atlases/idle-female-coarse.png",
+          "size": [
+            56,
+            70
+          ]
+        }
+      }
+    }
+  },
+  "weight_study": {
+    "male": {
+      "frames": 24,
+      "fps": 12,
+      "columns": 8,
+      "loop": true,
+      "atlases": {
+        "raw": {
+          "path": "atlases/weight_study-male-raw.png",
+          "size": [
+            256,
+            320
+          ]
+        },
+        "current": {
+          "path": "atlases/weight_study-male-current.png",
+          "size": [
+            64,
+            80
+          ]
+        },
+        "coarse": {
+          "path": "atlases/weight_study-male-coarse.png",
+          "size": [
+            56,
+            70
+          ]
+        }
+      }
+    },
+    "female": {
+      "frames": 24,
+      "fps": 12,
+      "columns": 8,
+      "loop": true,
+      "atlases": {
+        "raw": {
+          "path": "atlases/weight_study-female-raw.png",
+          "size": [
+            256,
+            320
+          ]
+        },
+        "current": {
+          "path": "atlases/weight_study-female-current.png",
+          "size": [
+            64,
+            80
+          ]
+        },
+        "coarse": {
+          "path": "atlases/weight_study-female-coarse.png",
+          "size": [
+            56,
+            70
+          ]
+        }
+      }
+    }
+  },
+  "poseLabels": {
+    "arms_up": "Braços elevados",
+    "cross_front": "Braços à frente",
+    "lateral": "Extensão lateral",
+    "counter_twist": "Torção oposta",
+    "forward_bend": "Inclinação",
+    "low_stance": "Base baixa",
+    "wide_step": "Passo largo",
+    "greatsword_load": "Carga do espadão",
+    "diagonal_guard": "Guarda diagonal",
+    "follow_through": "Follow-through"
+  },
+  "sourceBuildSha256": "6d1b642e8209383bcdf98b46ebd0f9849329a2de06935cc803a78d48db8b6ec9",
+  "limits": [
+    "Candidata de autoria visual: não substitui o personagem do runtime.",
+    "Idle, estudo original de compressão/recovery e dez poses estáticas avaliam a fundação; não são ataques finais.",
+    "Deformação é revisada também no render 3D, antes da redução. Pixelização não valida colisões.",
+    "Foundation 01 é a fonte histórica vestida. Foundation 02 usa material neutro, sem roupa ou cabelo final."
+  ]
+}

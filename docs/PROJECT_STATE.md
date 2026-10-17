@@ -1,5 +1,19 @@
 # Estado Atual do Narulem
 
+## Hero Character Foundation 02 — candidata para avaliação (16/10/2026)
+
+**CONFIRMADO:** bases masculina/feminina adultas facetadas, material neutro sem roupa/cabelo final, superfície corporal compartilhada de 2930 vértices/5168 polígonos, rig independente de 23 ossos e dois sockets. Fonte `art/characters/hero-foundation02/narulem_hero_foundation02.blend`. Topologia/cadeia NPC adaptadas com novos planos, forma feminina, pesos e corretivos; fonte NPC intacta. Rig de 24/30 ossos anterior exige retarget offline, ainda não executado.
+
+Adendo de estudo cumprido: cinco leituras integrais; vídeo coberto visualmente em toda a duração por amostragem e análise densa dos playbacks finais, comparados ao transcript. Original de 126.904.855 bytes em Git LFS, enviado no commit `a64a886`; pointer e conteúdo remoto completo conferidos por SHA256 `c3edea8817ca552c440a514dd6c3485b0816341ec53b85bde1be2bfa31779d41`. Evidência: `docs/references/motion/full_body_action_shot_2026-10-16.verification.json`. Não copiada a coreografia/personagem ou a translação agressiva dos ombros.
+
+Aplicação: braços neutros baixados, planos dos cotovelos revistos, clavículas ancoradas ao tórax com comprimentos preservados. Dez poses extremas em frente/3⁄4/lado/costas; idle e exercício original de compressão/extensão/recovery, 24 quadros/12 fps cada. Estimativa geométrica do centro corporal dentro do apoio das solas; densidade uniforme é aproximação, não simulação biomecânica.
+
+Validação 3D: 122 amostras das duas bases, sem interseções não adjacentes ou cruzamentos com a cabeça fora da junção do pescoço. Apoio, ligações, escala óssea e fechamento passaram. Pixel: 200 renders de fontes reabertas, 64×80 vs 56×70, paleta comum de 31 cores, alpha binário. Navegador: 80 poses/vistas, 96 quadros, 384 comparações exatas de pixels, 1×/0,5×/pausa/stepping, offline e HTTP200, desktop/390 px sem overflow ou erros JS.
+
+Prévia: `client/public/art-review/hero-foundation02/index.html`. [Revisão e limites](HERO_CHARACTER_FOUNDATION_02_REVIEW.md); [compatibilidade](HERO_FOUNDATION_02_RIG_COMPATIBILITY.md); [missão arquivada](../tasks/archive/2026-10-16-codex-hero-foundation02.md). **POLISH / aprovação estética pendente. Lane Codex IDLE. PARAR.** Proxy05c preservado e não executado; nenhum gameplay, servidor, combate, save, quest, NPC ou personagem de runtime alterado.
+
+Entrega e limpeza desta missão: registro de verificação remota será acrescentado após o push. Nenhuma limpeza antiga bloqueada foi repetida.
+
 ## NPC modular 01 — piloto visual para aprovação (16/10/2026)
 
 Missão explícita do usuário substituiu a prioridade do espadão 05c; seu prompt foi preservado em `tasks/pending/weapon-proxy05c.md`, sem execução. Sol permanece IDLE. Piloto isolado, sem substituir NPCs do jogo.

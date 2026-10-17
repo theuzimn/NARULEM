@@ -1,6 +1,6 @@
 # Codex addendum — estudo obrigatório de body mechanics
 
-Status: **ESTUDO CONCLUÍDO / original LFS remoto verificado / aplicação na Foundation02 em andamento**
+Status: **CONCLUÍDO / original LFS remoto verificado / aplicado à Foundation02**
 Owner: **CODEX**
 Lane: **VISUAL / CHARACTER / ANIMATION**
 
@@ -77,3 +77,5 @@ Leitura integral concluída e referência visual coberta até 63:15,8, com revis
 Original enviado no commit `a64a886aceb238ccba222dbc2e30e90f58ea9a41`, em `main`. Pointer remoto e os 126.904.855 bytes do objeto LFS foram lidos do GitHub e conferidos com o SHA256 esperado. Evidência: `docs/references/motion/full_body_action_shot_2026-10-16.verification.json`. Não foi usado encode proxy.
 
 Aplicação: revisão do apoio/centro do corpo e amplitude dos ombros/cotovelos em quatro vistas, seguida por um teste curto de compressão e recuperação sem ataque. Anatomia continua visível no material neutro; a tarefa principal permanece limitada à Foundation02.
+
+Aplicação concluída: 122 amostras 3D passaram em articulação, interseção e apoio; dez poses conferidas nas quatro vistas, braços neutros e poses revisados, exercício original de compressão/recovery exportado com stepping. Resultados e limites: `docs/HERO_CHARACTER_FOUNDATION_02_REVIEW.md`. Parada para avaliação estética; Proxy 05c não iniciado.

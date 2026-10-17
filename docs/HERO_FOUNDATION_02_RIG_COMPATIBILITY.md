@@ -10,7 +10,7 @@ Nenhum contrato de runtime, atlas jogável, ID de combate, lógica de arma, hitb
 
 ## Origem e isolamento
 
-O levantamento `test-results/hero-foundation02/source-inspection.json` inspecionou estas fontes:
+O levantamento persistente `art/characters/hero-foundation02/source-inspection.json` inspecionou estas fontes:
 
 | Fonte | Estrutura observada | Papel nesta missão |
 |---|---|---|
@@ -47,7 +47,7 @@ Os pesos corporais são calculados por difusão de calor sobre a superfície con
 
 A malha possui relaxamento local pós-deformação em cotovelos, joelhos, tornozelos e região lombar. O modificador `Physical crease relaxation | no subdivision` atua somente no grupo `Joint crease relaxation | non skin`, com fator 0,55 e 12 iterações. Ele desloca os vértices existentes, sem subdivisão, mantendo a topologia facetada. Trata-se de correção da superfície 3D avaliada, sem máscara de pixels ou simulação dinâmica de tecido.
 
-A carga de duas mãos também usa um corretivo local de axila editável. A propriedade `rig['axilla_corrective']` controla o fator do modificador `Load shoulder corrective | authored control` por `0.55 * load`, limitado ao grupo `Axilla corrective | non skin`. A action `HERO02_greatsword_load` grava valor 1; as demais poses e o idle gravam 0. O controle faz parte da fonte e das actions salvas, de modo que a superfície corrigida é a mesma submetida à validação e ao render. Não deve ser descartado ao exportar ou retargetar a action.
+A carga de duas mãos e as poses com braços baixos usam um corretivo local de axila editável. A propriedade `rig['axilla_corrective']` controla o fator do modificador `Axilla fold corrective | authored control` por `0.55 * load`, limitado ao grupo `Axilla corrective | non skin`. As actions `HERO02_greatsword_load`, `HERO02_neutral`, `HERO02_idle` e `HERO02_weight_study` gravam valor 1; as demais poses gravam 0. O controle faz parte da fonte e das actions salvas, de modo que a superfície corrigida é a mesma submetida à validação e ao render. Não deve ser descartado ao exportar ou retargetar a action.
 
 Essas correções são específicas da fundação e dos testes autorados. Clips novos exigem nova revisão de deformação/clearance e podem precisar de ajustes de pose, pesos ou corretivos próprios. A existência dos modificadores não comprova ausência contínua de interpenetração e não substitui a inspeção 3D das novas animações.
 
@@ -97,3 +97,7 @@ O objeto `Two hand grip gauge | no gameplay` é um gabarito simples para inspeci
 **PLANEJADO, não executado nesta missão:** adaptar offline as intenções do Proxy 05c ao corpo aprovado, começando por apoio, pelve, coluna e ombros, e depois resolver mãos/arma. Medir alcance e apoio, validar deformação e clearance, renderizar e comparar pixels antes de propor qualquer integração.
 
 O mapeamento acima reduz a investigação inicial, mas não é um retarget automático pronto nem uma garantia de que clips antigos funcionem sem ajuste. Esta missão termina na fundação e na sua prévia. O Proxy 05c permanece pendente; aprovação técnica da estrutura não concede aprovação estética ao corpo.
+
+## Apoio e ombros após o estudo de referência
+
+Os braços neutros foram baixados e o plano do cotovelo foi revisado sem mover livremente os ombros. A clavícula inicia no ponto transformado do tórax e mantém seu comprimento; o úmero inicia exatamente em sua extremidade. O relatório de 122 amostras também confere essas ligações, o centroide volumétrico corporal contra o apoio das solas e a deriva vertical das solas. A estimativa usa densidade uniforme, não é simulação de massa humana. O exercício original `HERO02_weight_study` aplica compressão, extensão rápida e recuperação com os pés plantados, sem ataque final.

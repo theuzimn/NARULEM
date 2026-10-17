@@ -1,0 +1,21 @@
+{
+  "status": "BLOCKED",
+  "date": "2026-10-17",
+  "verifiedDeliveryCommit": "d1cd8a1cfaeefdde3320d3079c0dd3add6b77e74",
+  "reason": "Automatic approval review rejected the cleanup command before execution: blocked by policy. No additional reason supplied. No alternate removal attempted.",
+  "deletedFiles": 0,
+  "bytesFreed": 0,
+  "pendingTemporaryFiles": 295,
+  "pendingTemporaryBytes": 162546222,
+  "workingVideoBytesStillPresent": 126904855,
+  "lfsDehydrationExecuted": false,
+  "targets": [
+    "test-results/hero-foundation02",
+    "test-results/motion-reference-2026-10-16",
+    "art/characters/hero-foundation02/narulem_hero_foundation02.blend1",
+    "six obsolete untracked atlases in client/public/art-review/hero-foundation02/atlases",
+    "three hero_foundation02 Python caches",
+    "verified original video LFS cache and hydrated working copy"
+  ],
+  "preserved": "All source/preview files, user original in Downloads, saves, and unique work. Older blocked cleanup targets were not retried."
+}

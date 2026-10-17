@@ -10,6 +10,10 @@ Validação: 122 amostras 3D, 200 renders, 80 poses/vistas e 96 quadros no naveg
 
 ---
 
+## Fechamento em 17/10/2026
+
+Entrega no `main`: produção `46b7101` e integridade portátil `d1cd8a1`; oito arquivos críticos relidos do GitHub, hashes conferidos. Original LFS conferido integralmente em `a64a886`. Registros persistentes junto da fonte. Limpeza automática recusada antes da execução: `BLOCKED`, 0 bytes liberados, sem contorno. A prévia permanece disponível; parada para avaliação estética mantida.
+
 ## Prompt preservado
 
 # Codex — tarefa atual

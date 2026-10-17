@@ -12,7 +12,9 @@ Validação 3D: 122 amostras das duas bases, sem interseções não adjacentes o
 
 Prévia: `client/public/art-review/hero-foundation02/index.html`. [Revisão e limites](HERO_CHARACTER_FOUNDATION_02_REVIEW.md); [compatibilidade](HERO_FOUNDATION_02_RIG_COMPATIBILITY.md); [missão arquivada](../tasks/archive/2026-10-16-codex-hero-foundation02.md). **POLISH / aprovação estética pendente. Lane Codex IDLE. PARAR.** Proxy05c preservado e não executado; nenhum gameplay, servidor, combate, save, quest, NPC ou personagem de runtime alterado.
 
-Entrega e limpeza desta missão: registro de verificação remota será acrescentado após o push. Nenhuma limpeza antiga bloqueada foi repetida.
+**Entrega confirmada em `main` e `codex/hero-foundation02`:** produção `46b7101`, ajuste de integridade portátil/receita de estudo `d1cd8a1cfaeefdde3320d3079c0dd3add6b77e74`. Oito arquivos críticos foram relidos do GitHub e comparados por SHA256, incluindo `.blend`, prévia, manifestos e task. Texto comparado com a normalização LF do Git; binários byte a byte. Evidência: `art/characters/hero-foundation02/remote-verification.json`. Fonte final SHA256 `787db580a271a0c658816a287d82b13474aff36ce32120dce19f7ecb93e67c86`.
+
+**Fechamento 17/10 — limpeza BLOCKED:** a revisão automática recusou o comando antes da execução (`blocked by policy`, sem motivo adicional). Nenhum arquivo removido, 0 bytes liberados. Permanecem 295 arquivos/162.546.222 bytes entre renders/capturas temporárias, backup, seis atlas antigos não publicados, caches Python e cache LFS; a cópia de trabalho do vídeo (126.904.855 bytes) também continua hidratada. A troca dessa cópia por pointer não ocorreu. Detalhes em `art/characters/hero-foundation02/cleanup.json`. Nenhuma tentativa por outro meio e nenhuma limpeza antiga bloqueada foi repetida. Fonte original do usuário, saves e entregas preservados.
 
 ## NPC modular 01 — piloto visual para aprovação (16/10/2026)
 

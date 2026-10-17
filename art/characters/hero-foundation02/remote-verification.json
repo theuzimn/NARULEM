@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "repository": "theuzimn/NARULEM",
+  "branch": "main",
+  "verifiedCommit": "d1cd8a1cfaeefdde3320d3079c0dd3add6b77e74",
+  "method": "Remote GitHub ref plus eight downloaded Git blobs; SHA256 compared with delivery, Git LF normalization for text",
+  "files": {
+    "art/characters/hero-foundation02/narulem_hero_foundation02.blend": {
+      "blob": "ca1d42cda639d16c27bba1ea5b9ee09ed2693de6",
+      "sha256": "787db580a271a0c658816a287d82b13474aff36ce32120dce19f7ecb93e67c86",
+      "bytes": 528393,
+      "gitTextLfNormalization": false
+    },
+    "art/characters/hero-foundation02/validation.json": {
+      "blob": "cc6913a88c9a243cdc5c27baeee50d8cbea3f4e0",
+      "sha256": "98be97400c6ce051bebabec4a748edbf660170ced8572b8d7f20a5276d744c81",
+      "bytes": 272784,
+      "gitTextLfNormalization": true
+    },
+    "client/public/art-review/hero-foundation02/index.html": {
+      "blob": "3250a088658725dbdc2898b34bbc225713d08bcb",
+      "sha256": "2c5c9daf72d7ac26ba819d5462308fb2dd9319406efd3b03cc774aea33d1067a",
+      "bytes": 39404,
+      "gitTextLfNormalization": true
+    },
+    "client/public/art-review/hero-foundation02/manifest.json": {
+      "blob": "d6bcdb88bc418902524e8daa580fb3beb1053a5d",
+      "sha256": "08197daea3e80795a0a088327b9257206fbdcf933b898a9d004f4c4ef108607d",
+      "bytes": 27149,
+      "gitTextLfNormalization": true
+    },
+    "client/public/art-review/hero-foundation02/comparison.png": {
+      "blob": "a87b1af7ebd2afae834560d536aec75022f15d43",
+      "sha256": "f3d546926b42f1c325d2e1ab56cd0b91bd009afb476f72de79ac10352ce6c8c4",
+      "bytes": 50273,
+      "gitTextLfNormalization": false
+    },
+    "client/public/art-review/hero-foundation02/browser-validation.json": {
+      "blob": "c8b8384762be19564ca96f655b08a4815a2282b6",
+      "sha256": "203e71ac390f659a829e4c59b79486d91df321f2db4370dcb2bf7fcc3c7888a4",
+      "bytes": 510,
+      "gitTextLfNormalization": true
+    },
+    "docs/HERO_CHARACTER_FOUNDATION_02_REVIEW.md": {
+      "blob": "3e49b66453a242e8280749d5647d527e1eb3c3d7",
+      "sha256": "4a1a67e3a4764b1fe41d411633042eea619af48ca01f74bd0d5c5ced0ebd3bb5",
+      "bytes": 10185,
+      "gitTextLfNormalization": true
+    },
+    "tasks/CODEX_CURRENT_TASK.md": {
+      "blob": "36ca298aae01629ab192622e0bddd8f889a70be9",
+      "sha256": "76f875b3b8ce79e116ee977cc5eb29f232b3a868c9a670221f133a30f790f439",
+      "bytes": 953,
+      "gitTextLfNormalization": true
+    }
+  },
+  "aestheticApproval": "pending",
+  "proxy05cExecuted": false
+}

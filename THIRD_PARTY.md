@@ -14,6 +14,10 @@ Pixel art, poses, armas, ícones, cenários, textos e efeitos procedurais foram 
 
 ## Fontes locais
 
+### Referência de estudo de movimento — 16/10/2026
+
+Vídeo original `docs/references/motion/full_body_action_shot_2026-10-16.mp4`, fornecido pelo usuário, armazenado no repositório privado via Git LFS por pedido explícito. Tutorial de full-body action apresentado por Alex, com rig Bakir/Agora conforme o próprio vídeo e transcript. Usado como referência de mecânica e processo; não é asset do jogo, nem fonte de sprites, poses traçadas, modelos, áudio ou coreografia para Narulem. A incorporação privada como referência não declara uma licença de redistribuição pública. Integridade e limites do estudo estão em `docs/MOTION_REFERENCE_STUDY_FULL_BODY_ACTION_2026_10_16.md`.
+
 - **Cinzel**, Copyright 2020 The Cinzel Project Authors. Títulos e nomes cerimoniais. Projeto indicado na licença: https://github.com/NDISCOVER/Cinzel. Arquivo e licença completos em `client/public/assets/fonts/Cinzel-Variable.ttf` e `Cinzel-OFL.txt`.
 - **Alegreya Sans**, Copyright 2013 The Alegreya Sans Project Authors. Interface e textos de leitura. Projeto indicado na licença: https://github.com/huertatipografica/Alegreya-Sans. Pesos Regular e Medium, com `AlegreyaSans-OFL.txt` na mesma pasta.
 - Ambas sob **SIL Open Font License1.1**. Arquivos obtidos do repositório oficial Google Fonts (`ofl/cinzel` e `ofl/alegreyasans`). As licenças acompanham a distribuição; nenhuma fonte externa é requisitada em tempo de jogo. Fontes não modificadas.

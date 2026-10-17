@@ -185,3 +185,17 @@ Target suggested path:
 `docs/references/motion/full_body_action_shot_2026-10-16.mp4`
 
 If storing the original binary, prefer Git LFS. If a reduced study encode is used instead, document that it is a proxy and preserve the original SHA256 above in this document.
+
+## Conferência visual Codex — 16/10/2026
+
+O original local foi conferido: **126.904.855 bytes**, SHA256 igual ao informado acima, 640×360 e duração medida pelo decodificador de **3795,812426 s**. Leitura integral dos cinco documentos do adendo antes de retomar alterações no herói.
+
+Método de estudo: cobertura visual de toda a duração, do início ao último quadro, por 255 amostras a cada 15 s; inspeção adicional de 144 amostras a cada 0,25 s entre 62:40 e 63:15,7, cobrindo os playbacks finais repetidos. Foram inspecionadas as 16 pranchas gerais e nove pranchas de detalhe. Isso é análise visual amostrada, não a alegação de assistir continuamente a todos os 91 mil quadros ou de ouvir/transcrever a segunda metade. O transcript fornecido foi lido integralmente; seu limite de aproximadamente 30 minutos permanece explícito.
+
+Concordância com transcript/estudo: 00–10 min estabelecem relação com cenário, enquadramento e direção de tela; 11–21 min blocam antecipação, transferência, contato e preparação; 22–31 min refinam silhueta e mostram o atalho agressivo nos ombros que Narulem deve recusar; 32–50 min refinam saída/spacing, apoios e controles; 51–58 min desenvolvem voo, contato, rolamento e recuperação; 59–63:15 refinam apresentação/curvas e exibem a sequência. A segunda metade confirma a cadeia descrita no estudo; não foi inferida apenas do transcript.
+
+Lições para aplicar à Foundation02: começar pelo apoio e trajetória do centro do corpo; revisar poucas poses com intenção clara antes de polir curvas; diferenciar compressão, extensão e absorção; usar espaço percorrido por quadro para contrastar preparação e saída; testar o retorno ao equilíbrio. A liberação do movimento deve envolver pernas/pelve/coluna, com ombros e braços respondendo à ação. Hold é leitura, não congelamento arbitrário de todos os segmentos.
+
+A inspeção não autoriza copiar o salto, rolamento, personagem, poses ou duração do tutorial. Também não autoriza transladar ombros livremente nem esconder a axila com roupa/câmera. Na Foundation02 serão conferidos ligação clavícula–úmero, comprimentos, apoio e centro de massa estimado, além de frente/3⁄4/lado/costas. A aprovação de colisões discretas, sozinha, não certifica anatomia ou posing. Aplicação e resultados específicos serão registrados na revisão da Foundation02.
+
+O original será armazenado por Git LFS no caminho acima. A confirmação de envio depende do pointer remoto e da leitura do objeto LFS remoto com SHA256 correspondente; este parágrafo, por si só, não declara upload concluído.

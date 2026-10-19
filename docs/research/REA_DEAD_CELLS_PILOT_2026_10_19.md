@@ -2,8 +2,10 @@
 
 Data: 2026-10-19
 Owner: CODEX (somente configuração e investigação autorizada, quando o usuário mandar executar)
-Status: FASE A CONCLUÍDA; FASE B AUTORIZADA EM 2026-10-19 E PENDENTE DE EXECUÇÃO PELO CODEX
-Natureza: estudo auxiliar; missão específica de Fase B em `tasks/research/2026-10-19-codex-rea-dead-cells-combat01.md`, apontada pela lane `tasks/CODEX_CURRENT_TASK.md`.
+Status: FASE A CONCLUÍDA; FASE B EXECUTADA E ENCERRADA COM RESULTADOS PARCIAIS EM 2026-10-19
+Natureza: estudo auxiliar; missão de Fase B arquivada em `tasks/archive/2026-10-19-codex-rea-dead-cells-combat01.md`; lane `tasks/CODEX_CURRENT_TASK.md` IDLE.
+
+Resultado real: [REA 01 — relatório](DEAD_CELLS_REA_COMBAT01_REPORT.md). REA/Ghidra confirmaram carregamento de bytecode HashLink v5 embutido; três rotinas nativas analisadas. O provider não resolveu a cadeia de combate/animação dentro do módulo. Bloqueio documentado, complemento com fontes primárias e proposta original sem implementação. Sessão fechada sem limpeza pendente; executável com hash preservado. Registros abaixo mantêm o histórico de preparação.
 
 ## Objetivo
 
@@ -85,7 +87,7 @@ Guardar somente documentação ORIGINAL do estudo em `docs/research/` (sem execu
 - Próxima ação: verificar acesso do Codex LOCAL ao Dead Cells, localizar o executável sem copiar e obter permissão específica para estudo passivo e delimitado. Sem análise ampla automática.
 
 Checklist:
-- [ ] Codex com acesso local aos arquivos do jogo confirmado
+- [x] Codex com acesso local aos arquivos do jogo confirmado
 - [x] REA versão 6.7.0 e registro verificados pelo diagnóstico
 - [x] Dry-run revisado
 - [x] Setup autorizado e aplicado
@@ -93,5 +95,5 @@ Checklist:
 - [x] `doctor` executado, resultados conhecidos
 - [x] Ghidra 12.1.4 e JDK 21 disponíveis pelo diagnóstico
 - [x] Autorização separada para piloto Dead Cells concedida explicitamente em 2026-10-19; investigação limitada a escopo e controles da missão REA 01
-- [ ] Evidências/limitações registradas
-- [ ] Nenhum asset ou código proprietário copiado
+- [x] Evidências/limitações registradas no relatório REA 01
+- [x] Nenhum asset ou código proprietário copiado para a entrega

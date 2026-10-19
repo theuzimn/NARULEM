@@ -1,3 +1,17 @@
+# REA 01 — missão encerrada com pesquisa parcial
+
+Status da entrega: **RELATÓRIO PRODUZIDO / BLOQUEIO DE COBERTURA HASHLINK DOCUMENTADO**.
+
+Investigação passiva real: REA 6.7.0, Ghidra 12.1.4, um PE x86, três rotinas nativas, recursos/referências e cabeçalho do módulo. Demonstrado o bootstrap HashLink; não demonstradas relações entre input, estado, animação e impacto. Nenhum jogo executado ou alterado; nenhum asset ou código proprietário copiado para o repositório.
+
+Resultado e rastreabilidade: `docs/research/DEAD_CELLS_REA_COMBAT01_REPORT.md`. Complemento com fontes primárias e proposta original para NARULEM, sem implementação. Sessão fechada sem limpeza pendente; hash original preservado. Investigação nativa de aproximadamente nove minutos, encerrada pelo limite material B01 antes do orçamento de duas horas; redação e entrega em seguida.
+
+Lane Codex **IDLE**. Foundation02, Proxy05c e demais missões não iniciadas. Não retomar automaticamente.
+
+---
+
+## Prompt original preservado
+
 # CODEX / REA 01 — Estudo de execução do combate em Dead Cells
 
 Data: 2026-10-19

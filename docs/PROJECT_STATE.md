@@ -1,5 +1,9 @@
 # Estado Atual do Narulem
 
+## REA 01 — pesquisa encerrada com limite de cobertura (19/10/2026)
+
+REA 6.7.0 / Ghidra 12.1.4 analisaram passivamente um executável local e três rotinas do carregador; módulo HashLink v5 embutido confirmado por recurso, referências e cabeçalho. A cadeia ataque → estado → animação → impacto **não foi resolvida** pelo provider nativo. [Relatório, evidências, limitações e proposta original](research/DEAD_CELLS_REA_COMBAT01_REPORT.md). Sessão fechada, sem limpeza pendente; hash do executável preservado. Entrega somente documental; runtime/gameplay/assets intactos. Missão arquivada, lane Codex IDLE; Foundation02 e Proxy05c não retomados.
+
 ## Hero Character Foundation 02 — candidata para avaliação (16/10/2026)
 
 **CONFIRMADO:** bases masculina/feminina adultas facetadas, material neutro sem roupa/cabelo final, superfície corporal compartilhada de 2930 vértices/5168 polígonos, rig independente de 23 ossos e dois sockets. Fonte `art/characters/hero-foundation02/narulem_hero_foundation02.blend`. Topologia/cadeia NPC adaptadas com novos planos, forma feminina, pesos e corretivos; fonte NPC intacta. Rig de 24/30 ossos anterior exige retarget offline, ainda não executado.

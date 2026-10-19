@@ -2,8 +2,8 @@
 
 Data: 2026-10-19
 Owner: CODEX (somente configuração e investigação autorizada, quando o usuário mandar executar)
-Status: FASE A CONCLUÍDA PELO RELATÓRIO DO CODEX; FASE B AINDA NÃO INICIADA
-Natureza: estudo auxiliar, não substitui `tasks/CODEX_CURRENT_TASK.md`
+Status: FASE A CONCLUÍDA; FASE B AUTORIZADA EM 2026-10-19 E PENDENTE DE EXECUÇÃO PELO CODEX
+Natureza: estudo auxiliar; missão específica de Fase B em `tasks/research/2026-10-19-codex-rea-dead-cells-combat01.md`, apontada pela lane `tasks/CODEX_CURRENT_TASK.md`.
 
 ## Objetivo
 
@@ -92,6 +92,6 @@ Checklist:
 - [x] Codex reiniciado e MCP visível em sessão ativa (segundo relatório `binary_session`)
 - [x] `doctor` executado, resultados conhecidos
 - [x] Ghidra 12.1.4 e JDK 21 disponíveis pelo diagnóstico
-- [ ] Autorização separada para piloto Dead Cells
+- [x] Autorização separada para piloto Dead Cells concedida explicitamente em 2026-10-19; investigação limitada a escopo e controles da missão REA 01
 - [ ] Evidências/limitações registradas
 - [ ] Nenhum asset ou código proprietário copiado

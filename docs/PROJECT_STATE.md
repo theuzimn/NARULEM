@@ -1,5 +1,9 @@
 # Estado Atual do Narulem
 
+## HashLink 04 — solicitação de quadro e estado da instância (19/10/2026)
+
+Uma desserialização read-only e um corpo novo: `f@1178` / `AnimManager.setFrame`. Confirmado caminho local que compara `spr.frame`, encaminha solicitação à interface `setFrame` do sprite quando diferente e grava `AnimInstance.lastFrame`. Avanço temporal, execução de playback e efeito final no sprite **não comprovados**. [Relatório e limites](research/DEAD_CELLS_HASHLINK04_REPORT.md). Hash do EXE preservado; jogo não executado; gameplay/assets intactos. Limpezas bloqueadas respeitadas, sem novos temporários de análise. Missão arquivada; Codex **IDLE**. Foundation02 reprovada preservada; Body Blockout03 e Proxy05c não iniciados.
+
 ## HashLink 03 — encaminhamento de animação demonstrado (19/10/2026)
 
 CrashLink existente reutilizado; uma desserialização e três funções examinadas. Nenhum chamador resolvido de `f@1867` no recorte `tool.Weapon`; demonstrado `animId` → chamada ao gerenciador → armazenamento/consulta de grupo visual. Escrita final no sprite, playback e fluxo completo de combate **não comprovados**. [Relatório e limites](research/DEAD_CELLS_HASHLINK03_REPORT.md). Hash do EXE preservado; jogo não executado; gameplay/assets intactos. Bloqueio anterior de limpeza respeitado, sem novos temporários de análise. Missão arquivada; lane Codex **IDLE**; Foundation02 e Proxy05c não retomados.

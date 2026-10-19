@@ -2,7 +2,7 @@
 
 ## HashLink 02 — primeiro elo estático demonstrado (19/10/2026)
 
-CrashLink 0.0.9 validado em fixture livre e no HLB v5 local: parsing completo, uma função examinada, vínculo entre identificadores da cadeia de golpes da arma e grupo de animação do sprite. Input, impacto, timing e máquina de estados completa **não comprovados**. [Relatório e limites](research/DEAD_CELLS_HASHLINK02_REPORT.md). EXE inalterado; jogo não executado; bytecode somente em memória; nenhum conteúdo proprietário publicado. Entrega documental, gameplay/assets preservados. Missão arquivada, lane Codex **IDLE**; Foundation02 e Proxy05c não retomados.
+CrashLink 0.0.9 validado em fixture livre e no HLB v5 local: parsing completo, uma função examinada, vínculo entre identificadores da cadeia de golpes da arma e grupo de animação do sprite. Input, impacto, timing e máquina de estados completa **não comprovados**. [Relatório e limites](research/DEAD_CELLS_HASHLINK02_REPORT.md). EXE inalterado; jogo não executado; bytecode somente em memória; nenhum conteúdo proprietário publicado. Entrega documental verificada no GitHub (`7759f7e`), gameplay/assets preservados. Limpeza desta missão **BLOCKED** antes da execução: zero removido; 1.035 temporários reproduzíveis / 18.078.928 bytes permanecem fora do checkout, sem bytecode do jogo. Missão arquivada, lane Codex **IDLE**; Foundation02 e Proxy05c não retomados.
 
 ## REA 01 — pesquisa encerrada com limite de cobertura (19/10/2026)
 

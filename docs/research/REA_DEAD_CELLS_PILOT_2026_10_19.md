@@ -2,7 +2,7 @@
 
 Data: 2026-10-19
 Owner: CODEX (somente configuração e investigação autorizada, quando o usuário mandar executar)
-Status: FASE A — INSTALAÇÃO LOCAL CONFIRMADA PELO DIAGNÓSTICO; TESTE MCP EM EXECUÇÃO PENDENTE
+Status: FASE A CONCLUÍDA PELO RELATÓRIO DO CODEX; FASE B AINDA NÃO INICIADA
 Natureza: estudo auxiliar, não substitui `tasks/CODEX_CURRENT_TASK.md`
 
 ## Objetivo
@@ -74,12 +74,22 @@ Guardar somente documentação ORIGINAL do estudo em `docs/research/` (sem execu
 - Outros providers (Hopper/IDA/JADX/Kuna) indisponíveis; **não necessários** para o piloto inicial.
 - A evidência é a saída de terminal compartilhada pelo usuário, não execução independente pela assistente.
 
+### Teste real da sessão REA — relatório do Codex apresentado pelo usuário
+
+- `binary_session`: servidor REA conectado, pacote `rea-agents` v6.7.0.
+- Provider Ghidra 12.1.4 disponível; launcher headless, decompilador e JDK 21 passaram.
+- Análise de funções, pseudocódigo, assembly e referências reconhecida; `target_required` porque nenhum binário foi aberto.
+- Nenhum erro de configuração, mas Windows Ghidra P0 limita alterações no banco do projeto (ex.: renomeações e anotações).
+- O Codex relatou que não abriu executáveis, não modificou arquivos e não iniciou tarefa do NARULEM.
+- Evidência: relato colado pelo usuário, não teste efetuado diretamente por este chat. A compatibilidade com um binário real ainda não foi testada.
+- Próxima ação: verificar acesso do Codex LOCAL ao Dead Cells, localizar o executável sem copiar e obter permissão específica para estudo passivo e delimitado. Sem análise ampla automática.
+
 Checklist:
 - [ ] Codex com acesso local aos arquivos do jogo confirmado
 - [x] REA versão 6.7.0 e registro verificados pelo diagnóstico
 - [x] Dry-run revisado
 - [x] Setup autorizado e aplicado
-- [ ] Codex reiniciado e MCP visível em sessão ativa
+- [x] Codex reiniciado e MCP visível em sessão ativa (segundo relatório `binary_session`)
 - [x] `doctor` executado, resultados conhecidos
 - [x] Ghidra 12.1.4 e JDK 21 disponíveis pelo diagnóstico
 - [ ] Autorização separada para piloto Dead Cells

@@ -1,3 +1,17 @@
+# HashLink 02 — missão encerrada com vínculo estático demonstrado
+
+Status da entrega: **CONCLUÍDA NO ESCOPO DELIMITADO / PARADA NO PRIMEIRO ELO**.
+
+CrashLink 0.0.9 validado com fixture livre v4 e com o recurso HLB v5 do exemplar local. Uma função de 30 operações inspecionada: `f@1867`, `tool.Weapon.isPlayingAttackAnim`, relaciona identificadores da cadeia de golpes ao grupo de animação do sprite. Não comprovados input, playback efetivo, transições completas, impacto, dano ou cancelamentos.
+
+[Relatório e evidências](../../docs/research/DEAD_CELLS_HASHLINK02_REPORT.md). Leitura do recurso somente em memória; nenhum bytecode proprietário gravado, enviado ou executado. Hash do EXE preservado, leitor encerrado. Limpeza reproduzível e entrega remota registradas no fechamento do relatório.
+
+Lane Codex **IDLE**. Nenhuma alteração de gameplay/assets do NARULEM. Foundation02, Proxy05c e outras missões não executadas. Não retomar automaticamente.
+
+---
+
+## Prompt original preservado
+
 # CODEX / REA 02 — HashLink v5: primeiro elo de combate em Dead Cells
 
 **Data:** 2026-10-19

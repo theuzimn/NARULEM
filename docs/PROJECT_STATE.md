@@ -1,5 +1,9 @@
 # Estado Atual do Narulem
 
+## HashLink 02 — primeiro elo estático demonstrado (19/10/2026)
+
+CrashLink 0.0.9 validado em fixture livre e no HLB v5 local: parsing completo, uma função examinada, vínculo entre identificadores da cadeia de golpes da arma e grupo de animação do sprite. Input, impacto, timing e máquina de estados completa **não comprovados**. [Relatório e limites](research/DEAD_CELLS_HASHLINK02_REPORT.md). EXE inalterado; jogo não executado; bytecode somente em memória; nenhum conteúdo proprietário publicado. Entrega documental, gameplay/assets preservados. Missão arquivada, lane Codex **IDLE**; Foundation02 e Proxy05c não retomados.
+
 ## REA 01 — pesquisa encerrada com limite de cobertura (19/10/2026)
 
 REA 6.7.0 / Ghidra 12.1.4 analisaram passivamente um executável local e três rotinas do carregador; módulo HashLink v5 embutido confirmado por recurso, referências e cabeçalho. A cadeia ataque → estado → animação → impacto **não foi resolvida** pelo provider nativo. [Relatório, evidências, limitações e proposta original](research/DEAD_CELLS_REA_COMBAT01_REPORT.md). Sessão fechada, sem limpeza pendente; hash do executável preservado. Entrega somente documental; runtime/gameplay/assets intactos. Missão arquivada, lane Codex IDLE; Foundation02 e Proxy05c não retomados.

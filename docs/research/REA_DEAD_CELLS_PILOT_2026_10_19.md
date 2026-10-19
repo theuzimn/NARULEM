@@ -2,7 +2,7 @@
 
 Data: 2026-10-19
 Owner: CODEX (somente configuração e investigação autorizada, quando o usuário mandar executar)
-Status: PREPARADO / NÃO INICIADO
+Status: FASE A — INSTALAÇÃO LOCAL CONFIRMADA PELO DIAGNÓSTICO; TESTE MCP EM EXECUÇÃO PENDENTE
 Natureza: estudo auxiliar, não substitui `tasks/CODEX_CURRENT_TASK.md`
 
 ## Objetivo
@@ -64,14 +64,24 @@ Procedimento:
 
 Guardar somente documentação ORIGINAL do estudo em `docs/research/` (sem executável, DLL, dumps de memória, arquivos do jogo, imagens ou sprites extraídos, descompilação massiva, material sob restrição). Cite documentação externa por links, não por cópias. Atualizar task lane somente após autorização explícita do usuário para uma tarefa nova.
 
+### Evidência da configuração local — saída fornecida pelo usuário em 2026-10-19
+
+- Node 24.19.0, REA `rea-agents@6.7.0`, skill v42 (207 tools registradas).
+- Windows x64; Ghidra 12.1.4, `C:\tools\ghidra_12.1.4_PUBLIC`, JDK Temurin 21.0.12.1.
+- `doctor --provider ghidra --json`: `healthy: true`, `environment_healthy: true`, `ghidra.configured: true`, `ghidra.available: true`; headless, descompilador nativo e controles Windows verificados.
+- `setup --client codex` aplicado novamente após configurar o Ghidra; instalador confirmou `Deep analysis: Ghidra`, `Agent access: Codex`, `Guided reverse-engineering workflows: installed` e pediu `Restart Codex to load REA`.
+- `live_server.state: unknown` na saída CLI: **ainda não está demonstrado que uma sessão aberta do Codex consegue chamar o REA**. Exigir verificação pontual no Codex via `binary_session`, sem abrir/analisar Dead Cells nesta fase.
+- Outros providers (Hopper/IDA/JADX/Kuna) indisponíveis; **não necessários** para o piloto inicial.
+- A evidência é a saída de terminal compartilhada pelo usuário, não execução independente pela assistente.
+
 Checklist:
-- [ ] Codex com acesso local confirmado
-- [ ] REA oficial e versão verificados
-- [ ] Dry-run revisado
-- [ ] Setup autorizado e aplicado
-- [ ] Codex reiniciado e MCP visível
-- [ ] `doctor` executado, resultados conhecidos
-- [ ] Provider nativo suportado ou blocker documentado
+- [ ] Codex com acesso local aos arquivos do jogo confirmado
+- [x] REA versão 6.7.0 e registro verificados pelo diagnóstico
+- [x] Dry-run revisado
+- [x] Setup autorizado e aplicado
+- [ ] Codex reiniciado e MCP visível em sessão ativa
+- [x] `doctor` executado, resultados conhecidos
+- [x] Ghidra 12.1.4 e JDK 21 disponíveis pelo diagnóstico
 - [ ] Autorização separada para piloto Dead Cells
 - [ ] Evidências/limitações registradas
 - [ ] Nenhum asset ou código proprietário copiado

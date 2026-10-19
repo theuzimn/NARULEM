@@ -181,3 +181,14 @@
 2. O inventário tem 157 entradas mas foram obtidos fisicamente 84 arquivos **únicos por caminho montado**; o restante pode incluir gerações, duplicatas e mídias sem bytes montados nesta sessão. Ausência de arquivo físico NÃO prova que o usuário nunca o enviou.
 3. Os 84 arquivos foram EMPACOTADOS localmente e disponibilizados ao usuário por links sandbox no chat de origem. **Não foram versionados**; próximo chat precisa dos ZIPs anexados novamente ou da importação humana/Codex de suas cópias locais. O ZIP completo possui aproximadamente 452 MB e pode exigir LFS; o ZIP de imagens aproximadamente 40 MB.
 4. O GitHub já contém muitas fontes próprias e o vídeo de estudo em LFS; devem ser comparados por hash e licenças antes de qualquer upload. Arquivos temporários com `blocked by policy` não entram em processos de limpeza ou migração.
+
+## Verificação complementar — pacotes recriados após pedido de migração
+
+O assistente regenerou os dois pacotes a partir dos arquivos fisicamente disponíveis na sessão atual e testou a estrutura de ambos os ZIPs com sucesso. Estes hashes identificam **os novos pacotes gerados**, não comprovam upload no GitHub.
+
+| Pacote no ChatGPT (download local necessário) | Conteúdo | Tamanho do ZIP | SHA-256 do ZIP |
+|---|---:|---:|---|
+| `NARULEM_CHAT_EXPORT_2026_10_19.zip` | 84 arquivos originais + manifesto + README | 451.873.535 bytes | `188478a24bcb8093f48ade975de5411cfceee90fc4791b7f7c70d3540f2648bb` |
+| `NARULEM_CHAT_REFERENCIAS_2026_10_19.zip` | 61 imagens/GIFs + manifesto + README | 42.824.828 bytes | `4f1ea434decd2c24f71fa4604a2322a1cce9033c00e9bfe9712c1ca1ea4bd34c` |
+
+**Armazenamento:** estes ZIPs estão em anexos de download da conversa ChatGPT (temporários para a nova conversa), NÃO são arquivos da árvore GitHub nem links permanentes. O usuário deve baixá-los e preservá-los antes de deixar este chat; para migrar de fato ao repo, o Codex local pode receber os ZIPs **depois de o usuário fornecê-los**, extrair, validar manifesto, separar conteúdos próprios/autorizados, deduplicar e usar Git LFS seletivamente. Não publicar materiais de terceiros, executáveis/saves privados nem arquivos pessoais/credenciais. O chat não tem uma exportação literal de mensagens; arquivos históricos faltantes e anexos sem bytes recuperáveis continuam listados neste catálogo.

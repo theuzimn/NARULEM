@@ -278,3 +278,10 @@ Nunca use uma lane como desculpa para invadir a responsabilidade da outra.
 - docs específicos de arte, combate e versões conforme necessário.
 
 Não transforme este arquivo numa enciclopédia. Atualize `AGENTS.md` somente quando uma regra permanente da forma de trabalho mudar.
+
+
+## Continuidade do chat encerrado em 19/10/2026
+
+Ao iniciar **novo chat no projeto Narulem**, depois de consultar `docs/AI_CONTEXT.md`, `docs/PROJECT_STATE.md`, `docs/DECISIONS.md` e a lane correspondente, consulte **`docs/chat-history/2026-10-19-CHAT_HANDOFF.md`** para preservar feedback estético, distinção Foundation02 reprovada / Body Blockout03 não iniciado, evolução REA 01 → HashLink 02 → HashLink 03, documentação de fontes e limites de anexos.
+
+**O handoff reconstrói histórico, não é transcrição literal nem upload binário das fotos/vídeos.** Não assumir que todo anexo original está no GitHub. Confirmar arquivos/fontes no remoto e respeitar revisão estética e aprovação de novas missões. Ao final deste handoff, ambas as lanes estavam **IDLE** após HashLink03; reler estado atual antes de executar.

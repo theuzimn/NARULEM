@@ -1,6 +1,6 @@
 # Dead Cells — caminhos de pesquisa após bloqueio HashLink (19/10/2026)
 
-Status: **PESQUISA DE FERRAMENTAS / NÃO AUTORIZA NOVA EXECUÇÃO CODEX**
+Status: **PESQUISA DE FERRAMENTAS; NOVA MISSÃO HASHLINK 02 AUTORIZADA EM 2026-10-19**
 
 Referência primária: `docs/research/DEAD_CELLS_REA_COMBAT01_REPORT.md`, commit `f253d8f3ab3d48564b82635458c966e12e0d7efa`.
 
@@ -18,13 +18,13 @@ O REA 6.7.0 + Ghidra 12.1.4 analisou três rotinas do carregador nativo do exemp
 
 Fontes consultadas publicamente em 19/10/2026. Nenhuma compatibilidade específica dessas ferramentas com o HLB v5 do exemplar do usuário foi comprovada neste chat.
 
-## Melhor próximo passo, se o usuário quiser outra missão
+## Próximo passo definido — missão HashLink 02
 
-1. Em vez de nova engenharia reversa direta do Dead Cells, **validar hlbc/CrashLink primeiro com um bytecode HashLink próprio ou fixture publicamente licenciada**, sem executar código de fonte não confiável; teste somente leitura.
+1. **Missão ativa em `tasks/research/2026-10-19-codex-hashlink02-attack-mapping.md`:** validar hlbc/CrashLink primeiro com um bytecode HashLink próprio ou fixture publicamente licenciada, sem executar código de fonte não confiável; teste somente leitura.
 2. Comparar suporte explícito a versão de HLB e capacidade de listar funções/tipos/referências com evidência verificável. Não presumir que um descompilador recupera fonte original.
 3. Para uma análise posterior, exigir autorização específica, exemplar legitimamente obtido, isolamento de execução, caminho e hash confirmados, uso estritamente educacional, nenhum contorno de DRM/licenças, nenhum upload, cópia ou distribuição de executável, dumps, dados privados, assets ou código proprietário.
 4. Conduzir no máximo uma pergunta específica de engenharia; parar em bloqueio, registrar limitações, não modificar projeto NARULEM.
-5. Manter a lane CODEX **IDLE** após REA 01 até o usuário escolher outra tarefa. A reprovação estética da Foundation02 e Proxy05c pendente não são alteradas.
+5. O usuário escolheu a missão seguinte: lane CODEX agora aponta para HashLink 02; retornar a **IDLE** após executar/bloquear e relatar. A reprovação estética da Foundation02 e Proxy05c pendente não são alteradas.
 
 ## Segurança/proveniência do exemplar
 

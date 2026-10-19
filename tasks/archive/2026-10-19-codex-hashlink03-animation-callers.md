@@ -1,3 +1,17 @@
+# HashLink 03 — pesquisa encerrada com elo visual e limite de chamadores
+
+Status: **CONCLUÍDA NO ESCOPO DELIMITADO / PARADA NO PRIMEIRO ELO NOVO**.
+
+Busca de referências limitada aos métodos de `tool.Weapon`: nenhum chamador resolvido para `f@1867`; closures e classes externas não resolvidas. Pesquisa adicional demonstrou encaminhamento de `animId` em `f@1870` para `f@1182` e armazenamento/consulta do grupo em `f@1215`. Não comprovadas escrita final em `spr.groupName`, execução de playback ou cadeia completa de combate.
+
+[Relatório técnico](../../docs/research/DEAD_CELLS_HASHLINK03_REPORT.md). CrashLink existente conferido e reutilizado; uma desserialização em memória, três funções examinadas, hash original preservado. Nenhuma execução/modificação do jogo, conteúdo proprietário publicado ou alteração de gameplay/assets do NARULEM. Bloqueio anterior de limpeza respeitado; nenhum novo temporário de análise no disco.
+
+Lane Codex **IDLE**. Foundation02 e Proxy05c não retomados. **Parar; não iniciar outra missão.**
+
+---
+
+## Prompt original preservado
+
 # CODEX / HashLink 03 — Chamadores e seleção da animação de ataque
 
 Data: 2026-10-19

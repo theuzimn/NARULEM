@@ -1,5 +1,8 @@
 # AI_CONTEXT.md — Cérebro Canônico do NARULEM
 
+> **Continuidade de chat em 19/10/2026:** este projeto tem o histórico de migração em [`docs/handoffs/CHAT_MIGRATION_2026_10_19.md`](handoffs/CHAT_MIGRATION_2026_10_19.md), o inventário dos 157 registros de anexos em [`docs/handoffs/ATTACHMENT_INVENTORY_2026_10_19.md`](handoffs/ATTACHMENT_INVENTORY_2026_10_19.md) e um [prompt para novo chat](handoffs/NEXT_CHAT_PROMPT_2026_10_19.md). Esse histórico é reconstruído, **não uma transcrição literal**; as task lanes e PROJECT_STATE mais recentes prevalecem. Última pesquisa confirmada no momento da migração: HashLink 03 concluída, Sol/Codex IDLE. ZIPs com 84 anexos recuperados foram criados fora do GitHub e precisam ser importados separadamente para persistirem no repositório.
+
+
 ## Reconciliação após importação local — 12/10/2026
 
 O snapshot importado é **Beta 0.4.0**, posterior à Beta 0.3 descrita historicamente abaixo. Implementação atual: TypeScript/Phaser3.90/Vite7, Node24+, **ws8** e SQLite nativo via `PlayerRepository`; não usa Colyseus. Confirmados no código local importado: menu/loading/settings, Lab, perfis gráficos e corpo legado de51faixas. Blender Foundation01 e motion-v2/v3/v4 são candidatos separados; v2 corrida recusada, v4 atlética/humana é o destaque atual, ainda POLISH e sem aprovação estética. Não repetir o overhaul já entregue. Ver PROJECT_STATE e README_GAME.

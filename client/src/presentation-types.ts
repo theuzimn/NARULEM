@@ -39,9 +39,16 @@ export interface AnimationLabTelemetry {
   animation:string;
   frame:number;
   frames:number;
+  /** Zero-based frame requested by the local preview clock. */
   frameDuration:number;
   elapsed:number;
   playing:boolean;
+  /** Zero-based frame actually assigned to the Phaser preview image, if inspected. Not GPU/pixel proof. */
+  spriteFrame?:number|null;
+  /** Static authored FPS, when meaningful; Beta attacks can use variable per-frame durations. */
+  authoredFps?:number|null;
+  /** Measured scene render cadence; not animation FPS. */
+  renderFps?:number;
   weapon:string;
   phase:string;
   renderer?:string;

@@ -1,5 +1,11 @@
 # Estado Atual do Narulem
 
+## HashLink 06R — identidade Steam/cópia verificada e retomada preparada (20/10/2026)
+
+**Verificação relatada pelo Codex e fornecida pelo usuário:** o usuário declarou obter Dead Cells pela Steam e duplicar a pasta para análise sem alterar o original. A comparação read-only reportou SHA-256 idênticos original/cópia: `deadcells.exe` `3047311b41d9930adc986f6a34c92ca5b02c85bc0b71c514b5647897816b3025` (igual ao histórico HashLink 02–05) e `deadcells_gl.exe` `06489415f452556dd2fd6e211924934a6d94b440e92afd2add0720d1763c1e4a`. Os campos `FileVersion`/`ProductVersion` estão vazios: **rótulo comercial 35.8 não comprovado**. Identidade comprovada para os arquivos comparados; permissões aplicáveis permanecem requisito. Esta verificação **não incluiu nova análise HashLink**.
+
+**Próxima tarefa pronta, não executada:** [HashLink 06R](../tasks/pending/2026-10-20-codex-hashlink06r-resume.md), lane Codex, retomada estrita para investigar chamador/argumento de `f@1210` (2 candidatos / 3 funções inéditas / 45 min), somente leitura e relatório separado. A [HashLink 06 original](research/DEAD_CELLS_HASHLINK06_REPORT.md) continua arquivada com BLOCKER **historicamente correto**; não reescrever seu resultado. Sem modificações em gameplay/arte ou PRs #6/#7.
+
 ## HashLink 06 — bloqueio de procedência; encerramento documental (20/10/2026)
 
 **BLOCKER antes de acessar o binário.** A missão foi autorizada com a condição de confirmar a procedência legítima do exemplar. REA 01 e HashLink 05 mantêm essa procedência não autenticada; os registros consultados não resolveram a condição. Zero chamadores examinados, zero funções inéditas, zero desserializações; não é uma busca negativa de referências. Origem do argumento de `f@1210`, relógio/unidade/FPS, renderização e ligação direta a `f@1178` permanecem não comprovados. [Relatório e limites](research/DEAD_CELLS_HASHLINK06_REPORT.md).

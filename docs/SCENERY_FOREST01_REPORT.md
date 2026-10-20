@@ -2,7 +2,7 @@
 
 20/10/2026 · CODEX · branch `codex/scenery-forest01` · **APROVAÇÃO ESTÉTICA PENDENTE DO USUÁRIO**.
 
-Base sincronizada: `24c2b07547387860874f14ed7df8a6697c10b22f`; inclui o PR #5 (`58d7ac4578dd47a132d2b7f024349263a46bcd3e`). Sol e Jules estavam IDLE. Entrega somente em branch/PR, sem merge automático. Trabalho single-agent.
+Base sincronizada: `24c2b07547387860874f14ed7df8a6697c10b22f`; inclui o PR #5 (`58d7ac4578dd47a132d2b7f024349263a46bcd3e`). Sol e Jules estavam IDLE. Entrega no [PR #6](https://github.com/theuzimn/NARULEM/pull/6), em draft, sem merge automático. Trabalho single-agent.
 
 ## Resultado visual
 
@@ -91,6 +91,8 @@ Performance observada, **amostra pontual, não benchmark**: objetos 142→191 (+
 
 Não houve alteração de gameplay, servidor, `shared/`, saves, personagem, armas, outras regiões ou pesquisa HashLink. As seis imagens locais não versionadas da Foundation02 foram preservadas e excluídas da entrega. Foundation02 continua reprovada.
 
-O servidor antigo da QA01 cujo encerramento estava **BLOCKED BY POLICY** não foi tocado, nem caches externos ou temporários previamente bloqueados. As capturas desta missão são evidência única para revisão e permanecem no PR. Build local é reproduzível.
+O servidor antigo da QA01 cujo encerramento estava **BLOCKED BY POLICY** não foi tocado, nem caches externos ou temporários previamente bloqueados. Consulta somente de leitura confirmou PID 19528 nas portas loopback 5173/61204. `dist/client` foi mantido porque é a pasta estática padrão desse servidor ainda ativo; não apagar sua base por um caminho alternativo ao encerramento bloqueado. Os servidores das fixtures desta missão fecharam pelo próprio `finally`. Nenhum clone, pacote ou download novo. As capturas finais são evidência de revisão, preservadas e versionadas; não se alega limpeza nem espaço liberado.
+
+Publicação verificada: commit de arte `802a9b2eb4d576439b0438ff2c8cfb18e4b6f19a` correspondeu a `refs/heads/codex/scenery-forest01`. A API do GitHub retornou os mesmos SHAs de blob do Git local para os quatro sprites, relatório inicial e captura desktop final. [Missão arquivada](../tasks/archive/2026-10-20-codex-scenery-forest01.md), lane Codex IDLE nesta branch. Main não recebeu merge e seu prompt anterior não deve disparar uma segunda execução enquanto o PR estiver aberto.
 
 **Condição de saída:** revisão estética pendente; bloqueio de paridade encaminhado ao Sol por este registro. Arquivar a missão, retornar Codex a IDLE e aguardar o usuário. Não mesclar automaticamente e não iniciar outra região ou tarefa.

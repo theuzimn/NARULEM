@@ -1,10 +1,10 @@
 # Estado Atual do Narulem
 
-## Pendências de integração do Animation Lab — revisão Sol (20/10/2026)
+## Animation Lab — correção lógica integrada e CI aprovado (20/10/2026)
 
-**SEM MERGE / SEM APROVAÇÃO DE QA COMPLETA.** O [PR #1 (Jules QA02–04)](https://github.com/theuzimn/NARULEM/pull/1) contém 16 testes adicionais e relatórios; sua expectativa a 30 FPS foi corrigida, mas QA04 foi executada no código **sem** PR #2 e em Node 22.22.1 (projeto requer Node >=24): 22/23 testes aprovados, falha de diagnóstico esperada; 25/25 integrado **não comprovado**. O [PR #2 (Sol)](https://github.com/theuzimn/NARULEM/pull/2) mantém em draft uma normalização mínima de erro de ponto flutuante e dois testes de regressão; verificação numérica isolada confirmou quadro 0 a 30 FPS e preservação de um fim de ciclo legitimamente próximo, **não substitui suíte Vitest integrada**. Jules relatou 105 falhas de lint em scripts de revisão; o [PR #3 (Sol)](https://github.com/theuzimn/NARULEM/pull/3) propõe override estritamente localizado para globals de browser usados em Playwright, ainda **não validado por lint completo**. Nenhum merge ou mudança de gameplay/assets. Codex QA01 tem alterações visuais locais não publicadas; preservar trabalho e evitar arquivos em conflito.
+**CONCLUÍDO — CAMADA LÓGICA DO RELÓGIO E LINT.** O PR [#4](https://github.com/theuzimn/NARULEM/pull/4) integrou na `main` (`3b2e7aec4cf99932a0b4a5896d2ea94b6988f649`) o fix do limite de loop a 30 FPS, os 9 testes do Sol, os 16 testes do Jules, correções pontuais da configuração ESLint e de um script de revisão Playwright. O GitHub Actions em **Node 24**, run `39368071609`, concluiu **SUCCESS** (job `118449378134`): **25/25 Vitest**, typecheck, lint completo e build de produção **aprovados**. Isso substitui os resultados inconclusivos de QA03/QA04 na base Node22. Os antigos PRs #1, #2 e #3 foram **fechados sem merge individual**, pois suas alterações foram consolidadas no PR #4. Lane **Jules IDLE**, **Sol IDLE**.
 
-**Próximo gate:** ambiente Node >=24, combinar temporariamente PRs #1 e #2 sem merge, executar 25 testes/typecheck; validar lint sobre base e PR #3, classificar erros remanescentes; revisar QA01 visual separadamente antes de considerar melhoria concluída.
+**PENDÊNCIA SEPARADA — CODEX QA01 VISUAL:** o Codex reportou 108 comparações e layout mobile antes de atingir o limite, mas deixou ~6 arquivos visuais alterados somente no checkout local. **Não foram incluídos no PR #4 nem descartados**. Precisa retomar seu trabalho local, publicar e concluir a revisão visual antes de declarar o Animation Lab aprovado esteticamente. Nenhum gameplay, servidor, multiplayer ou asset foi alterado na integração.
 
 ## Animation Lab — relógio de prévia Sol (19/10/2026)
 

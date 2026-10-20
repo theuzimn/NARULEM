@@ -46,7 +46,14 @@ export function advanceLabClock(
   const rate=Number.isFinite(speed)?Math.max(0,speed):0;
   const starting=Number.isFinite(state.elapsed)?Math.max(0,state.elapsed):0;
   const advanced=starting+delta*rate;
-  const elapsed=loop?advanced%total:Math.min(total,advanced);
+  // Repeated fractional deltas (e.g. 1000/30) can land a few floating-point
+  // units below an exact loop boundary. Without normalization, a finished
+  // cycle briefly displays its final frame instead of wrapping to the first.
+  // Bound the tolerance to a tiny fraction of the clip duration so legitimate
+  // near-end times remain distinguishable.
+  const remainder=loop?advanced%total:0;
+  const wrapTolerance=Math.min(1e-7,total*1e-9);
+  const elapsed=loop?(total-remainder<=wrapTolerance?0:remainder):Math.min(total,advanced);
   return {elapsed,frame:labFrameAt(elapsed,durations),playing:loop||elapsed<total};
 }
 

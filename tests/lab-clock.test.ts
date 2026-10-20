@@ -48,4 +48,21 @@ describe('Animation Lab local preview timing',()=>{
   expect(()=>advanceLabClock(start,16,1,[100,0],true)).toThrow();
   expect(()=>labFrameAt(0,[])).toThrow();
  });
+ it('normalizes fractional 30 FPS drift at exact loop boundaries',()=>{
+  const durations=[15,250,45,180,10];
+  let thirty=start;
+  for(let i=0;i<150;i++)thirty=advanceLabClock(thirty,1000/30,1,durations,true);
+  let sixty=start;
+  for(let i=0;i<300;i++)sixty=advanceLabClock(sixty,1000/60,1,durations,true);
+  expect(thirty.frame).toBe(0);
+  expect(thirty.elapsed).toBeCloseTo(0,7);
+  expect(sixty.frame).toBe(0);
+  expect(thirty.frame).toBe(sixty.frame);
+ });
+ it('does not snap a legitimate near-end frame to the next loop',()=>{
+  const durations=[15,250,45,180,10];
+  const state=advanceLabClock(start,500-0.00001,1,durations,true);
+  expect(state.frame).toBe(4);
+  expect(state.elapsed).toBeCloseTo(500-0.00001,8);
+ });
 });

@@ -1,5 +1,11 @@
 # Estado Atual do Narulem
 
+## INTERIOR HOUSE01 — protótipo isolado em revisão (20/10/2026)
+
+**APROVAÇÃO VISUAL PENDENTE; CODEX IDLE nesta branch.** [PR #7](https://github.com/theuzimn/NARULEM/pull/7), `codex/interior-house01`, draft, sem merge: sala rústica original, mobiliário/piso/parede/decoração e porta com saída/reentrada demonstrativa para uma fachada. Oito tipos de sprite, fontes editáveis e seis capturas em 1360×768 e 390×844. Proxy genérico, sem substituir Foundation02. Typecheck/build, lint focalizado e fixture Playwright passaram; chamadas de desenho/matrizes coincidem entre Baixo/Alto da prévia, sem overflow nos viewports testados.
+
+Arte publicada e confirmada no checkpoint `f7e7d11c668b7a42022d69c4c5e33e4fa0a0e4c0`, incluindo verificação remota dos oito PNGs. [Relatório e limitações](INTERIOR_HOUSE01_REPORT.md); [missão arquivada](../tasks/archive/2026-10-20-codex-interior-house01.md). Sem gameplay, mapas reais, servidor, multiplayer, saves, câmera ou gráficos do jogo. **PR #6 da floresta intocado; montanhas continuam com Sol.** Main não recebeu merge desta entrega; aguardar avaliação e não iniciar outra missão.
+
 ## Cenário — composição estável entre níveis gráficos (20/10/2026)
 
 **SOL / CORREÇÃO DE CÓDIGO INTEGRADA.** A pedido do usuário, o [PR #5](https://github.com/theuzimn/NARULEM/pull/5) foi mesclado na `main` como `58d7ac4578dd47a132d2b7f024349263a46bcd3e`. Antes, os presets Baixo/Médio mudavam parallax/foreground e `Landscape.update()` escondia objetos persistentes do fundo conforme `backgroundQuality`; isso alterava a composição percebida ao mudar a qualidade. Agora os presets preservam parallax e camadas de primeiro plano, a qualidade não elimina imagens permanentes de fundo, e perfis salvos não customizados são atualizados para a nova configuração, mantendo volumes e ajustes pessoais independentes. O perfil Custom mantém overrides explícitos. Resolução, efeitos, partículas e iluminação continuam ajustáveis.

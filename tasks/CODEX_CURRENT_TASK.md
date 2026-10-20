@@ -1,17 +1,15 @@
-# CODEX / INTERIOR HOUSE01 — protótipo visual isolado de casa
+# Codex Current Task
 
-Data: 2026-10-20
-Status: **AUTORIZADA PELO USUÁRIO — AGUARDANDO EXECUÇÃO MANUAL DO CODEX**
-Owner: CODEX
+Status: **IDLE**
+Owner: **CODEX**
 Lane: **ART / VISUAL / INTEGRATION**
 
-## Missão
+Nenhuma tarefa ativa nesta branch.
 
-**Executar integralmente e apenas:** [tasks/pending/2026-10-20-codex-interior-house01.md](pending/2026-10-20-codex-interior-house01.md).
+**INTERIOR HOUSE01 encerrada para avaliação visual:** [PR #7](https://github.com/theuzimn/NARULEM/pull/7), branch `codex/interior-house01`, draft, **sem merge**. Oito tipos de sprite originais, fontes editáveis, prévia independente de sala/fachada e seis capturas publicados. **APROVAÇÃO VISUAL PENDENTE.**
 
-- Criar prévia visual de **uma casa rústica** com mobiliário original, piso/parede coerentes e interação demonstrativa de porta **somente no preview**, sem gameplay real, multiplayer ou save.
-- Trabalhar em **branch separada `codex/interior-house01`**, enviar PR **draft, sem merge**, capturas e relatório para aprovação visual do usuário.
-- **Não editar Forest01**: ela já foi enviada no [PR #6](https://github.com/theuzimn/NARULEM/pull/6), ainda sem merge e aguardando aprovação estética. Não repetir a tarefa antiga, não mexer em scenery/landscape.
-- **Bloqueio da montanha** (parallax muda posição entre presets): responsável **SOL**, conforme relatório de Forest01. Não reimplementar câmera, input, qualidade gráfica nem alterar escala.
-- **Imagens geradas em chat** não estão confirmadas no GitHub; não alegar upload/importação e não criar/alterar a pasta `sprites de textura`.
-- Ler os contratos e todas as restrições da missão detalhada antes de editar. Ao terminar, publicar arquivos originais e relatório, atualizar lane para IDLE na branch do PR e parar. Nenhuma tarefa seguinte automática.
+[Relatório](../docs/INTERIOR_HOUSE01_REPORT.md) · [Missão arquivada](archive/2026-10-20-codex-interior-house01.md).
+
+Typecheck/build, lint focalizado e teste de navegador passaram. Porta e movimento do proxy existem somente na demonstração. Gameplay, mapas, servidor, saves, câmera e gráficos do jogo não foram alterados.
+
+PR #6 da floresta preservado. O bloqueio das montanhas continua com Sol. Main conserva o prompt anterior até eventual merge; não executar novamente a missão por esse motivo. Aguardar o usuário, sem House02 ou outra missão automática.

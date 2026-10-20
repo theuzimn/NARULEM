@@ -1,0 +1,108 @@
+{
+  "id": "INTERIOR_HOUSE01",
+  "original": true,
+  "sceneSize": [
+    480,
+    272
+  ],
+  "sampling": "nearest",
+  "alpha": "binary",
+  "sprites": [
+    {
+      "key": "room",
+      "width": 480,
+      "height": 272,
+      "frames": 2,
+      "pivot": [
+        0,
+        0
+      ],
+      "sha256": "b00b5352ae2f4fe46b291a8a33ed3256d124929284fab5f88deacc02a63678cf",
+      "bytes": 12939
+    },
+    {
+      "key": "door",
+      "width": 64,
+      "height": 106,
+      "frames": 2,
+      "pivot": [
+        32,
+        106
+      ],
+      "sha256": "1be216fa98e7f28b788622d3e3444bdcdc3936c261aca7f80bc9e5fb610c7b96",
+      "bytes": 1127
+    },
+    {
+      "key": "table",
+      "width": 110,
+      "height": 72,
+      "frames": 1,
+      "pivot": [
+        55,
+        72
+      ],
+      "sha256": "6b32a389ca64386b7b4de630ac230bf2424f1c5190fb60a5791f9191c82c3f60",
+      "bytes": 1047
+    },
+    {
+      "key": "chair",
+      "width": 38,
+      "height": 56,
+      "frames": 1,
+      "pivot": [
+        19,
+        56
+      ],
+      "sha256": "37eb7648f9d7e22aa93faf669df1ca45ab66193b9b5bcdf5c378d381bd767954",
+      "bytes": 554
+    },
+    {
+      "key": "bed",
+      "width": 106,
+      "height": 68,
+      "frames": 1,
+      "pivot": [
+        53,
+        68
+      ],
+      "sha256": "f17130cbccca61a5c6374952a7c7211ab242992e42542fc2b374863b0e114be3",
+      "bytes": 988
+    },
+    {
+      "key": "cupboard",
+      "width": 78,
+      "height": 100,
+      "frames": 1,
+      "pivot": [
+        39,
+        100
+      ],
+      "sha256": "dd3e2594c7b3e54f3010d2eceb9f88ad890366ccd794c2efad7b0673884ba1a1",
+      "bytes": 831
+    },
+    {
+      "key": "lamp",
+      "width": 34,
+      "height": 50,
+      "frames": 1,
+      "pivot": [
+        17,
+        50
+      ],
+      "sha256": "45c75939dec6d31f127ca89fff0209e64dcd74b23352fd5a10fc90be4f81b28c",
+      "bytes": 400
+    },
+    {
+      "key": "proxy",
+      "width": 32,
+      "height": 84,
+      "frames": 3,
+      "pivot": [
+        16,
+        84
+      ],
+      "sha256": "176dddafe1007a43b1f680c5d8aaabe0937d0f26ea67148a3dbcd898d8931662",
+      "bytes": 1212
+    }
+  ]
+}

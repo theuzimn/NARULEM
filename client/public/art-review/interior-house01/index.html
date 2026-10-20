@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="color-scheme" content="dark">
+ <title>Casa do Vale · NARULEM</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class="page">
+  <header>
+   <div><p class="eyebrow">NARULEM <span>ESTUDOS DE AMBIENTE / 01</span></p><h1>Casa do Vale<span>Um abrigo entre caminhos.</span></h1></div>
+   <p class="review">PROTÓTIPO VISUAL<br><strong>Aguardando sua aprovação</strong></p>
+  </header>
+  <main>
+   <section class="scene-panel" aria-label="Prévia interativa da casa">
+    <div class="scene-heading"><span id="location">01 / INTERIOR</span><span>MADEIRA · LINHO · PEDRA</span></div>
+    <div class="stage"><canvas id="scene" width="480" height="272" tabindex="0" aria-label="Casa rústica. Use A e D ou setas para mover o proxy; E perto da porta para entrar ou sair."></canvas><p id="loading" role="status">Preparando a casa…</p></div>
+    <div class="caption"><span id="status" role="status" aria-live="polite">Uma pausa à luz da janela.</span><span class="tag">PROXY GENÉRICO</span></div>
+    <div class="controls">
+     <div class="walk"><button id="left" aria-label="Caminhar para a esquerda">←</button><button id="right" aria-label="Caminhar para a direita">→</button></div>
+     <button id="door-action" disabled><kbd>E</kbd> <span id="action-label">Sair da casa</span></button>
+     <button id="reset" class="quiet">Recomeçar</button>
+    </div>
+    <p class="hint">A / D ou setas para caminhar · E junto à porta. No celular, segure as setas.</p>
+   </section>
+   <aside>
+    <section class="notes"><p class="eyebrow">O INTERIOR</p><h2>Calor de casa</h2><p>Vigas aparentes, tecidos gastos e cerâmica sobre a mesa. A luz fria da janela encontra o âmbar das lanternas.</p></section>
+    <fieldset><legend>Detalhe de luz</legend><div class="quality"><button data-quality="low" aria-pressed="false">Baixo</button><button data-quality="high" aria-pressed="true">Alto</button></div><p class="small">Mesma sala, mesmas proporções.<br>Alto acrescenta brilho e partículas.</p></fieldset>
+    <section class="inspector"><label for="object">OBSERVAR UM OBJETO</label><select id="object"><option value="table">Mesa e cerâmica</option><option value="chair">Cadeira</option><option value="bed">Cama e manta</option><option value="cupboard">Armário</option><option value="door">Porta</option><option value="lamp">Lanterna</option><option value="proxy">Proxy de escala</option></select><canvas id="detail" width="220" height="150" aria-label="Ampliação do objeto selecionado"></canvas><p id="asset-info" class="small"></p></section>
+   </aside>
+  </main>
+  <footer><span>INTERIOR HOUSE01</span><p>Entrada e saída demonstrativas, somente nesta prévia. Sem conexão com mapas, multiplayer ou saves.</p><a href="assets/manifest.json">Ficha dos sprites ↗</a></footer>
+ </div>
+ <script type="module" src="preview.js"></script>
+</body>
+</html>

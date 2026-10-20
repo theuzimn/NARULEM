@@ -41,4 +41,4 @@ Em **20/10/2026**, HashLink 06R concluiu a identificação do chamador e da orig
 
 O **estudo HashLink 07 foi concluído**, sem ampliar para o relógio completo. A [lane Codex](../../tasks/CODEX_CURRENT_TASK.md) está **IDLE**, e a [tarefa está arquivada](../../tasks/archive/2026-10-20-codex-hashlink07-tmod-writers.md). Sol IDLE confirmado no início. PR #6 e [PR #7](https://github.com/theuzimn/NARULEM/pull/7) foram preservados; não houve merge.
 
-**Próxima ação:** aguardar nova missão explícita. A origem anterior do campo de instância `tmod` permanece uma lacuna, não uma pesquisa autorizada. **Sem HashLink 08 automática.**
+**Próxima ação (após nova autorização do usuário em 20/10/2026):** [HashLink 08](../../tasks/pending/2026-10-20-codex-hashlink08-game-tmod-producer.md) preparada para pesquisar somente o **escritor tipado do campo de instância `tmod`** lido por `pr.Game.postUpdate` e a origem imediata do valor, distinguindo campo declarado/herdado. A [lane Codex](../../tasks/CODEX_CURRENT_TASK.md) aguarda execução **manual**. A pesquisa ainda **não foi realizada**. A HashLink 07 segue concluída e intacta. **Sem HashLink 09 automática.**

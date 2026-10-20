@@ -1,5 +1,9 @@
 # Estado Atual do Narulem
 
+## HashLink 08 — tarefa autorizada, ainda não executada (20/10/2026)
+
+O usuário autorizou com **“sim”** após a 07: investigar **quem atribui o campo de instância `tmod` lido por `pr.Game.postUpdate` (`f@687`)**, incluindo identificação tipada de campo declarado ou herdado, e **origem imediata** do valor. A [missão 08](../tasks/pending/2026-10-20-codex-hashlink08-game-tmod-producer.md) foi registrada e a [lane Codex](../tasks/CODEX_CURRENT_TASK.md) aponta para execução manual: até 2 escritores/3 corpos inéditos/45 minutos, somente leitura, sem modificar o jogo, o NARULEM nem PRs #6/#7. **Nenhuma análise HashLink 08 executada até esta atualização**. A 07 continua concluída e arquivada; suas lacunas permanecem. **HashLink 09 não autorizada automaticamente.**
+
 ## HashLink 07 — escritor de TMOD e origem imediata confirmados (20/10/2026)
 
 **CONCLUÍDA:** uma desserialização e um escritor/corpo inédito examinado. Nos índices 0–3 de `pr.Game.postUpdate` (`f@687`), confirmado o encaminhamento do campo de instância `tmod` (F64) para `SpriteLib.TMOD` (global 94, tipo 586, campo 5), sem cálculo/conversão entre leitura e escrita. Seis candidatos tipados localizados; apenas um interpretado. Quem preenche `tmod`, relógio produtor, unidade, pausa global, FPS e renderização continuam não comprovados. [Relatório e limites](research/DEAD_CELLS_HASHLINK07_REPORT.md).

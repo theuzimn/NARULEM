@@ -1,8 +1,10 @@
 # Estado Atual do Narulem
 
-## HashLink 07 — investigação do escritor de TMOD preparada (20/10/2026)
+## HashLink 07 — escritor de TMOD e origem imediata confirmados (20/10/2026)
 
-O usuário respondeu **"sinbora"** à proposta de prosseguir à origem de `SpriteLib.TMOD`. Nova missão [HashLink 07](../tasks/pending/2026-10-20-codex-hashlink07-tmod-writers.md) criada e marcada na [lane Codex](../tasks/CODEX_CURRENT_TASK.md): procurar, no máximo, **2 escritores candidatos / 3 corpos inéditos / 45 minutos**, o primeiro elo confirmado de escrita/inicialização de `SpriteLib.TMOD` e origem imediata do valor. Identidade da cópia Steam deve ser revalidada; somente pesquisa estática read-only na cópia; **ainda não iniciada pelo Codex**. HashLink 06R permanece concluída e intacta; Sol IDLE na última verificação; nenhum gameplay/asset/PR alterado. **Não iniciar HashLink 08 automaticamente.**
+**CONCLUÍDA:** uma desserialização e um escritor/corpo inédito examinado. Nos índices 0–3 de `pr.Game.postUpdate` (`f@687`), confirmado o encaminhamento do campo de instância `tmod` (F64) para `SpriteLib.TMOD` (global 94, tipo 586, campo 5), sem cálculo/conversão entre leitura e escrita. Seis candidatos tipados localizados; apenas um interpretado. Quem preenche `tmod`, relógio produtor, unidade, pausa global, FPS e renderização continuam não comprovados. [Relatório e limites](research/DEAD_CELLS_HASHLINK07_REPORT.md).
+
+Hash da cópia preservado antes/depois; jogo não executado. [Missão arquivada](../tasks/archive/2026-10-20-codex-hashlink07-tmod-writers.md), lane Codex **IDLE**. Sol IDLE confirmado; relatórios anteriores, código/gameplay/assets, PR #6/#7 e temporários bloqueados intactos. **Não iniciar HashLink 08 automaticamente.**
 
 ## HashLink 06R — chamador e origem imediata do avanço confirmados (20/10/2026)
 

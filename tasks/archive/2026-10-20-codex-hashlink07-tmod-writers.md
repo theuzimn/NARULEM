@@ -1,3 +1,13 @@
+# Arquivamento — HashLink 07
+
+**CONCLUÍDA em 20/10/2026; lane Codex IDLE.** Uma desserialização, um escritor/corpo inédito examinado, somente índices 0–3 de `pr.Game.postUpdate` (`f@687`). Confirmada a leitura do campo de instância `tmod` e atribuição direta a `SpriteLib.TMOD` (global 94, tipo 586, campo 5), sem cálculo/conversão entre ambas.
+
+Quem alimenta `tmod`, unidade, relógio produtor, política de pausa, FPS e renderização permanecem não comprovados. Seis candidatos tipados na triagem, só um interpretado. Parada no primeiro elo novo; nenhum segundo caminho investigado.
+
+[Relatório 07](../../docs/research/DEAD_CELLS_HASHLINK07_REPORT.md). Hash da cópia igual antes/depois, jogo não executado e nenhum gameplay/asset alterado. Relatórios anteriores, PR #6/#7 e temporários bloqueados preservados. **Não iniciar HashLink 08 ou outra missão automaticamente.**
+
+## Prompt original preservado abaixo — histórico, não tarefa ativa
+
 # CODEX — HashLink 07 / origem de escrita de SpriteLib.TMOD
 
 Data: **2026-10-20**

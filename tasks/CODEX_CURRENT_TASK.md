@@ -1,26 +1,26 @@
-# CODEX — HashLink 07 / origem do SpriteLib.TMOD
+# CODEX — IDLE após HashLink 07
 
 Data: **2026-10-20**
-Status: **AUTORIZADA PELO USUÁRIO; AGUARDANDO INÍCIO MANUAL DO CODEX**
+Status: **IDLE — HASHLINK 07 CONCLUÍDA E ARQUIVADA**
 Owner: **CODEX**
 Lane: **PESQUISA ESTÁTICA LOCAL / SOMENTE DOCUMENTAÇÃO**
 
-## Tarefa atual (única)
+## Última tarefa — concluída
 
-**Leia e execute, após sincronizar `main`:** [HashLink 07 — origem das escritas em `SpriteLib.TMOD`](pending/2026-10-20-codex-hashlink07-tmod-writers.md).
+**Nenhuma missão ativa.** [HashLink 07 arquivada](archive/2026-10-20-codex-hashlink07-tmod-writers.md); [relatório](../docs/research/DEAD_CELLS_HASHLINK07_REPORT.md). Confirmado em `pr.Game.postUpdate` (`f@687`) o encaminhamento do campo `tmod` da instância para o campo estático `SpriteLib.TMOD`, sem cálculo/conversão local. Origem anterior desse campo, unidade, relógio, FPS e renderização continuam não comprovados.
 
-O usuário respondeu **"sinbora"** à proposta de prosseguir à HashLink 07 para investigar os escritores de `SpriteLib.TMOD` e o avanço das animações. Autorização de pesquisa **não é início da execução local**.
+Autorização direta do usuário recebida e execução delimitada encerrada em 20/10/2026. Parada no primeiro elo novo: uma desserialização, um escritor/corpo novo examinado, somente os quatro primeiros índices do método selecionado. Outros candidatos ficaram apenas na triagem de referências.
 
-**Pergunta única:** quem escreve/inicializa `libs.heaps.slib.SpriteLib.TMOD`, e qual é a origem imediata do valor escrito? Priorize um único elo local comprovável. **Limites rígidos:** 45 minutos, um agente, uma desserialização estática HLB v5 em memória, máximo 2 candidatos escritores/3 novos corpos. Sem REA 01 novamente; não ampliar para `elapsedTime`/`wantedFPS`, hitboxes, dano ou o sistema inteiro.
+**Limites respeitados:** 45 minutos, um agente, uma desserialização estática HLB v5 em memória, máximo 2 candidatos escritores/3 novos corpos. REA 01 e corpos 02–06R não repetidos. Nenhuma expansão para `elapsedTime`/`wantedFPS`, hitboxes, dano ou o sistema inteiro.
 
-**Identidade e segurança:** usuário declarou origem Steam, duplicação da instalação e renomeação da cópia; Codex informou anteriormente hashes iguais de Steam e cópia de `deadcells.exe` (`3047311b41d9930adc986f6a34c92ca5b02c85bc0b71c514b5647897816b3025`), mesmo de 02–06R. Revalidar hash da cópia antes/depois, observar permissões aplicáveis, não modificar original/cópia, sem DRM bypass ou distribuição de código/assets privados. Se identidade/permissões/conflito falharem, STOP/BLOCKER.
+**Identidade e segurança:** origem Steam declarada e identidade original/cópia anteriormente conferida. Na 07, hash da cópia igual antes/depois: `3047311b41d9930adc986f6a34c92ca5b02c85bc0b71c514b5647897816b3025`. Original/cópia não modificados; sem execução, bypass ou distribuição de código/assets privados. Relatório 06 de bloqueio histórico e relatório 06R mantidos intactos.
 
-**Base técnica já comprovada:** [HashLink 06R](../docs/research/DEAD_CELLS_HASHLINK06R_REPORT.md) — `HSprite.sync` (`f@1924`) chama `AnimManager._update` (`f@1210`), selecionando argumento entre `SpriteLib.TMOD` e `RenderContext.elapsedTime × Timer.wantedFPS` conforme NaN e `needUpdates`. O **escritor de TMOD, produtores, unidades, FPS real e runtime não foram demonstrados**. Não reabrir o corpo 1924 nem repetir 02–06R.
+**Base anterior preservada:** [HashLink 06R](../docs/research/DEAD_CELLS_HASHLINK06R_REPORT.md) identificou `HSprite.sync` (`f@1924`) chamando `f@1210`. A 07 acrescentou um escritor de TMOD; não reabriu o leitor 1924 nem resolveu os produtores anteriores, unidades, FPS real ou runtime.
 
-**Preservação:** não alterar código, assets, testes ou servidor do NARULEM. Sol continua IDLE segundo a verificação anterior; confirmar novamente no início. PR #6 (FOREST01) e PR #7 (INTERIOR HOUSE01), drafts sem merge, intactos. Casa do Vale é referência autoral para futuro jogo de terror 2D; não integrar nem alterar seu proxy nesta missão. Não apagar temporários com limpeza bloqueada.
+**Preservação:** código, assets, testes e servidor do NARULEM intactos. Sol IDLE confirmado. PR #6 (FOREST01) e PR #7 (INTERIOR HOUSE01) fora da missão e preservados. Casa do Vale continua referência autoral para futuro jogo de terror 2D, sem integração ou alteração do proxy. Limpezas bloqueadas não tentadas.
 
 ## Saída
 
-Novo relatório `docs/research/DEAD_CELLS_HASHLINK07_REPORT.md`, resumo curto em `docs/PROJECT_STATE.md`, arquivar task, lane Codex **IDLE**; verificar commit/blobs no GitHub. Se não houver elo comprovado, registrar limites e parar. **Não iniciar HashLink 08 automaticamente.**
+Entrega somente documental: relatório 07, resumo em PROJECT_STATE, roteiro reconciliado, missão arquivada e lane Codex **IDLE**; commit/blobs conferidos no fechamento. No futuro merge do PR #7, preservar a lane canônica mais recente, sem restaurar tarefas antigas. **Não iniciar HashLink 08 automaticamente.**
 
-**AGUARDAR comando manual enviado ao Codex; não afirmar pesquisa executada.**
+**PARAR. Aguardar nova missão explícita do usuário.**

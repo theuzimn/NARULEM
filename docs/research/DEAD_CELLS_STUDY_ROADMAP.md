@@ -7,11 +7,12 @@ Objetivo do usuário: estudar os sistemas de Dead Cells com profundidade suficie
 ## Estado real das ferramentas
 
 - **REA 01 + Ghidra (REA 6.7.0 / Ghidra 12.1.4):** sessão **funcionou**; comprovou loader nativo e arquivo HashLink HLB v5 incorporado ao recurso PE. O provider x86 examinava carregador/VM e **não expôs diretamente as rotinas do gameplay no módulo HLB**; análise do ataque ficou bloqueada por **cobertura de formato**, não por defeito geral do REA. A sessão foi encerrada. Isso **não prova** que as ferramentas ainda estejam rodando agora na máquina; checar ambiente local antes de retomá-las.
-- **HashLink / CrashLink 0.0.9, Python 3.12.14:** parsing estático HLB v5 funcionou nas missões 02–05. A pesquisa 05 mostrou parâmetro F64 de avanço → acumulação → cursor → seleção de frame → solicitação virtual ao sprite. **Origem/unidade do valor, chamador, renderização e timing de ataques reais continuam desconhecidos.**
-- **HashLink 06**, escopo já delimitado em `tasks/pending/2026-10-20-codex-hashlink06-caller-clock.md`, é a continuação prioritária de bytecode: localizar chamador direto de `f@1210` e o valor do parâmetro até o primeiro elo provado. Sem início automático enquanto houver tarefa Codex ativa.
+- **HashLink / CrashLink 0.0.9, Python 3.12.14:** parsing estático HLB v5 funcionou nas missões 02–05 e 06R. A pesquisa 05 mostrou parâmetro F64 de avanço → acumulação → cursor → seleção de frame → solicitação virtual ao sprite. A 06R demonstrou que `HSprite.sync` (`f@1924`) chama diretamente `AnimManager._update` (`f@1210`) e escolhe o avanço entre `SpriteLib.TMOD` e `RenderContext.elapsedTime × Timer.wantedFPS`. **Escritor de TMOD, relógio produtor, unidades, FPS real, renderização e timing de ataques continuam não comprovados.**
+- **HashLink 06 inicial:** bloqueada por procedência antes de analisar. Com a informação de instalação Steam e hashes idênticos da instalação original/cópia, **HashLink 06R** foi executada e encerrada em relatório próprio, sem apagar o BLOCKER histórico.
+- **HashLink 07** é a tarefa agora autorizada pelo usuário **"sinbora"**, registrada em `tasks/pending/2026-10-20-codex-hashlink07-tmod-writers.md`: procurar somente o primeiro escritor/valor de `SpriteLib.TMOD`. **Aguardando invocação manual do Codex**; a publicação documental não executa ferramentas locais.
 - **REA nativo** pode voltar a ser útil para perguntas **especificamente nativas**, de loader/VM/interação com DLLs, **se** houver um alvo pertinente. **Não repetir REA 01** para procurar nomes de combate no stub x86 já examinado. Para comportamento do jogo expresso em HLB, preferir o leitor de bytecode ou fontes públicas oficiais.
 
-[REA 01](DEAD_CELLS_REA_COMBAT01_REPORT.md) · [HashLink 02](DEAD_CELLS_HASHLINK02_REPORT.md) · [03](DEAD_CELLS_HASHLINK03_REPORT.md) · [04](DEAD_CELLS_HASHLINK04_REPORT.md) · [05](DEAD_CELLS_HASHLINK05_REPORT.md).
+[REA 01](DEAD_CELLS_REA_COMBAT01_REPORT.md) · [HashLink 02](DEAD_CELLS_HASHLINK02_REPORT.md) · [03](DEAD_CELLS_HASHLINK03_REPORT.md) · [04](DEAD_CELLS_HASHLINK04_REPORT.md) · [05](DEAD_CELLS_HASHLINK05_REPORT.md) · [06 — BLOCKER histórico](DEAD_CELLS_HASHLINK06_REPORT.md) · [06R — achado confirmado](DEAD_CELLS_HASHLINK06R_REPORT.md).
 
 ## Roteiro incremental por pergunta e ganho prático
 
@@ -27,7 +28,7 @@ Essas etapas **não precisam ser pesquisas REA sucessivas**: perguntas artístic
 
 ## Regras e limites
 
-1. Apenas exemplares de procedência legítima e estudos permitidos; o arquivo histórico relatado como `deadcells.exe` **não teve autenticidade/procedência oficial comprovada**. Revalidar autorização e integridade antes de qualquer análise local. Não quebrar DRM, proteção ou controle de acesso, distribuir código/assets/dumps, ou criar engenharia reversa para obter conteúdo proprietário replicável.
+1. Apenas exemplares de procedência legítima e estudos permitidos. O usuário declarou origem Steam e duplicação da instalação; Codex informou hashes SHA-256 idênticos da cópia e da Steam em 20/10/2026, inclusive `deadcells.exe` correspondente ao histórico 02–06R. Isso resolve a condição operacional daquela pesquisa, sem comprovar todos os termos/permissões ou o rótulo comercial '35.8'. Revalidar autorização e integridade antes de qualquer análise local. Não quebrar DRM, proteção ou controle de acesso, distribuir código/assets/dumps, ou criar engenharia reversa para obter conteúdo proprietário replicável.
 2. Escrever descobertas **em palavras próprias** com confiança, limites e referências localizadas. Respeitar direitos autorais e marca; **não copiar** animações frame-a-frame, mapas, personagens, sprites, UI, sistemas expressos como código, áudio ou texto de Dead Cells.
 3. Usar uma pergunta pequena por missão, teto de tempo definido, parar quando houver uma evidência nova útil. Evitar gastar horas para 'entender todo o jogo' como tarefa monolítica; priorizar implementação, benchmarks e testes próprios.
 4. REA/Ghidra e CrashLink são ferramentas **com coberturas diferentes**. Não declarar que um "substitui" completamente o outro. O bloqueio anterior era específico do provider nativo não analisar diretamente o HLB.
@@ -36,6 +37,8 @@ Essas etapas **não precisam ser pesquisas REA sucessivas**: perguntas artístic
 
 ## Gate atual
 
-Em 20/10/2026, a branch `codex/interior-house01` entregou a casa no [PR #7](https://github.com/theuzimn/NARULEM/pull/7), draft e **sem merge**, com lane Codex IDLE **na branch**. A task canônica da `main` foi reconciliada posteriormente: `tasks/CODEX_CURRENT_TASK.md` agora referencia a **HashLink 06 autorizada, aguardando invocação manual**. Nenhum conteúdo da casa foi mesclado ou alterado por essa reconciliação. Ao mesclar PR #7 no futuro, preservar a lane mais recente da `main`, sem reativar HOUSE01.
+Em **20/10/2026**, HashLink 06R concluiu a identificação do chamador e da origem imediata do argumento de `f@1210` ([relatório](DEAD_CELLS_HASHLINK06R_REPORT.md)). A missão original HashLink 06 permanece historicamente arquivada com bloqueio de procedência anterior à comparação Steam/cópia.
 
-**Próxima ação:** ao ser invocado manualmente, o Codex deve confirmar que não há outra execução simultânea, validar a procedência legítima do exemplar e, somente então, executar a **HashLink 06 limitada**; publicar relatório e voltar IDLE. Se o gate falhar, parar com BLOCKER e consultar apenas fontes públicas. **Não iniciar HashLink 07 automaticamente.**
+O usuário autorizou agora o **estudo HashLink 07 de escritores de `SpriteLib.TMOD`**, sem ampliar para o relógio completo. A [lane Codex](../../tasks/CODEX_CURRENT_TASK.md) aponta para a [tarefa nova](../../tasks/pending/2026-10-20-codex-hashlink07-tmod-writers.md), **aguardando início manual**. Sol estava IDLE na verificação da preparação. PR #6 e [PR #7](https://github.com/theuzimn/NARULEM/pull/7) continuam fora do escopo; não há autorização de merge.
+
+**Próxima ação:** Codex sincroniza e confirma concorrência/identidade/permissões, executa somente a 07 limitada e publica relatório, voltando a IDLE. **Sem HashLink 08 automática.**

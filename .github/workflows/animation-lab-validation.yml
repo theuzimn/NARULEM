@@ -1,0 +1,30 @@
+name: Animation Lab regression validation
+
+on:
+  push:
+    branches:
+      - sol/finalize-animation-lab-qa
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lab-clock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: node --version && npm --version
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npx vitest run tests/lab-clock.test.ts tests/lab-clock-jules-qa02.test.ts
+      - run: npm run lint
+      - run: npm run build

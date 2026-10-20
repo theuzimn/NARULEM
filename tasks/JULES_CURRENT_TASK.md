@@ -1,46 +1,54 @@
-# JULES / LAB CLOCK QA03 — reconciliar testes Jules e correção Sol
+# JULES / LAB CLOCK QA04 — validação integrada final dos PRs #1 + #2
 
-Data: **2026-10-20**
-Status: **AUTORIZADA PELO USUÁRIO — AGUARDANDO DISPARO MANUAL NO GOOGLE JULES**
-Owner: **JULES (Google)**
-Escopo: validar correção de precisão do Sol (**PR #2**) e atualizar expectativas de regressão da suíte Jules (**PR #1**).
-Trabalho separado da missão visual do Codex **QA01**, que permanece não publicada no GitHub.
+Data: 2026-10-20
+Status: **AUTORIZADA PELO USUÁRIO — AGUARDANDO INÍCIO MANUAL NO GOOGLE JULES**
+Owner: **JULES**
+Prioridade: **ALTA — FECHAR A VALIDAÇÃO QUE FICOU PENDENTE NA QA03**
+Lane: testes e validação isolados; **não implementar novas funcionalidades**.
 
-## Estado verificado e fontes
+## Estado real no momento da autorização
 
-- `main` na criação desta tarefa: `d119a0b7955e30ddd9d61c48c93badc113db71f0` (commit apenas documental da tarefa arquivada).
-- **PR #1 — Jules QA02:** https://github.com/theuzimn/NARULEM/pull/1 — **aberto, sem merge**; branch real **`jules/lab-clock-qa02-13820821129281051465`**.
-- **PR #2 — Sol fix:** https://github.com/theuzimn/NARULEM/pull/2 — **aberto, draft, sem merge**; branch **`sol/lab-clock-loop-boundary-qa02`**, HEAD verificado anteriormente `627b5b81f5377f77af1c4e0c6a17b4eda2851071`.
-- **PR #1** tem `tests/lab-clock-jules-qa02.test.ts` (16 testes) e `docs/reviews/JULES_LAB_CLOCK_QA02_2026_10_20.md`.
-- **PR #2** altera somente `client/src/game/lab-clock.ts` e `tests/lab-clock.test.ts`, com normalização de erro de ponto flutuante no limite do loop.
-- **Codex QA01** relatou 108 comparações de quadros e revisão mobile, mas teve limite de uso antes de publicar ~6 arquivos locais. Não alterar nem alegar possuir esses arquivos.
+- Repositório: `theuzimn/NARULEM`; branch `main`.
+- **PR #1** Jules, https://github.com/theuzimn/NARULEM/pull/1, branch `jules/lab-clock-qa02-13820821129281051465`, HEAD `95632f278ad322a9d1ee9ea4ef6ae40354f517b0` na última conferência. Contém 16 testes de estresse com expectativa corrigida para frame 0 e relatórios QA02/QA03.
+- **PR #2** Sol, https://github.com/theuzimn/NARULEM/pull/2, branch `sol/lab-clock-loop-boundary-qa02`, HEAD `627b5b81f5377f77af1c4e0c6a17b4eda2851071` na última conferência. Contém correção do limite do loop e 2 testes adicionais.
+- Histórico QA03 arquivado em `tasks/archive/2026-10-20-jules-lab-clock-qa03.md`. Resultado da QA03 foi **apenas** na base sem o fix: 7 testes originais passaram e 15 dos Jules passaram; 1 dos Jules falhou por detectar corretamente o bug antigo. Node 22.22.1, **não compatível com o requisito Node >=24**.
+- **Não há prova publicada de 25/25 testes integrados passando.** Não declarar a correção aprovada antes de executar.
+- **Codex QA01 continua separado**: tinha alterações locais de interface/prévia não publicadas; não editar seus arquivos, não inferir que Jules os possui.
 
-## Objetivo único
+## Objetivo único da QA04
 
-Revisar e testar **juntas** a alteração de relógio do Sol e a suíte de QA02 do Jules, corrigindo o teste que aceita o bug de 30 FPS, de modo que a suíte passe apenas se o comportamento correto for preservado. **Não implementar outra correção de relógio; se falhar, registrar BLOCKER para Sol.**
+**Demonstrar em ambiente compatível que o código final proposto pelo Sol no PR #2 passa com os 7 testes originais + 2 regressões do Sol + 16 testes do Jules no PR #1, totalizando 25 testes**, e que typecheck/lint não apresentam regressões. Caso não passe, registrar BLOCKER reproduzível e **parar**. Nenhum merge.
 
-## Procedimento
+## Execução detalhada, sem conflito
 
-1. Sincronize o repositório `theuzimn/NARULEM`; leia `AGENTS.md`, `docs/AI_CONTEXT.md`, `docs/PROJECT_STATE.md`, `tasks/SOL_CURRENT_TASK.md`, `tasks/CODEX_CURRENT_TASK.md`, esta task, e o relatório QA02. Não vasculhe o projeto inteiro. Confira estado atual dos PRs #1 e #2; se mudaram ou já foram mesclados, ajuste o procedimento sem sobrescrever commits remotos.
-2. Trabalhe na **branch já existente do Jules**, `jules/lab-clock-qa02-13820821129281051465`, para **atualizar o PR #1**. Não criar um novo PR redundante. Nunca fazer push direto na `main`, nunca fazer merge de PRs por conta própria e não dar force-push.
-3. Em `tests/lab-clock-jules-qa02.test.ts`, corrija a expectativa do caso sobre 30 FPS que hoje afirma `expect(state30.frame).toBe(4)` — isso atualmente testa a presença do defeito. Troque por expectativas **de comportamento desejado**: quadro inicial `0` após ciclos completos, `elapsed` próximo a zero e equivalência entre 30 FPS, 60 FPS e um delta único, com tolerância numérica adequada. Preserve os 15 outros testes. Adicione caso de limite legítimo próximo de 500ms apenas se houver lacuna; **não enfraquecer teste para forçar verde**.
-4. Valide a **integração dos dois PRs em checkout/branch TEMPORÁRIO LOCAL não publicado**: use o estado da branch do Sol (`sol/lab-clock-loop-boundary-qa02`) e incorpore só os dois arquivos de QA02 atualizados do Jules nessa cópia de teste, sem enviar arquivos do Sol à branch do Jules. Pode usar worktree, mas sem remover worktree compartilhado, alterar permissões ou afetar mudanças locais do Codex.
-5. Repositório exige **Node.js >=24** (`package.json`), enquanto o primeiro relatório Jules usou Node 22. Tente um ambiente Node >=24 de fonte confiável. Execute `npm ci`, `npm run typecheck`, `npx vitest run tests/lab-clock.test.ts tests/lab-clock-jules-qa02.test.ts` e `npm run lint` no estado combinado. Se Node24 não estiver disponível com segurança, reporte o limite exato; não chame testes com Node22 de validação completa dos requisitos.
-6. Observe também se o PR #2 criou comportamento indesejado perto do fim de loops reais (sem snap prematuro) e se `speed=0`, pausa, one-shot, step manual e durações variáveis permanecem corretos. Não alegar FPS do navegador/renderização real: é **QA lógica sem browser**.
-7. Atualize somente `docs/reviews/JULES_LAB_CLOCK_QA02_2026_10_20.md` com seção datada **QA03**: testes executados e resultados medidos, commit exato do Sol testado, ambiente, diagnóstico da correção, mudança de expectativa e riscos. Diferenciar **resultado comprovado no checkout combinado** de código ainda não mesclado em `main`. Se falhar, escrever passos de reprodução e BLOCKER para Sol.
-8. Commit/push **apenas os dois arquivos do Jules** à mesma branch já vinculada ao PR #1; conferir hashes/HEAD e atualizar o PR #1 automaticamente pela branch. Não tocar em `client/src/game/lab-clock.ts` nem `tests/lab-clock.test.ts` na branch Jules; a correção nesses arquivos pertence à Sol/PR #2.
-9. Finalize informando o resultado e **ordem proposta de integração, sem executar merge**: primeiro validar/mesclar PR #2 pela revisão responsável; depois integrar PR #1 já corrigido e revalidar a suite na `main`. Se conflito, parar e documentar.
+1. Sincronize a versão atual do `main`; leia `AGENTS.md`, `docs/PROJECT_STATE.md`, `tasks/JULES_CURRENT_TASK.md`, `tasks/SOL_CURRENT_TASK.md`, `tasks/CODEX_CURRENT_TASK.md`, `package.json`, `client/src/game/lab-clock.ts`, os dois testes `tests/lab-clock.test.ts` e `tests/lab-clock-jules-qa02.test.ts`, e o relatório QA03. Confirmar estado e HEADs **atuais** dos PRs #1/#2 antes de atuar. Se houve merge, rebases ou alterações, registrar fatos e adaptar com cuidado; não usar SHAs antigas para sobrescrever novidades.
+2. **Trabalhe somente em cópia descartável local, isolada**, que combine os HEADs remotos do `main`, PR #2 e PR #1 (via merge de teste sem push, ou montagem verificável de árvore equivalente). Conferir arquivos e hashes dos dois PRs incluídos. Não tocar no working tree do Codex. Não dar push da integração, nem abrir PR novo, nem alterar a branch Sol.
+3. Obtenha Node.js **>=24** de fonte confiável, sem privilégio/bypass desnecessário. Confira `node -v`, `npm -v`. Execute `npm ci` com o lockfile; se indisponível ou bloqueado, documente BLOCKER — **não aceite Node 22 como cumprimento**.
+4. Na árvore integrada efetiva, execute e registre saídas/códigos de retorno:
+   - `npm run typecheck`;
+   - `npx vitest run tests/lab-clock.test.ts tests/lab-clock-jules-qa02.test.ts` — **25 testes esperados** (7 + 2 + 16);
+   - `npm run lint`;
+   - `npm run build` somente se o ambiente e o tempo comportarem. Não relatar como executado caso não execute.
+5. Inspecione especificamente o wrap a 30 FPS (frame 0 e tempo próximo de 0), o caso 60 FPS e entrada de delta único, e o contraexemplo de fim de loop legítimo (sem wrap precoce). Exercite os demais testes existentes de pausa, `delta=0`, `speed=0`, one-shot, stepping e durações variáveis. Não inventar captura de navegador/render real: esta missão é QA lógica.
+6. Se qualquer teste integrado falhar, **NÃO edite `client/src/game/lab-clock.ts` nem `tests/lab-clock.test.ts`**. Registre erro com stack/linha, ambiente, HEADs e reprodução mínima para a lane Sol, e pare. Não mascarar bugs, enfraquecer expectativas, diminuir suíte ou mudar dependências para obter verde.
+7. Se todos passarem, registre o resultado com distinção clara entre:
+   - **código combinado validado em cópia temporária**;
+   - **PRs ainda separados/sem merge**;
+   - **QA01 do Codex ainda pendente**.
+8. Atualize **somente** `docs/reviews/JULES_LAB_CLOCK_QA03_2026_10_20.md` com seção `## QA04 — validação integrada` contendo Node/npm, SHAs exatos, procedimento de combinação, contagens reais, comandos + exit codes, resultados, limites e eventual BLOCKER. Publique essa alteração **somente** na branch `jules/lab-clock-qa02-13820821129281051465`, atualizando o PR #1 sem rebase/force push nem incluir alteração do Sol. Se precisar de outro arquivo para evidência, descreva no relatório; não expandir escopo.
+9. Relate links de PR #1 e PR #2, novo commit da branch Jules, resultados de QA04 e recomendação **de revisão humana** quanto à sequência (PR #2 primeiro; PR #1 depois), **sem executar merge ou aprovar estética**.
 
-## Arquivos que podem ser publicados pelo Jules
+## Limites rígidos
 
-**Somente:**
-- `tests/lab-clock-jules-qa02.test.ts`
-- `docs/reviews/JULES_LAB_CLOCK_QA02_2026_10_20.md`
+- **Prazo máximo 30 minutos, single-agent**, sem subagentes ou nova pesquisa.
+- **Publicação permitida apenas** de um adendo ao arquivo `docs/reviews/JULES_LAB_CLOCK_QA03_2026_10_20.md` na branch Jules original. Nunca enviar código Sol nesta branch.
+- **Não alterar/publicar:** `client/src/game/lab-clock.ts`, `tests/lab-clock.test.ts`, `tests/lab-clock-jules-qa02.test.ts`, UI `client/src/game/WorldScene.ts`, `client/src/game/animation-library-preview.ts`, `client/src/game/foundation-preview.ts`, `client/src/presentation-lab.ts`, `client/src/presentation-types.ts`, `server/`, `shared/`, assets, arte, `docs/PROJECT_STATE.md`, arquivos de tasks/AGENTS, ou qualquer arquivo da QA01 do Codex.
+- Não usar Dead Cells, REA, HashLink ou outros binários externos para esta tarefa.
+- Se o ambiente não permitir obter Node24 ou testar a integração com segurança, registre o bloqueio no mesmo documento, **sem afirmar sucesso e sem fazer merge**.
+- Após entrega, **parar** e aguardar instrução do usuário. Nenhuma QA05 automática.
 
-**PROIBIDO ALTERAR/PUBLICAR:** `tasks/CODEX_CURRENT_TASK.md`, `tasks/SOL_CURRENT_TASK.md`, `tasks/JULES_CURRENT_TASK.md`, `docs/PROJECT_STATE.md`, `AGENTS.md`, `client/src/game/lab-clock.ts`, `tests/lab-clock.test.ts`, `client/src/game/WorldScene.ts`, `client/src/game/animation-library-preview.ts`, `client/src/game/foundation-preview.ts`, `client/src/presentation-lab.ts`, `client/src/presentation-types.ts`, `server/`, `shared/`, código de combate, arte ou assets.
+## Critério de aceite
 
-**Limite:** até 30 minutos; single-agent; sem subagentes; sem outra missão, sem HashLink/REA e sem execução de Dead Cells. Se não puder testar a integração sem invadir o escopo, registre BLOCKER e pare.
+**Sucesso só se:** Node >=24 verificado; os **25 testes combinados passam de verdade**, typecheck e lint executados e aprovados; ambos HEADs confirmados; documento QA03 recebe relatório QA04 verificável; PR #1 atualizado **sem merge** e QA01 do Codex intacta.
 
-## Entrega
-
-PR #1 atualizado, 16 testes de Jules preservados com expectativa correta para o bug, relatório QA03 adicionado ao documento da QA02 e links de commit/testes. PR #2 fica sob responsabilidade da Sol, **ambos sem merge automático**. A QA01 do Codex permanece aguardando finalização/publicação separada.
+Se um desses itens faltar, entregar diagnóstico **PENDENTE/BLOCKED**, não aprovação.

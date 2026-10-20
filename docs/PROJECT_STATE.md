@@ -1,5 +1,10 @@
 # Estado Atual do Narulem
 
+## Animation Lab — relógio de prévia Sol (19/10/2026)
+
+**LÓGICA PUBLICADA; NÃO TESTADA EM CHECKOUT/REVISÃO VISUAL NESTA ENTREGA.** `client/src/game/lab-clock.ts` centraliza avanço em milissegundos, com loop, one-shot, pausa e stepping; `WorldScene.updateLab` passa a reutilizar esse relógio em Beta 0.4 / Foundation01 / Library, removendo o descarte de deltas acima de 100 ms. Testes de regressão adicionados em `tests/lab-clock.test.ts` e telemetria opcional estendida em `presentation-types.ts` (sem preencher novos campos ainda). [Auditoria, contratos e QA pendente](ANIMATION_LAB_TIMING_2026_10_19.md). Sol arquivado, gameplay/servidor/shared/assets intactos. Próxima integração visual via Codex exige testes locais e confirmação estética/funcional; **não declarar APROVADO** antes disso.
+
+
 ## HashLink 05 — progresso até solicitação de quadro (19/10/2026)
 
 Uma desserialização e um corpo inédito: `f@1210` / `AnimManager._update`. Confirmada dependência local de parâmetro F64 → progresso acumulado → cursor → quadro da sequência → solicitação virtual ao sprite. Origem/unidade do tempo, playback real e chamada direta a `f@1178` **não comprovados**; observada a mesma interface visual. [Relatório e limites](research/DEAD_CELLS_HASHLINK05_REPORT.md). EXE inalterado, jogo não executado, gameplay/assets intactos. Limpezas bloqueadas respeitadas, sem novos temporários de análise. Missão arquivada; Codex **IDLE**. Sequência planejada encerrada; não iniciar HashLink 06, Body Blockout03 ou Proxy05c automaticamente.

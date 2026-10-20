@@ -25,6 +25,6 @@ jobs:
       - run: node --version && npm --version
       - run: npm ci
       - run: npm run typecheck
-      - run: npx vitest run tests/lab-clock.test.ts tests/lab-clock-jules-qa02.test.ts
+      - run: npx vitest run tests/lab-clock.test.ts tests/lab-clock-jules-qa02.test.ts tests/graphics-scenery-composition.test.ts
       - run: npm run lint
       - run: npm run build

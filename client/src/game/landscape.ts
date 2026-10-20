@@ -1,5 +1,5 @@
 import { DEFAULT_SETTINGS, type ClientSettings } from '../settings.js';
-import { deriveGraphicsBudget, propVisible } from './graphics-budget.js';
+import { deriveGraphicsBudget, propVisible, persistentSceneryVisible } from './graphics-budget.js';
 import { sampleWind, windResponse } from './wind.js';
 import Phaser from 'phaser';
 
@@ -629,8 +629,8 @@ export class Landscape {
     const settings=this.settings,budget=deriveGraphicsBudget(settings),wind=sampleWind(environment,time),camera=this.scene.cameras.main,view=camera.worldView;
     for(const npc of this.npcs)npc.setFrame(settings.environmentAnimation?Math.floor(time/145)%8:0);
     if(time>=this.nextEnvironment){this.nextEnvironment=time+budget.environmentStep;
-     for(const p of this.props){const o=p.image,key=o.texture.key,background=o.depth<-7&&o.depth>-30;
-      const permitted=(!background||settings.backgroundQuality!=='low'||o.depth<=-23)&&(settings.backgroundQuality!=='medium'||o.depth!==-10||Math.round(o.x)%3!==0)&&(o.depth<24||settings.foreground||o===this.secretVeil);
+     for(const p of this.props){const o=p.image,key=o.texture.key;
+      const permitted=persistentSceneryVisible(o.depth,settings.foreground,o===this.secretVeil);
       const visible=permitted&&propVisible(o.x+(o.originX-.5)*o.displayWidth,o.y+(1-o.originY)*o.displayHeight,o.displayWidth,o.displayHeight,view.x,view.y,o.scrollFactorX,o.scrollFactorY,view.width,view.height,160);
       o.setVisible(visible);if(!visible)continue;
       const foliage=/tree|pine|bush|fern|grass|flowers/.test(key),water=key==='elyra-pool',fire=key==='fire';

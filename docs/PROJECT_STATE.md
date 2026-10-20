@@ -1,5 +1,9 @@
 # Estado Atual do Narulem
 
+## HashLink 05 — progresso até solicitação de quadro (19/10/2026)
+
+Uma desserialização e um corpo inédito: `f@1210` / `AnimManager._update`. Confirmada dependência local de parâmetro F64 → progresso acumulado → cursor → quadro da sequência → solicitação virtual ao sprite. Origem/unidade do tempo, playback real e chamada direta a `f@1178` **não comprovados**; observada a mesma interface visual. [Relatório e limites](research/DEAD_CELLS_HASHLINK05_REPORT.md). EXE inalterado, jogo não executado, gameplay/assets intactos. Limpezas bloqueadas respeitadas, sem novos temporários de análise. Missão arquivada; Codex **IDLE**. Sequência planejada encerrada; não iniciar HashLink 06, Body Blockout03 ou Proxy05c automaticamente.
+
 ## HashLink 04 — solicitação de quadro e estado da instância (19/10/2026)
 
 Uma desserialização read-only e um corpo novo: `f@1178` / `AnimManager.setFrame`. Confirmado caminho local que compara `spr.frame`, encaminha solicitação à interface `setFrame` do sprite quando diferente e grava `AnimInstance.lastFrame`. Avanço temporal, execução de playback e efeito final no sprite **não comprovados**. [Relatório e limites](research/DEAD_CELLS_HASHLINK04_REPORT.md). Hash do EXE preservado; jogo não executado; gameplay/assets intactos. Limpezas bloqueadas respeitadas, sem novos temporários de análise. Missão arquivada; Codex **IDLE**. Foundation02 reprovada preservada; Body Blockout03 e Proxy05c não iniciados.

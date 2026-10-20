@@ -1,8 +1,70 @@
 import { Pixels, seeded } from './pixels.js';
-export const ENVIRONMENT_SIZES={tree:[216,300],pine:[160,320],house:[288,236],bush:[88,46],lantern:[40,110],rock:[72,54],ore:[72,58],fire:[30,42],barrel:[40,50],crate:[46,46],well:[96,114],flowers:[48,35],mushrooms:[46,35],log:[104,45],crystal:[64,80],statue:[116,172],rack:[112,97],grass:[96,24]} as const;
+export const ENVIRONMENT_SIZES={tree:[216,300],pine:[160,320],house:[288,236],bush:[88,46],lantern:[40,110],rock:[72,54],ore:[72,58],fire:[30,42],barrel:[40,50],crate:[46,46],well:[96,114],flowers:[48,35],mushrooms:[46,35],log:[104,45],crystal:[64,80],statue:[116,172],rack:[112,97],grass:[96,24],'forest-roots':[128,44],'forest-ferns':[96,58],'forest-moss-stone':[78,40],'forest-litter':[112,16]} as const;
 export type EnvironmentKey=keyof typeof ENVIRONMENT_SIZES;
 export function drawEnvironment(p:Pixels,key:EnvironmentKey){
  if(key==='tree')tree(p);if(key==='pine')pine(p);if(key==='house')house(p);if(key==='bush')bush(p);if(key==='lantern')lantern(p);if(key==='rock'||key==='ore')rock(p,key==='ore');if(key==='fire')fire(p);if(key==='barrel')barrel(p);if(key==='crate')crate(p);if(key==='well')well(p);if(key==='flowers')flowers(p);if(key==='mushrooms')mushrooms(p);if(key==='log')log(p);if(key==='crystal')crystal(p);if(key==='statue')statue(p);if(key==='rack')rack(p);if(key==='grass')grass(p);
+ if(key==='forest-roots')forestRoots(p);if(key==='forest-ferns')forestFerns(p);if(key==='forest-moss-stone')forestMossStone(p);if(key==='forest-litter')forestLitter(p);
+}
+// Original forest ground kit. Integer raster strokes, opaque colors / transparent
+// negative space; bottom-center pivots. No baked background or filtered edges.
+function forestRoots(p:Pixels){
+ p.poly([[3,39],[18,35],[44,34],[54,29],[77,30],[91,35],[119,37],[125,41],[111,43],[15,43]],'#283e36');
+ p.poly([[51,2],[71,1],[74,18],[85,27],[104,31],[118,38],[99,39],[76,32],[67,28],[63,38],[49,41],[31,40],[46,32],[50,20]],'#314137');
+ p.poly([[54,3],[63,4],[61,19],[53,31],[40,36],[27,38],[15,39],[30,34],[45,27],[52,18]],'#756648');
+ p.poly([[65,4],[70,2],[69,19],[78,28],[102,34],[108,37],[95,36],[73,31],[62,24]],'#5c573d');
+ p.poly([[56,22],[65,20],[63,33],[55,39],[47,40],[52,33]],'#8a7850');
+ p.line(55,8,54,23,'#a18c5b',2);p.line(53,25,45,31,'#a18c5b',2);
+ p.line(44,32,28,37,'#938457',2);p.line(70,23,79,29,'#938457',2);
+ p.line(81,31,99,35,'#8a7850',2);p.line(58,28,56,35,'#b29b69',2);
+ p.line(66,12,65,21,'#3d4938',2);p.line(74,30,92,37,'#354435',2);
+ const r=seeded(574);
+ for(let i=0;i<23;i++){const x=8+Math.floor(r()*110),y=38+Math.floor(r()*5);p.rect(x,y,3+i%4,1+i%2,i%3?'#516b45':'#7e8f59');}
+ for(const x of [21,37,89,113]){p.line(x,40,x-3,33,'#597448',2);p.line(x+1,40,x+4,35,'#84935e',1);}
+}
+function forestFerns(p:Pixels){
+ // Separated pinnate fronds, deliberately darker than the actor and flowers.
+ p.poly([[9,54],[25,50],[44,51],[62,49],[84,53],[92,57],[5,57]],'#294536');
+ const fronds:[number,number,number,number][]=[[43,56,8,28],[43,56,19,13],[43,56,38,3],[43,56,62,9],[43,56,84,26],[66,56,82,39],[27,56,9,43]];
+ for(const [bx,by,tx,ty] of fronds){
+  p.line(bx,by,tx,ty,'#365b40',3);p.line(bx,by,tx,ty,'#7e9259',1);
+  const dx=tx-bx,dy=ty-by,length=Math.hypot(dx,dy),nx=-dy/length,ny=dx/length;
+  for(let i=2;i<=7;i++){
+   const t=i/9,x=bx+dx*t,y=by+dy*t,leaf=9*(1-t)+2;
+   for(const side of [-1,1]){
+    const ex=x+nx*leaf*side+dx/length*4,ey=y+ny*leaf*side+dy/length*4;
+    p.poly([[x,y+2],[x+nx*leaf*.5*side,y+ny*leaf*.5*side],[ex,ey],[x+dx/length*5,y+dy/length*5]],side<0?'#4b7048':'#63824f');
+    p.line(x,y,ex,ey,side<0?'#688653':'#869b62',1);
+   }
+  }
+  p.line(tx-dx/length*5,ty-dy/length*5,tx,ty,'#9aa76b',2);
+ }
+ p.rect(36,55,19,3,'#46623e');
+}
+function forestMossStone(p:Pixels){
+ p.poly([[4,34],[11,20],[27,8],[48,7],[62,18],[70,30],[75,36],[65,39],[12,39]],'#283e3c');
+ p.poly([[10,32],[15,22],[28,12],[46,10],[56,19],[40,25],[28,33]],'#71847a');
+ p.poly([[30,33],[41,24],[57,19],[65,29],[67,35],[42,37]],'#435c5b');
+ p.poly([[13,23],[27,10],[46,8],[57,17],[48,21],[38,18],[32,24],[21,23],[17,29]],'#456946');
+ p.poly([[19,20],[29,11],[44,10],[49,14],[39,15],[36,19],[26,18],[25,23]],'#739052');
+ p.rect(27,11,10,2,'#9aa875');p.rect(40,13,7,2,'#9aa875');
+ p.line(34,27,29,32,'#a2ab8c',2);p.line(51,25,56,31,'#314b4c',2);
+ p.rect(55,31,9,2,'#60786a');p.rect(16,33,12,2,'#8c9980');
+ p.poly([[8,34],[18,32],[24,35],[39,35],[43,38],[13,39]],'#4b6a44');
+ for(const [x,y]of [[14,21],[22,25],[39,20],[48,22],[56,18],[62,33]]){
+  p.rect(x,y,3,2,'#82975b');p.rect(x+1,y+2,2,3,'#567547');
+ }
+ p.line(7,37,4,29,'#59794a',2);p.line(70,37,74,31,'#748b55',2);
+}
+function forestLitter(p:Pixels){
+ const r=seeded(806);
+ for(let i=0;i<34;i++){
+  const x=5+Math.floor(r()*99),y=3+Math.floor(r()*10);
+  const colors=['#4f6546','#6f7650','#91825b','#536e46'];
+  p.poly([[x-3,y],[x,y-2],[x+4,y],[x+1,y+2]],colors[i%4]);
+  if(i%3===0)p.rect(x,y,3,1,'#a19164');
+ }
+ p.line(19,11,40,8,'#3b4d38',2);p.line(20,10,39,7,'#82734e',1);
+ p.line(75,10,86,12,'#80754f',2);
 }
 function tree(p:Pixels){
  const r=seeded(784);p.poly([[85,299],[97,256],[95,203],[91,152],[101,102],[115,113],[123,203],[119,255],[133,298]],'#1b3436');

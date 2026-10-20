@@ -15,6 +15,7 @@ export function preloadTextures(scene:Phaser.Scene){
  for(const id of Object.keys(WEAPONS))scene.load.image(`weapon-${id}`,[`/assets/weapons/${id}.png`,`/assets/weapons/${id}-normal.png`]);
  for(const id of Object.keys(ITEMS))scene.load.image(`icon-${id}`,`/assets/icons/${id}.png`);
  for(const key of ['tree','pine','house','bush','lantern','rock','ore','fire','barrel','crate','well','flowers','mushrooms','log','crystal','statue','rack','grass'])scene.load.image(key,environmentTextureUrls(key));
+ for(const key of ['forest-roots','forest-ferns','forest-moss-stone','forest-litter'])scene.load.image(key,environmentTextureUrls(key));
  for(const key of ['elyra-tree','elyra-fern','elyra-arch','elyra-totem','elyra-flower','elyra-hollow','elyra-pool','elyra-tile'])scene.load.image(key,environmentTextureUrls(key));
  scene.load.image('drop','/assets/icons/lunarite.png');
 }

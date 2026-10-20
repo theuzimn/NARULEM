@@ -1,5 +1,11 @@
 # Estado Atual do Narulem
 
+## Cenário — composição estável entre níveis gráficos (20/10/2026)
+
+**SOL / CORREÇÃO DE CÓDIGO INTEGRADA.** A pedido do usuário, o [PR #5](https://github.com/theuzimn/NARULEM/pull/5) foi mesclado na `main` como `58d7ac4578dd47a132d2b7f024349263a46bcd3e`. Antes, os presets Baixo/Médio mudavam parallax/foreground e `Landscape.update()` escondia objetos persistentes do fundo conforme `backgroundQuality`; isso alterava a composição percebida ao mudar a qualidade. Agora os presets preservam parallax e camadas de primeiro plano, a qualidade não elimina imagens permanentes de fundo, e perfis salvos não customizados são atualizados para a nova configuração, mantendo volumes e ajustes pessoais independentes. O perfil Custom mantém overrides explícitos. Resolução, efeitos, partículas e iluminação continuam ajustáveis.
+
+**CI NODE24 REAL (run `39399551895`) — SUCCESS:** 30/30 testes Vitest (25 existentes + 5 novos), typecheck, lint e build de produção aprovados. **Limite:** ainda falta comparar imagens do mesmo lugar/câmera/viewport em Baixo e Alto para confirmar que o problema visual relatado das montanhas desapareceu. Correção focalizada de política de camadas, não demonstração completa de equivalência pixel a pixel. Assets/sprites de floresta gerados em conversa são **estudos visuais, não importados no jogo**; recorte/alpha/escala/pipeline e integração visual ainda pendentes. Sem alterações de gameplay, servidor, hitbox, multiplayer ou personagem. **QA01 Animation Lab permanece encerrada e Codex IDLE.**
+
 ## Animation Lab QA01 — integração visual concluída (20/10/2026)
 
 Ressalva de ambiente: lint completo local encontrou quatro `no-undef` em script antigo ignorado de `test-results/motion-reference-2026-10-16`, fora da missão; triagem registrada para Sol. Não implica falha dos 25 testes nem aprovação do lint global local.

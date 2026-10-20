@@ -15,8 +15,10 @@ export default tseslint.config(
  // The scripts below are Node/Playwright drivers whose page.evaluate callbacks
  // execute in the browser, not in Node. Scope browser globals to these reviews.
  {files:['tools/character_pipeline/**/*.mjs'],languageOptions:{globals:{
-  window:'readonly',document:'readonly',Event:'readonly',innerWidth:'readonly',innerHeight:'readonly',scrollTo:'readonly'
+  window:'readonly',document:'readonly',Event:'readonly',innerWidth:'readonly',innerHeight:'readonly',scrollTo:'readonly',getComputedStyle:'readonly'
  }}},
- // This page-level lexical binding is provided by weapon-proxy03-review.html.
+ // Lexical page bindings used only inside Playwright's browser-evaluated callbacks.
+ {files:['tools/character_pipeline/check_weapon_proxy01.mjs'],languageOptions:{globals:{cards:'readonly'}}},
+ {files:['tools/character_pipeline/check_weapon_proxy02.mjs'],languageOptions:{globals:{images:'readonly',elapsed:'readonly',visible:'readonly'}}},
  {files:['tools/character_pipeline/check_weapon_proxy03.mjs'],languageOptions:{globals:{images:'readonly'}}}
 );

@@ -1,54 +1,46 @@
-# JULES / LAB CLOCK QA02 — regressões independentes sem conflito com Codex
+# JULES / LAB CLOCK QA03 — reconciliar testes Jules e correção Sol
 
 Data: **2026-10-20**
-Status: **AUTORIZADA PELO USUÁRIO / AGUARDANDO INÍCIO MANUAL NO JULES**
+Status: **AUTORIZADA PELO USUÁRIO — AGUARDANDO DISPARO MANUAL NO GOOGLE JULES**
 Owner: **JULES (Google)**
-Trabalho: QA lógico e testes adicionais **isolados**, sobre a versão GitHub atual.
-Branch de entrega sugerida: **`jules/lab-clock-qa02`**, a partir de `main`. Publicar PR; **não dar merge** automaticamente.
+Escopo: validar correção de precisão do Sol (**PR #2**) e atualizar expectativas de regressão da suíte Jules (**PR #1**).
+Trabalho separado da missão visual do Codex **QA01**, que permanece não publicada no GitHub.
 
-## Por que esta tarefa é separada
+## Estado verificado e fontes
 
-A missão Codex `Animation Lab QA01` foi interrompida por limite de uso durante a revisão visual. No ambiente local do Codex existiam **6 arquivos modificados, aparentemente ainda não publicados**; o usuário relatou comparações de **108 quadros solicitados/atribuídos**, controles em três modos, one-shot e capturas em **390 px**. Esses relatos **não são evidência no remoto até o commit ser verificado**.
-
-No momento da criação desta task, `main` estava em `96d38d3cd68539db6de93c675b0cdaf02c5b728b`, e `tasks/CODEX_CURRENT_TASK.md` ainda descrevia QA01. O Jules clona **somente o GitHub**, não tem acesso automático ao working tree local do Codex. **Não assumir que os seis arquivos ou as capturas estão no GitHub.**
-
-**Não terminar/recriar QA01.** Trabalho concorrente apenas em arquivos novos exclusivos do Jules, preservando o trabalho do Codex e a responsabilidade da Sol.
+- `main` na criação desta tarefa: `d119a0b7955e30ddd9d61c48c93badc113db71f0` (commit apenas documental da tarefa arquivada).
+- **PR #1 — Jules QA02:** https://github.com/theuzimn/NARULEM/pull/1 — **aberto, sem merge**; branch real **`jules/lab-clock-qa02-13820821129281051465`**.
+- **PR #2 — Sol fix:** https://github.com/theuzimn/NARULEM/pull/2 — **aberto, draft, sem merge**; branch **`sol/lab-clock-loop-boundary-qa02`**, HEAD verificado anteriormente `627b5b81f5377f77af1c4e0c6a17b4eda2851071`.
+- **PR #1** tem `tests/lab-clock-jules-qa02.test.ts` (16 testes) e `docs/reviews/JULES_LAB_CLOCK_QA02_2026_10_20.md`.
+- **PR #2** altera somente `client/src/game/lab-clock.ts` e `tests/lab-clock.test.ts`, com normalização de erro de ponto flutuante no limite do loop.
+- **Codex QA01** relatou 108 comparações de quadros e revisão mobile, mas teve limite de uso antes de publicar ~6 arquivos locais. Não alterar nem alegar possuir esses arquivos.
 
 ## Objetivo único
 
-Executar uma verificação independente do relógio puro de prévia já implementado por Sol em `client/src/game/lab-clock.ts`, ampliando a cobertura de **casos extremos de cadência** sem copiar implementação do jogo estudado, sem alterar gameplay e sem refazer o painel de UI do Codex.
+Revisar e testar **juntas** a alteração de relógio do Sol e a suíte de QA02 do Jules, corrigindo o teste que aceita o bug de 30 FPS, de modo que a suíte passe apenas se o comportamento correto for preservado. **Não implementar outra correção de relógio; se falhar, registrar BLOCKER para Sol.**
 
-## Leitura inicial mínima
+## Procedimento
 
-1. Sincronizar `theuzimn/NARULEM`, branch `main`; ler `AGENTS.md`, `docs/AI_CONTEXT.md`, `docs/PROJECT_STATE.md`, `tasks/SOL_CURRENT_TASK.md`, `tasks/CODEX_CURRENT_TASK.md`, esta task e `docs/ANIMATION_LAB_TIMING_2026_10_19.md`.
-2. Abrir apenas `client/src/game/lab-clock.ts`, `tests/lab-clock.test.ts`, `client/src/presentation-types.ts` e, se necessário para contexto, seções de `WorldScene.ts` relacionadas ao Lab. Nenhuma varredura global.
-3. Conferir status remoto da QA01: se já publicada e afetar contratos relevantes, registrar conflito/BLOCKER em vez de sobrescrever arquivos.
+1. Sincronize o repositório `theuzimn/NARULEM`; leia `AGENTS.md`, `docs/AI_CONTEXT.md`, `docs/PROJECT_STATE.md`, `tasks/SOL_CURRENT_TASK.md`, `tasks/CODEX_CURRENT_TASK.md`, esta task, e o relatório QA02. Não vasculhe o projeto inteiro. Confira estado atual dos PRs #1 e #2; se mudaram ou já foram mesclados, ajuste o procedimento sem sobrescrever commits remotos.
+2. Trabalhe na **branch já existente do Jules**, `jules/lab-clock-qa02-13820821129281051465`, para **atualizar o PR #1**. Não criar um novo PR redundante. Nunca fazer push direto na `main`, nunca fazer merge de PRs por conta própria e não dar force-push.
+3. Em `tests/lab-clock-jules-qa02.test.ts`, corrija a expectativa do caso sobre 30 FPS que hoje afirma `expect(state30.frame).toBe(4)` — isso atualmente testa a presença do defeito. Troque por expectativas **de comportamento desejado**: quadro inicial `0` após ciclos completos, `elapsed` próximo a zero e equivalência entre 30 FPS, 60 FPS e um delta único, com tolerância numérica adequada. Preserve os 15 outros testes. Adicione caso de limite legítimo próximo de 500ms apenas se houver lacuna; **não enfraquecer teste para forçar verde**.
+4. Valide a **integração dos dois PRs em checkout/branch TEMPORÁRIO LOCAL não publicado**: use o estado da branch do Sol (`sol/lab-clock-loop-boundary-qa02`) e incorpore só os dois arquivos de QA02 atualizados do Jules nessa cópia de teste, sem enviar arquivos do Sol à branch do Jules. Pode usar worktree, mas sem remover worktree compartilhado, alterar permissões ou afetar mudanças locais do Codex.
+5. Repositório exige **Node.js >=24** (`package.json`), enquanto o primeiro relatório Jules usou Node 22. Tente um ambiente Node >=24 de fonte confiável. Execute `npm ci`, `npm run typecheck`, `npx vitest run tests/lab-clock.test.ts tests/lab-clock-jules-qa02.test.ts` e `npm run lint` no estado combinado. Se Node24 não estiver disponível com segurança, reporte o limite exato; não chame testes com Node22 de validação completa dos requisitos.
+6. Observe também se o PR #2 criou comportamento indesejado perto do fim de loops reais (sem snap prematuro) e se `speed=0`, pausa, one-shot, step manual e durações variáveis permanecem corretos. Não alegar FPS do navegador/renderização real: é **QA lógica sem browser**.
+7. Atualize somente `docs/reviews/JULES_LAB_CLOCK_QA02_2026_10_20.md` com seção datada **QA03**: testes executados e resultados medidos, commit exato do Sol testado, ambiente, diagnóstico da correção, mudança de expectativa e riscos. Diferenciar **resultado comprovado no checkout combinado** de código ainda não mesclado em `main`. Se falhar, escrever passos de reprodução e BLOCKER para Sol.
+8. Commit/push **apenas os dois arquivos do Jules** à mesma branch já vinculada ao PR #1; conferir hashes/HEAD e atualizar o PR #1 automaticamente pela branch. Não tocar em `client/src/game/lab-clock.ts` nem `tests/lab-clock.test.ts` na branch Jules; a correção nesses arquivos pertence à Sol/PR #2.
+9. Finalize informando o resultado e **ordem proposta de integração, sem executar merge**: primeiro validar/mesclar PR #2 pela revisão responsável; depois integrar PR #1 já corrigido e revalidar a suite na `main`. Se conflito, parar e documentar.
 
-## Execução permitida
+## Arquivos que podem ser publicados pelo Jules
 
-- No ambiente isolado do Jules, instalar dependências conforme `package-lock.json`, usando Node >=24 e `npm ci` se possível. Registrar versões de ferramentas e comandos.
-- Executar `npm run typecheck`, `npx vitest run tests/lab-clock.test.ts` e `npm run lint` quando as dependências estiverem disponíveis. Se não, registrar exatamente o motivo.
-- Criar **somente um arquivo novo de testes** `tests/lab-clock-jules-qa02.test.ts`, cobrindo casos NOVOS, não duplicando literalmente os sete já existentes. Exemplos de invariantes:
-  1. Chegar à mesma posição temporal em prévias loop por intervalos 60 FPS vs 30 FPS com mesmo tempo total, usando tolerância numérica apropriada;
-  2. Avanço cruzando múltiplas voltas de loop e início perto do final;
-  3. Repetir comando com `delta=0`, pausa e stepping sem alterar estado indevidamente;
-  4. One-shot que recebe delta suficiente para o fim deve permanecer no quadro final;
-  5. Tempos por quadro variáveis e limites exatos em transições, inclusive se `speed=0`.
-- Se encontrar um BUG real na implementação do relógio, escrever uma reprodução mínima como teste falhando (se útil), **não editar `lab-clock.ts`** nem ajustar testes para esconder erro. Registrar BLOCKER para o Sol no relatório.
-- Salvar um relatório curto **somente em arquivo novo** `docs/reviews/JULES_LAB_CLOCK_QA02_2026_10_20.md`. Se `docs/reviews/` não existir, pode criar essa pasta; resumir versões, testes aprovados/falhos, regressões, riscos e limites. Não afirmar revisão visual, simulação de navegador, capturas ou sucesso sem execução.
+**Somente:**
+- `tests/lab-clock-jules-qa02.test.ts`
+- `docs/reviews/JULES_LAB_CLOCK_QA02_2026_10_20.md`
 
-## Restrições de concorrência
+**PROIBIDO ALTERAR/PUBLICAR:** `tasks/CODEX_CURRENT_TASK.md`, `tasks/SOL_CURRENT_TASK.md`, `tasks/JULES_CURRENT_TASK.md`, `docs/PROJECT_STATE.md`, `AGENTS.md`, `client/src/game/lab-clock.ts`, `tests/lab-clock.test.ts`, `client/src/game/WorldScene.ts`, `client/src/game/animation-library-preview.ts`, `client/src/game/foundation-preview.ts`, `client/src/presentation-lab.ts`, `client/src/presentation-types.ts`, `server/`, `shared/`, código de combate, arte ou assets.
 
-**Somente novos arquivos do Jules:** `tests/lab-clock-jules-qa02.test.ts` e `docs/reviews/JULES_LAB_CLOCK_QA02_2026_10_20.md`.
+**Limite:** até 30 minutos; single-agent; sem subagentes; sem outra missão, sem HashLink/REA e sem execução de Dead Cells. Se não puder testar a integração sem invadir o escopo, registre BLOCKER e pare.
 
-**PROIBIDO EDITAR:** `client/src/game/WorldScene.ts`, `client/src/game/animation-library-preview.ts`, `client/src/game/foundation-preview.ts`, `client/src/presentation-lab.ts`, estilos do Lab, `client/src/presentation-types.ts`, `client/src/game/lab-clock.ts`, `tests/lab-clock.test.ts`, `tasks/CODEX_CURRENT_TASK.md`, `tasks/SOL_CURRENT_TASK.md`, `docs/PROJECT_STATE.md`, `AGENTS.md`, `server/`, `shared/`, gameplay, combate, persistência, assets e fontes Blender.
+## Entrega
 
-Não fazer commit/push em `main`. Criar **branch própria** e abrir Pull Request (ou publicar branch se não puder abrir PR); **não realizar merge**. Não fazer cherry-pick dos arquivos locais do Codex, não sobrescrever trabalho pendente. Se conflito: parar e reportar, sem contorno.
-
-Não usar Dead Cells, REA, CrashLink nem HashLink. Não acessar executáveis ou conteúdos proprietários. Não iniciar outras tarefas.
-
-## Critérios e parada
-
-- Entrega comprovável = PR/branch Jules com dois arquivos novos, testes documentados e logs honestos. Se o ambiente bloquear, relatório de BLOCKER sem falsificação.
-- Single-agent. Preferir pouco trabalho concentrado; **até 30 minutos**, parar antes se concluir.
-- Terminada a execução, apresentar link do PR/branch e seu commit. Aguardar revisão de Sol e conclusão da QA01 do Codex para integrar; **não merge automaticamente**.
+PR #1 atualizado, 16 testes de Jules preservados com expectativa correta para o bug, relatório QA03 adicionado ao documento da QA02 e links de commit/testes. PR #2 fica sob responsabilidade da Sol, **ambos sem merge automático**. A QA01 do Codex permanece aguardando finalização/publicação separada.

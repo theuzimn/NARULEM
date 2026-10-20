@@ -1,0 +1,922 @@
+{
+  "date": "2026-10-20T17:09:38.431Z",
+  "node": "v24.19.0",
+  "checks": [
+    "Eight original sprite types: dimensions, SHA256 and binary transparent alpha.",
+    "desktop: Low/High use identical drawImage arguments and matrices; no horizontal overflow, smoothing or storage.",
+    "desktop: movement, far-door rejection, reset, exit/re-entry and seven object inspector choices.",
+    "mobile: Low/High use identical drawImage arguments and matrices; no horizontal overflow, smoothing or storage.",
+    "mobile: movement, far-door rejection, reset, exit/re-entry and seven object inspector choices.",
+    "Missing image presents reload guidance and disables entry/exit."
+  ],
+  "alpha": [
+    {
+      "key": "room",
+      "clear": 30908,
+      "solid": 230212
+    },
+    {
+      "key": "door",
+      "clear": 2902,
+      "solid": 10666
+    },
+    {
+      "key": "table",
+      "clear": 4988,
+      "solid": 2932
+    },
+    {
+      "key": "chair",
+      "clear": 1184,
+      "solid": 944
+    },
+    {
+      "key": "bed",
+      "clear": 3242,
+      "solid": 3966
+    },
+    {
+      "key": "cupboard",
+      "clear": 2060,
+      "solid": 5740
+    },
+    {
+      "key": "lamp",
+      "clear": 1111,
+      "solid": 589
+    },
+    {
+      "key": "proxy",
+      "clear": 4231,
+      "solid": 3833
+    }
+  ],
+  "samples": [
+    {
+      "viewport": {
+        "width": 1360,
+        "height": 768
+      },
+      "name": "desktop",
+      "quality": "low",
+      "trace": [
+        {
+          "key": "room.png",
+          "args": [
+            0,
+            0,
+            480,
+            272,
+            0,
+            0,
+            480,
+            272
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "key": "door.png",
+          "args": [
+            0,
+            0,
+            64,
+            106,
+            -32,
+            -106,
+            64,
+            106
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            72,
+            224
+          ]
+        },
+        {
+          "key": "cupboard.png",
+          "args": [
+            0,
+            0,
+            78,
+            100,
+            -39,
+            -100,
+            78,
+            100
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            406,
+            205
+          ]
+        },
+        {
+          "key": "lamp.png",
+          "args": [
+            0,
+            0,
+            34,
+            50,
+            -17,
+            -50,
+            34,
+            50
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            115,
+            109
+          ]
+        },
+        {
+          "key": "lamp.png",
+          "args": [
+            0,
+            0,
+            34,
+            50,
+            -17,
+            -50,
+            34,
+            50
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            335,
+            109
+          ]
+        },
+        {
+          "key": "bed.png",
+          "args": [
+            0,
+            0,
+            106,
+            68,
+            -53,
+            -68,
+            106,
+            68
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            364,
+            231
+          ]
+        },
+        {
+          "key": "chair.png",
+          "args": [
+            0,
+            0,
+            38,
+            56,
+            -19,
+            -56,
+            38,
+            56
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            179,
+            222
+          ]
+        },
+        {
+          "key": "table.png",
+          "args": [
+            0,
+            0,
+            110,
+            72,
+            -55,
+            -72,
+            110,
+            72
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            249,
+            217
+          ]
+        },
+        {
+          "key": "proxy.png",
+          "args": [
+            0,
+            0,
+            32,
+            84,
+            -16,
+            -84,
+            32,
+            84
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            72,
+            238
+          ]
+        }
+      ],
+      "canvas": {
+        "x": 178.171875,
+        "y": 146.390625,
+        "width": 735.640625,
+        "height": 416.859375,
+        "top": 146.390625,
+        "right": 913.8125,
+        "bottom": 563.25,
+        "left": 178.171875
+      },
+      "overflow": false,
+      "verticalOverflow": false,
+      "pageHeight": 768,
+      "smooth": false,
+      "storage": 0
+    },
+    {
+      "viewport": {
+        "width": 1360,
+        "height": 768
+      },
+      "name": "desktop",
+      "quality": "high",
+      "trace": [
+        {
+          "key": "room.png",
+          "args": [
+            0,
+            0,
+            480,
+            272,
+            0,
+            0,
+            480,
+            272
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "key": "door.png",
+          "args": [
+            0,
+            0,
+            64,
+            106,
+            -32,
+            -106,
+            64,
+            106
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            72,
+            224
+          ]
+        },
+        {
+          "key": "cupboard.png",
+          "args": [
+            0,
+            0,
+            78,
+            100,
+            -39,
+            -100,
+            78,
+            100
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            406,
+            205
+          ]
+        },
+        {
+          "key": "lamp.png",
+          "args": [
+            0,
+            0,
+            34,
+            50,
+            -17,
+            -50,
+            34,
+            50
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            115,
+            109
+          ]
+        },
+        {
+          "key": "lamp.png",
+          "args": [
+            0,
+            0,
+            34,
+            50,
+            -17,
+            -50,
+            34,
+            50
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            335,
+            109
+          ]
+        },
+        {
+          "key": "bed.png",
+          "args": [
+            0,
+            0,
+            106,
+            68,
+            -53,
+            -68,
+            106,
+            68
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            364,
+            231
+          ]
+        },
+        {
+          "key": "chair.png",
+          "args": [
+            0,
+            0,
+            38,
+            56,
+            -19,
+            -56,
+            38,
+            56
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            179,
+            222
+          ]
+        },
+        {
+          "key": "table.png",
+          "args": [
+            0,
+            0,
+            110,
+            72,
+            -55,
+            -72,
+            110,
+            72
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            249,
+            217
+          ]
+        },
+        {
+          "key": "proxy.png",
+          "args": [
+            0,
+            0,
+            32,
+            84,
+            -16,
+            -84,
+            32,
+            84
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            72,
+            238
+          ]
+        }
+      ],
+      "canvas": {
+        "x": 178.171875,
+        "y": 146.390625,
+        "width": 735.640625,
+        "height": 416.859375,
+        "top": 146.390625,
+        "right": 913.8125,
+        "bottom": 563.25,
+        "left": 178.171875
+      },
+      "overflow": false,
+      "verticalOverflow": false,
+      "pageHeight": 768,
+      "smooth": false,
+      "storage": 0
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "mobile",
+      "quality": "low",
+      "trace": [
+        {
+          "key": "room.png",
+          "args": [
+            0,
+            0,
+            480,
+            272,
+            0,
+            0,
+            480,
+            272
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "key": "door.png",
+          "args": [
+            0,
+            0,
+            64,
+            106,
+            -32,
+            -106,
+            64,
+            106
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            72,
+            224
+          ]
+        },
+        {
+          "key": "cupboard.png",
+          "args": [
+            0,
+            0,
+            78,
+            100,
+            -39,
+            -100,
+            78,
+            100
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            406,
+            205
+          ]
+        },
+        {
+          "key": "lamp.png",
+          "args": [
+            0,
+            0,
+            34,
+            50,
+            -17,
+            -50,
+            34,
+            50
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            115,
+            109
+          ]
+        },
+        {
+          "key": "lamp.png",
+          "args": [
+            0,
+            0,
+            34,
+            50,
+            -17,
+            -50,
+            34,
+            50
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            335,
+            109
+          ]
+        },
+        {
+          "key": "bed.png",
+          "args": [
+            0,
+            0,
+            106,
+            68,
+            -53,
+            -68,
+            106,
+            68
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            364,
+            231
+          ]
+        },
+        {
+          "key": "chair.png",
+          "args": [
+            0,
+            0,
+            38,
+            56,
+            -19,
+            -56,
+            38,
+            56
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            179,
+            222
+          ]
+        },
+        {
+          "key": "table.png",
+          "args": [
+            0,
+            0,
+            110,
+            72,
+            -55,
+            -72,
+            110,
+            72
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            249,
+            217
+          ]
+        },
+        {
+          "key": "proxy.png",
+          "args": [
+            0,
+            0,
+            32,
+            84,
+            -16,
+            -84,
+            32,
+            84
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            72,
+            238
+          ]
+        }
+      ],
+      "canvas": {
+        "x": 13,
+        "y": 157.375,
+        "width": 364,
+        "height": 206.265625,
+        "top": 157.375,
+        "right": 377,
+        "bottom": 363.640625,
+        "left": 13
+      },
+      "overflow": false,
+      "verticalOverflow": false,
+      "pageHeight": 844,
+      "smooth": false,
+      "storage": 0
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "name": "mobile",
+      "quality": "high",
+      "trace": [
+        {
+          "key": "room.png",
+          "args": [
+            0,
+            0,
+            480,
+            272,
+            0,
+            0,
+            480,
+            272
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "key": "door.png",
+          "args": [
+            0,
+            0,
+            64,
+            106,
+            -32,
+            -106,
+            64,
+            106
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            72,
+            224
+          ]
+        },
+        {
+          "key": "cupboard.png",
+          "args": [
+            0,
+            0,
+            78,
+            100,
+            -39,
+            -100,
+            78,
+            100
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            406,
+            205
+          ]
+        },
+        {
+          "key": "lamp.png",
+          "args": [
+            0,
+            0,
+            34,
+            50,
+            -17,
+            -50,
+            34,
+            50
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            115,
+            109
+          ]
+        },
+        {
+          "key": "lamp.png",
+          "args": [
+            0,
+            0,
+            34,
+            50,
+            -17,
+            -50,
+            34,
+            50
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            335,
+            109
+          ]
+        },
+        {
+          "key": "bed.png",
+          "args": [
+            0,
+            0,
+            106,
+            68,
+            -53,
+            -68,
+            106,
+            68
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            364,
+            231
+          ]
+        },
+        {
+          "key": "chair.png",
+          "args": [
+            0,
+            0,
+            38,
+            56,
+            -19,
+            -56,
+            38,
+            56
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            179,
+            222
+          ]
+        },
+        {
+          "key": "table.png",
+          "args": [
+            0,
+            0,
+            110,
+            72,
+            -55,
+            -72,
+            110,
+            72
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            249,
+            217
+          ]
+        },
+        {
+          "key": "proxy.png",
+          "args": [
+            0,
+            0,
+            32,
+            84,
+            -16,
+            -84,
+            32,
+            84
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            1,
+            72,
+            238
+          ]
+        }
+      ],
+      "canvas": {
+        "x": 13,
+        "y": 157.375,
+        "width": 364,
+        "height": 206.265625,
+        "top": 157.375,
+        "right": 377,
+        "bottom": 363.640625,
+        "left": 13
+      },
+      "overflow": false,
+      "verticalOverflow": false,
+      "pageHeight": 844,
+      "smooth": false,
+      "storage": 0
+    }
+  ],
+  "captures": [
+    "desktop-interior-low.png",
+    "desktop-interior-high.png",
+    "desktop-exterior.png",
+    "mobile-interior-low.png",
+    "mobile-interior-high.png",
+    "mobile-exterior.png"
+  ],
+  "errors": [],
+  "limitations": "Canvas Chromium headless; mobile viewport/touch emulation, not physical device. Pointer-hold movement emulated with mouse; touch tap checks door buttons."
+}

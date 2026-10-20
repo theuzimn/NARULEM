@@ -1,3 +1,11 @@
+# Arquivamento — HashLink 06
+
+Encerrada em **20/10/2026**, com **BLOCKER DE PROCEDÊNCIA**, antes de acessar o executável. A autorização da tarefa foi confirmada; a procedência legítima do exemplar não foi comprovada pelos registros disponíveis. Zero candidatos, funções inéditas ou desserializações. Lane Codex **IDLE**, sem outra missão iniciada.
+
+[Relatório](../../docs/research/DEAD_CELLS_HASHLINK06_REPORT.md). Somente documentação; gameplay/assets, PR #6 e PR #7 preservados. Retomada exige resolver a condição de procedência e nova missão explícita. Não iniciar HashLink 07 automaticamente.
+
+## Prompt original preservado abaixo — histórico, não tarefa ativa
+
 # CODEX — HashLink 06 / Origem do parâmetro de avanço da animação
 
 Status: **AUTORIZADA PELO USUÁRIO — AGUARDANDO EXECUÇÃO MANUAL, CONDICIONADA À PROCEDÊNCIA LEGÍTIMA DO EXEMPLAR**

@@ -1,5 +1,11 @@
 # Estado Atual do Narulem
 
+## HashLink 06 — bloqueio de procedência; encerramento documental (20/10/2026)
+
+**BLOCKER antes de acessar o binário.** A missão foi autorizada com a condição de confirmar a procedência legítima do exemplar. REA 01 e HashLink 05 mantêm essa procedência não autenticada; os registros consultados não resolveram a condição. Zero chamadores examinados, zero funções inéditas, zero desserializações; não é uma busca negativa de referências. Origem do argumento de `f@1210`, relógio/unidade/FPS, renderização e ligação direta a `f@1178` permanecem não comprovados. [Relatório e limites](research/DEAD_CELLS_HASHLINK06_REPORT.md).
+
+Sol IDLE e nenhum outro trabalho NARULEM ativo identificado nos inventários disponíveis. Missão [arquivada com bloqueio](../tasks/archive/2026-10-20-codex-hashlink06-caller-clock.md); lane Codex **IDLE**. Somente documentação alterada; gameplay/assets, PR #6, PR #7 e temporários antes bloqueados preservados. Não iniciar HashLink 07 nem retomar a análise sem resolver a procedência e receber nova missão explícita.
+
 ## Cenário — composição estável entre níveis gráficos (20/10/2026)
 
 **SOL / CORREÇÃO DE CÓDIGO INTEGRADA.** A pedido do usuário, o [PR #5](https://github.com/theuzimn/NARULEM/pull/5) foi mesclado na `main` como `58d7ac4578dd47a132d2b7f024349263a46bcd3e`. Antes, os presets Baixo/Médio mudavam parallax/foreground e `Landscape.update()` escondia objetos persistentes do fundo conforme `backgroundQuality`; isso alterava a composição percebida ao mudar a qualidade. Agora os presets preservam parallax e camadas de primeiro plano, a qualidade não elimina imagens permanentes de fundo, e perfis salvos não customizados são atualizados para a nova configuração, mantendo volumes e ajustes pessoais independentes. O perfil Custom mantém overrides explícitos. Resolução, efeitos, partículas e iluminação continuam ajustáveis.

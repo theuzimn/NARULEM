@@ -4,6 +4,8 @@
 
 Protótipo visual original, independente do mundo do jogo. Branch exclusiva `codex/interior-house01`, criada de `main` em `a4e40d5fc79c647768e04ef93fe425b0339ef2d8`. Sol/Jules estavam IDLE nas lanes consultadas. Execução single-agent; não é continuação de Forest01.
 
+Publicado no [PR #7](https://github.com/theuzimn/NARULEM/pull/7), **draft e sem merge**. Checkpoint de arte `f7e7d11c668b7a42022d69c4c5e33e4fa0a0e4c0` verificado com `ls-remote`; API do GitHub retornou os mesmos blobs do Git local para os oito PNGs, HTML/JS da página, gerador, relatório inicial e captura desktop (13 arquivos).
+
 ## Prévia e resultado
 
 Sala rústica em corte frontal: vigas aparentes, parede de reboco, janela com cortinas, piso contínuo de tábuas, porta, mesa com cerâmica/linho, cadeira, cama, armário, lanternas, tapete, livros, quadro botânico e ervas secando. Os pequenos elementos decorativos estão incorporados ao cenário ou à mesa, mantendo **oito tipos de sprite**.
@@ -88,3 +90,5 @@ O PR #6 e sua branch não receberam alterações: `codex/scenery-forest01` confi
 O teste fecha seu próprio Vite e Chromium em `finally`, inclusive nas falhas. Nenhum servidor de jogo/banco/clone/download foi criado. O antigo servidor QA01 (PID 19528, portas 5173/61204) permanece intocado, conforme bloqueio anterior de encerramento; a prévia reutiliza sua rota estática. Não remover `dist/client` enquanto ele pode ser servido por esse processo. Sem alegar espaço liberado. Renders/capturas intermediários foram substituídos pelas evidências finais, sem pacotes duplicados.
 
 **Entrega por PR draft, sem merge.** Arquivar a missão, retornar Codex a IDLE na branch e aguardar aprovação. Não iniciar House02, integração real, biomas, nova pesquisa ou correção da câmera.
+
+[Missão arquivada](../tasks/archive/2026-10-20-codex-interior-house01.md); lane Codex **IDLE nesta branch**. Main permanece intacta por esta entrega e conservará o prompt anterior até revisão/merge; isso não autoriza duplicar a execução.

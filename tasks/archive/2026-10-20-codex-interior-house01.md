@@ -1,7 +1,7 @@
 # CODEX / INTERIOR HOUSE01 — protótipo visual original de casa acessível
 
 Data: 2026-10-20
-Status: **AUTORIZADO PELO USUÁRIO — EXECUTAR SOMENTE COMO PROTÓTIPO ISOLADO**
+Status: **ENCERRADA — PROTÓTIPO PUBLICADO; APROVAÇÃO VISUAL PENDENTE**
 Owner: CODEX; lane: artes 2D / UX / preview interativo, single-agent, até 60 min.
 
 ## Estado ao receber
@@ -26,3 +26,11 @@ Criar pasta exclusiva do protótipo (ex.: `client/public/art-review/interior-hou
 Testar com Node >=24: typecheck e lint focalizados, build se aplicável e preview em navegador (relatar indisponibilidade, não fabricar evidência). Documentar em `docs/INTERIOR_HOUSE01_REPORT.md` capturas antes/depois se houver, lista dos sprites originais, comandos realmente executados, limitações, e indicação '**APROVAÇÃO VISUAL PENDENTE**'.
 
 Publicar branch e PR draft. Confirmar blobs/commit remotos. **Não iniciar House02, biomas, mecânicas, entradas reais, PR6 merge ou fix Sol.** Parar ao entregar. Se bloquear, relatório honesto e parar.
+
+## Encerramento — 20/10/2026
+
+Proposta entregue no [PR #7](https://github.com/theuzimn/NARULEM/pull/7), draft, sem merge. Checkpoint de arte `f7e7d11c668b7a42022d69c4c5e33e4fa0a0e4c0` confirmado no remoto; 13 blobs conferidos com Git local, incluindo os oito PNGs originais.
+
+Sala e fachada demonstrativa, oito tipos/12 quadros, porta interativa somente na prévia, proxy original genérico e seis capturas desktop/mobile. Typecheck, build, lint focalizado e fixture Playwright passaram. Paridade geométrica Baixo/Alto confirmada nesta página, sem aplicar conclusões ao problema de parallax do jogo.
+
+[Relatório](../../docs/INTERIOR_HOUSE01_REPORT.md). Codex retorna a IDLE nesta branch. PR #6 permanece intocado; main não recebeu merge. Nenhuma integração de gameplay, câmera, servidor, mapas ou saves. Aguardar aprovação estética e não iniciar outra missão.

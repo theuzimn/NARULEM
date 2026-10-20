@@ -5,6 +5,14 @@ Status: **IDLE — HASHLINK 06 ARQUIVADA COM BLOCKER DE PROCEDÊNCIA**
 Owner: **CODEX**
 Lane: **PESQUISA ESTÁTICA LOCAL — SOMENTE DOCUMENTAÇÃO**
 
+## Informação adicional de procedência — 20/10/2026
+
+**Declaração do próprio usuário, posterior ao BLOCKER:** informou que obteve **Dead Cells pela Steam** e **mudou o nome do arquivo**. Registrar a afirmação como informação fornecida pelo usuário, não como verificação técnica concluída. O nome da pasta histórica `By G.A` não prova a origem, e a afirmação de renomeação **não demonstra sozinha** que o executável usado anteriormente seja byte a byte o mesmo distribuído pela Steam.
+
+**Próximo passo ao receber autorização de retomada:** verificar pelo próprio cliente Steam a instalação gerenciada (Biblioteca → Dead Cells → Gerenciar → Explorar arquivos locais) e confirmar que o arquivo proposto pertence a essa instalação; verificar identidade/versão/hashes quando necessário, sem solicitar recibos, senhas, login ou dados pessoais e sem contornar DRM/proteções. Se a cópia for diferente, não transportar automaticamente os índices de função já anotados. Verificar permissões aplicáveis à pesquisa estática. Se a correspondência/permissão permanecer incerta, permanecer em BLOCKER e usar somente documentação pública.
+
+**Status atual permanece IDLE:** o relatório 06 continua historicamente correto (não houve análise naquele encerramento). Esta anotação **não é nova execução nem desbloqueio comprovado**. Não reabrir a missão arquivada sem orientação expressa do usuário.
+
 ## Última missão — encerrada
 
 **Nenhuma missão ativa.** [HashLink 06 arquivada](archive/2026-10-20-codex-hashlink06-caller-clock.md); [relatório](../docs/research/DEAD_CELLS_HASHLINK06_REPORT.md). A autorização do usuário foi confirmada, mas a procedência legítima do exemplar permaneceu não comprovada nos registros consultados. A análise foi bloqueada antes de abrir o binário: zero candidatos, funções inéditas ou desserializações. Não confundir com ausência de chamadores.

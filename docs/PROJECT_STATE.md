@@ -1,5 +1,11 @@
 # Estado Atual do Narulem
 
+## Pendências de integração do Animation Lab — revisão Sol (20/10/2026)
+
+**SEM MERGE / SEM APROVAÇÃO DE QA COMPLETA.** O [PR #1 (Jules QA02–04)](https://github.com/theuzimn/NARULEM/pull/1) contém 16 testes adicionais e relatórios; sua expectativa a 30 FPS foi corrigida, mas QA04 foi executada no código **sem** PR #2 e em Node 22.22.1 (projeto requer Node >=24): 22/23 testes aprovados, falha de diagnóstico esperada; 25/25 integrado **não comprovado**. O [PR #2 (Sol)](https://github.com/theuzimn/NARULEM/pull/2) mantém em draft uma normalização mínima de erro de ponto flutuante e dois testes de regressão; verificação numérica isolada confirmou quadro 0 a 30 FPS e preservação de um fim de ciclo legitimamente próximo, **não substitui suíte Vitest integrada**. Jules relatou 105 falhas de lint em scripts de revisão; o [PR #3 (Sol)](https://github.com/theuzimn/NARULEM/pull/3) propõe override estritamente localizado para globals de browser usados em Playwright, ainda **não validado por lint completo**. Nenhum merge ou mudança de gameplay/assets. Codex QA01 tem alterações visuais locais não publicadas; preservar trabalho e evitar arquivos em conflito.
+
+**Próximo gate:** ambiente Node >=24, combinar temporariamente PRs #1 e #2 sem merge, executar 25 testes/typecheck; validar lint sobre base e PR #3, classificar erros remanescentes; revisar QA01 visual separadamente antes de considerar melhoria concluída.
+
 ## Animation Lab — relógio de prévia Sol (19/10/2026)
 
 **LÓGICA PUBLICADA; NÃO TESTADA EM CHECKOUT/REVISÃO VISUAL NESTA ENTREGA.** `client/src/game/lab-clock.ts` centraliza avanço em milissegundos, com loop, one-shot, pausa e stepping; `WorldScene.updateLab` passa a reutilizar esse relógio em Beta 0.4 / Foundation01 / Library, removendo o descarte de deltas acima de 100 ms. Testes de regressão adicionados em `tests/lab-clock.test.ts` e telemetria opcional estendida em `presentation-types.ts` (sem preencher novos campos ainda). [Auditoria, contratos e QA pendente](ANIMATION_LAB_TIMING_2026_10_19.md). Sol arquivado, gameplay/servidor/shared/assets intactos. Próxima integração visual via Codex exige testes locais e confirmação estética/funcional; **não declarar APROVADO** antes disso.

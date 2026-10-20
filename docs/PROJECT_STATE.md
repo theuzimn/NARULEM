@@ -1,5 +1,9 @@
 # Estado Atual do Narulem
 
+## HashLink 07 — investigação do escritor de TMOD preparada (20/10/2026)
+
+O usuário respondeu **"sinbora"** à proposta de prosseguir à origem de `SpriteLib.TMOD`. Nova missão [HashLink 07](../tasks/pending/2026-10-20-codex-hashlink07-tmod-writers.md) criada e marcada na [lane Codex](../tasks/CODEX_CURRENT_TASK.md): procurar, no máximo, **2 escritores candidatos / 3 corpos inéditos / 45 minutos**, o primeiro elo confirmado de escrita/inicialização de `SpriteLib.TMOD` e origem imediata do valor. Identidade da cópia Steam deve ser revalidada; somente pesquisa estática read-only na cópia; **ainda não iniciada pelo Codex**. HashLink 06R permanece concluída e intacta; Sol IDLE na última verificação; nenhum gameplay/asset/PR alterado. **Não iniciar HashLink 08 automaticamente.**
+
 ## HashLink 06R — chamador e origem imediata do avanço confirmados (20/10/2026)
 
 **Verificação relatada pelo Codex e fornecida pelo usuário:** o usuário declarou obter Dead Cells pela Steam e duplicar a pasta para análise sem alterar o original. A comparação read-only reportou SHA-256 idênticos original/cópia: `deadcells.exe` `3047311b41d9930adc986f6a34c92ca5b02c85bc0b71c514b5647897816b3025` (igual ao histórico HashLink 02–05) e `deadcells_gl.exe` `06489415f452556dd2fd6e211924934a6d94b440e92afd2add0720d1763c1e4a`. Os campos `FileVersion`/`ProductVersion` estão vazios: **rótulo comercial 35.8 não comprovado**. Identidade comprovada para os arquivos comparados; permissões aplicáveis permanecem requisito. Esta verificação **não incluiu nova análise HashLink**.

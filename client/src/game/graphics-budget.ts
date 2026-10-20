@@ -11,6 +11,14 @@ export function deriveGraphicsBudget(settings:ClientSettings):GraphicsBudget {
 }
 export interface RectBounds {x:number;y:number;width:number;height:number}
 export function intersectsView(bounds:RectBounds,view:RectBounds,padding=96):boolean{return bounds.x+bounds.width>=view.x-padding&&bounds.x<=view.x+view.width+padding&&bounds.y+bounds.height>=view.y-padding&&bounds.y<=view.y+view.height+padding;}
+/**
+ * Permanent scenery is the same world at every graphics tier.
+ * Only a user's explicit foreground override can hide near-camera occluders.
+ * Background quality controls processing budget, never geography or silhouettes.
+ */
+export function persistentSceneryVisible(depth:number,foreground:boolean,isSecretVeil=false):boolean {
+ return depth<24||foreground||isSecretVeil;
+}
 /** Phaser Canvas does not implicitly cull every Image. Handle parallax in screen coordinates. */
 export function propVisible(x:number,y:number,width:number,height:number,scrollX:number,scrollY:number,scrollFactorX:number,scrollFactorY:number,viewportWidth:number,viewportHeight:number,padding=96):boolean {
  return intersectsView({x:x-scrollX*scrollFactorX-width*.5,y:y-scrollY*scrollFactorY-height,width,height},{x:0,y:0,width:viewportWidth,height:viewportHeight},padding);

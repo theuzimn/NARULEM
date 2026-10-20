@@ -9,3 +9,6 @@
 .lab-foundation{padding:10px;background:#19383b;border:1px solid #a6b08244;margin-bottom:13px;font-size:11px}.lab-foundation>label{display:flex;gap:6px;align-items:center}.lab-foundation p{font-size:10px;line-height:1.45;color:#bdcaba;margin:9px 0}.lab-foundation input{accent-color:#b8c78f}.lab-foundation button{background:#203e40;color:#d8dfc4;border:1px solid #a6b08255;padding:7px 9px;font:11px Alegreya Sans,sans-serif;cursor:pointer}.lab-inspector :disabled{opacity:.45;cursor:not-allowed}
 .lab-library{margin-bottom:14px;padding:10px;background:#142f35;border:1px solid #a6b08244}.lab-library p{font-size:11px;line-height:1.4;margin:7px 0;color:#bdcaba;overflow-wrap:anywhere}.lab-entry-status{display:inline-block;color:#e5d198;font-size:10px;letter-spacing:.07em}.lab-library .lab-entry-planned{color:#e6bd97}.lab-library #animation-lab-library-count{font-size:10px;color:#a6bdba}.lab-library .lab-double{gap:7px}
 .lab-library-open .action-bar{visibility:hidden}
+.lab-measurement-note{font-size:10px;line-height:1.45;color:#a8b9ac;margin:8px 0 14px;overflow-wrap:anywhere}
+#animation-lab-info dt,#animation-lab-info dd{min-width:0;overflow-wrap:anywhere}
+#animation-lab-info dt{flex:1}#animation-lab-info dd{max-width:56%;font-variant-numeric:tabular-nums}

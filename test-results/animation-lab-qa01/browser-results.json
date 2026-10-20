@@ -1,0 +1,73 @@
+{
+  "date": "2026-10-20T04:36:43.528Z",
+  "status": "passed",
+  "renderer": "Chromium headless Canvas, software",
+  "isolatedSave": ":memory:",
+  "framesInspected": 108,
+  "run": "ART_run_athletic_v4",
+  "oneShot": "ART_walk_start_v2",
+  "checks": [
+    "Beta idle: 8 assigned/requested frames, next/previous/restart, wrap.",
+    "Beta: play/pause and 0.5×/1×/2×; UI speed selected, browser progression observed (not wall-time precision measurement).",
+    "Beta attack1: 8 assigned/requested frames, next/previous/restart, wrap.",
+    "Beta combat atlas and normal atlas read back; phase-duration warning replaces a misleading fixed authored FPS.",
+    "Foundation idle: 16 assigned/requested frames, next/previous/restart, wrap.",
+    "Foundation walk: 16 assigned/requested frames, next/previous/restart, wrap.",
+    "Foundation run: 16 assigned/requested frames, next/previous/restart, wrap.",
+    "Foundation: play/pause and 0.5×/1×/2×; UI speed selected, browser progression observed (not wall-time precision measurement).",
+    "Missing Foundation export reports unavailable assigned frame/authored FPS; reload recovers.",
+    "ART_run_athletic_v4: 16 assigned/requested frames, next/previous/restart, wrap.",
+    "Library loop: play/pause and 0.5×/1×/2×; UI speed selected, browser progression observed (not wall-time precision measurement).",
+    "Library grouped atlas walk: 16 assigned/requested frames, next/previous/restart, wrap.",
+    "ART_walk_start_v2: 12 assigned/requested frames, next/previous/restart, clamp.",
+    "Library one-shot: play/pause and 0.5×/1×/2×; UI speed selected, browser progression observed (not wall-time precision measurement).",
+    "One-shot ART_walk_start_v2 stops automatically and retains its last assigned frame.",
+    "PLANNED placeholder clears sprite/autoria telemetry, shows no substitute and disables transport.",
+    "390×844 viewport: no page/inspector horizontal overflow, frame controls and readback function; emulation, not a physical phone.",
+    "No browser page errors; player region/equipment/x preserved without server fixture mutations."
+  ],
+  "samples": [
+    {
+      "name": "Beta idle",
+      "lastFrame": "Quadro solicitado\n8 / 8\nNo objeto Phaser\n8 / 8\nFPS de autoria\n6 FPS\nFPS de render\n55 FPS\nQuadro / tempo da prévia\n167 ms / 1167 ms\nFase\nidle · idle\nArma\nEspada de Teste"
+    },
+    {
+      "name": "Beta attack1",
+      "lastFrame": "Quadro solicitado\n8 / 8\nNo objeto Phaser\n8 / 8\nFPS de autoria\nVariável por fase\nFPS de render\n60 FPS\nQuadro / tempo da prévia\n68 ms / 223 ms\nFase\nattack1 · recovery\nArma\nEspada de Teste"
+    },
+    {
+      "name": "Foundation idle",
+      "lastFrame": "Quadro solicitado\n16 / 16\nNo objeto Phaser\n16 / 16\nFPS de autoria\n8 FPS\nFPS de render\n61 FPS\nQuadro / tempo da prévia\n125 ms / 1875 ms\nFase\nidle · ciclo de locomoção\nArma\nSem arma · revisão do corpo"
+    },
+    {
+      "name": "Foundation walk",
+      "lastFrame": "Quadro solicitado\n16 / 16\nNo objeto Phaser\n16 / 16\nFPS de autoria\n16 FPS\nFPS de render\n60 FPS\nQuadro / tempo da prévia\n63 ms / 938 ms\nFase\nwalk · ciclo de locomoção\nArma\nSem arma · revisão do corpo"
+    },
+    {
+      "name": "Foundation run",
+      "lastFrame": "Quadro solicitado\n16 / 16\nNo objeto Phaser\n16 / 16\nFPS de autoria\n24 FPS\nFPS de render\n60 FPS\nQuadro / tempo da prévia\n42 ms / 625 ms\nFase\nrun · ciclo de locomoção\nArma\nSem arma · revisão do corpo"
+    },
+    {
+      "name": "ART_run_athletic_v4",
+      "lastFrame": "Quadro solicitado\n16 / 16\nNo objeto Phaser\n16 / 16\nFPS de autoria\n24 FPS\nFPS de render\n60 FPS\nQuadro / tempo da prévia\n42 ms / 625 ms\nFase\nART_run_athletic_v4 · POLISH · loop\nArma\nSem arma · revisão do corpo"
+    },
+    {
+      "name": "Library grouped atlas walk",
+      "lastFrame": "Quadro solicitado\n16 / 16\nNo objeto Phaser\n16 / 16\nFPS de autoria\n16 FPS\nFPS de render\n60 FPS\nQuadro / tempo da prévia\n63 ms / 938 ms\nFase\nART_foundation01_walk · POLISH · loop\nArma\nSem arma · revisão do corpo"
+    },
+    {
+      "name": "ART_walk_start_v2",
+      "lastFrame": "Quadro solicitado\n12 / 12\nNo objeto Phaser\n12 / 12\nFPS de autoria\n20 FPS\nFPS de render\n60 FPS\nQuadro / tempo da prévia\n50 ms / 550 ms\nFase\nART_walk_start_v2 · POLISH · one-shot\nArma\nSem arma · revisão do corpo"
+    }
+  ],
+  "captures": [
+    "beta-attack-desktop.png",
+    "foundation-desktop.png",
+    "library-desktop.png",
+    "one-shot-desktop.png",
+    "planned-desktop.png",
+    "planned-mobile.png",
+    "library-mobile.png"
+  ],
+  "errors": []
+}

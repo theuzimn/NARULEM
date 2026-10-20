@@ -84,6 +84,11 @@ export class AnimationLibraryPreview {
    }
   }
  }
+ /** Assigned image frame, converted from the manifest's atlas range to a local index. */
+ spriteFrame():number|undefined {
+  const atlasFrame=Number(this.candidate.frame.name),local=atlasFrame-this.manifest.startFrame;
+  return this.candidate.texture.key===this.manifest.textureKey&&Number.isInteger(atlasFrame)&&local>=0&&local<this.manifest.frames?local:undefined;
+ }
  private drawRig(joints:Joints,x:number,pivot:Point,options:AnimationLabOptions,color:number){
   const g=this.guides,p=(name:Joint):Point=>[x+(joints[name][0]-pivot[0])*options.direction,joints[name][1]-pivot[1]];
   if(options.pivots){

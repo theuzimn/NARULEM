@@ -1,10 +1,16 @@
 # Estado Atual do Narulem
 
+## Animation Lab QA01 — integração visual concluída (20/10/2026)
+
+Ressalva de ambiente: lint completo local encontrou quatro `no-undef` em script antigo ignorado de `test-results/motion-reference-2026-10-16`, fora da missão; triagem registrada para Sol. Não implica falha dos 25 testes nem aprovação do lint global local.
+
+Inspetor separa quadro solicitado e frame lido do objeto Phaser após atribuição, autoria, cadência da cena e tempo da prévia. Timing Beta por fase e dados indisponíveis explicitados; sem alegar confirmação de pixels/GPU. Base final sincronizada `35f1ed8`; 25 testes do relógio aprovados, 108 comparações no navegador e revisão desktop/mobile documentadas. [Relatório, reprodução e limites](ANIMATION_LAB_QA01_REPORT.md). Relógio/combate/assets não editados pelo Codex; Foundation02 continua reprovada. Missão arquivada, Codex **IDLE**. Aba de revisão fechada; encerramento do servidor temporário via terminal **BLOCKED** por aprovação indisponível, sem contorno. Não iniciar outra missão.
+
 ## Animation Lab — correção lógica integrada e CI aprovado (20/10/2026)
 
 **CONCLUÍDO — CAMADA LÓGICA DO RELÓGIO E LINT.** O PR [#4](https://github.com/theuzimn/NARULEM/pull/4) integrou na `main` (`3b2e7aec4cf99932a0b4a5896d2ea94b6988f649`) o fix do limite de loop a 30 FPS, os 9 testes do Sol, os 16 testes do Jules, correções pontuais da configuração ESLint e de um script de revisão Playwright. O GitHub Actions em **Node 24**, run `39368071609`, concluiu **SUCCESS** (job `118449378134`): **25/25 Vitest**, typecheck, lint completo e build de produção **aprovados**. Isso substitui os resultados inconclusivos de QA03/QA04 na base Node22. Os antigos PRs #1, #2 e #3 foram **fechados sem merge individual**, pois suas alterações foram consolidadas no PR #4. Lane **Jules IDLE**, **Sol IDLE**.
 
-**PENDÊNCIA SEPARADA — CODEX QA01 VISUAL:** o Codex reportou 108 comparações e layout mobile antes de atingir o limite, mas deixou ~6 arquivos visuais alterados somente no checkout local. **Não foram incluídos no PR #4 nem descartados**. Precisa retomar seu trabalho local, publicar e concluir a revisão visual antes de declarar o Animation Lab aprovado esteticamente. Nenhum gameplay, servidor, multiplayer ou asset foi alterado na integração.
+**HISTÓRICO DA PENDÊNCIA — CODEX QA01 VISUAL:** os arquivos visuais locais não foram incluídos no PR #4 nem descartados. Essa entrega foi retomada e concluída na QA01 acima, com a base lógica atual sincronizada e nova validação. Aprovação funcional do inspetor não é aprovação estética dos personagens. Nenhum gameplay, servidor, multiplayer ou asset foi alterado na integração.
 
 ## Animation Lab — relógio de prévia Sol (19/10/2026)
 

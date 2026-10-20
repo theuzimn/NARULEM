@@ -65,6 +65,12 @@ export class FoundationPreview {
   }
   return betaFrame;
  }
+ /** Read back the assigned atlas frame; never use the requested playback frame. */
+ spriteFrame(animation:FoundationAnimation):number|undefined {
+  const sequence=this.manifest.animations[animation],atlasFrame=Number(this.candidate.frame.name);
+  const local=atlasFrame-sequence.startFrame;
+  return this.candidate.texture.key===FOUNDATION_TEXTURE&&Number.isInteger(atlasFrame)&&local>=0&&local<sequence.frames?local:undefined;
+ }
  private drawRig(joints:Joints,x:number,pivot:Point,options:AnimationLabOptions,blender:boolean){
   const g=this.guides,point=(key:Joint):Point=>[x+(joints[key][0]-pivot[0])*options.direction,joints[key][1]-pivot[1]];
   if(options.pivots){

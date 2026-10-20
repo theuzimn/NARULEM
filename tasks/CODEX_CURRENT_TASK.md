@@ -1,25 +1,26 @@
-# CODEX — IDLE após HashLink 06R
+# CODEX — HashLink 07 / origem do SpriteLib.TMOD
 
 Data: **2026-10-20**
-Status: **IDLE — HASHLINK 06R CONCLUÍDA E ARQUIVADA**
+Status: **AUTORIZADA PELO USUÁRIO; AGUARDANDO INÍCIO MANUAL DO CODEX**
 Owner: **CODEX**
-Lane: **PESQUISA ESTÁTICA LOCAL / DOCUMENTAL**
+Lane: **PESQUISA ESTÁTICA LOCAL / SOMENTE DOCUMENTAÇÃO**
 
-## Última tarefa — concluída
+## Tarefa atual (única)
 
-**Nenhuma missão ativa.** [HashLink 06R arquivada](archive/2026-10-20-codex-hashlink06r-resume.md); [relatório](../docs/research/DEAD_CELLS_HASHLINK06R_REPORT.md). Um único chamador/corpo novo examinado: `HSprite.sync` (`f@1924`) chama diretamente `f@1210`; a origem imediata do argumento foi demonstrada em campos e expressão locais. Unidade, relógio produtor, FPS e renderização continuam não comprovados. Parada no primeiro elo novo, sem expansão de escopo.
+**Leia e execute, após sincronizar `main`:** [HashLink 07 — origem das escritas em `SpriteLib.TMOD`](pending/2026-10-20-codex-hashlink07-tmod-writers.md).
 
-**Usuário informou** que obteve o jogo pela Steam, duplicou a pasta para análise sem tocar na instalação original e renomeou arquivos. O **Codex informou ao usuário, após verificação read-only**, que original Steam e cópia são idênticos por SHA-256:
-- `deadcells.exe`: `3047311b41d9930adc986f6a34c92ca5b02c85bc0b71c514b5647897816b3025`, mesmo hash estudado nas HashLink anteriores.
-- `deadcells_gl.exe`: `06489415f452556dd2fd6e211924934a6d94b440e92afd2add0720d1763c1e4a`.
-- `FileVersion` e `ProductVersion` vazios; rótulo comercial “35.8” **não verificado**.
+O usuário respondeu **"sinbora"** à proposta de prosseguir à HashLink 07 para investigar os escritores de `SpriteLib.TMOD` e o avanço das animações. Autorização de pesquisa **não é início da execução local**.
 
-**Limites respeitados:** identidade da cópia conferida antes/depois; procedência declarada e autorização direta registradas; nenhuma modificação do original/cópia ou bypass. Uma desserialização em memória, um candidato examinado e uma função inédita, dentro dos limites de **2 candidatos, 3 funções, 45 minutos, single-agent**. Não repetidos REA 01 nem os corpos HashLink 02–05. Código, arte, gameplay/runtime do NARULEM, PR #6/#7 e temporários bloqueados preservados. **Não iniciar HashLink 07.**
+**Pergunta única:** quem escreve/inicializa `libs.heaps.slib.SpriteLib.TMOD`, e qual é a origem imediata do valor escrito? Priorize um único elo local comprovável. **Limites rígidos:** 45 minutos, um agente, uma desserialização estática HLB v5 em memória, máximo 2 candidatos escritores/3 novos corpos. Sem REA 01 novamente; não ampliar para `elapsedTime`/`wantedFPS`, hitboxes, dano ou o sistema inteiro.
 
-**Histórico preservado:** a [HashLink 06 original](../docs/research/DEAD_CELLS_HASHLINK06_REPORT.md) foi corretamente encerrada antes de ler o binário por falta de comprovação documental naquela ocasião. Seu relatório permanece inalterado. A identidade foi verificada **posteriormente**, e esta retomada tem seu próprio relatório 06R; não reescrever retroativamente o bloqueio anterior.
+**Identidade e segurança:** usuário declarou origem Steam, duplicação da instalação e renomeação da cópia; Codex informou anteriormente hashes iguais de Steam e cópia de `deadcells.exe` (`3047311b41d9930adc986f6a34c92ca5b02c85bc0b71c514b5647897816b3025`), mesmo de 02–06R. Revalidar hash da cópia antes/depois, observar permissões aplicáveis, não modificar original/cópia, sem DRM bypass ou distribuição de código/assets privados. Se identidade/permissões/conflito falharem, STOP/BLOCKER.
 
-**Casa do Vale:** [PR #7](https://github.com/theuzimn/NARULEM/pull/7) draft e sem merge; fontes preservadas. O usuário aprovou seu estilo e microgameplay como referência para futuro jogo de terror separado; no NARULEM, o proxy genérico será substituído pelo protagonista original produzido em 3D e convertido a sprite 2D depois de aprovação, **não nesta pesquisa**. Ver [referência preservada](../docs/concepts/HORROR_2D_INTERIOR_REFERENCE.md).
+**Base técnica já comprovada:** [HashLink 06R](../docs/research/DEAD_CELLS_HASHLINK06R_REPORT.md) — `HSprite.sync` (`f@1924`) chama `AnimManager._update` (`f@1210`), selecionando argumento entre `SpriteLib.TMOD` e `RenderContext.elapsedTime × Timer.wantedFPS` conforme NaN e `needUpdates`. O **escritor de TMOD, produtores, unidades, FPS real e runtime não foram demonstrados**. Não reabrir o corpo 1924 nem repetir 02–06R.
 
-## Encerramento
+**Preservação:** não alterar código, assets, testes ou servidor do NARULEM. Sol continua IDLE segundo a verificação anterior; confirmar novamente no início. PR #6 (FOREST01) e PR #7 (INTERIOR HOUSE01), drafts sem merge, intactos. Casa do Vale é referência autoral para futuro jogo de terror 2D; não integrar nem alterar seu proxy nesta missão. Não apagar temporários com limpeza bloqueada.
 
-Entrega somente documental: relatório 06R, breve estado, missão arquivada e lane **IDLE**. Commit/push e blobs conferidos no fechamento. Uma próxima pesquisa exige nova missão explícita. No futuro merge do PR #7, preservar a lane canônica mais recente de `main`, sem restaurar tarefas antigas. **PARAR.**
+## Saída
+
+Novo relatório `docs/research/DEAD_CELLS_HASHLINK07_REPORT.md`, resumo curto em `docs/PROJECT_STATE.md`, arquivar task, lane Codex **IDLE**; verificar commit/blobs no GitHub. Se não houver elo comprovado, registrar limites e parar. **Não iniciar HashLink 08 automaticamente.**
+
+**AGUARDAR comando manual enviado ao Codex; não afirmar pesquisa executada.**

@@ -1,12 +1,12 @@
 import {describe, it, expect} from 'vitest';
 import {advanceLabClock, labFrameAt, stepLabClock, type LabClockState} from '../client/src/game/lab-clock.js';
 
-describe('Animation Lab QA02 — Clock Logic & Cadence Stress Tests', () => {
+describe('Animation Lab QA02/QA03 — Clock Logic & Cadence Stress Tests', () => {
   const defaultState: LabClockState = { elapsed: 0, frame: 0, playing: true };
   const variableDurations = [15, 250, 45, 180, 10]; // Total = 500 ms
 
-  describe('1. Cadence Parity & Floating-Point Drift Reproduction', () => {
-    it('demonstrates 60 FPS precision wrapping vs 30 FPS float drift at loop boundary', () => {
+  describe('1. Cadence Parity & Precision Wrapping (QA03)', () => {
+    it('yields exact 60 FPS and 30 FPS frame 0 wrapping at loop boundary after 10 complete cycles', () => {
       const totalTimeMs = 5000; // Exact multiple of animation total (10 cycles of 500ms)
       const frame60Ms = 1000 / 60;
       const frame30Ms = 1000 / 30;
@@ -33,12 +33,10 @@ describe('Animation Lab QA02 — Clock Logic & Cadence Stress Tests', () => {
         state30 = advanceLabClock(state30, frame30Ms, 1, variableDurations, true);
       }
 
-      // BUG REPRODUCTION: Accumulated float drift yields elapsed = 499.9999999999989 ms.
-      // Because 499.9999999999989 < 500, loop modulo (elapsed % 500) does NOT wrap to 0.
-      // Consequently, state30 remains at frame 4 instead of wrapping to frame 0.
-      expect(state30.elapsed).toBeCloseTo(500, 10);
-      expect(state30.elapsed).toBeLessThan(500);
-      expect(state30.frame).toBe(4); // Demonstrates Sol BLOCKER: Frame 4 instead of Frame 0
+      // LAB CLOCK QA03: Require correct loop boundary wrapping behavior (Frame 0, elapsed ≈ 0)
+      // Sol's PR #2 fix resolves float precision underflow (499.9999999999989 ms) so that 30 FPS wraps to frame 0
+      expect(state30.frame).toBe(0);
+      expect(state30.elapsed % 500).toBeCloseTo(0, 5);
     });
   });
 

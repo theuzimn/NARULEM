@@ -36,6 +36,6 @@ Essas etapas **não precisam ser pesquisas REA sucessivas**: perguntas artístic
 
 ## Gate atual
 
-Em 20/10/2026, `main` ainda mostra a lane Codex ocupada por `INTERIOR HOUSE01`. O PR #7 foi **publicado e está em draft**, sem merge; a branch da casa já registra Codex IDLE. Antes de ativar HashLink 06, reconciliar a task canônica com a entrega da branch, sem trazer automaticamente os arquivos do PR #7 para o runtime. O usuário sinalizou desejo de retomar a pesquisa; isso **não é confirmação de que o Codex local esteja livre, autenticado ou preparado**.
+Em 20/10/2026, a branch `codex/interior-house01` entregou a casa no [PR #7](https://github.com/theuzimn/NARULEM/pull/7), draft e **sem merge**, com lane Codex IDLE **na branch**. A task canônica da `main` foi reconciliada posteriormente: `tasks/CODEX_CURRENT_TASK.md` agora referencia a **HashLink 06 autorizada, aguardando invocação manual**. Nenhum conteúdo da casa foi mesclado ou alterado por essa reconciliação. Ao mesclar PR #7 no futuro, preservar a lane mais recente da `main`, sem reativar HOUSE01.
 
-**Próxima ação recomendada:** assim que a casa estiver preservada com handoff/branch segura e a lane disponível, ativar a HashLink 06 limitada; publicar relatório e retornar ao desenvolvimento original, em vez de continuar automaticamente para HashLink 07.
+**Próxima ação:** ao ser invocado manualmente, o Codex deve confirmar que não há outra execução simultânea, validar a procedência legítima do exemplar e, somente então, executar a **HashLink 06 limitada**; publicar relatório e voltar IDLE. Se o gate falhar, parar com BLOCKER e consultar apenas fontes públicas. **Não iniciar HashLink 07 automaticamente.**

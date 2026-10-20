@@ -37,9 +37,9 @@ export type AnimationLabCommand =
   | { type:'close' };
 export interface AnimationLabTelemetry {
   animation:string;
+  /** Zero-based frame requested by the local preview clock. */
   frame:number;
   frames:number;
-  /** Zero-based frame requested by the local preview clock. */
   frameDuration:number;
   elapsed:number;
   playing:boolean;

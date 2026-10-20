@@ -27,6 +27,8 @@ O Sol é responsável principalmente por:
 
 Nenhuma tarefa de programação ativa neste momento.
 
+**Última entrega (19/10/2026):** relógio de prévia original do Animation Lab, integração em WorldScene, testes adicionados (não executados neste chat) e contrato opcional de telemetria. [Arquivada](archive/2026-10-19-sol-animation-lab-clock.md); [plano de QA/handoff](../docs/ANIMATION_LAB_TIMING_2026_10_19.md). Sol permanece IDLE durante a integração visual do Codex. Se QA indicar erro na lógica, registrar BLOCKER e devolver à lane Sol.
+
 A próxima tarefa deve ser escrita aqui pelo Sol quando o usuário solicitar uma implementação lógica.
 
 ## Rule

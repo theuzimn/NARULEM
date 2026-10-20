@@ -12,6 +12,7 @@ import { loadAnimationCatalog, type AnimationCatalog } from '../animation-librar
 import { AnimationLibraryPreview, LibraryPlaceholder, clearLibraryAsset, loadLibraryAsset, type LibraryManifest } from './animation-library-preview.js';
 import { Landscape, LABEL_STYLE } from './landscape.js';
 import { Actor } from './actors.js';
+import { advanceLabClock, stepLabClock } from './lab-clock.js';
 import { Atmosphere } from './atmosphere.js';
 import { ANIMATIONS, type AnimationName } from '../../../shared/animation-data.js';
 import { getWeapon } from '../../../shared/weapons.js';
@@ -109,7 +110,7 @@ export class WorldScene extends Phaser.Scene {
     if(this.textures.exists(FOUNDATION_TEXTURE))this.textures.remove(FOUNDATION_TEXTURE);
     this.cache.json.remove(FOUNDATION_MANIFEST);this.foundationError='';this.ensureFoundation();return;
    }
-   if(command.type==='step'){this.lab.playing=false;const durations=this.labDurations();this.labFrame=this.lab.characterSource==='library'&&this.libraryManifest?.loop===false?Math.max(0,Math.min(durations.length-1,this.labFrame+command.delta)):(this.labFrame+command.delta+durations.length)%durations.length;this.labElapsed=durations.slice(0,this.labFrame).reduce((a,b)=>a+b,0);return;}
+   if(command.type==='step'){const next=stepLabClock({elapsed:this.labElapsed,frame:this.labFrame,playing:this.lab.playing},command.delta,this.labDurations(),this.lab.characterSource!=='library'||this.libraryManifest?.loop!==false);this.labElapsed=next.elapsed;this.labFrame=next.frame;this.lab.playing=next.playing;return;}
    if(command.type==='restart'){this.labElapsed=0;this.labFrame=0;return;}
    const wasOpen=this.lab.enabled;this.lab={...this.lab,...command.patch};
    if(command.patch.libraryId!==undefined||command.patch.characterSource){this.library?.destroy();this.library=null;this.libraryManifest=null;this.libraryError='';this.labElapsed=0;this.labFrame=0;}
@@ -166,7 +167,7 @@ export class WorldScene extends Phaser.Scene {
    const definition=ANIMATIONS[animation],weapon=getWeapon(this.lab.weaponId),attack=weapon?[...weapon.combo,weapon.skill].find(a=>a.animationKey===animation):null;return Array.from({length:definition.frames},(_,f)=>attack?(f<3?attack.startup/3:f<6?attack.active/3:attack.recovery/2):1000/definition.fps);
   }
   private updateLab(delta:number,serverNow:number){
-   const actor=this.labActor;if(!actor)return;const animation=this.lab.animation||'idle',durations=this.labDurations(),total=durations.reduce((a,b)=>a+b,0);
+   const actor=this.labActor;if(!actor)return;const animation=this.lab.animation||'idle',durations=this.labDurations();
    if(this.lab.characterSource==='library'){
     actor.container.setVisible(false);
     const entry=this.libraryCatalog?.entries.find(item=>item.id===this.lab.libraryId),manifest=this.libraryManifest;
@@ -176,11 +177,8 @@ export class WorldScene extends Phaser.Scene {
      this.onLab({animation:this.lab.libraryId||'Biblioteca',frame:0,frames:0,frameDuration:0,elapsed:0,playing:this.lab.playing,weapon:entry?.weaponFamily||'Sem arma',phase:this.libraryError?'indisponível':this.libraryLoad?'carregando':entry?.status||'PLANNED',renderer:this.lighting.webgl?'WebGL':'Canvas',normalsAvailable:false,note:this.libraryError?`${this.libraryError} Use Recarregar export.`:this.libraryLoad?'Carregando export e juntas do Blender…':entry?`${entry.status} · ${entry.purpose} ${entry.condition||''} Sem export; nenhum sprite substituto.`:'Selecione uma entrada do catálogo.'});return;
     }
     this.libraryPlaceholder?.container.setVisible(false);
-    if(this.lab.playing){
-     const elapsed=this.labElapsed+Math.min(delta,100)*this.lab.speed;
-     if(!manifest.loop&&elapsed>=total){this.labElapsed=total;this.labFrame=durations.length-1;this.lab.playing=false;}
-     else{this.labElapsed=manifest.loop?elapsed%total:elapsed;this.labFrame=Math.min(durations.length-1,Math.floor(this.labElapsed/(1000/manifest.fps)));}
-    }
+    const clock=advanceLabClock({elapsed:this.labElapsed,frame:this.labFrame,playing:this.lab.playing},delta,this.lab.speed,durations,manifest.loop);
+    this.labElapsed=clock.elapsed;this.labFrame=clock.frame;this.lab.playing=clock.playing;
     this.library.update(actor.state.x,actor.state.y,this.lab,this.labFrame);
     this.onLab({animation:manifest.id,frame:this.labFrame,frames:manifest.frames,frameDuration:1000/manifest.fps,elapsed:this.labElapsed,playing:this.lab.playing,weapon:entry?.weaponFamily||'Sem arma · revisão do corpo',phase:`${manifest.status} · ${manifest.loop?'loop':'one-shot'}`,renderer:this.lighting.webgl?'WebGL':'Canvas',normalsAvailable:false,note:`Export Blender · albedo neutro e juntas projetadas. ${this.lab.compare&&manifest.baseline?'Beta 0.4 e Foundation 01 alinhadas por fase e escala.':'Sem mistura com o personagem de gameplay.'} ${manifest.loop?'':'One-shot segura o último quadro; use Reiniciar.'} Aprovação estética pendente.`});return;
    }
@@ -189,7 +187,8 @@ export class WorldScene extends Phaser.Scene {
     actor.container.setVisible(false);
     this.onLab({animation,frame:this.labFrame,frames:durations.length,frameDuration:durations[this.labFrame],elapsed:this.labElapsed,playing:this.lab.playing,weapon:'Sem arma',phase:this.foundationError?'indisponível':'carregando',renderer:this.lighting.webgl?'WebGL':'Canvas',normalsAvailable:false,note:this.foundationError?`${this.foundationError} Use Recarregar export ou volte à Beta 0.4.`:'Carregando atlas e juntas exportados do Blender…'});return;
    }
-   if(this.lab.playing){this.labElapsed=(this.labElapsed+Math.min(delta,100)*this.lab.speed)%total;let remaining=this.labElapsed;this.labFrame=0;while(this.labFrame<durations.length-1&&remaining>=durations[this.labFrame])remaining-=durations[this.labFrame++];}
+   const clock=advanceLabClock({elapsed:this.labElapsed,frame:this.labFrame,playing:this.lab.playing},delta,this.lab.speed,durations,true);
+   this.labElapsed=clock.elapsed;this.labFrame=clock.frame;this.lab.playing=clock.playing;
    if(foundationMode&&this.foundation&&isFoundationAnimation(animation)){
     actor.container.setVisible(false);
     const betaFrame=this.foundation.update(actor.state.x,actor.state.y,this.lab,animation,this.labFrame);

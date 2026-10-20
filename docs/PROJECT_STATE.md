@@ -1,5 +1,11 @@
 # Estado Atual do Narulem
 
+## SCENERY FOREST01 — proposta visual em revisão (20/10/2026)
+
+**CODEX IDLE nesta branch; APROVAÇÃO ESTÉTICA PENDENTE.** [PR #6](https://github.com/theuzimn/NARULEM/pull/6), branch `codex/scenery-forest01`, sem merge: quatro sprites originais de raízes, samambaias, pedras com musgo e serrapilheira; 49 instâncias somente em `forest`; oito capturas antes/depois em desktop/mobile. Typecheck/build, 5/5 testes de composição e lint dos arquivos da missão passaram. Lint global local mantém os quatro erros do script antigo ignorado de estudo de vídeo. Commit de arte `802a9b2eb4d576439b0438ff2c8cfb18e4b6f19a` e blobs confirmados no GitHub.
+
+**BLOCKER PARA SOL:** apesar do PR #5, Baixo/Alto preserva escala mas ainda desloca o fundo no Canvas desktop: camada distante +158,4 px X / +99,73 px Y no Baixo, com worldView idêntico. Mobile tem arredondamento e equivalência exata inconclusiva. Câmera/presets/gameplay não alterados. [Relatório, medidas, evidências e limitações](SCENERY_FOREST01_REPORT.md); [missão arquivada](../tasks/archive/2026-10-20-codex-scenery-forest01.md). Main continua na versão anterior até revisão do PR; não duplicar a missão nem iniciar outra automaticamente.
+
 ## Cenário — composição estável entre níveis gráficos (20/10/2026)
 
 **SOL / CORREÇÃO DE CÓDIGO INTEGRADA.** A pedido do usuário, o [PR #5](https://github.com/theuzimn/NARULEM/pull/5) foi mesclado na `main` como `58d7ac4578dd47a132d2b7f024349263a46bcd3e`. Antes, os presets Baixo/Médio mudavam parallax/foreground e `Landscape.update()` escondia objetos persistentes do fundo conforme `backgroundQuality`; isso alterava a composição percebida ao mudar a qualidade. Agora os presets preservam parallax e camadas de primeiro plano, a qualidade não elimina imagens permanentes de fundo, e perfis salvos não customizados são atualizados para a nova configuração, mantendo volumes e ajustes pessoais independentes. O perfil Custom mantém overrides explícitos. Resolução, efeitos, partículas e iluminação continuam ajustáveis.

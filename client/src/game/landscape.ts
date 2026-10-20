@@ -363,6 +363,24 @@ export class Landscape {
 
     this.image(760,540,'log',7);this.image(1150,540,'log',7).setFlipX(true);
 
+    // Ground kit uses its own deterministic stream: existing trees, platforms,
+    // interactives and later scenery keep exactly the same random sequence.
+    const detail=random(this.region.split('').reduce((seed,c)=>seed+c.charCodeAt(0),711)+41);
+    for(let i=0;i<17;i++){
+      const x=i*108+(i%2?27:0);
+      this.image(x,544,'forest-roots',5).setTint(0x94a88a).setFlipX(i%2===1);
+    }
+    for(const x of [8,1530])this.image(x,544,'forest-roots',5,1.5).setTint(0x628a70);
+    for(let i=0;i<20;i++){
+      const x=55+i*83+Math.floor(detail()*31);
+      // Leave portal approaches and the harvestable ore's outline open.
+      if(x<130||x>this.def.width-100||Math.abs(x-870)<67)continue;
+      this.image(x,544,'forest-litter',5).setFlipX(i%2===0);
+      // Uniform nearest-neighbor scaling only; never squash a sprite's aspect.
+      if(i%3!==1)this.image(x+14,542,'forest-ferns',3,i%2?.75:1).setFlipX(i%2===1);
+      if(i%3===1)this.image(x-16,543,'forest-moss-stone',6,i%2?.75:1).setFlipX(i%2===0);
+    }
+
   }
 
   private pillar(g:Phaser.GameObjects.Graphics,x:number,y:number,h:number) {

@@ -1,0 +1,108 @@
+{
+  "beforeAfter": [
+    {
+      "name": "desktop",
+      "preset": "low",
+      "existingGeometry": "unchanged",
+      "fpsBefore": 60,
+      "fpsAfter": 60,
+      "objectsBefore": 142,
+      "objectsAfter": 191,
+      "added": 49
+    },
+    {
+      "name": "desktop",
+      "preset": "high",
+      "existingGeometry": "unchanged",
+      "fpsBefore": 48,
+      "fpsAfter": 48,
+      "objectsBefore": 142,
+      "objectsAfter": 191,
+      "added": 49
+    },
+    {
+      "name": "mobile",
+      "preset": "low",
+      "existingGeometry": "unchanged",
+      "fpsBefore": 60,
+      "fpsAfter": 60,
+      "objectsBefore": 142,
+      "objectsAfter": 191,
+      "added": 49
+    },
+    {
+      "name": "mobile",
+      "preset": "high",
+      "existingGeometry": "unchanged",
+      "fpsBefore": 60,
+      "fpsAfter": 60,
+      "objectsBefore": 142,
+      "objectsAfter": 191,
+      "added": 49
+    }
+  ],
+  "desktopMountains": [
+    {
+      "depth": -25,
+      "deltaLowMinusHigh": {
+        "x": 158.4,
+        "y": 99.72666666666667
+      },
+      "scaleEqual": true
+    },
+    {
+      "depth": -24,
+      "deltaLowMinusHigh": {
+        "x": 140.4,
+        "y": 88.52666666666667
+      },
+      "scaleEqual": true
+    },
+    {
+      "depth": -23,
+      "deltaLowMinusHigh": {
+        "x": 122.4,
+        "y": 77.32666666666665
+      },
+      "scaleEqual": true
+    }
+  ],
+  "assets": [
+    {
+      "key": "forest-roots",
+      "width": 128,
+      "height": 44,
+      "bytes": 1442,
+      "transparent": 3598,
+      "opaque": 2034,
+      "rgbaBytes": 22528
+    },
+    {
+      "key": "forest-ferns",
+      "width": 96,
+      "height": 58,
+      "bytes": 2523,
+      "transparent": 3320,
+      "opaque": 2248,
+      "rgbaBytes": 22272
+    },
+    {
+      "key": "forest-moss-stone",
+      "width": 78,
+      "height": 40,
+      "bytes": 986,
+      "transparent": 1481,
+      "opaque": 1639,
+      "rgbaBytes": 12480
+    },
+    {
+      "key": "forest-litter",
+      "width": 112,
+      "height": 16,
+      "bytes": 740,
+      "transparent": 1300,
+      "opaque": 492,
+      "rgbaBytes": 7168
+    }
+  ]
+}

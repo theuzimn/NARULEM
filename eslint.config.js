@@ -11,5 +11,12 @@ export default tseslint.config(
   rules:{'@typescript-eslint/no-unused-vars':['error',{argsIgnorePattern:'^_',caughtErrorsIgnorePattern:'^_'}]}
  },
  {files:['**/*.ts'],rules:{'no-undef':'off'}},
- {files:['**/*.{js,mjs}'],rules:{'@typescript-eslint/no-require-imports':'off'}}
+ {files:['**/*.{js,mjs}'],rules:{'@typescript-eslint/no-require-imports':'off'}},
+ // The scripts below are Node/Playwright drivers whose page.evaluate callbacks
+ // execute in the browser, not in Node. Scope browser globals to these reviews.
+ {files:['tools/character_pipeline/**/*.mjs'],languageOptions:{globals:{
+  window:'readonly',document:'readonly',Event:'readonly',innerWidth:'readonly',innerHeight:'readonly',scrollTo:'readonly'
+ }}},
+ // This page-level lexical binding is provided by weapon-proxy03-review.html.
+ {files:['tools/character_pipeline/check_weapon_proxy03.mjs'],languageOptions:{globals:{images:'readonly'}}}
 );

@@ -1,23 +1,45 @@
-# Codex — tarefa atual
+# CODEX / Animation Lab QA01 — inspeção visual do relógio de prévia
 
-Status: **IDLE**
+Data: 2026-10-19
+Status: **AUTORIZADA NA CONTINUAÇÃO PELO USUÁRIO — AGUARDANDO DISPARO MANUAL DO CODEX**
 Owner: **CODEX**
-Lane: **PESQUISA ENCERRADA / AGUARDANDO NOVA MISSÃO**
+Lane: **INTEGRAÇÃO VISUAL + QA LOCAL**
+Sol: **IDLE**, lógica/contratos já publicados. Esta missão não é HashLink 06.
 
-## Última missão concluída
+## Contexto exato
 
-**HashLink 05 — origem temporal do avanço de quadros**, encerrada em 19/10/2026 no primeiro elo novo sustentado, dentro do limite de 60 minutos.
+Leia em ordem: `AGENTS.md`, `docs/AI_CONTEXT.md`, `docs/PROJECT_STATE.md`, `tasks/SOL_CURRENT_TASK.md`, esta tarefa e **`docs/ANIMATION_LAB_TIMING_2026_10_19.md`**. Sincronize `theuzimn/NARULEM` / `main` **antes de editar**. Não vasculhe todo o jogo nem reanalise Dead Cells.
 
-- [Relatório técnico, evidências e limitações](../docs/research/DEAD_CELLS_HASHLINK05_REPORT.md).
-- [Missão original integralmente arquivada e resultado](archive/2026-10-19-codex-hashlink05-frame-timing.md).
-- Uma desserialização, um caminho candidato e um corpo inédito examinado: `f@1210`, `AnimManager._update`.
-- Confirmada dependência local: parâmetro de avanço → progresso acumulado → cursor → escolha de quadro → solicitação virtual ao sprite.
-- **Não comprovados:** origem externa do parâmetro, unidade de tempo, playback real e chamada direta a `f@1178`. A conexão com a HashLink 04 é a interface visual observada.
-- Hash do executável preservado. Dead Cells não executado ou modificado; nenhum asset ou código proprietário publicado. Gameplay e assets do NARULEM intactos.
-- Bloqueio anterior de limpeza respeitado: nenhum temporário antigo removido, nenhuma alteração de permissões e nenhum novo temporário de análise no disco.
+**Sol já implementou (não duplicar):**
+- `client/src/game/lab-clock.ts`: relógio puro local em ms, com loop, one-shot, pausa e stepping.
+- `client/src/game/WorldScene.ts`: integração nos três modos de prévia e retirada do cap de 100 ms de delta.
+- `tests/lab-clock.test.ts`: testes novos (ainda não executados no chat Sol).
+- `client/src/presentation-types.ts`: campos opcionais de telemetria `spriteFrame`, `authoredFps`, `renderFps`. O campo `frame` já existente é o **quadro solicitado**; `spriteFrame` representa o índice zero-based **atribuído ao objeto Phaser**, nunca confirmação do pixel exibido.
 
-## Continuidade
+**Pergunta prática:** após aplicar quadro ao objeto de prévia, conseguimos inspecionar honestamente o quadro nele atribuído e mostrar isso ao usuário junto de FPS de autoria, FPS renderizado e tempo decorrido, sem duplicar regras?
 
-Sequência planejada de pesquisa encerrada. **PARAR e aguardar nova missão explícita. Não iniciar HashLink 06 automaticamente.**
+## Passos e resultado esperado
 
-Foundation02 reprovada permanece preservada. Body Blockout03 e Proxy05c não estão autorizados por esta missão. Não retomar trabalho artístico, gameplay ou outra pesquisa por conta própria.
+1. Primeiro **validar o trabalho do Sol no computador local**, com dependências já instaladas se possível: `npm run typecheck`; `npx vitest run tests/lab-clock.test.ts`; lint focalizado ou `npm run lint` quando pertinente. Se falhar por regressão do relógio ou contrato, informe **BLOCKER PARA SOL** com comando, erro e arquivos; **não altere `lab-clock.ts` nem reimplemente temporização**.
+2. Se base validar, implementar no inspetor do Animation Lab uma apresentação pequena e legível (desktop/mobile): **quadro solicitado**, **quadro atribuído ao objeto Phaser** (ou “indisponível”), **FPS de autoria** (quando disponível), **FPS de render** e tempo da prévia em milissegundos. Mostrar explicitamente que objeto atualizado ≠ pixels na tela confirmados. Evitar sobrecarregar o painel.
+3. Preencher os campos opcionais de `AnimationLabTelemetry` a partir de dados reais, sem valores supostos: em `WorldScene` é possível consultar os objetos de prévia **após** aplicar o quadro; para classes de preview visual, expor getter pequeno de **frame efetivamente atribuído ao Phaser.Image** quando necessário. Se não puder resolver conversão de frame do atlas para índice local com confiança, informar “indisponível” e descrever o limite. Não inferir frame pelos mesmos cálculos que o geraram: a checagem deve ser independente da variável `labFrame`.
+4. Usar FPS reais disponíveis da cena para render e metadados existentes para autoria. A Beta 0.4 pode usar **durações variáveis por fase de golpe**, mesmo que `ANIMATIONS` declare FPS base; não apresentar FPS base como única duração efetiva.
+5. Conferir manualmente Beta 0.4, Foundation01 e Library **com export existente** nos comandos: Reproduzir/Pausar, 0.5×/1×/2×, Quadro anterior/próximo, Reiniciar, loops e one-shot. Conferir ainda placeholder de biblioteca PLANNED/sem export. Validar desktop e viewport mobile (p.ex. 390 px).
+6. Se houver modo de teste/captura existente, comparar progresso após 250 ms de delta com vários deltas menores de soma equivalente, sem manipular o servidor. Não criar simulações que alterem multiplayer. Diferenciar teste unitário de observação do navegador.
+7. Não mudar relógio, tipos centrais além dos campos já acordados, combate, armas, server, shared, saves, autoria 3D/2D, assets existentes nem aprovar Fundação02. **Não fabricar nova arte.**
+
+## Arquivos de escopo
+
+Preferidos: `client/src/presentation-lab.ts`, estilos específicos do Lab em `client/src/style.css` / `presentation.css`, `client/src/game/animation-library-preview.ts`, `client/src/game/foundation-preview.ts` e **exclusivamente telemetria visual** no `client/src/game/WorldScene.ts`. `actors.ts` só para leitura/pequeno getter visual, se realmente necessário. `presentation-types.ts` não precisa de alteração.
+
+**Não editar:** `client/src/game/lab-clock.ts`, `tests/lab-clock.test.ts`, `server/`, `shared/`, código de combate, assets, `docs/research/`, ou outras tasks ativas.
+
+## Aceitação / parada
+
+- Quadro solicitado e quadro no sprite são valores distintos/independentes quando medidos; estados não disponíveis são explicitados, sem mentir que houve GPU/pixels confirmados.
+- FPS de autoria, velocidade de prévia, frameDuration (ms) e FPS de renderização não são confundidos.
+- Controles existentes preservados; one-shot para no último quadro, loop reinicia; mobile sem overflow; nenhuma substituição de personagem/arma.
+- Registrar comandos efetivamente executados, resultados e limitações, incluindo se nenhum browser local estava disponível. Falha de testes => BLOCKER, não prometer sucesso.
+- **Até 60 minutos, single-agent**, sem subagentes, sem branches paralelas desnecessárias. Parar quando os critérios mínimos estiverem documentados ou houver bloqueio.
+- Publicar código de UI/telemetria, relatório curto em `docs/ANIMATION_LAB_QA01_REPORT.md`, resumo mínimo em PROJECT_STATE, arquivar este prompt em `tasks/archive/2026-10-19-codex-animation-lab-qa01.md`, retornar a task Codex para **IDLE**, confirmar hashes/blobs remotos. Não apagar temporários com limpeza bloqueada.
+- **Nenhuma HashLink 06, trabalho do personagem, Proxy05c ou outra missão depois.**

@@ -11,9 +11,10 @@ export interface ClientSettings extends GraphicsOptions {
  masterVolume:number;musicVolume:number;sfxVolume:number;screenShake:number;flashIntensity:number;uiScale:number;
  graphicsPreset:GraphicsPreset;touchOpacity:number;showQuestTracker:boolean;showChat:boolean;highContrast:boolean;
 }
+/** Preset quality can alter shading/particles/resolution, never scene composition. */
 export const GRAPHICS_PRESETS:Record<PresetName,Readonly<GraphicsOptions>>={
- low:{renderScale:.75,fpsLimit:60,particleCount:36,vfxQuality:'low',environmentAnimation:true,foliageAnimation:false,dynamicLighting:false,normalLighting:false,lightShafts:'off',weatherQuality:'low',backgroundQuality:'low',parallax:false,foreground:false,waterEffects:false,ambientParticles:false,shadowQuality:'low',uiEffects:false},
- medium:{renderScale:1,fpsLimit:60,particleCount:72,vfxQuality:'medium',environmentAnimation:true,foliageAnimation:true,dynamicLighting:true,normalLighting:false,lightShafts:'low',weatherQuality:'medium',backgroundQuality:'medium',parallax:true,foreground:false,waterEffects:true,ambientParticles:true,shadowQuality:'low',uiEffects:true},
+ low:{renderScale:.75,fpsLimit:60,particleCount:36,vfxQuality:'low',environmentAnimation:true,foliageAnimation:false,dynamicLighting:false,normalLighting:false,lightShafts:'off',weatherQuality:'low',backgroundQuality:'low',parallax:true,foreground:true,waterEffects:false,ambientParticles:false,shadowQuality:'low',uiEffects:false},
+ medium:{renderScale:1,fpsLimit:60,particleCount:72,vfxQuality:'medium',environmentAnimation:true,foliageAnimation:true,dynamicLighting:true,normalLighting:false,lightShafts:'low',weatherQuality:'medium',backgroundQuality:'medium',parallax:true,foreground:true,waterEffects:true,ambientParticles:true,shadowQuality:'low',uiEffects:true},
  high:{renderScale:1,fpsLimit:60,particleCount:128,vfxQuality:'high',environmentAnimation:true,foliageAnimation:true,dynamicLighting:true,normalLighting:true,lightShafts:'high',weatherQuality:'high',backgroundQuality:'high',parallax:true,foreground:true,waterEffects:true,ambientParticles:true,shadowQuality:'high',uiEffects:true},
  ultra:{renderScale:1.25,fpsLimit:60,particleCount:208,vfxQuality:'high',environmentAnimation:true,foliageAnimation:true,dynamicLighting:true,normalLighting:true,lightShafts:'high',weatherQuality:'ultra',backgroundQuality:'high',parallax:true,foreground:true,waterEffects:true,ambientParticles:true,shadowQuality:'high',uiEffects:true}
 };
@@ -54,7 +55,12 @@ export function recommendGraphics(capabilities:GraphicsCapabilities=detectGraphi
 }
 export function loadSettings(capabilities?:GraphicsCapabilities):ClientSettings {
  try {
-  const saved=localStorage.getItem(SETTINGS_KEY);if(saved)return normalizeSettings(JSON.parse(saved) as Partial<ClientSettings>);
+  const saved=localStorage.getItem(SETTINGS_KEY);if(saved){
+   const normalized=normalizeSettings(JSON.parse(saved) as Partial<ClientSettings>);
+   // Presets define rendering cost, not a different layout. Refresh saved built-in
+   // presets when their composition policy changes; custom overrides stay intact.
+   return normalized.graphicsPreset==='custom'?normalized:saveSettings(applyGraphicsPreset(normalized,normalized.graphicsPreset));
+  }
   const legacy=localStorage.getItem(LEGACY_SETTINGS_KEY);
   if(legacy){const prior=JSON.parse(legacy) as Partial<ClientSettings>,preset=prior.vfxQuality==='low'?'low':prior.vfxQuality==='high'?'high':'medium';return saveSettings(normalizeSettings({...applyGraphicsPreset(DEFAULT_SETTINGS,preset),...prior,graphicsPreset:preset}));}
   return saveSettings(applyGraphicsPreset(DEFAULT_SETTINGS,recommendGraphics(capabilities).preset));

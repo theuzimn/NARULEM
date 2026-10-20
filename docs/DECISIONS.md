@@ -1,6 +1,6 @@
 # DECISIONS.md — Registro de decisões do NARULEM
 
-Atualizado em 2026-10-16.
+Atualizado em 2026-10-20.
 
 Este documento registra decisões que novos chats/agentes não devem rediscutir do zero sem motivo novo.
 
@@ -115,6 +115,22 @@ NPCs comuns devem reutilizar corpo-base, rig e biblioteca de movimentos sempre q
 O objetivo é permitir muitos NPCs visualmente distintos sem criar um corpo, rig e conjunto de animações do zero para cada personagem. NPCs narrativos ou muito importantes podem receber peças e animações exclusivas quando isso trouxer identidade real.
 
 Detalhes operacionais: `docs/NPC_VISUAL_SYSTEM.md`.
+
+## D-016 — Preservar a Casa do Vale como referência para um futuro jogo de terror
+
+Status: **APROVAÇÃO DO ESTILO E DO LOOP DEMONSTRATIVO COMO REFERÊNCIA**, não aprovação de lançamento nem de merge.
+
+O protótipo original `INTERIOR HOUSE01` do Codex — arte pixelada em corte frontal, casa/móveis, andar lateralmente por A/D/setas, `E` perto da porta para interação e botões touch — deve ser **preservado em código-fonte e assets originais** como ponto de partida para um **futuro jogo de terror 2D separado do NARULEM**, sem iniciar sua produção agora.
+
+O usuário aprovou a estética e deseja reaproveitar essas mecânicas do **nosso próprio protótipo**, não reproduzir conteúdo de jogos de terceiros. Fonte atual na branch `codex/interior-house01`, [PR #7](https://github.com/theuzimn/NARULEM/pull/7), draft e sem merge. **Não excluir a branch/PR sem backup/fonte acessível**. [Documento de preservação](concepts/HORROR_2D_INTERIOR_REFERENCE.md).
+
+## D-017 — Protagonista 3D convertido em pixel art nos interiores reais
+
+Status: **DIREÇÃO FUTURA**, não implementação aprovada neste momento.
+
+Em interiores definitivos do NARULEM, **o personagem humano genérico da prévia não é o herói final**: será substituído pelo **protagonista original do NARULEM**, modelado e animado em 3D e apresentado no runtime 2D por sprites/atlases conforme o pipeline híbrido D-009. A estética do personagem deve ser aprovada antes da integração; a Foundation02 rejeitada não é uma aprovação implícita.
+
+A `Casa do Vale` atual permanece intacta como protótipo isolado e como referência do jogo de terror futuro. Interiores de gameplay reais, entradas, navegação, colisões e sincronização multiplayer requerem contratos e implementação da lane Sol, seguidos de integração visual delimitada do Codex. Não alterar o proxy na branch de referência apenas por essa decisão.
 
 ## Como adicionar decisão
 

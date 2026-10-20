@@ -1,3 +1,13 @@
+# Arquivamento — HashLink 06R
+
+**CONCLUÍDA em 20/10/2026; lane Codex IDLE.** Procedência declarada pelo usuário e igualdade Steam/cópia verificadas antes da retomada; cópia exata novamente conferida antes/depois. Uma desserialização, um chamador examinado e um corpo inédito (`f@1924`, HSprite.sync).
+
+Confirmada chamada direta a `f@1210` e seleção local do argumento entre `SpriteLib.TMOD` e `RenderContext.elapsedTime` multiplicado por `Timer.wantedFPS`. Não comprovados escritores desses campos, relógio produtor, unidade, FPS, renderização ou ligação direta `f@1210 → f@1178`. Parada no primeiro elo novo sustentado.
+
+[Relatório 06R](../../docs/research/DEAD_CELLS_HASHLINK06R_REPORT.md). Relatório 06 original preservado; somente documentação, nenhum gameplay/asset alterado. PR #6/#7 e limpezas bloqueadas intactos. **Não iniciar HashLink 07 ou outra missão automaticamente.**
+
+## Prompt original preservado abaixo — histórico, não tarefa ativa
+
 # Codex / HashLink 06R — retomada da origem do parâmetro de avanço
 
 Data: **20/10/2026**

@@ -1,10 +1,12 @@
 # Estado Atual do Narulem
 
-## HashLink 06R — identidade Steam/cópia verificada e retomada preparada (20/10/2026)
+## HashLink 06R — chamador e origem imediata do avanço confirmados (20/10/2026)
 
 **Verificação relatada pelo Codex e fornecida pelo usuário:** o usuário declarou obter Dead Cells pela Steam e duplicar a pasta para análise sem alterar o original. A comparação read-only reportou SHA-256 idênticos original/cópia: `deadcells.exe` `3047311b41d9930adc986f6a34c92ca5b02c85bc0b71c514b5647897816b3025` (igual ao histórico HashLink 02–05) e `deadcells_gl.exe` `06489415f452556dd2fd6e211924934a6d94b440e92afd2add0720d1763c1e4a`. Os campos `FileVersion`/`ProductVersion` estão vazios: **rótulo comercial 35.8 não comprovado**. Identidade comprovada para os arquivos comparados; permissões aplicáveis permanecem requisito. Esta verificação **não incluiu nova análise HashLink**.
 
-**Próxima tarefa pronta, não executada:** [HashLink 06R](../tasks/pending/2026-10-20-codex-hashlink06r-resume.md), lane Codex, retomada estrita para investigar chamador/argumento de `f@1210` (2 candidatos / 3 funções inéditas / 45 min), somente leitura e relatório separado. A [HashLink 06 original](research/DEAD_CELLS_HASHLINK06_REPORT.md) continua arquivada com BLOCKER **historicamente correto**; não reescrever seu resultado. Sem modificações em gameplay/arte ou PRs #6/#7.
+**RETOMADA CONCLUÍDA:** uma desserialização e um único corpo novo, `HSprite.sync` (`f@1924`). Confirmada chamada direta a `f@1210`, com argumento escolhido entre `SpriteLib.TMOD` e o produto de `RenderContext.elapsedTime` por `Timer.wantedFPS`, conforme o teste NaN local e a guarda `needUpdates`. Escritores dos campos, relógio produtor, unidade/FPS, renderização e ligação direta `f@1210 → f@1178` continuam não comprovados. [Relatório 06R e limites](research/DEAD_CELLS_HASHLINK06R_REPORT.md). Hash da cópia preservado antes/depois; nenhum código ou asset proprietário publicado.
+
+Missão [arquivada](../tasks/archive/2026-10-20-codex-hashlink06r-resume.md), Codex **IDLE**. A [HashLink 06 original](research/DEAD_CELLS_HASHLINK06_REPORT.md) permanece inalterada com BLOCKER **historicamente correto**, anterior à conferência Steam/cópia e à retomada. Gameplay/arte/runtime, PR #6/#7 e limpezas bloqueadas preservados. **Não iniciar HashLink 07 automaticamente.**
 
 ## HashLink 06 — bloqueio de procedência; encerramento documental (20/10/2026)
 

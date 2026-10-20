@@ -48,7 +48,7 @@ try{
    for(let i=0;i<c.frames;i++){
     await figure.locator('.timeline').evaluate((el,i)=>{el.value=i;el.dispatchEvent(new Event('input'))},i);
     const state=await page.evaluate(n=>window.__PROXY05_REVIEW__.panels[n],clip.name);
-    assert.equal(state[key+'Frame'],i);assert.equal(state.playing,false);key==='before'?beforeStepped++:afterStepped++;
+    assert.equal(state[key+'Frame'],i);assert.equal(state.playing,false);if(key==='before')beforeStepped++;else afterStepped++;
    }
    await figure.locator('[data-action=previous]').click();assert.equal(await page.evaluate(([n,k])=>window.__PROXY05_REVIEW__.panels[n][k+'Frame'],[clip.name,key]),c.frames-2);
    await figure.locator('[data-action=next]').click();assert.equal(await page.evaluate(([n,k])=>window.__PROXY05_REVIEW__.panels[n][k+'Frame'],[clip.name,key]),c.frames-1);

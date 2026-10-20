@@ -1,6 +1,6 @@
 # CODEX — HashLink 06 / Origem do parâmetro de avanço da animação
 
-Status: **PENDENTE / RESERVADA — NÃO EXECUTAR ENQUANTO INTERIOR HOUSE01 ESTIVER ATIVA**
+Status: **AUTORIZADA PELO USUÁRIO — AGUARDANDO EXECUÇÃO MANUAL, CONDICIONADA À PROCEDÊNCIA LEGÍTIMA DO EXEMPLAR**
 Proposta: 20/10/2026
 Owner futuro: **CODEX (pesquisa estática local, execução somente após nova liberação)**
 Escopo: pesquisa original documentada de Dead Cells; **não** é tarefa de implementação do NARULEM.
@@ -15,9 +15,13 @@ Mas **não identificou quem fornece esse parâmetro**, sua unidade, relógio pro
 
 **Pergunta exclusiva da HashLink 06:** existe um **chamador estático verificável de `f@1210`** em que seja possível seguir o valor passado até uma fonte temporal localmente demonstrável, sem inferir que delta está em segundos ou que houve renderização real?
 
-## Antes de começar — gate de concorrência
+## Antes de começar — gate de concorrência / contexto reconciliado
 
-**NÃO COMEÇAR AGORA.** `tasks/CODEX_CURRENT_TASK.md` está ocupada pela missão `INTERIOR HOUSE01`; esta proposta não a substitui. Apenas após HOUSE01 ser publicada/encerrada e a lane Codex voltar a IDLE, e após instrução explícita de ativação, mover o escopo para a lane Codex (ou registrar uma tarefa específica equivalente), sem sobreposição. Verificar novamente `AGENTS.md`, `docs/AI_CONTEXT.md`, `docs/PROJECT_STATE.md`, `docs/DECISIONS.md`, `docs/CONCURRENCY_AND_SYNC.md`, `tasks/SOL_CURRENT_TASK.md`, `tasks/CODEX_CURRENT_TASK.md` e [relatório 05](../../docs/research/DEAD_CELLS_HASHLINK05_REPORT.md). Não iniciar quando outra tarefa estiver ativa.
+**INTERIOR HOUSE01 já está publicada para revisão no [PR #7](https://github.com/theuzimn/NARULEM/pull/7), branch `codex/interior-house01`, draft e sem merge.** A branch confirmou que a missão HOUSE01 foi finalizada e sua lane está IDLE. Em `main`, a task antiga ficou desatualizada porque o PR #7 não foi mesclado. Esta pesquisa HashLink 06 foi agora autorizada diretamente pelo usuário e registrada como próxima missão canônica; **não altera nem mescla arquivos do PR #7**, tampouco o PR #6. Antes de iniciar, verificar que não há outra execução Codex simultânea; se houver, parar.
+
+Conferir `AGENTS.md`, `docs/AI_CONTEXT.md`, `docs/PROJECT_STATE.md`, `docs/DECISIONS.md`, `docs/CONCURRENCY_AND_SYNC.md`, `tasks/SOL_CURRENT_TASK.md`, `tasks/CODEX_CURRENT_TASK.md` e [relatório 05](../../docs/research/DEAD_CELLS_HASHLINK05_REPORT.md).
+
+**Gate de procedência:** o relatório REA01 anotou que o exemplar histórico do executável não tem procedência oficial autenticada. Antes de operar, confirme que a análise usa uma cópia legítima e autorizada, sem bypass de DRM/proteções. **Se não for possível verificar, pare com BLOCKER e limite a pesquisa a fontes públicas e aos relatórios já salvos.**
 
 ## Roteiro de investigação limitado
 
@@ -43,4 +47,4 @@ Mas **não identificou quem fornece esse parâmetro**, sua unidade, relógio pro
 - GitHub commit e validação dos blobs; nenhum merge automático de código.
 - Declaração explícita se não se comprovou relógio, unidade, FPS, renderização ou vínculo a `f@1178`.
 
-**Situação presente: SOMENTE PLANEJAMENTO. Nada desta tarefa foi executado.**
+**Situação presente: AUTORIZADA, MAS AINDA NÃO EXECUTADA. Requer invocação manual do Codex e verificação do gate de procedência acima.**

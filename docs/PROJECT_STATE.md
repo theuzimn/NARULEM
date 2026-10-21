@@ -1,5 +1,13 @@
 # Estado Atual do Narulem
 
+## HashLink 12 DEEP — cadeia temporal ampliada (21/10/2026)
+
+**CONCLUÍDA:** três escritores tipados de `Timer.currentDT` examinados. Fonte imediata: importação nativa `std.sys_time`, diferença para `lastTimeStamp` e combinação condicionada com histórico. Quando a comparação com `maxDeltaTime` não é satisfeita, `currentDT` é preservado; o valor de referência é escrito em `Timer.elapsedTime`, outro campo. Reset usa `1 / wantedFPS`. `Boot.init` escreve configuração 60 / 0,1 / 0 para `wantedFPS` / limite / suavização; constantes não comprovam FPS real ou unidade.
+
+Confirmados ordem local Timer → update virtual → pedidos de cena/render, caminho distinto de `forceRender`, reset em `Level.resume` e atribuição/restauração de `Boot.speed`. Cadeia anterior até o avanço de animação reaproveitada com suas guardas e lacunas. Implementação/unidade do relógio nativo, política completa de pausa, ponte até `RenderContext.elapsedTime` e execução real permanecem desconhecidas. [Relatório aprofundado, diagrama e evidências](research/DEAD_CELLS_HASHLINK12_DEEP_REPORT.md).
+
+Um agente, uma desserialização, **11 corpos inéditos + uma ampliação necessária**, 232 posições exibidas. Hash da cópia igual antes/depois; processo encerrado, jogo não executado. [Prompt integral arquivado](../tasks/archive/2026-10-21-codex-hashlink12-timer-deep.md), lane Codex **IDLE**. Sol IDLE confirmado; somente cinco documentos na entrega. Relatórios anteriores, gameplay/código/assets/saves, PR #6/#7, interiores e temporários bloqueados preservados. **Não iniciar HashLink 13 automaticamente.** Os estados de desconhecimento abaixo pertencem às etapas históricas e são ampliados por este relatório.
+
 ## HashLink 11 — escritor de Timer.dt confirmado (21/10/2026)
 
 **CONCLUÍDA:** `hxd.$Timer.update` (`f@5996`, índice 38) escreve `dt` (campo 11 do global 573, tipo 1152), copiando diretamente o F64 lido de `currentDT` (campo 12 do mesmo global). Três candidatos tipados indexados; um corpo novo, apenas índices 35–38, e uma desserialização. Produtor de `currentDT`, unidade, relógio/FPS e execução real continuam não comprovados; `wantedFPS` e `Boot.speed` não investigados. [Relatório e limites](research/DEAD_CELLS_HASHLINK11_REPORT.md).

@@ -1,3 +1,15 @@
+# Encerramento — HashLink 12 DEEP
+
+**21/10/2026 — CONCLUÍDA.** Lane Codex **IDLE**. [Relatório aprofundado](../../docs/research/DEAD_CELLS_HASHLINK12_DEEP_REPORT.md).
+
+Três escritores tipados de `currentDT` examinados; reconstruída origem imediata na importação `std.sys_time`, diferença entre leituras e tratamento condicionado. Investigados reset, configuração de `wantedFPS`/suavização/limite, ordem local update/render, retomada e escrita/restauração de `Boot.speed`. Unidade nativa, valores runtime, política completa de pausa e ponte ao contexto de render explicitamente não comprovados.
+
+Um agente; uma desserialização; 11 corpos inéditos e uma ampliação necessária de função anterior; 232 posições exibidas. SHA256 antes/depois igual, processo encerrado normalmente, sem executar o jogo. Somente os cinco documentos previstos publicados; código/assets/gameplay, outras lanes, PR #6/#7, interiores e temporários bloqueados preservados. Prompt abaixo mantido integralmente, inclusive status original de autorização, como histórico.
+
+Validação documental, commit/push e conferência remota no fechamento. Nenhum novo BLOCKER; nenhuma limpeza tentada. **Não iniciar HashLink 13 automaticamente.**
+
+## Prompt integral recebido
+
 # CODEX / HASHLINK 12 — investigação aprofundada do relógio e currentDT
 
 Data: 2026-10-21

@@ -1,16 +1,16 @@
-# CODEX — HASHLINK 12 DEEP
+# CODEX — IDLE
 
 Data: 21/10/2026
-Status: **AUTORIZADA PELO USUÁRIO — AGUARDANDO EXECUÇÃO MANUAL PELO CODEX**
+Status: **IDLE**
 Owner: CODEX
 Lane: PESQUISA ESTÁTICA / SOMENTE DOCUMENTAÇÃO
 
-**Executar somente:** [HashLink 12 — análise aprofundada do Timer](pending/2026-10-21-codex-hashlink12-timer-deep.md).
+Nenhuma missão em execução. **Última entrega: HashLink 12 DEEP concluída.**
 
-O usuário autorizou investigação **mais ampla que as missões de um único elo**: identificar escritores de `Timer.currentDT`, seguir suas fontes e estudar cálculos/chamadas/condições ao redor, inclusive relação com `wantedFPS` e `Boot.speed` quando causalmente relevante. Não confundir inferência com comprovação de unidades.
+Três escritores tipados de `currentDT`, fonte imediata `std.sys_time`, transformação condicionada, configurações, ordem local de atualização/render, reset na retomada e escrita/restauração de `Boot.speed` investigados. Um agente, uma desserialização, 11 corpos inéditos e uma ampliação necessária de corpo anterior. Unidade nativa, execução real e política completa de pausa permanecem desconhecidas.
 
-Limites e regras estão integralmente na tarefa: single-agent, máximo 2 horas, 12 corpos inéditos interpretados, 2 desserializações HLB, integridade do executável e análise estática read-only. Preservar todo código/arte/gameplay, PR #6/#7, interiores, `sprites de textura`, outras lanes e temporários bloqueados.
+[Relatório aprofundado e limites](../docs/research/DEAD_CELLS_HASHLINK12_DEEP_REPORT.md) · [Prompt integral e encerramento](archive/2026-10-21-codex-hashlink12-timer-deep.md).
 
-Ao terminar, relatório aprofundado e documentação, arquivar prompt integral, confirmar commit/push dos cinco documentos na `main` e devolver lane a IDLE. Não iniciar HashLink 13 automaticamente.
+Entrega exclusivamente documental. Hash do executável igual antes/depois; jogo não executado. Preservados gameplay/código/assets/saves, outras lanes, PR #6/#7, interiores, `sprites de textura`, seis atlas antigos não rastreados e temporários com limpeza bloqueada. Propostas genéricas no relatório não são autorização para implementação.
 
-[Relatório HashLink 11](../docs/research/DEAD_CELLS_HASHLINK11_REPORT.md).
+**PARAR e aguardar nova missão explícita. Não iniciar HashLink 13 nem outra tarefa automaticamente.**

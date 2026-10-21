@@ -1,5 +1,11 @@
 # Estado Atual do Narulem
 
+## HashLink 09 — chamador de Process._update confirmado (21/10/2026)
+
+**CONCLUÍDA:** `libs.$Process.updateAll` (`f@617`) chama diretamente `f@620` no índice 18, encaminhando seu próprio parâmetro F64 e um objeto tipado `libs.Process`. Zero redefinições explícitas do registrador numérico no corpo; isso não prova unidade/relógio, produtor anterior nem execução com uma instância concreta de `pr.Game`. Duas fontes de chamadas diretas indexadas; somente um corpo examinado, uma desserialização. [Relatório e limites](research/DEAD_CELLS_HASHLINK09_REPORT.md).
+
+Hash da cópia preservado antes/depois; jogo não executado. [Prompt integral arquivado](../tasks/archive/2026-10-21-codex-hashlink09-update-input.md), lane Codex **IDLE**. Sol IDLE confirmado; relatórios anteriores, código/gameplay/assets, PR #6/#7, interiores e temporários bloqueados preservados. **Não iniciar HashLink 10 automaticamente.**
+
 ## HashLink 08 — tmod herdado e escritor confirmados (21/10/2026)
 
 **CONCLUÍDA:** `pr.Game` (tipo 146) herda de `libs.Process` (tipo 121) o campo F64 `tmod`, índice 7. `libs.$Process._update` (`f@620`) escreve nele o produto do parâmetro F64 recebido por `speedMod` da mesma instância. Guardas locais `paused`/`destroyed` antecedem a escrita. Dois candidatos tipados encontrados; somente um escritor/corpo examinado, uma desserialização. Não comprovados o chamador com uma instância concreta de Game, produtor/unidade do parâmetro, valores runtime, relógio/FPS ou política global de pausa. [Relatório e limites](research/DEAD_CELLS_HASHLINK08_REPORT.md).

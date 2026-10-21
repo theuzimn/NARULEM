@@ -1,3 +1,13 @@
+# Encerramento — HashLink 09
+
+**21/10/2026 — CONCLUÍDA.** Chamada direta de `libs.$Process.updateAll` (`f@617`, índice 18) para `f@620`, com encaminhamento do próprio parâmetro F64 e objeto tipado `libs.Process`. Um corpo novo examinado, uma desserialização; hash preservado antes/depois. Origem anterior, unidade e execução runtime com Game concreto não comprovadas. [Relatório](../../docs/research/DEAD_CELLS_HASHLINK09_REPORT.md).
+
+Somente documentação; relatórios anteriores, código/arte/gameplay, PR #6/#7 e temporários bloqueados intactos. Lane Codex **IDLE**. **Não iniciar HashLink 10 automaticamente.**
+
+---
+
+## Prompt original preservado
+
 # CODEX / HASHLINK 09 — origem imediata do argumento de Process._update
 Data: 2026-10-21
 Status: AUTORIZADA PELO USUÁRIO — AGUARDANDO DISPARO MANUAL DO CODEX

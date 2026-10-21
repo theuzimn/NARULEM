@@ -1,15 +1,18 @@
-# CODEX — HASHLINK 09
+# CODEX — IDLE
 
-Data: 21/10/2026
-Status: **AUTORIZADA PELO USUÁRIO — AGUARDANDO DISPARO MANUAL NO CODEX**
+Data de encerramento: **21/10/2026**
+Status: **IDLE**
 Owner: CODEX
 Lane: PESQUISA ESTÁTICA LOCAL / SOMENTE DOCUMENTAÇÃO
 
-## Tarefa
-Execute **somente** o documento [HashLink 09](pending/2026-10-21-codex-hashlink09-update-input.md).
+## Última missão
 
-Investigar um único elo causal novo: **quem chama `libs.$Process._update` (`f@620`) e de onde vem imediatamente o argumento F64**. Não supor unidade, FPS, relógio ou execução com `pr.Game` sem prova.
+**HashLink 09 concluída:** `libs.$Process.updateAll` (`f@617`) chama diretamente `f@620` e encaminha seu próprio parâmetro F64, junto de objeto tipado `libs.Process`. Zero redefinições explícitas do registrador numérico. Duas fontes diretas indexadas; um único corpo novo examinado e uma desserialização. Produtor anterior, unidade, relógio/FPS e execução com uma instância concreta de Game permanecem não comprovados.
 
-Limites: 1 desserialização HLB, 1 corpo inédito, 45 minutos, um agente, sem executar/alterar jogo. Integridade do binário antes/depois. Publicar só documentação, depois voltar a IDLE; não iniciar HashLink 10.
+[Relatório 09](../docs/research/DEAD_CELLS_HASHLINK09_REPORT.md) · [Prompt integral arquivado](archive/2026-10-21-codex-hashlink09-update-input.md).
 
-HashLink 08 encerrada e [relatório publicado](../docs/research/DEAD_CELLS_HASHLINK08_REPORT.md). Não refazer o corpo `f@620`. Não mexer em arte, gameplay ou PR #6/#7.
+Hash da cópia conferido antes/depois; jogo não executado nem modificado. Somente documentação do NARULEM alterada; código/arte/assets/gameplay/saves, relatórios anteriores, pasta `sprites de textura`, interiores, PR #6/#7 e temporários bloqueados preservados. Sol IDLE e nenhuma outra missão ativa nos inventários disponíveis.
+
+## Próxima ação
+
+**Nenhuma tarefa ativa. Aguardar nova missão explícita do usuário. Não iniciar HashLink 10 nem outra missão automaticamente.**

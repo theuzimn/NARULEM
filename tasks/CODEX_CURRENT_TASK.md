@@ -1,16 +1,17 @@
-# CODEX — IDLE
+# CODEX — HASHLINK 14 / FALLBACK E QUADRO
 
 Data: 21/10/2026
-Status: **IDLE**
+Status: **AUTORIZADA PELO USUÁRIO — AGUARDANDO EXECUÇÃO MANUAL DO CODEX**
 Owner: CODEX
-Lane: PESQUISA ESTÁTICA LOCAL / SOMENTE DOCUMENTAÇÃO
+Lane: PESQUISA ESTÁTICA / SOMENTE DOCUMENTAÇÃO
 
-Nenhuma missão em execução. **Última entrega: HashLink 13 concluída.**
+## Missão ativa
+Executar **apenas** [HashLink 14 — fallback e solicitação de quadro](pending/2026-10-21-codex-hashlink14-fallback-frame.md).
 
-Ponte estática 2D demonstrada: setter → campo do contexto → Scene/Object.sync → slot virtual de HSprite, sob condições de despacho/guardas. Setter 3D escreve em contexto próprio; não demonstrada ponte 3D → HSprite. Ativação concreta do fallback e exibição real de pixels **INCONCLUSIVAS**.
+Objetivo: esclarecer o predicado do fallback de `HSprite.sync` e os elos tipados até seleção/solicitação de quadro. Não afirmar ativação concreta, pixels exibidos ou ponte 3D sem provas.
 
-Um agente, uma desserialização, oito corpos inéditos / 174 posições exibidas; nenhum corpo anterior reaberto. Hash da cópia igual antes/depois; jogo não executado. Somente cinco documentos. Código/assets/gameplay/saves, outras lanes, PR #6/#7, interiores, `sprites de textura`, relatórios prévios, seis atlas antigos e temporários protegidos preservados.
+Base: [HashLink 13](../docs/research/DEAD_CELLS_HASHLINK13_RENDER_BRIDGE_REPORT.md), [HashLink 06R](../docs/research/DEAD_CELLS_HASHLINK06R_REPORT.md). Não reabrir corpos anteriores sem justificativa.
 
-[Relatório e limites](../docs/research/DEAD_CELLS_HASHLINK13_RENDER_BRIDGE_REPORT.md) · [Prompt integral arquivado](archive/2026-10-21-codex-hashlink13-render-bridge.md).
+Restrições: single-agent, até 75 minutos, até seis corpos inéditos, uma desserialização (segunda só se necessária), somente análise estática read-only. Preservar jogo/código/arte, PR #6/#7, interiores, `sprites de textura` e temporários protegidos.
 
-**PARAR e aguardar nova missão explícita. Não iniciar HashLink 14 nem outra tarefa automaticamente.**
+No término, publicar apenas cinco documentos na main, arquivar prompt integral, confirmar hashes remotos e devolver lane para IDLE. Não iniciar HashLink 15 automaticamente.

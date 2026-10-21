@@ -1,5 +1,11 @@
 # Estado Atual do Narulem
 
+## HashLink 11 — escritor de Timer.dt confirmado (21/10/2026)
+
+**CONCLUÍDA:** `hxd.$Timer.update` (`f@5996`, índice 38) escreve `dt` (campo 11 do global 573, tipo 1152), copiando diretamente o F64 lido de `currentDT` (campo 12 do mesmo global). Três candidatos tipados indexados; um corpo novo, apenas índices 35–38, e uma desserialização. Produtor de `currentDT`, unidade, relógio/FPS e execução real continuam não comprovados; `wantedFPS` e `Boot.speed` não investigados. [Relatório e limites](research/DEAD_CELLS_HASHLINK11_REPORT.md).
+
+Hash da cópia preservado antes/depois; jogo não executado. [Prompt integral arquivado](../tasks/archive/2026-10-21-codex-hashlink11-timer-dt.md), lane Codex **IDLE**. Sol IDLE confirmado; relatórios anteriores, código/arte/gameplay, PR #6/#7, interiores e temporários bloqueados preservados. **Não iniciar HashLink 12 automaticamente.**
+
 ## HashLink 10 — argumento de updateAll formado em Boot.update (21/10/2026)
 
 **CONCLUÍDA:** `Boot.update` (`f@6131`, índice 71) chama diretamente `f@617`. O argumento F64 é formado localmente pelo produto de `hxd.Timer.dt`, `hxd.Timer.wantedFPS` e `Boot.speed`, seguido de multiplicação por 1 convertido para F64. Uma fonte direta encontrada no filtro; um corpo novo e uma desserialização. Escritores/valores dos campos, unidades, relógio/FPS real e execução concreta continuam não comprovados. [Relatório e limites](research/DEAD_CELLS_HASHLINK10_REPORT.md).

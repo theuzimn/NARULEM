@@ -1,3 +1,13 @@
+# Encerramento — HashLink 11
+
+**21/10/2026 — CONCLUÍDA.** `hxd.$Timer.update` (`f@5996`, índice 38) copia diretamente o F64 de `currentDT` (campo 12) para `dt` (campo 11) do global 573 / tipo 1152. Um corpo novo, somente índices 35–38, uma desserialização, SHA antes/depois igual. Produtor de `currentDT`, unidades e execução real não comprovados; outros fatores não investigados. [Relatório](../../docs/research/DEAD_CELLS_HASHLINK11_REPORT.md).
+
+Somente documentação; relatórios anteriores, código/arte/gameplay, PR #6/#7, interiores e temporários bloqueados intactos. Lane Codex **IDLE**. **Não iniciar HashLink 12 automaticamente.**
+
+---
+
+## Prompt original preservado
+
 # CODEX / HASHLINK 11 — escritor e origem imediata de hxd.Timer.dt
 
 Data: 2026-10-21

@@ -1,18 +1,18 @@
-# CODEX — IDLE
+# CODEX — HASHLINK 10
 
-Data de encerramento: **21/10/2026**
-Status: **IDLE**
+Data: 21/10/2026
+Status: **AUTORIZADA PELO USUÁRIO — AGUARDANDO DISPARO MANUAL NO CODEX**
 Owner: CODEX
 Lane: PESQUISA ESTÁTICA LOCAL / SOMENTE DOCUMENTAÇÃO
 
-## Última missão
+## Missão ativa
 
-**HashLink 09 concluída:** `libs.$Process.updateAll` (`f@617`) chama diretamente `f@620` e encaminha seu próprio parâmetro F64, junto de objeto tipado `libs.Process`. Zero redefinições explícitas do registrador numérico. Duas fontes diretas indexadas; um único corpo novo examinado e uma desserialização. Produtor anterior, unidade, relógio/FPS e execução com uma instância concreta de Game permanecem não comprovados.
+Executar apenas [HashLink 10 — investigar argumento de updateAll](pending/2026-10-21-codex-hashlink10-updateall-input.md).
 
-[Relatório 09](../docs/research/DEAD_CELLS_HASHLINK09_REPORT.md) · [Prompt integral arquivado](archive/2026-10-21-codex-hashlink09-update-input.md).
+**Objetivo:** identificar quem passa o argumento F64 a `libs.$Process.updateAll` (`f@617`) e sua origem imediata em **um corpo inédito**, sem extrapolar unidade/tempo/FPS.
 
-Hash da cópia conferido antes/depois; jogo não executado nem modificado. Somente documentação do NARULEM alterada; código/arte/assets/gameplay/saves, relatórios anteriores, pasta `sprites de textura`, interiores, PR #6/#7 e temporários bloqueados preservados. Sol IDLE e nenhuma outra missão ativa nos inventários disponíveis.
+**Preservar:** executável/cópia, assets, código de gameplay, PR #6/#7, interiores, pasta `sprites de textura`, caches bloqueados. Uma desserialização, um corpo, 45 minutos, análise estática read-only. Somente documentos devem ser publicados.
 
-## Próxima ação
+Após executar, relatório HashLink 10, arquivamento integral do prompt, atualizar estado/roteiro e retornar lane IDLE; verificar cinco documentos no GitHub. Não iniciar HashLink 11.
 
-**Nenhuma tarefa ativa. Aguardar nova missão explícita do usuário. Não iniciar HashLink 10 nem outra missão automaticamente.**
+HashLink 09 já concluída: [relatório](../docs/research/DEAD_CELLS_HASHLINK09_REPORT.md). Não reabrir `f@617`.

@@ -1,18 +1,16 @@
-# CODEX — IDLE
+# CODEX — HASHLINK 12 DEEP
 
-Data de encerramento: **21/10/2026**
-Status: **IDLE**
+Data: 21/10/2026
+Status: **AUTORIZADA PELO USUÁRIO — AGUARDANDO EXECUÇÃO MANUAL PELO CODEX**
 Owner: CODEX
-Lane: PESQUISA ESTÁTICA LOCAL / SOMENTE DOCUMENTAÇÃO
+Lane: PESQUISA ESTÁTICA / SOMENTE DOCUMENTAÇÃO
 
-## Última missão
+**Executar somente:** [HashLink 12 — análise aprofundada do Timer](pending/2026-10-21-codex-hashlink12-timer-deep.md).
 
-**HashLink 11 concluída:** `hxd.$Timer.update` (`f@5996`, índice 38) escreve `dt` (campo 11 do global 573 / tipo 1152) por cópia direta do F64 lido de `currentDT` (campo 12). Três candidatos tipados indexados; um corpo novo, apenas índices 35–38, e uma desserialização. Produtor de `currentDT`, unidades, relógio/FPS e execução real permanecem não comprovados. `wantedFPS` e `Boot.speed` não investigados.
+O usuário autorizou investigação **mais ampla que as missões de um único elo**: identificar escritores de `Timer.currentDT`, seguir suas fontes e estudar cálculos/chamadas/condições ao redor, inclusive relação com `wantedFPS` e `Boot.speed` quando causalmente relevante. Não confundir inferência com comprovação de unidades.
 
-[Relatório 11](../docs/research/DEAD_CELLS_HASHLINK11_REPORT.md) · [Prompt integral arquivado](archive/2026-10-21-codex-hashlink11-timer-dt.md).
+Limites e regras estão integralmente na tarefa: single-agent, máximo 2 horas, 12 corpos inéditos interpretados, 2 desserializações HLB, integridade do executável e análise estática read-only. Preservar todo código/arte/gameplay, PR #6/#7, interiores, `sprites de textura`, outras lanes e temporários bloqueados.
 
-Hash da cópia conferido antes/depois; jogo não executado nem modificado. Somente documentação do NARULEM alterada; código/arte/assets/gameplay/saves, relatórios anteriores, pasta `sprites de textura`, interiores, PR #6/#7 e temporários bloqueados preservados. Sol IDLE e nenhuma outra missão ativa nos inventários disponíveis.
+Ao terminar, relatório aprofundado e documentação, arquivar prompt integral, confirmar commit/push dos cinco documentos na `main` e devolver lane a IDLE. Não iniciar HashLink 13 automaticamente.
 
-## Próxima ação
-
-**Nenhuma tarefa ativa. Aguardar nova missão explícita do usuário. Não iniciar HashLink 12 nem outra missão automaticamente.**
+[Relatório HashLink 11](../docs/research/DEAD_CELLS_HASHLINK11_REPORT.md).

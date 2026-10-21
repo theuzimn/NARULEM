@@ -1,16 +1,15 @@
-# CODEX — IDLE
+# CODEX — HASHLINK 13 / RENDER BRIDGE
 
 Data: 21/10/2026
-Status: **IDLE**
+Status: **AUTORIZADA PELO USUÁRIO — AGUARDANDO EXECUÇÃO MANUAL PELO CODEX**
 Owner: CODEX
-Lane: PESQUISA ESTÁTICA / SOMENTE DOCUMENTAÇÃO
+Lane: PESQUISA ESTÁTICA LOCAL / SOMENTE DOCUMENTAÇÃO
 
-Nenhuma missão em execução. **Última entrega: HashLink 12 DEEP concluída.**
+## Executar somente esta missão
+[tasks/pending/2026-10-21-codex-hashlink13-render-bridge.md](pending/2026-10-21-codex-hashlink13-render-bridge.md).
 
-Três escritores tipados de `currentDT`, fonte imediata `std.sys_time`, transformação condicionada, configurações, ordem local de atualização/render, reset na retomada e escrita/restauração de `Boot.speed` investigados. Um agente, uma desserialização, 11 corpos inéditos e uma ampliação necessária de corpo anterior. Unidade nativa, execução real e política completa de pausa permanecem desconhecidas.
+**Objetivo:** comprovar ou delimitar a cadeia entre `h2d/h3d.Scene.setElapsedTime` e `RenderContext.elapsedTime` consumido por `HSprite.sync`, considerando o ramo alternativo a `SpriteLib.TMOD`. Não equiparar os campos apenas pelos nomes.
 
-[Relatório aprofundado e limites](../docs/research/DEAD_CELLS_HASHLINK12_DEEP_REPORT.md) · [Prompt integral e encerramento](archive/2026-10-21-codex-hashlink12-timer-deep.md).
+Restrições: análise estática read-only, executável intacto, single-agent, até 90 minutos, 8 corpos inéditos e 2 desserializações. Preservar código/assets/gameplay do NARULEM, PR #6/#7, interiores, `sprites de textura`, relatórios prévios e temporários protegidos. Somente cinco documentos publicados na `main`, confirmar hashes remotos, arquivar a missão, lane IDLE. Não iniciar HashLink 14 automaticamente.
 
-Entrega exclusivamente documental. Hash do executável igual antes/depois; jogo não executado. Preservados gameplay/código/assets/saves, outras lanes, PR #6/#7, interiores, `sprites de textura`, seis atlas antigos não rastreados e temporários com limpeza bloqueada. Propostas genéricas no relatório não são autorização para implementação.
-
-**PARAR e aguardar nova missão explícita. Não iniciar HashLink 13 nem outra tarefa automaticamente.**
+[Relatório anterior, HashLink 12 DEEP](../docs/research/DEAD_CELLS_HASHLINK12_DEEP_REPORT.md).

@@ -1,5 +1,11 @@
 # Estado Atual do Narulem
 
+## HashLink 10 — argumento de updateAll formado em Boot.update (21/10/2026)
+
+**CONCLUÍDA:** `Boot.update` (`f@6131`, índice 71) chama diretamente `f@617`. O argumento F64 é formado localmente pelo produto de `hxd.Timer.dt`, `hxd.Timer.wantedFPS` e `Boot.speed`, seguido de multiplicação por 1 convertido para F64. Uma fonte direta encontrada no filtro; um corpo novo e uma desserialização. Escritores/valores dos campos, unidades, relógio/FPS real e execução concreta continuam não comprovados. [Relatório e limites](research/DEAD_CELLS_HASHLINK10_REPORT.md).
+
+Hash da cópia preservado antes/depois; jogo não executado. [Prompt integral arquivado](../tasks/archive/2026-10-21-codex-hashlink10-updateall-input.md), lane Codex **IDLE**. Sol IDLE confirmado; relatórios anteriores, código/gameplay/assets, PR #6/#7, interiores e temporários bloqueados preservados. **Não iniciar HashLink 11 automaticamente.**
+
 ## HashLink 09 — chamador de Process._update confirmado (21/10/2026)
 
 **CONCLUÍDA:** `libs.$Process.updateAll` (`f@617`) chama diretamente `f@620` no índice 18, encaminhando seu próprio parâmetro F64 e um objeto tipado `libs.Process`. Zero redefinições explícitas do registrador numérico no corpo; isso não prova unidade/relógio, produtor anterior nem execução com uma instância concreta de `pr.Game`. Duas fontes de chamadas diretas indexadas; somente um corpo examinado, uma desserialização. [Relatório e limites](research/DEAD_CELLS_HASHLINK09_REPORT.md).

@@ -1,3 +1,13 @@
+# Encerramento — HashLink 10
+
+**21/10/2026 — CONCLUÍDA.** `Boot.update` (`f@6131`, índice 71) chama diretamente `f@617` com produto local de `Timer.dt`, `Timer.wantedFPS` e `Boot.speed`, seguido de multiplicação por 1 convertido para F64. Um corpo novo, uma desserialização, hash antes/depois preservado. Escritores dos campos, unidade/relógio/FPS e execução concreta não comprovados. [Relatório](../../docs/research/DEAD_CELLS_HASHLINK10_REPORT.md).
+
+Somente documentação; relatórios anteriores, código/arte/gameplay, PR #6/#7, interiores e temporários bloqueados intactos. Lane Codex **IDLE**. **Não iniciar HashLink 11 automaticamente.**
+
+---
+
+## Prompt original preservado
+
 # CODEX / HASHLINK 10 — origem imediata do argumento F64 de updateAll
 
 Data: 2026-10-21

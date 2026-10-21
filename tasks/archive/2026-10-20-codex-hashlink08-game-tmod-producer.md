@@ -1,3 +1,13 @@
+# Encerramento — HashLink 08
+
+**21/10/2026 — CONCLUÍDA.** Declaração de `tmod` herdada de `libs.Process`; escrita tipada por `libs.$Process._update` (`f@620`) com produto do parâmetro F64 por `speedMod` da instância e guardas locais. Um escritor/corpo inédito examinado, uma desserialização, hash da cópia preservado antes/depois. Origem anterior, unidade e execução runtime não comprovadas. [Relatório](../../docs/research/DEAD_CELLS_HASHLINK08_REPORT.md).
+
+Somente documentação; relatórios anteriores, código/assets/gameplay, PR #6/#7 e temporários bloqueados preservados. Lane Codex **IDLE**. **Não iniciar HashLink 09 automaticamente.**
+
+---
+
+## Prompt original preservado
+
 # CODEX — HashLink 08 / quem escreve tmod na instância de pr.Game?
 
 **Data:** 20/10/2026

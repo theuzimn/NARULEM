@@ -1,8 +1,10 @@
 # Estado Atual do Narulem
 
-## HashLink 08 — tarefa autorizada, ainda não executada (20/10/2026)
+## HashLink 08 — tmod herdado e escritor confirmados (21/10/2026)
 
-O usuário autorizou com **“sim”** após a 07: investigar **quem atribui o campo de instância `tmod` lido por `pr.Game.postUpdate` (`f@687`)**, incluindo identificação tipada de campo declarado ou herdado, e **origem imediata** do valor. A [missão 08](../tasks/pending/2026-10-20-codex-hashlink08-game-tmod-producer.md) foi registrada e a [lane Codex](../tasks/CODEX_CURRENT_TASK.md) aponta para execução manual: até 2 escritores/3 corpos inéditos/45 minutos, somente leitura, sem modificar o jogo, o NARULEM nem PRs #6/#7. **Nenhuma análise HashLink 08 executada até esta atualização**. A 07 continua concluída e arquivada; suas lacunas permanecem. **HashLink 09 não autorizada automaticamente.**
+**CONCLUÍDA:** `pr.Game` (tipo 146) herda de `libs.Process` (tipo 121) o campo F64 `tmod`, índice 7. `libs.$Process._update` (`f@620`) escreve nele o produto do parâmetro F64 recebido por `speedMod` da mesma instância. Guardas locais `paused`/`destroyed` antecedem a escrita. Dois candidatos tipados encontrados; somente um escritor/corpo examinado, uma desserialização. Não comprovados o chamador com uma instância concreta de Game, produtor/unidade do parâmetro, valores runtime, relógio/FPS ou política global de pausa. [Relatório e limites](research/DEAD_CELLS_HASHLINK08_REPORT.md).
+
+Hash da cópia preservado antes/depois; jogo não executado. [Missão arquivada](../tasks/archive/2026-10-20-codex-hashlink08-game-tmod-producer.md), [lane Codex](../tasks/CODEX_CURRENT_TASK.md) **IDLE**. Sol IDLE confirmado; relatórios anteriores, código/gameplay/assets, PR #6/#7 e temporários bloqueados intactos. **Não iniciar HashLink 09 automaticamente.**
 
 ## HashLink 07 — escritor de TMOD e origem imediata confirmados (20/10/2026)
 

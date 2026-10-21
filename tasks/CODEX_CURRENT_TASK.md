@@ -10,7 +10,7 @@ Execute exclusivamente [HashLink 16 — despacho de Driver.draw](pending/2026-10
 
 Objetivo: descobrir os candidatos tipados para a implementação concreta do slot virtual `Driver.draw`, a resolução do despacho e a próxima fronteira gráfica demonstrável. **Não afirmar comando GPU ou pixels exibidos sem prova**, nem escolher uma implementação sem identificar a instância concreta.
 
-Limites: single-agent, até 75 minutos, até 6 corpos inéditos, 2 desserializações HLB no máximo, executável read-only e SHA256 antes/depois. Não abrir corpos anteriores sem necessidade. Somente documentação do NARULEM alterada; preservar PR #6/#7, interiores, código, assets, saves, `sprites de textura` e temporários com limpeza bloqueada.
+**Autorização ampliada pelo usuário:** pesquisa aprofundada de até **cinco horas de execução ativa**, até **40 corpos inéditos** e **3 desserializações HLB no máximo**, com checkpoints a cada 45–60 minutos. Continuar além do primeiro elo até mapear despacho, criação do driver, API gráfica e apresentação do frame quando possível; não gastar quota artificialmente., executável read-only e SHA256 antes/depois. Não abrir corpos anteriores sem necessidade. Somente documentação do NARULEM alterada; preservar PR #6/#7, interiores, código, assets, saves, `sprites de textura` e temporários com limpeza bloqueada.
 
 Ao terminar: relatório 16, resumo de estado, roteiro atualizado, prompt integral arquivado e lane IDLE. Publicar somente cinco documentos na `main`, com hashes remotos verificados. Não iniciar HashLink 17 automaticamente.
 

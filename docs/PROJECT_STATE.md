@@ -1,5 +1,13 @@
 # Estado Atual do Narulem
 
+## HashLink 15 — encaminhamento até a interface de renderização (21/10/2026)
+
+**CONCLUÍDA:** `Drawable.emitTile` chama diretamente `RenderContext.drawTile`. Rastreados textura/objeto/contexto, veto por callback, preparação de estado visual, criação/upload condicionado de `fixedBuffer` e reutilização quando o teste de descarte retorna falso. O caminho solicita `ManagedBuffer.uploadVertexBuffer` e `Engine.renderBuffer`; este pode chamar o slot virtual `Driver.draw`, sob guardas de índices, intervalo e seleção do buffer.
+
+Fronteira demonstrada: **chamada à interface do driver**, sem resolver implementação concreta, comando GPU, execução ou pixels. Retorno verdadeiro de drawTile e contadores da engine não comprovam apresentação. Não demonstrada fila/batch de múltiplos tiles nesse recorte. [Relatório, evidências e diagrama](research/DEAD_CELLS_HASHLINK15_EMIT_TILE_REPORT.md).
+
+Um agente, uma desserialização, **seis corpos inéditos / 558 posições exibidas**, nenhum corpo anterior reaberto. Leitor encerrado, SHA256 da cópia igual antes/depois; jogo não executado. [Prompt integral arquivado](../tasks/archive/2026-10-21-codex-hashlink15-emit-tile.md), lane Codex **IDLE**. Somente cinco documentos; código/assets/gameplay/saves, outras lanes, PR #6/#7, interiores e temporários protegidos preservados. **Não iniciar HashLink 16 automaticamente.** Estados históricos abaixo mantidos no contexto de suas missões.
+
 ## HashLink 14 — fallback consolidado e solicitação visual rastreada (21/10/2026)
 
 **CONCLUÍDA:** predicado de `HSprite.sync` consolidado dos registros: teste NaN verdadeiro em TMOD escolhe `ctx.elapsedTime × wantedFPS`; guardas anteriores e `needUpdates` ainda condicionam a chamada a `f@1210`. Novos escritores próximos: `Game.pause` grava zero; `Loading.sync` pode gravar `Timer.dt × wantedFPS` antes da sincronização base. Não demonstrada ocorrência real do fallback ou origem concreta de NaN.

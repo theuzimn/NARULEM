@@ -1,17 +1,18 @@
-# CODEX — HASHLINK 15 / EMIT TILE
+# CODEX — IDLE
 
 Data: 21/10/2026
-Status: **AUTORIZADA PELO USUÁRIO — AGUARDANDO EXECUÇÃO MANUAL NO CODEX**
+Status: **IDLE**
 Owner: CODEX
-Lane: PESQUISA ESTÁTICA / SOMENTE DOCUMENTAÇÃO
+Lane: VISUAL / INTEGRAÇÃO — pesquisa documental encerrada
 
-## Missão ativa
-Execute **apenas** [HashLink 15 — Drawable.emitTile até fronteira do renderer](pending/2026-10-21-codex-hashlink15-emit-tile.md).
+## Última missão
 
-**Objetivo:** inspecionar a implementação de `Drawable.emitTile` (`f@1408`) chamada por `HSprite.draw` e rastrear o pedido até a próxima fronteira comprovável de batch/render, sem confundir preparação de geometria com pixels exibidos.
+**HashLink 15 — CONCLUÍDA.** Demonstrado o encaminhamento estático de Drawable.emitTile para RenderContext.drawTile, preparação de estado/buffer, pedido à engine e chamada virtual à interface Driver.draw, sob guardas. Implementação concreta, comando GPU, execução e pixels continuam inconclusivos.
 
-Limites: um agente, 75 minutos, até 6 corpos inéditos, até 2 desserializações HLB (preferir uma); executável read-only com hash antes/depois. Sem execução do jogo, sem alteração no código/assets/gameplay NARULEM, sem reabrir corpos já estudados desnecessariamente. Preservar PR #6/#7, interiores, `sprites de textura` e arquivos protegidos.
+- [Relatório com evidências, diagrama, hashes e limites](../docs/research/DEAD_CELLS_HASHLINK15_EMIT_TILE_REPORT.md).
+- [Prompt integral e encerramento](archive/2026-10-21-codex-hashlink15-emit-tile.md).
+- [Estado atual](../docs/PROJECT_STATE.md) e [roteiro](../docs/research/DEAD_CELLS_STUDY_ROADMAP.md).
 
-Encerramento: produzir relatório 15, atualizar estado e roteiro, arquivar este prompt e devolver lane a IDLE; publicar **somente cinco documentos** na `main`, conferir SHA/blobs no GitHub. Não iniciar HashLink 16 automaticamente.
+Um agente, uma desserialização, seis corpos inéditos, 558 posições exibidas. Nenhum corpo anterior reaberto; jogo não executado e executável íntegro. Somente cinco documentos na entrega. Código/assets/gameplay/saves, outras lanes, PR #6/#7, interiores, sprites de textura e temporários bloqueados preservados.
 
-[Relatório HashLink 14](../docs/research/DEAD_CELLS_HASHLINK14_FALLBACK_FRAME_REPORT.md).
+**Nenhuma missão ativa. Aguardar instrução explícita. Não iniciar HashLink 16 ou qualquer outra missão automaticamente.**

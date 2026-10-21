@@ -1,3 +1,17 @@
+# Encerramento — HashLink 15
+
+**CONCLUÍDA em 21/10/2026. Lane Codex IDLE.** Um agente, uma desserialização, seis corpos inéditos e 558 posições exibidas; nenhum corpo anterior reaberto. Executável íntegro e jogo não executado.
+
+Demonstrados encaminhamento emitTile → drawTile, preparação de estado e buffer, pedido a buffer gerenciado e à engine, até chamada virtual à interface Driver.draw sob guardas. Implementação concreta do driver, comando GPU, execução, pixels e batch global não comprovados. [Relatório com evidências, diagrama, hashes, recursos e limitações](../../docs/research/DEAD_CELLS_HASHLINK15_EMIT_TILE_REPORT.md).
+
+Entrega somente documental em cinco arquivos; código/assets/gameplay/saves, outras lanes, PR #6/#7, interiores, sprites de textura e temporários bloqueados preservados. Não iniciar HashLink 16 automaticamente.
+
+## Prompt original integral
+
+O texto abaixo preserva o status e as instruções da autorização. O status vigente é o encerramento acima.
+
+---
+
 # CODEX / HASHLINK 15 — destino de Drawable.emitTile e fronteira do renderer
 
 Data: 2026-10-21

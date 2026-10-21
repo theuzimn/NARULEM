@@ -1,18 +1,17 @@
-# CODEX — IDLE
+# CODEX — HASHLINK 15 / EMIT TILE
 
 Data: 21/10/2026
-Status: **IDLE**
+Status: **AUTORIZADA PELO USUÁRIO — AGUARDANDO EXECUÇÃO MANUAL NO CODEX**
 Owner: CODEX
-Lane: VISUAL / INTEGRAÇÃO — pesquisa documental encerrada
+Lane: PESQUISA ESTÁTICA / SOMENTE DOCUMENTAÇÃO
 
-## Última missão
+## Missão ativa
+Execute **apenas** [HashLink 15 — Drawable.emitTile até fronteira do renderer](pending/2026-10-21-codex-hashlink15-emit-tile.md).
 
-**HashLink 14 — CONCLUÍDA.** Predicado do fallback de HSprite.sync consolidado; convergência de f@1210 e f@1178 no contrato virtual setFrame, sem chamada resolvida entre eles. Rastreados binding local, escrita do quadro e pedido HSprite.draw → Drawable.emitTile, com limites de identidade, despacho e execução registrados.
+**Objetivo:** inspecionar a implementação de `Drawable.emitTile` (`f@1408`) chamada por `HSprite.draw` e rastrear o pedido até a próxima fronteira comprovável de batch/render, sem confundir preparação de geometria com pixels exibidos.
 
-- [Relatório, evidências, diagrama e limitações](../docs/research/DEAD_CELLS_HASHLINK14_FALLBACK_FRAME_REPORT.md).
-- [Prompt integral e encerramento](archive/2026-10-21-codex-hashlink14-fallback-frame.md).
-- [Estado atual](../docs/PROJECT_STATE.md) e [roteiro da pesquisa](../docs/research/DEAD_CELLS_STUDY_ROADMAP.md).
+Limites: um agente, 75 minutos, até 6 corpos inéditos, até 2 desserializações HLB (preferir uma); executável read-only com hash antes/depois. Sem execução do jogo, sem alteração no código/assets/gameplay NARULEM, sem reabrir corpos já estudados desnecessariamente. Preservar PR #6/#7, interiores, `sprites de textura` e arquivos protegidos.
 
-Um agente, uma desserialização, seis corpos inéditos; nenhum corpo anterior reaberto. Executável íntegro, jogo não executado. Somente cinco documentos na entrega. Gameplay/código/assets/saves, outras lanes, PR #6/#7, interiores, pasta sprites de textura e temporários bloqueados preservados.
+Encerramento: produzir relatório 15, atualizar estado e roteiro, arquivar este prompt e devolver lane a IDLE; publicar **somente cinco documentos** na `main`, conferir SHA/blobs no GitHub. Não iniciar HashLink 16 automaticamente.
 
-**Nenhuma missão ativa. Aguardar instrução explícita. Não iniciar HashLink 15, Proxy 05c, Body Blockout03 ou qualquer outra tarefa automaticamente.**
+[Relatório HashLink 14](../docs/research/DEAD_CELLS_HASHLINK14_FALLBACK_FRAME_REPORT.md).

@@ -1,3 +1,15 @@
+# Encerramento — HashLink 14
+
+**CONCLUÍDA em 21/10/2026. Lane Codex IDLE.** Um agente, uma desserialização, seis corpos inéditos; executável íntegro e jogo não executado. Predicado do fallback consolidado; relação 1210/1178 resolvida como convergência no contrato virtual, sem chamada direta comprovada. Rastreados binding local, escrita lógica do quadro e pedido a emitTile; limites de identidade, despacho e execução mantidos.
+
+[Relatório com evidências, diagrama, hashes, tempo e limitações](../../docs/research/DEAD_CELLS_HASHLINK14_FALLBACK_FRAME_REPORT.md). Entrega apenas documental em cinco arquivos; código/assets/saves, outras lanes, PR #6/#7 e temporários bloqueados preservados. Não iniciar HashLink 15 automaticamente.
+
+## Prompt original integral
+
+O texto abaixo preserva o status e as instruções no momento da autorização; o status vigente é o encerramento acima.
+
+---
+
 # CODEX / HASHLINK 14 — seleção do fallback e cadeia de solicitação de quadro
 
 Data: 2026-10-21

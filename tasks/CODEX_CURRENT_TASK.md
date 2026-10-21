@@ -1,17 +1,18 @@
-# CODEX — HASHLINK 14 / FALLBACK E QUADRO
+# CODEX — IDLE
 
 Data: 21/10/2026
-Status: **AUTORIZADA PELO USUÁRIO — AGUARDANDO EXECUÇÃO MANUAL DO CODEX**
+Status: **IDLE**
 Owner: CODEX
-Lane: PESQUISA ESTÁTICA / SOMENTE DOCUMENTAÇÃO
+Lane: VISUAL / INTEGRAÇÃO — pesquisa documental encerrada
 
-## Missão ativa
-Executar **apenas** [HashLink 14 — fallback e solicitação de quadro](pending/2026-10-21-codex-hashlink14-fallback-frame.md).
+## Última missão
 
-Objetivo: esclarecer o predicado do fallback de `HSprite.sync` e os elos tipados até seleção/solicitação de quadro. Não afirmar ativação concreta, pixels exibidos ou ponte 3D sem provas.
+**HashLink 14 — CONCLUÍDA.** Predicado do fallback de HSprite.sync consolidado; convergência de f@1210 e f@1178 no contrato virtual setFrame, sem chamada resolvida entre eles. Rastreados binding local, escrita do quadro e pedido HSprite.draw → Drawable.emitTile, com limites de identidade, despacho e execução registrados.
 
-Base: [HashLink 13](../docs/research/DEAD_CELLS_HASHLINK13_RENDER_BRIDGE_REPORT.md), [HashLink 06R](../docs/research/DEAD_CELLS_HASHLINK06R_REPORT.md). Não reabrir corpos anteriores sem justificativa.
+- [Relatório, evidências, diagrama e limitações](../docs/research/DEAD_CELLS_HASHLINK14_FALLBACK_FRAME_REPORT.md).
+- [Prompt integral e encerramento](archive/2026-10-21-codex-hashlink14-fallback-frame.md).
+- [Estado atual](../docs/PROJECT_STATE.md) e [roteiro da pesquisa](../docs/research/DEAD_CELLS_STUDY_ROADMAP.md).
 
-Restrições: single-agent, até 75 minutos, até seis corpos inéditos, uma desserialização (segunda só se necessária), somente análise estática read-only. Preservar jogo/código/arte, PR #6/#7, interiores, `sprites de textura` e temporários protegidos.
+Um agente, uma desserialização, seis corpos inéditos; nenhum corpo anterior reaberto. Executável íntegro, jogo não executado. Somente cinco documentos na entrega. Gameplay/código/assets/saves, outras lanes, PR #6/#7, interiores, pasta sprites de textura e temporários bloqueados preservados.
 
-No término, publicar apenas cinco documentos na main, arquivar prompt integral, confirmar hashes remotos e devolver lane para IDLE. Não iniciar HashLink 15 automaticamente.
+**Nenhuma missão ativa. Aguardar instrução explícita. Não iniciar HashLink 15, Proxy 05c, Body Blockout03 ou qualquer outra tarefa automaticamente.**

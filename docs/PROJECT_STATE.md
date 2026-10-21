@@ -1,5 +1,13 @@
 # Estado Atual do Narulem
 
+## HashLink 14 — fallback consolidado e solicitação visual rastreada (21/10/2026)
+
+**CONCLUÍDA:** predicado de `HSprite.sync` consolidado dos registros: teste NaN verdadeiro em TMOD escolhe `ctx.elapsedTime × wantedFPS`; guardas anteriores e `needUpdates` ainda condicionam a chamada a `f@1210`. Novos escritores próximos: `Game.pause` grava zero; `Loading.sync` pode gravar `Timer.dt × wantedFPS` antes da sincronização base. Não demonstrada ocorrência real do fallback ou origem concreta de NaN.
+
+Não encontrada chamada resolvida `f@1210 → f@1178`: ambos solicitam o contrato virtual `setFrame(I32)`. Demonstrados binding local HSprite → gerenciador, escrita de `HSprite.frame` antes das guardas, consulta de dados do quadro e pedido `HSprite.draw → Drawable.emitTile`. Identidade do receptor da instância de animação, despacho/execução concreta, comando GPU e pixels continuam condicionados ou inconclusivos. [Relatório, evidências e diagrama](research/DEAD_CELLS_HASHLINK14_FALLBACK_FRAME_REPORT.md).
+
+Um agente, uma desserialização, **seis corpos inéditos / 225 posições exibidas**, nenhum corpo anterior reaberto. Leitor encerrado, SHA256 da cópia igual antes/depois; jogo não executado. [Prompt integral arquivado](../tasks/archive/2026-10-21-codex-hashlink14-fallback-frame.md), lane Codex **IDLE**. Somente cinco documentos; código/assets/gameplay/saves, outras lanes, PR #6/#7 e temporários protegidos preservados. **Não iniciar HashLink 15 automaticamente.** As lacunas dos estados históricos abaixo permanecem registradas no contexto de cada missão.
+
 ## HashLink 13 — ponte estática do contexto 2D demonstrada (21/10/2026)
 
 **CONCLUÍDA:** `Scene.setElapsedTime` copia o argumento diretamente para `ctx.elapsedTime`, campo herdado de `h3d.impl.RenderContext`. No caminho 2D, `Scene.render → Scene.sync → Object.sync` encaminha o contexto aos filhos pelo slot virtual de sincronização. Os metadados de HSprite ligam esse slot ao consumidor do fallback já estudado. Também confirmados a guarda de `Engine.render`, o pedido de render 2D em `Boot.render` e a distinção entre contador de sincronização e quadro de animação.

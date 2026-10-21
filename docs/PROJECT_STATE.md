@@ -1,5 +1,13 @@
 # Estado Atual do Narulem
 
+## HashLink 13 — ponte estática do contexto 2D demonstrada (21/10/2026)
+
+**CONCLUÍDA:** `Scene.setElapsedTime` copia o argumento diretamente para `ctx.elapsedTime`, campo herdado de `h3d.impl.RenderContext`. No caminho 2D, `Scene.render → Scene.sync → Object.sync` encaminha o contexto aos filhos pelo slot virtual de sincronização. Os metadados de HSprite ligam esse slot ao consumidor do fallback já estudado. Também confirmados a guarda de `Engine.render`, o pedido de render 2D em `Boot.render` e a distinção entre contador de sincronização e quadro de animação.
+
+Ponte estática demonstrada **sob condições de despacho/guardas**; ativação real do fallback e exibição de pixels **INCONCLUSIVAS**. Setter 3D escreve em seu próprio contexto; nenhuma ponte 3D → HSprite demonstrada. Valores/unidades reais, efeitos indiretos e árvore concreta não observados. [Relatório, diagrama e limites](research/DEAD_CELLS_HASHLINK13_RENDER_BRIDGE_REPORT.md).
+
+Um agente, uma desserialização, **oito corpos inéditos / 174 posições exibidas**, nenhum corpo anterior reaberto. SHA256 da cópia igual antes/depois, leitor encerrado, jogo não executado. [Prompt integral arquivado](../tasks/archive/2026-10-21-codex-hashlink13-render-bridge.md), lane Codex **IDLE**. Somente cinco documentos; código/assets/gameplay/saves, outras lanes, PR #6/#7 e temporários protegidos preservados. **Não iniciar HashLink 14 automaticamente.** A lacuna da ponte 2D nos estados históricos abaixo é ampliada por esta missão.
+
 ## HashLink 12 DEEP — cadeia temporal ampliada (21/10/2026)
 
 **CONCLUÍDA:** três escritores tipados de `Timer.currentDT` examinados. Fonte imediata: importação nativa `std.sys_time`, diferença para `lastTimeStamp` e combinação condicionada com histórico. Quando a comparação com `maxDeltaTime` não é satisfeita, `currentDT` é preservado; o valor de referência é escrito em `Timer.elapsedTime`, outro campo. Reset usa `1 / wantedFPS`. `Boot.init` escreve configuração 60 / 0,1 / 0 para `wantedFPS` / limite / suavização; constantes não comprovam FPS real ou unidade.

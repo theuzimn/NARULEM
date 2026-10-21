@@ -1,3 +1,15 @@
+# Encerramento — HashLink 13 / Render Bridge
+
+**21/10/2026 — CONCLUÍDA.** Lane Codex **IDLE**. [Relatório, evidências e limites](../../docs/research/DEAD_CELLS_HASHLINK13_RENDER_BRIDGE_REPORT.md).
+
+Setters 2D/3D copiam o argumento para o campo herdado `ctx.elapsedTime`. Demonstrada a ponte estática 2D pela travessia Scene/Object.sync até o slot virtual de HSprite, sob condições de despacho/guardas. Ativação real do fallback e exibição de pixels inconclusivas; ponte 3D → HSprite não demonstrada. Valores/unidades/FPS reais não comprovados.
+
+Um agente, uma desserialização, oito corpos inéditos / 174 posições exibidas, nenhum corpo anterior reaberto. SHA256 antes/depois igual, processo encerrado normalmente e jogo não executado. Somente os cinco documentos previstos publicados, com conferência remota no fechamento. Código/assets/gameplay/saves, outras lanes, PR #6/#7 e temporários protegidos preservados. Nenhuma limpeza tentada, sem novo BLOCKER técnico.
+
+Prompt abaixo preservado integralmente, inclusive seu status original de autorização, como histórico. **Não iniciar HashLink 14 automaticamente.**
+
+## Prompt integral recebido
+
 # CODEX / HASHLINK 13 — ponte entre tempo da cena, RenderContext e avanço visual
 
 Data: 2026-10-21

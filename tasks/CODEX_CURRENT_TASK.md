@@ -1,15 +1,16 @@
-# CODEX — HASHLINK 13 / RENDER BRIDGE
+# CODEX — IDLE
 
 Data: 21/10/2026
-Status: **AUTORIZADA PELO USUÁRIO — AGUARDANDO EXECUÇÃO MANUAL PELO CODEX**
+Status: **IDLE**
 Owner: CODEX
 Lane: PESQUISA ESTÁTICA LOCAL / SOMENTE DOCUMENTAÇÃO
 
-## Executar somente esta missão
-[tasks/pending/2026-10-21-codex-hashlink13-render-bridge.md](pending/2026-10-21-codex-hashlink13-render-bridge.md).
+Nenhuma missão em execução. **Última entrega: HashLink 13 concluída.**
 
-**Objetivo:** comprovar ou delimitar a cadeia entre `h2d/h3d.Scene.setElapsedTime` e `RenderContext.elapsedTime` consumido por `HSprite.sync`, considerando o ramo alternativo a `SpriteLib.TMOD`. Não equiparar os campos apenas pelos nomes.
+Ponte estática 2D demonstrada: setter → campo do contexto → Scene/Object.sync → slot virtual de HSprite, sob condições de despacho/guardas. Setter 3D escreve em contexto próprio; não demonstrada ponte 3D → HSprite. Ativação concreta do fallback e exibição real de pixels **INCONCLUSIVAS**.
 
-Restrições: análise estática read-only, executável intacto, single-agent, até 90 minutos, 8 corpos inéditos e 2 desserializações. Preservar código/assets/gameplay do NARULEM, PR #6/#7, interiores, `sprites de textura`, relatórios prévios e temporários protegidos. Somente cinco documentos publicados na `main`, confirmar hashes remotos, arquivar a missão, lane IDLE. Não iniciar HashLink 14 automaticamente.
+Um agente, uma desserialização, oito corpos inéditos / 174 posições exibidas; nenhum corpo anterior reaberto. Hash da cópia igual antes/depois; jogo não executado. Somente cinco documentos. Código/assets/gameplay/saves, outras lanes, PR #6/#7, interiores, `sprites de textura`, relatórios prévios, seis atlas antigos e temporários protegidos preservados.
 
-[Relatório anterior, HashLink 12 DEEP](../docs/research/DEAD_CELLS_HASHLINK12_DEEP_REPORT.md).
+[Relatório e limites](../docs/research/DEAD_CELLS_HASHLINK13_RENDER_BRIDGE_REPORT.md) · [Prompt integral arquivado](archive/2026-10-21-codex-hashlink13-render-bridge.md).
+
+**PARAR e aguardar nova missão explícita. Não iniciar HashLink 14 nem outra tarefa automaticamente.**

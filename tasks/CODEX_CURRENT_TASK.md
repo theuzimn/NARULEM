@@ -1,18 +1,15 @@
-# CODEX — IDLE
+# CODEX — HASHLINK 11
 
-Data de encerramento: **21/10/2026**
-Status: **IDLE**
+Data: 21/10/2026
+Status: **AUTORIZADA PELO USUÁRIO — AGUARDANDO DISPARO MANUAL NO CODEX**
 Owner: CODEX
 Lane: PESQUISA ESTÁTICA LOCAL / SOMENTE DOCUMENTAÇÃO
 
-## Última missão
+## Tarefa ativa
+Leia e execute exclusivamente [HashLink 11 — origem de hxd.Timer.dt](pending/2026-10-21-codex-hashlink11-timer-dt.md).
 
-**HashLink 10 concluída:** `Boot.update` (`f@6131`, índice 71) chama diretamente `f@617`. O argumento F64 vem do produto local de `Timer.dt`, `Timer.wantedFPS` e `Boot.speed`, seguido de multiplicação por 1 convertido para F64. Uma fonte direta encontrada no filtro, um corpo novo e uma desserialização. Escritores/valores dos campos, unidades, relógio/FPS e execução concreta permanecem não comprovados.
+Objetivo: localizar **um escritor tipado** do campo `hxd.Timer.dt` (global 573, campo 11) e provar a origem imediata de seu valor; sem investigar `wantedFPS` e `Boot.speed`.
 
-[Relatório 10](../docs/research/DEAD_CELLS_HASHLINK10_REPORT.md) · [Prompt integral arquivado](archive/2026-10-21-codex-hashlink10-updateall-input.md).
+Limites: single-agent, 45 minutos, uma desserialização HLB, um único corpo inédito; executável read-only, sem executar o jogo, somente documentos alterados. Conferir SHA antes/depois, arquivar prompt integral, publicar relatório e os cinco documentos na main, verificar o remoto e devolver lane a IDLE.
 
-Hash da cópia conferido antes/depois; jogo não executado nem modificado. Somente documentação do NARULEM alterada; código/arte/assets/gameplay/saves, relatórios anteriores, pasta `sprites de textura`, interiores, PR #6/#7 e temporários bloqueados preservados. Sol IDLE e nenhuma outra missão ativa nos inventários disponíveis.
-
-## Próxima ação
-
-**Nenhuma tarefa ativa. Aguardar nova missão explícita do usuário. Não iniciar HashLink 11 nem outra missão automaticamente.**
+HashLink 10 concluída: [relatório](../docs/research/DEAD_CELLS_HASHLINK10_REPORT.md). Não reabrir corpos anteriores. Preservar código, arte, PR #6/#7, pasta `sprites de textura` e arquivos bloqueados. Não iniciar HashLink 12 automaticamente.

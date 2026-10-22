@@ -1,17 +1,18 @@
-# CODEX — HASHLINK 16 / DRIVER DRAW
+# CODEX — IDLE
 
 Data: 21/10/2026
-Status: **AUTORIZADA PELO USUÁRIO — AGUARDANDO EXECUÇÃO MANUAL NO CODEX**
+Status: **IDLE — AGUARDANDO NOVA MISSÃO EXPLÍCITA**
 Owner: CODEX
-Lane: PESQUISA ESTÁTICA LOCAL / SOMENTE DOCUMENTAÇÃO
+Lane: artes visuais / integração; pesquisa estática encerrada
 
-## Missão ativa
-Execute exclusivamente [HashLink 16 — despacho de Driver.draw](pending/2026-10-21-codex-hashlink16-driver-dispatch.md).
+## Última missão
 
-Objetivo: descobrir os candidatos tipados para a implementação concreta do slot virtual `Driver.draw`, a resolução do despacho e a próxima fronteira gráfica demonstrável. **Não afirmar comando GPU ou pixels exibidos sem prova**, nem escolher uma implementação sem identificar a instância concreta.
+**HashLink 16 DEEP encerrada com resultado parcial.** Identificados construção local de DirectXDriver, despacho compatível e importações de desenho/apresentação sob guardas. Execução real, GPU e pixels não comprovados; lacunas de inicialização, allowDraw, callback e upload registradas.
 
-**Autorização ampliada pelo usuário:** pesquisa aprofundada usando a **cota de cinco horas como teto, não como meta de duração**, até **40 corpos inéditos** e **3 desserializações HLB no máximo**, com checkpoints e monitoramento da cota; **encerrar ANTES de 100%**, com margem para salvar, publicar e verificar. Sem medidor confiável, parar conservadoramente. Continuar além do primeiro elo até mapear despacho, criação do driver, API gráfica e apresentação do frame quando possível; não gastar quota artificialmente., executável read-only e SHA256 antes/depois. Não abrir corpos anteriores sem necessidade. Somente documentação do NARULEM alterada; preservar PR #6/#7, interiores, código, assets, saves, `sprites de textura` e temporários com limpeza bloqueada.
+Parada preventiva a 97% da cota semanal compartilhada e 29% da janela de cinco horas, reservando margem para documentação e entrega. Um agente, uma desserialização, sete corpos inéditos, 169 posições; executável íntegro, jogo não executado.
 
-Ao terminar: relatório 16, resumo de estado, roteiro atualizado, prompt integral arquivado e lane IDLE. Publicar somente cinco documentos na `main`, com hashes remotos verificados. Não iniciar HashLink 17 automaticamente.
+- [Relatório e diagrama](../docs/research/DEAD_CELLS_HASHLINK16_DRIVER_DISPATCH_REPORT.md)
+- [Prompt integral arquivado](archive/2026-10-21-codex-hashlink16-driver-dispatch.md)
+- [Roteiro atualizado](../docs/research/DEAD_CELLS_STUDY_ROADMAP.md)
 
-[Relatório HashLink 15](../docs/research/DEAD_CELLS_HASHLINK15_EMIT_TILE_REPORT.md).
+Somente cinco documentos alterados. Código/assets/gameplay/saves, PR #6/#7, interiores, seis atlas antigos e temporários bloqueados preservados. **Não iniciar HashLink 17 nem outra missão automaticamente.**

@@ -1,3 +1,17 @@
+# Encerramento — HashLink 16 DEEP
+
+**ENCERRADA COM RESULTADO PARCIAL em 21/10/2026. Lane Codex IDLE.** Sete corpos inéditos, 169 posições, uma desserialização; nenhum corpo anterior reaberto. SHA256 antes/depois igual. Jogo não executado.
+
+Construção local de DirectXDriver e importações gráficas demonstradas sob guardas. Prontidão completa, política allowDraw, callback do loop, upload de vértices e execução real permanecem pendentes. Parada preventiva a 97% semanal / 29% na janela de cinco horas compartilhada, com margem para entrega. Não houve consumo deliberado de toda a cota.
+
+[Relatório, diagrama, custos, evidências e limitações](../../docs/research/DEAD_CELLS_HASHLINK16_DRIVER_DISPATCH_REPORT.md). Somente cinco documentos; demais arquivos e temporários protegidos preservados. Não iniciar HashLink 17 automaticamente.
+
+## Prompt original integral
+
+O status original abaixo pertence à autorização; o status vigente é o encerramento acima.
+
+---
+
 # CODEX / HASHLINK 16 — despacho virtual Driver.draw e implementação concreta
 
 Data: 2026-10-21

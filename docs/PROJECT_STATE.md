@@ -1,5 +1,11 @@
 # Estado Atual do Narulem
 
+## HashLink 16 DEEP — driver concreto e importações gráficas (21/10/2026)
+
+**ENCERRADA COM RESULTADO PARCIAL:** herança/slot e construção local ligam Engine a DirectXDriver. Sob guardas, draw solicita as importações `directx.ia_set_index_buffer` e `directx.draw_indexed`; System.mainLoop solicita apresentação da engine CURRENT pronta, e DirectXDriver.present solicita `directx.present`. Isso comprova encaminhamento estático até importações, sem execução gráfica, GPU ou pixels. Prontidão completa, liberação de allowDraw, upload de vértices e identidade do callback do loop continuam pendentes. [Relatório, diagrama e evidências](research/DEAD_CELLS_HASHLINK16_DRIVER_DISPATCH_REPORT.md).
+
+Parada preventiva quando o medidor compartilhado mostrou **97% semanal / 29% na janela de cinco horas**. Cinco horas são teto, não meta; restante reservado para publicar/verificar. Um agente, uma desserialização, sete corpos inéditos / 169 posições, nenhum corpo anterior reaberto. SHA256 da cópia igual antes/depois; jogo não executado. [Prompt integral arquivado](../tasks/archive/2026-10-21-codex-hashlink16-driver-dispatch.md), lane Codex **IDLE**. Somente cinco documentos; código/assets/gameplay/saves, outras lanes, PR #6/#7, interiores e temporários protegidos preservados. **Não iniciar HashLink 17 automaticamente.** Histórico abaixo preserva os limites conhecidos ao fim de cada missão.
+
 ## HashLink 15 — encaminhamento até a interface de renderização (21/10/2026)
 
 **CONCLUÍDA:** `Drawable.emitTile` chama diretamente `RenderContext.drawTile`. Rastreados textura/objeto/contexto, veto por callback, preparação de estado visual, criação/upload condicionado de `fixedBuffer` e reutilização quando o teste de descarte retorna falso. O caminho solicita `ManagedBuffer.uploadVertexBuffer` e `Engine.renderBuffer`; este pode chamar o slot virtual `Driver.draw`, sob guardas de índices, intervalo e seleção do buffer.

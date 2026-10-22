@@ -46,6 +46,9 @@ export class FoundationPreview {
   this.labels=['BETA 0.4','FOUNDATION 01'].map(label=>scene.add.text(0,-93,label,{fontFamily:'Arial, sans-serif',fontSize:'7px',color:'#e4e7cf',backgroundColor:'#112931',padding:{x:4,y:3}}).setOrigin(.5));
   this.container.add([this.ground,this.baseline,this.candidate,...this.labels,this.guides]);
  }
+ get candidateFrame():number|null{
+  return this.candidate.frame?Number(this.candidate.frame.name):null;
+ }
  update(x:number,y:number,options:AnimationLabOptions,animation:FoundationAnimation,frame:number):number {
   this.container.setPosition(x,y).setVisible(true);
   const sequence=this.manifest.animations[animation],beta=ANIMATIONS[animation],betaFrame=Math.floor(frame/sequence.frames*beta.frames);

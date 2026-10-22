@@ -103,8 +103,14 @@ export class PresentationLab {
   if(!this.open)return;
   const key=JSON.stringify(info);if(key===this.lastTelemetry)return;this.lastTelemetry=key;
   const text=(id:string,value:string)=>{const target=this.element.querySelector(`#animation-lab-${id}`)!;if(target.textContent!==value)target.textContent=value;};
-  text('frame',info.frames?`${info.frame+1} / ${info.frames}`:'— / —');text('time',info.frames?`${Math.round(info.frameDuration)} ms / ${Math.round(info.elapsed)} ms`:'Sem export');text('phase',`${info.animation} · ${info.phase}`);text('current-weapon',info.weapon);text('status',info.note||(info.normalsAvailable===false?'Mapas normais indisponíveis neste renderer. As outras guias permanecem disponíveis.':`${info.renderer||'Runtime'} · dados da animação local.`));
-  (this.element.querySelector('#animation-lab-progress') as HTMLElement).style.width=`${Math.max(0,Math.min(100,(info.frame+1)/Math.max(1,info.frames)*100))}%`;
+  const spriteLabel=info.spriteFrame!==undefined&&info.spriteFrame!==null?` (sprite: #${info.spriteFrame})`:'';
+  text('frame',info.frames?`${info.frame+1} / ${info.frames}${spriteLabel}`:'— / —');
+  const fpsLabel=info.renderFps?` · ${info.renderFps} FPS render`:'';
+  text('time',info.frames?`${Math.round(info.frameDuration)} ms / ${Math.round(info.elapsed)} ms${fpsLabel}`:'Sem export');
+  text('phase',`${info.animation} · ${info.phase}`);text('current-weapon',info.weapon);
+  text('status',info.note||(info.normalsAvailable===false?'Mapas normais indisponíveis neste renderer. As outras guias permanecem disponíveis.':`${info.renderer||'Runtime'} · dados da animação local.`));
+  const progressPercent=info.frames>0?((info.frame+1)/info.frames)*100:0;
+  (this.element.querySelector('#animation-lab-progress') as HTMLElement).style.width=`${Math.max(0,Math.min(100,progressPercent))}%`;
   if(this.state.playing!==info.playing){this.state.playing=info.playing;text('play',info.playing?'Pausar':'Reproduzir');}
  }
 }

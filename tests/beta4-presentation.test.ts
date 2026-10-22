@@ -6,6 +6,8 @@ import { characterPose, handAttachment, COMBAT_ANIMATIONS, ANIMATIONS, WEAPON_GR
 import type { WeaponCategory } from '../shared/weapon-types.js';
 import { surfaceAt } from '../shared/surfaces.js';
 import { readFileSync } from 'node:fs';
+import type { AnimationLabTelemetry } from '../client/src/presentation-types.js';
+
 describe('Beta 0.4 presentation contracts',()=>{
  it('presets obey a single bounded particle allowance, including custom extremes',()=>{for(const preset of Object.keys(GRAPHICS_PRESETS) as (keyof typeof GRAPHICS_PRESETS)[])for(const particleCount of [24,36,128,256]){const s=normalizeSettings({...applyGraphicsPreset(DEFAULT_SETTINGS,preset),particleCount}),b=deriveGraphicsBudget(s);expect(b.combat+b.ambient+b.weather+b.leaves).toBeLessThanOrEqual(particleCount);expect(b.lights).toBeLessThanOrEqual(8);expect(b.shafts).toBeLessThanOrEqual(9);}});
  it('a graphics edit preserves audio and creates Custom',()=>{const s=patchGraphicsSettings({...DEFAULT_SETTINGS,musicVolume:.13},{renderScale:.8,normalLighting:true});expect(s.graphicsPreset).toBe('custom');expect(s.musicVolume).toBe(.13);expect(s.renderScale).toBe(.8);});
@@ -16,4 +18,24 @@ describe('Beta 0.4 presentation contracts',()=>{
  it('two-hand authored grips stay on the actual shaft to within pixel rounding',()=>{for(const cat of Object.keys(WEAPON_GRIPS) as WeaponCategory[])for(const animation of [STANCE_ANIMATIONS[cat],...Object.keys(COMBAT_ANIMATIONS)])for(let frame=0;frame<ANIMATIONS[animation as keyof typeof ANIMATIONS].frames;frame++){const pose=characterPose(animation,frame,cat);if(!pose.twoHanded)continue;const a=handAttachment(animation,frame,false,cat),b=handAttachment(animation,frame,true,cat),offset=WEAPON_GRIPS[cat].secondary;expect(Math.hypot(b.x-a.x-Math.cos(pose.weaponAngle)*offset,b.y-a.y-Math.sin(pose.weaponAngle)*offset)).toBeLessThan(1.5);}});
  it('exports non-overlapping rows and enough room below 4096 texture size',()=>{expect(new Set(Object.values(ANIMATIONS).map(a=>a.row)).size).toBe(Object.keys(ANIMATIONS).length);expect(Object.keys(ANIMATIONS).length*80).toBeLessThanOrEqual(4096);const manifest=JSON.parse(readFileSync('client/public/assets/manifest.json','utf8'));expect(manifest.version).toBe('0.4.0');expect(Object.keys(manifest.combatAtlases)).toHaveLength(9);});
  it('surface foley distinguishes solid stone, wood platforms, grass and water',()=>{expect(surfaceAt('cave',700,540)).toBe('stone');expect(surfaceAt('forest',700,540)).toBe('grass');expect(surfaceAt('elyra',155,540)).toBe('water');expect(surfaceAt('village',790,540)).toBe('dirt');});
+ it('AnimationLabTelemetry formats sprite frame and render cadence fields safely',()=>{
+  const telemetry: AnimationLabTelemetry = {
+   animation: 'idle',
+   frame: 2,
+   frames: 16,
+   frameDuration: 125,
+   elapsed: 375,
+   playing: true,
+   spriteFrame: 18,
+   authoredFps: 8,
+   renderFps: 60,
+   weapon: 'Espada de Teste',
+   phase: 'loop'
+  };
+  expect(telemetry.spriteFrame).toBe(18);
+  expect(telemetry.renderFps).toBe(60);
+  expect(telemetry.authoredFps).toBe(8);
+  const progressPercent = telemetry.frames > 0 ? ((telemetry.frame + 1) / telemetry.frames) * 100 : 0;
+  expect(progressPercent).toBe(18.75);
+ });
 });

@@ -65,6 +65,9 @@ export class AnimationLibraryPreview {
   this.labels=['BETA 0.4','FOUNDATION 01',manifest.id.replace('ART_','')].map(label=>scene.add.text(0,-94,label,{fontFamily:'Arial, sans-serif',fontSize:'7px',color:'#e4e7cf',backgroundColor:'#112931',padding:{x:3,y:3}}).setOrigin(.5));
   this.container.add([this.ground,this.beta,...(this.foundation?[this.foundation]:[]),this.candidate,...this.labels,this.guides]);
  }
+ get candidateFrame():number|null{
+  return this.candidate.frame?Number(this.candidate.frame.name):null;
+ }
  update(x:number,y:number,options:AnimationLabOptions,frame:number){
   this.container.setPosition(x,y).setVisible(true);
   const name=this.manifest.baseline,compare=options.compare&&!!name&&!!this.baseline&&!!this.foundation;

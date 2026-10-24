@@ -1,5 +1,15 @@
 # Estado Atual do Narulem
 
+## HashLink 18 — tipo e produtor local do global 10911 (24/10/2026)
+
+**ENCERRADA COM RESULTADO PARCIAL:** global 10911 declarado como `h3d.mat.Face` (enum 242). Uma leitura direta em f@30743:348 e uma escrita direta em f@37994:7877 no módulo. A janela do entrypoint atribui elemento de índice 3 de array após cast para Face; a fonte explícita observada no produtor f@8643 passa por `std.type_enum_values` e campo 6 de hl.Enum. Efeitos intermediários e ordenação nativa não comprovados; **não afirmar variante “Both”**.
+
+[Relatório, evidências e limitações](research/DEAD_CELLS_HASHLINK18_GLOBAL10911_REPORT.md). Nomes/parâmetros dos quatro construtores não ficaram expandidos em evidência retida; isso não é ausência de metadados no HLB. Sem nova prova de execução da inicialização, culling real, GPU ou pixels.
+
+Uma desserialização, dois corpos inéditos / 75 posições; leitor por 167,640 segundos. Cota compartilhada chegou a 76% na janela / 36% semanal, motivando parada com margem. SHA256 esperado da cópia recuperada igual antes/depois; jogo não executado. [Prompt integral arquivado](../tasks/archive/2026-10-24-codex-hashlink18-global10911.md), lane Codex **IDLE**.
+
+Checkout Git vazio preservado; main consultada/publicada pela conexão GitHub, sem alegar recuperação local completa. Apenas cinco documentos, sem alteração de gameplay/assets, outras lanes, PR #6/#7 ou temporários bloqueados. **Não iniciar HashLink 19 automaticamente.**
+
 ## HashLink 17 — condição local de allowDraw esclarecida (24/10/2026)
 
 **CONCLUÍDA NO RECORTE ESTÁTICO:** reset escreve falso; selectMaterial, quando alcança a escrita, grava o resultado de `Pass.culling != global 10911` (mesmo tipo enum). O retorno antecipado por quatro estados/cache iguais preserva allowDraw anterior. Cache raster não evita o recálculo no caminho de atualização. O construtor falso e a guarda de draw foram reaproveitados da 16, sem reabrir seus corpos.

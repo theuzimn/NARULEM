@@ -1,5 +1,17 @@
 # Estado Atual do Narulem
 
+## HashLink 19 DEEP — input, arma e pedido de animação (24/10/2026)
+
+**CONCLUÍDA NO RECORTE ESTÁTICO CONDICIONAL:** percurso StartSword equipada / slot / cycle, da consulta imediata de input às guardas, preparação da skill e callback visual. Registro da strikeChain capturado → animId → AnimManager.play → instância/pilha → grupo/quadro solicitado. Transição opcional pode preceder o ataque; pedido ou marcador lógico não provam pixels, dano ou reprodução.
+
+**Cinco gates PASS; +10 pontos: baseline40% estimado →50% operacional da campanha.** Valores runtime, literal do clip configurado, configuração dynamicCharge da StartSword, dispositivo físico e política integral de cancelamento continuam desconhecidos. O ramo manual detalhado é condicionado a dynamicCharge=0, sem afirmar esse valor como observado nos dados.
+
+[Relatório aprofundado, evidências, grafo e limites](research/DEAD_CELLS_HASHLINK19_ATTACK_INPUT_REPORT.md) · [Placar](research/ANIMATION_RESEARCH_40_TO_100_PLAN.md) · [Prompt integral arquivado](../tasks/archive/2026-10-24-codex-hashlink19-attack-input.md).
+
+Uma desserialização;39 corpos novos na investigação e3 ampliações dirigidas;2.644 posições. Leitor406,171s, exit0, SHA256 antes/depois igual ao canônico. Cota compartilhada73% ao encerrar análise,82% durante documentação; preservada margem para publicação. Não consumiu o teto de4h. Um leitor do alvo e revisão auxiliar somente documental. Nenhuma nova pesquisa DirectX.
+
+Checkout Git incompleto preservado; entrega pela conexão GitHub autorizada. Só seis documentos, sem gameplay/assets/servidor, outras lanes, PR #6/#7 ou limpeza de temporários. Sol IDLE reconferido. Lane Codex **IDLE**. **HashLink20 permanece PLANNED; não iniciar automaticamente.**
+
 ## HashLink 18 — tipo e produtor local do global 10911 (24/10/2026)
 
 **ENCERRADA COM RESULTADO PARCIAL:** global 10911 declarado como `h3d.mat.Face` (enum 242). Uma leitura direta em f@30743:348 e uma escrita direta em f@37994:7877 no módulo. A janela do entrypoint atribui elemento de índice 3 de array após cast para Face; a fonte explícita observada no produtor f@8643 passa por `std.type_enum_values` e campo 6 de hl.Enum. Efeitos intermediários e ordenação nativa não comprovados; **não afirmar variante “Both”**.

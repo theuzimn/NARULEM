@@ -2,7 +2,7 @@
 
 Criado em 24/10/2026. Owner principal de pesquisa estática/referências visuais: Codex. Adoção de regras de jogo/servidor: Sol, por handoff posterior. Base: `main` até HashLink 18, commit `89cd46f1fb0f94e1c729b71a50aec9390631aad6`.
 
-**Estado:** seis prompts preparados. **Somente o Prompt 1 / HashLink 19 é ativo** após registro em `tasks/CODEX_CURRENT_TASK.md`. Prompts 2–6 são fila planejada, sem autorização para execução automática, conforme a separação de lanes e os limites operacionais vigentes.
+**Estado em24/10/2026:** Prompt1 / HashLink19 concluído no recorte estático condicional, cinco gates PASS e arquivado; lane Codex IDLE. Prompts2–6 permanecem PLANNED, sem autorização para execução automática. [Relatório e evidências](DEAD_CELLS_HASHLINK19_ATTACK_INPUT_REPORT.md).
 
 ## O que significa a barra de progresso
 
@@ -101,12 +101,14 @@ Os **40%** do chat anterior são uma **estimativa subjetiva do conhecimento úti
 | Meta | Gates PASS de 5 | Evidência | Estado |
 |---|---:|---|---|
 | Baseline de conhecimento útil (estimativa anterior) | — | Estudos 02–18 e documentação existente | 40% estimados, não auditados |
-| 19 / 50% | 0 | — | ACTIVE |
+| 19 / 50% | 5 | [Relatório, cinco gates e evidências](DEAD_CELLS_HASHLINK19_ATTACK_INPUT_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
 | 20 / 60% | 0 | — | PLANNED |
 | 21 / 70% | 0 | — | PLANNED |
 | 22 / 80% | 0 | — | PLANNED |
 | 23 / 90% | 0 | — | PLANNED |
 | 24 / 100% | 0 | — | PLANNED |
+
+**Placar verificado após19:50% operacional =40% de baseline estimado +5×2 pontos.** Certeza: encaminhamentos locais **confirmados**; ocorrência runtime e preservação global de identidades **condicionais**; valores do clip/configuração e pixels **desconhecidos**, sem pontos adicionais. Os gates20–24 continuam0; nenhum foi iniciado.
 
 **Cálculo do placar operacional:** `40 + 2 × (total de gates PASS das missões 19–24)`. Em separado registrar graus de confiança técnica e todas as lacunas; não somar promessas, conclusões não verificadas ou relatórios por quantidade. Esta conta mensura **completude dos objetivos de aprendizagem definidos agora**, não fração matemática do motor de Dead Cells compreendida.
 

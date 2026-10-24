@@ -1,6 +1,6 @@
 # Dead Cells — continuação de pesquisa aplicada ao NARULEM
 
-**Atualizado em 24/10/2026 após HashLink 18 (resultado parcial sobre global 10911). Plano de pesquisa e índice de resultados, NÃO evidência adicional nem autorização de execução automática.**
+**Atualizado em 24/10/2026 após HashLink19 (percurso estático condicional de ataque). Plano de pesquisa e índice de resultados, NÃO evidência adicional nem autorização de execução automática.**
 
 Objetivo do usuário: estudar os sistemas de Dead Cells com profundidade suficiente para entender **por que seu movimento, animações, ataques e apresentação funcionam bem**, e aplicar **princípios originais** para evoluir NARULEM. A ambição é ampla, mas pesquisa integral de todo o executável não é uma pré-condição para avançar no jogo.
 
@@ -44,7 +44,7 @@ Essas etapas **não precisam ser pesquisas REA sucessivas**: perguntas artístic
 
 ## Gate atual
 
-**Nova campanha de pesquisa profunda de animação — seis prompts preparados (24/10/2026).** [Plano e placar de evidências 40→100%](ANIMATION_RESEARCH_40_TO_100_PLAN.md). A marca de 40% do chat anterior é estimativa, e cada avanço de até 10 pontos demanda cinco critérios com evidências (2 pontos cada); não há garantia de que uma missão obtenha todos. HashLink 19 **ATIVA** na [lane Codex](../../tasks/CODEX_CURRENT_TASK.md), sobre input/estado/ataque → seleção de animação. HashLink 20–22, Animation Study 23 e Validation 24 são prompts planejados **não iniciados**. Pesquisa estática, propriedades autorais e aplicação ao NARULEM original; não repetir DirectX/culling global 10911 nem alterar gameplay. Respeitar os limites de cota/ambiente e não executar a próxima automaticamente.
+**HashLink19 encerrada; Codex IDLE.** [Relatório com cinco gates PASS, evidências e diagrama](DEAD_CELLS_HASHLINK19_ATTACK_INPUT_REPORT.md). StartSword/slot/cycle: consulta de input → guardas → preparação → callback capturado do registro → animId → grupo e pedido de quadro. Transição opcional e callbacks explicitados; nenhum runtime/pixel ou valor literal de clip presumido. [Placar](ANIMATION_RESEARCH_40_TO_100_PLAN.md):50% operacional sobre baseline40% estimado, não cobertura do jogo.39 corpos novos e3 ampliações, uma desserialização, SHA preservado. [Prompt arquivado](../../tasks/archive/2026-10-24-codex-hashlink19-attack-input.md). HashLink20–22 e estudos23–24 permanecem PLANNED. **Não iniciar20 automaticamente.**
 
 **Marco anterior — HashLink 18 encerrada com resultado parcial em 24/10/2026; Codex retornou a IDLE antes da autorização da 19.** [Relatório](DEAD_CELLS_HASHLINK18_GLOBAL10911_REPORT.md) e [prompt integral arquivado](../../tasks/archive/2026-10-24-codex-hashlink18-global10911.md). Tipo Face e atribuição local do global 10911 esclarecidos; fronteira em tabela nativa/efeitos intermediários, sem comprovar variante nominal ou execução real. Uma desserialização, dois corpos novos, SHA256 preservado. **Aguardar nova missão explícita; não iniciar HashLink 19 automaticamente.**
 

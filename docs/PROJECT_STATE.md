@@ -1,5 +1,15 @@
 # Estado Atual do Narulem
 
+## HashLink 17 — condição local de allowDraw esclarecida (24/10/2026)
+
+**CONCLUÍDA NO RECORTE ESTÁTICO:** reset escreve falso; selectMaterial, quando alcança a escrita, grava o resultado de `Pass.culling != global 10911` (mesmo tipo enum). O retorno antecipado por quatro estados/cache iguais preserva allowDraw anterior. Cache raster não evita o recálculo no caminho de atualização. O construtor falso e a guarda de draw foram reaproveitados da 16, sem reabrir seus corpos.
+
+Isso resolve o produtor/predicado local, **não comprova a identidade nominal do global, sequência real no mesmo receptor, sucesso de recursos, desenho aceito, GPU ou pixels**. [Relatório, matriz e diagrama](research/DEAD_CELLS_HASHLINK17_ALLOWDRAW_REPORT.md).
+
+Após reinstalação, a cópia informada foi encontrada e conferida: 18.080.256 bytes, SHA256 esperado igual antes/depois. CrashLink 0.0.9/Python restaurados; 69 arquivos iguais ao wheel. Um agente, uma desserialização, **dois corpos novos / 222 posições em janelas**, mais inventário de controle do mesmo método; leitor por 158,828 segundos, encerrado. Nenhum jogo/VM/DLL executado.
+
+O diretório local era Git vazio, sem remoto/commits/arquivos únicos; autenticação HTTPS do terminal ausente. Main consultada e entrega documental encaminhada pela conexão GitHub, preservando o diretório: **não alegar restauração de checkout Git completo**. [Prompt integral arquivado](../tasks/archive/2026-10-24-codex-hashlink17-allowdraw.md); lane Codex **IDLE**. Apenas cinco documentos; gameplay/assets, outras lanes, PR #6/#7 e limpezas bloqueadas preservados. **Não iniciar HashLink 18 automaticamente.**
+
 ## HashLink 16 DEEP — driver concreto e importações gráficas (21/10/2026)
 
 **ENCERRADA COM RESULTADO PARCIAL:** herança/slot e construção local ligam Engine a DirectXDriver. Sob guardas, draw solicita as importações `directx.ia_set_index_buffer` e `directx.draw_indexed`; System.mainLoop solicita apresentação da engine CURRENT pronta, e DirectXDriver.present solicita `directx.present`. Isso comprova encaminhamento estático até importações, sem execução gráfica, GPU ou pixels. Prontidão completa, liberação de allowDraw, upload de vértices e identidade do callback do loop continuam pendentes. [Relatório, diagrama e evidências](research/DEAD_CELLS_HASHLINK16_DRIVER_DISPATCH_REPORT.md).

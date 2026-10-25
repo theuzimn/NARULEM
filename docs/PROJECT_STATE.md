@@ -1,5 +1,19 @@
 # Estado Atual do Narulem
 
+## HashLink 21 DEEP — locomoção, salto, esquiva e apresentação (25/10/2026)
+
+**CONCLUÍDA NO RECORTE ESTÁTICO CONDICIONAL; cinco gates PASS, +10 pontos: 60→70% operacional.** Não é cobertura do jogo nem validação runtime. Percurso Beheaded configurado: comando horizontal e guardas → intenção/direção/reforço de dx; salto preparado → dy; física → contato/onLand. Contraste DodgeRoll: elegibilidade, concorrência de skills, velocidade própria, término/cancelamento condicionado.
+
+A atualização física base precede o reforço horizontal no método examinado; não afirmar deslocamento dessa aceleração na integração anterior. Contato físico ajusta yr e zera dy/bdy antes dos sinais. Predicados aéreos/descendentes e esquiva explícita chegam a grupo/instância/pedido de quadro sob guardas; prioridade visual não é prioridade de gameplay. Pedido de cancelamento não certifica interrupção aceita.
+
+[Relatório, evidências, diagramas, inventário e QA proposto](research/DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md) · [Placar](research/ANIMATION_RESEARCH_40_TO_100_PLAN.md) · [Prompt integral arquivado](../tasks/archive/2026-10-25-codex-hashlink21-locomotion.md).
+
+Uma desserialização, 66 funções com janelas / 5.131 posições (47 corpos integrais e 19 parciais), mais metadados dirigidos; nenhum corpo da lista anterior protegida reaberto. Leitor572,391s, exit0; SHA256 canônico do EXE igual antes/depois. Cota compartilhada0→58% nos checkpoints da análise, com reserva para entrega. Não foi necessário usar o teto de4h; nenhum agendamento.
+
+Limites: tabela/ordem runtime de skills, política completa de corrida23254, solucionador integral de colisões, unidade/duração, pixels e efeitos globais de callbacks desconhecidos. Não chamar cooldown de coyote time sem prova. Testes NARULEM apenas propostos; contratos novos são responsabilidade Sol. Nenhum gameplay/asset/servidor implementado ou modificado.
+
+Checkout incompleto e arquivos únicos preservados; entrega pela conexão GitHub. Sol IDLE reconferido, somente seis documentos, sem PRs/merges ou limpeza de temporários protegidos. **Codex IDLE; HashLink22–24 PLANNED, sem início automático.** Seções seguintes registram os encerramentos históricos.
+
 ## HashLink 20 DEEP — fases, impacto e recuperação (25/10/2026)
 
 **CONCLUÍDA NO RECORTE ESTÁTICO CONDICIONAL:** continuação da StartSword/strikeChain[k] da19. Preparação/carga → execução lógica → avaliação do alvo → recuperação/cycle; um caminho condicionado MobAttackTarget → Mob.applyAttackResult → Entity.applyAttackResult chega à escrita de life. Marcadores/pedidos visuais e FX não confirmam colisão ou dano.

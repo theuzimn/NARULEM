@@ -1,6 +1,6 @@
 # Dead Cells — continuação de pesquisa aplicada ao NARULEM
 
-**Atualizado em 25/10/2026 após HashLink20 (fases/impacto no percurso estático condicional). Plano de pesquisa e índice de resultados, NÃO evidência adicional nem autorização de execução automática.**
+**Atualizado em 25/10/2026 após HashLink21 (locomoção/salto/esquiva no percurso estático condicional). Plano de pesquisa e índice de resultados, NÃO evidência adicional nem autorização de execução automática.**
 
 Objetivo do usuário: estudar os sistemas de Dead Cells com profundidade suficiente para entender **por que seu movimento, animações, ataques e apresentação funcionam bem**, e aplicar **princípios originais** para evoluir NARULEM. A ambição é ampla, mas pesquisa integral de todo o executável não é uma pré-condição para avançar no jogo.
 
@@ -44,7 +44,11 @@ Essas etapas **não precisam ser pesquisas REA sucessivas**: perguntas artístic
 
 ## Gate atual
 
-**HashLink 21 DEEP autorizada e ATIVA em 25/10/2026 (BRT) por pedido explícito.** [Tarefa Codex](../../tasks/CODEX_CURRENT_TASK.md) · [Plano e placar](ANIMATION_RESEARCH_40_TO_100_PLAN.md). Foco: entrada → movimento horizontal → solo/ar/salto/aterrissagem → dash e prioridade → seleção visual/velocidade/direção de animação, com cadeia causal evidenciada e QA original proposto. Cinco gates de dois pontos; **placar atual 60% e meta de até 70% apenas se comprovados todos os gates**. Análise estática autorizada, até quatro horas úteis sem obrigação de esgotar o teto; proteger cota e publicar resultado parcial se necessário. Não configurar automação de agendamento nesta missão — tentativa anterior falhou. Não executar Dead Cells, extrair assets ou alterar gameplay/contratos. HashLink 22–24 ainda PLANNED. Não iniciá-las automaticamente.
+**HashLink 21 DEEP encerrada em25/10/2026; lane Codex IDLE.** [Relatório, evidências, diagramas e QA original](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md) · [Prompt integral arquivado](../../tasks/archive/2026-10-25-codex-hashlink21-locomotion.md) · [Plano e placar](ANIMATION_RESEARCH_40_TO_100_PLAN.md).
+
+Cinco gates PASS, **60→70% operacional**. Entrada/guardas → intenção/direção → reforço horizontal; salto preparado → velocidade vertical; contato físico → callbacks; DodgeRoll configurado → elegibilidade/concorrência/velocidade/saída. Predicados aéreos, esquiva explícita e orientação chegam a pedido visual sob condições. A física base é integrada antes do reforço horizontal no método; não confundir ordem local com latência runtime.
+
+Uma desserialização;66 funções inspecionadas por janelas/5.131 posições (47 integrais e19 parciais), metadados dirigidos, nenhum corpo anterior protegido reaberto. Leitor572,391s, exit0, EXE íntegro. Configuração real, ordem de skills, corrida integral, colisões completas, unidades e pixels permanecem desconhecidos. QA apenas proposto, sem transposição de código/assets ou gameplay. Publicação de seis documentos, checkout incompleto preservado, nenhuma automação. **HashLink22–24 PLANNED; não iniciar22 automaticamente.**
 
 **Marco anterior — HashLink 20 DEEP encerrada em25/10/2026; lane Codex retornou a IDLE antes da autorização da 21.** [Relatório, evidências, timeline e casos limite](DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md) · [Prompt integral arquivado](../../tasks/archive/2026-10-24-codex-hashlink20-combat-phases.md) · [Placar da campanha](ANIMATION_RESEARCH_40_TO_100_PLAN.md).
 

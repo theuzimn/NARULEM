@@ -1,6 +1,6 @@
 # Dead Cells — continuação de pesquisa aplicada ao NARULEM
 
-**Atualizado em 24/10/2026 após HashLink19 (percurso estático condicional de ataque). Plano de pesquisa e índice de resultados, NÃO evidência adicional nem autorização de execução automática.**
+**Atualizado em 25/10/2026 após HashLink20 (fases/impacto no percurso estático condicional). Plano de pesquisa e índice de resultados, NÃO evidência adicional nem autorização de execução automática.**
 
 Objetivo do usuário: estudar os sistemas de Dead Cells com profundidade suficiente para entender **por que seu movimento, animações, ataques e apresentação funcionam bem**, e aplicar **princípios originais** para evoluir NARULEM. A ambição é ampla, mas pesquisa integral de todo o executável não é uma pré-condição para avançar no jogo.
 
@@ -44,7 +44,11 @@ Essas etapas **não precisam ser pesquisas REA sucessivas**: perguntas artístic
 
 ## Gate atual
 
-**HashLink 20 DEEP autorizada e ATIVA em 24/10/2026 (BRT).** [Lane Codex](../../tasks/CODEX_CURRENT_TASK.md) e [campanha de seis prompts / placar](ANIMATION_RESEARCH_40_TO_100_PLAN.md). Foco: para um ataque StartSword do percurso demonstrado na 19, rastrear preparação, fase ativa, impacto/acerto, interrupção/cancelamento/combos, recuperação e correspondência com animação/VFX. Cinco gates de 2 pontos cada, meta 50→60% **condicionada a provas**. Até quatro horas de análise útil, com preservação de cota; somente pesquisa estática/read-only. Não aprofundar DirectX e não executar Dead Cells. **Ativação não é resultado; o placar permanece 50%. HashLink 21–24 não iniciadas.**
+**HashLink20 DEEP encerrada em25/10/2026; lane Codex IDLE.** [Relatório, evidências, timeline e casos limite](DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md) · [Prompt integral arquivado](../../tasks/archive/2026-10-24-codex-hashlink20-combat-phases.md) · [Placar da campanha](ANIMATION_RESEARCH_40_TO_100_PLAN.md).
+
+Cinco gates PASS, **50→60% operacional**, sem alegação de cobertura/runtime. A mesma StartSword da19 chega, sob condições, de execução/canHit a AttackData, avaliação do alvo e escrita de life por um caminho Mob/Entity. Cancelamento tentado, cancelamento aceito e pilha visual são distintos; retorno true da tentativa e feedback não certificam interrupção nem dano. Recovery usa prontidão/cooldowns/chain; não se provou um clip idle final. Marcadores de animação/FX são pedidos separados.
+
+Uma desserialização,40 corpos novos nesta investigação e uma ampliação de1525;1.900 posições únicas;398,234s do leitor, hash antes/depois igual. Cota compartilhada50% próximo ao encerramento da análise, margem preservada. Limites: geometria completa, efeitos de base/área, valores de dano/timing/clip, parry completo e callbacks globais continuam desconhecidos. Testes originais somente propostos para servidor, cliente visual e VFX. Apenas seis documentos; gameplay/assets, lanes/PRs e temporários protegidos preservados. **HashLink21–24 PLANNED; não iniciar21 automaticamente.**
 
 **Marco anterior — HashLink 19 encerrada; Codex retornou a IDLE antes desta autorização.** [Relatório com cinco gates PASS, evidências e diagrama](DEAD_CELLS_HASHLINK19_ATTACK_INPUT_REPORT.md). StartSword/slot/cycle: consulta de input → guardas → preparação → callback capturado do registro → animId → grupo e pedido de quadro. Transição opcional e callbacks explicitados; nenhum runtime/pixel ou valor literal de clip presumido. [Placar](ANIMATION_RESEARCH_40_TO_100_PLAN.md):50% operacional sobre baseline40% estimado, não cobertura do jogo.39 corpos novos e3 ampliações, uma desserialização, SHA preservado. [Prompt arquivado](../../tasks/archive/2026-10-24-codex-hashlink19-attack-input.md). HashLink20–22 e estudos23–24 permanecem PLANNED. **Não iniciar20 automaticamente.**
 

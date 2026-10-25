@@ -1,45 +1,22 @@
-# CODEX — ACTIVE: HashLink 20 DEEP | fases, impacto e sincronização do ataque
+# Codex Current Task
 
-Data de ativação: 24/10/2026 (BRT; solicitação "próxima")
-Status: **ACTIVE — autorização explícita do usuário**
+Status: **IDLE**
 Owner: **CODEX**
-Lane: pesquisa estática de referência de animações/interação; **sem alterações no gameplay do NARULEM**
-Base remota confirmada: `main`, fechamento HashLink 19 no commit `46480a34c708e59b487173a82d86731eb81851d5`.
+Lane: **VISUAL / INTEGRAÇÃO / PESQUISA DE REFERÊNCIA DELIMITADA**
 
-## Objetivo / plano canônico
+## Última missão
 
-Leia [ANIMATION_RESEARCH_40_TO_100_PLAN.md](../docs/research/ANIMATION_RESEARCH_40_TO_100_PLAN.md), **PROMPT 2 / HashLink 20**, e [DEAD_CELLS_HASHLINK19_ATTACK_INPUT_REPORT.md](../docs/research/DEAD_CELLS_HASHLINK19_ATTACK_INPUT_REPORT.md). Estado anterior: cinco critérios PASS, placar **50% operacional** a partir de baseline 40% estimado. **Nova meta de até +10 pontos, alcançando 60% somente se os cinco gates abaixo tiverem evidência.** Não confundir objetivo com resultado.
+**HashLink20 DEEP — concluída em25/10/2026 no recorte estático condicional.**
+[Relatório, cinco gates PASS, evidências e timeline](../docs/research/DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md) · [Prompt integral arquivado](archive/2026-10-24-codex-hashlink20-combat-phases.md) · [Placar](../docs/research/ANIMATION_RESEARCH_40_TO_100_PLAN.md).
 
-**Pergunta:** como o ataque `StartSword`/registro `strikeChain[k]` estudado na 19 atravessa preparação, fase ativa, acerto/impacto, possíveis combos/cancelamentos e recuperação? Como seus eventos lógicos se relacionam com solicitações de animação/VFX, e o que permanece sem prova?
+Percurso StartSword: preparação/execução/recuperação, combo/cancelamento, pedido lógico de impacto e caminho condicionado até escrita de life em Mob/Entity; canais visuais/FX separados. Cinco PASS, +10 pontos:60% operacional da campanha, não cobertura do jogo ou execução runtime. Testes NARULEM apenas propostos.
 
-## Cinco gates verificáveis — 2 pontos de meta cada
+Uma desserialização;40 corpos novos e uma ampliação;executável intacto. Somente documentação; nenhum gameplay/assets/servidor ou lane Sol alterado. Checkout incompleto e temporários bloqueados preservados.
 
-1. **Fases identificadas:** localizar transições e fontes de estado que sustentem preparação/charge → execução/ativo → término/recovery, com condições e identidades de receptor; usar nomenclatura real do código se a fase não for nominal.
-2. **Combo, cancelamento e interrupção:** examinar guardas de `canCancel`, `tryToCancelCharge`, `anticipateNext`, `cycle` ou equivalentes **somente quando localmente pertinentes**, mapear quem pode cancelar e em qual ordem. Separar candidatos de fluxo realmente comprovado.
-3. **Acerto/impacto:** localizar produtor/consumidor da janela de hit ou evento de acerto, distinguindo marcador `hitFrame` e `attackAnimDone` dos cálculos físicos de colisão/dano. Identificar fronteira da autoridade lógica e comprovar ao menos um elo causal, ou registrar gate inconclusivo.
-4. **Sincronização visual:** comparar no mesmo percurso o timing lógico e as chamadas a `dynOnAttackAnim`/`AnimManager.play`, marcadores/efeitos/feedback; identificar se animação ou gameplay governa o acerto, sem presumir execução runtime nem pixels.
-5. **Casos limite e aplicação original:** timeline causal com nós confirmados/condicionais, ao menos cenários de cancelamento, falta de munição/estado bloqueado quando aplicável e retorno/combinação de golpes; matriz de testes **propostos** para NARULEM separando contrato servidor, cliente visual e VFX. Sem implementar lógica.
+## Próxima missão
 
-## Procedimento de pesquisa profunda e rápida
+Nenhuma missão ativa. HashLink21–24 permanecem **PLANNED**.
+Aguardar autorização explícita e atualização desta lane. **Não iniciar HashLink21 automaticamente.**
+Não retomar pesquisas de DirectX, Proxy05c, tarefas artísticas ou outra missão por inferência.
 
-- Seguir AGENTS.md, AI_CONTEXT, PROJECT_STATE e restrições de CONCURRENCY_AND_SYNC/CHAT_LANES; checar SOL_CURRENT_TASK, remoto main e mudanças concorrentes. Sem varredura total do repo, nem repetir os 39 corpos já estudados na 19 sem necessidade. Direcionar a partir dos índices/identificadores e pré-condições do relatório 19: `OldSkill.prepare f@1502`, `WeaponSkill.update f@1525`, `OldSkill.execute f@1503`, `Weapon.prepare f@1865`, `WeaponSkill.getCastSpeed f@1894`, `HeroWeaponsManager.canUseWeapon f@4835`, callbacks `f@35971`/`f@1870` e `hitFrame`. São **referências de investigação**, não relações adicionais presumidas.
-- Indexar referências, assinaturas e escritores relevantes antes de abrir corpos; priorizar uma cadeia causal demonstrável do mesmo ataque, explorando ramos dominantes e encerramento. Um contraste adicional de ataque só se necessário e justificado. Relatar retornos antecipados, nulidade, aliases, efeitos de callbacks e impossibilidades explícitas. **Não parar artificialmente no primeiro elo**, mas também não gastar cota em pesquisa de DirectX/renderer nem na variante do global 10911.
-- Preferir **uma desserialização HLB em RAM por sessão** (CrashLink 0.0.9/Python restaurados) e consultas reutilizáveis; REA/Ghidra apenas em pergunta nativa pertinente. Não presumir que acesso MCP implica capacidade de decompilar HLB.
-- Teto de **até 4 horas de investigação útil**, condicionado ao orçamento real do Codex; tempo é teto, não meta. Checkpoints de 40–60 min quando pertinente; **parar antes** de esgotar a cota compartilhada, mantendo margem para documentação e push. Se parcial, escrever prova faltante, ponto exato de retomada e `INCONCLUSIVO`, não inventar `PASS` ou aumentar a barra.
-
-## Integridade, segurança e recuperação da máquina
-
-- Exemplar autorizado local com 18.080.256 bytes; antes/depois conferir SHA-256 `3047311b41d9930adc986f6a34c92ca5b02c85bc0b71c514b5647897816b3025`. Se ausente/divergente ou sem autorização, registrar BLOCKER sem baixar/reparar o binário.
-- Somente **análise estática e documentação autoral**. NÃO executar Dead Cells/VM/DLLs, instrumentar runtime, patchar, tentar bypass de DRM, copiar códigos, dumps ou assets proprietários; não publicar sequências de sprites ou material protegido.
-- O `C:/Users/mathe/Documents/ChatGPT/Narulem` segue reportado com repositório local vazio e Git HTTPS do terminal sem autenticação. Não forçar reset/clonagem nem modificar arquivos únicos. Publicar por conexão GitHub autorizada se funcional e verificar refs/blobs remotos. Diferenciar `remoto publicado` de `checkout local restaurado`.
-- Preservar server/shared, contratos Sol, gameplay, armas jogáveis, artes, saves, PR #6/#7, branches e caches bloqueados por política. Necessidade de contrato de lógica NARULEM: registrar `BLOCKER SOL`, sem editar silenciosamente.
-
-## Entrega e parada
-
-1. `docs/research/DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md`: cinco gates `PASS / INCONCLUSIVO / BLOCKED` com evidência localizada, timeline de eventos, ramos e limites; não inferir FPS real, hitbox efetiva, dano ou pixels por nomes de variáveis.
-2. `docs/PROJECT_STATE.md`, `docs/research/ANIMATION_RESEARCH_40_TO_100_PLAN.md` (placar justificado) e `docs/research/DEAD_CELLS_STUDY_ROADMAP.md`: atualizar com achados **comprovados**, preservando 50% até novos gates PASS.
-3. Arquivar missão e prompt integral em `tasks/archive/2026-10-24-codex-hashlink20-combat-phases.md`; retornar `tasks/CODEX_CURRENT_TASK.md` para `IDLE` ao encerrar ou entregar parcial. Validar presença, hashes dos **seis arquivos** previstos e commit remoto.
-4. Relatar SHA do binário antes/depois, corpos inéditos, desserializações, tempo e cotas observados; o que não se executou/alterou.
-5. **Parar** ao obter cinco gates PASS ou encontrar limitação documentada e preservar o restante; **NÃO iniciar HashLink 21 automaticamente**.
-
-Estado `HashLink 21–24`: planejados, inativos.
+Antes de qualquer nova tarefa, consultar main, AGENTS, contexto e estado atual; validar cota/ambiente quando necessário. Novos contratos de lógica/servidor exigem handoff ao Sol.

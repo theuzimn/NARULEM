@@ -1,5 +1,19 @@
 # Estado Atual do Narulem
 
+## HashLink 20 DEEP — fases, impacto e recuperação (25/10/2026)
+
+**CONCLUÍDA NO RECORTE ESTÁTICO CONDICIONAL:** continuação da StartSword/strikeChain[k] da19. Preparação/carga → execução lógica → avaliação do alvo → recuperação/cycle; um caminho condicionado MobAttackTarget → Mob.applyAttackResult → Entity.applyAttackResult chega à escrita de life. Marcadores/pedidos visuais e FX não confirmam colisão ou dano.
+
+**Cinco gates PASS; +10 pontos, de50% para60% operacional** da campanha. Não é cobertura do jogo nem execução runtime. Cancelamento encaminhado pode limpar a pilha visual e retornar true mesmo quando interrupt recusa; cooldown exatamente zero pode permitir readiness sem o callback reservado a valor negativo; feedback de tentativa não comprova dano. Receptor, overrides, guarda e identidade/cycle entre callbacks estão explicitados.
+
+[Relatório aprofundado, evidências, timeline e testes propostos](research/DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md) · [Placar](research/ANIMATION_RESEARCH_40_TO_100_PLAN.md) · [Prompt integral arquivado](../tasks/archive/2026-10-24-codex-hashlink20-combat-phases.md).
+
+Uma desserialização;40 corpos novos nesta investigação e uma ampliação dirigida de1525;1.900 posições únicas em janelas. Leitor398,234s, exit0, executável com SHA256 canônico igual antes/depois. Cota compartilhada0→50% na investigação; reserva preservada para entrega. Análise efetiva25/10, aproximadamente10:22–10:30 BRT, sem confundir o horário01:27 do disparo agendado com início observado. Um leitor do alvo e revisão auxiliar somente documental.
+
+Sem conhecimento de valores reais de clip/duração/dano, parry completo, geometria completa, clip idle final, pixels ou interação global dos callbacks. Os testes NARULEM são propostas; dependência de novos contratos exige handoff ao Sol. Nenhuma implementação de gameplay/assets/servidor.
+
+Checkout local incompleto preservado; publicação pela conexão GitHub. Apenas seis documentos; Sol IDLE reconferido; PR #6/#7, arquivos únicos e temporários bloqueados preservados. **Lane Codex IDLE; HashLink21–24 PLANNED, sem execução automática.** Seções abaixo mantêm o estado histórico de cada encerramento.
+
 ## HashLink 19 DEEP — input, arma e pedido de animação (24/10/2026)
 
 **CONCLUÍDA NO RECORTE ESTÁTICO CONDICIONAL:** percurso StartSword equipada / slot / cycle, da consulta imediata de input às guardas, preparação da skill e callback visual. Registro da strikeChain capturado → animId → AnimManager.play → instância/pilha → grupo/quadro solicitado. Transição opcional pode preceder o ataque; pedido ou marcador lógico não provam pixels, dano ou reprodução.

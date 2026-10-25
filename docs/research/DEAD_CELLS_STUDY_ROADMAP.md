@@ -44,7 +44,9 @@ Essas etapas **não precisam ser pesquisas REA sucessivas**: perguntas artístic
 
 ## Gate atual
 
-**HashLink20 DEEP encerrada em25/10/2026; lane Codex IDLE.** [Relatório, evidências, timeline e casos limite](DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md) · [Prompt integral arquivado](../../tasks/archive/2026-10-24-codex-hashlink20-combat-phases.md) · [Placar da campanha](ANIMATION_RESEARCH_40_TO_100_PLAN.md).
+**HashLink 21 DEEP autorizada e ATIVA em 25/10/2026 (BRT) por pedido explícito.** [Tarefa Codex](../../tasks/CODEX_CURRENT_TASK.md) · [Plano e placar](ANIMATION_RESEARCH_40_TO_100_PLAN.md). Foco: entrada → movimento horizontal → solo/ar/salto/aterrissagem → dash e prioridade → seleção visual/velocidade/direção de animação, com cadeia causal evidenciada e QA original proposto. Cinco gates de dois pontos; **placar atual 60% e meta de até 70% apenas se comprovados todos os gates**. Análise estática autorizada, até quatro horas úteis sem obrigação de esgotar o teto; proteger cota e publicar resultado parcial se necessário. Não configurar automação de agendamento nesta missão — tentativa anterior falhou. Não executar Dead Cells, extrair assets ou alterar gameplay/contratos. HashLink 22–24 ainda PLANNED. Não iniciá-las automaticamente.
+
+**Marco anterior — HashLink 20 DEEP encerrada em25/10/2026; lane Codex retornou a IDLE antes da autorização da 21.** [Relatório, evidências, timeline e casos limite](DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md) · [Prompt integral arquivado](../../tasks/archive/2026-10-24-codex-hashlink20-combat-phases.md) · [Placar da campanha](ANIMATION_RESEARCH_40_TO_100_PLAN.md).
 
 Cinco gates PASS, **50→60% operacional**, sem alegação de cobertura/runtime. A mesma StartSword da19 chega, sob condições, de execução/canHit a AttackData, avaliação do alvo e escrita de life por um caminho Mob/Entity. Cancelamento tentado, cancelamento aceito e pilha visual são distintos; retorno true da tentativa e feedback não certificam interrupção nem dano. Recovery usa prontidão/cooldowns/chain; não se provou um clip idle final. Marcadores de animação/FX são pedidos separados.
 

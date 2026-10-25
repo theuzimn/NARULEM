@@ -102,13 +102,13 @@ Os **40%** do chat anterior são uma **estimativa subjetiva do conhecimento úti
 |---|---:|---|---|
 | Baseline de conhecimento útil (estimativa anterior) | — | Estudos 02–18 e documentação existente | 40% estimados, não auditados |
 | 19 / 50% | 5 | [Relatório, cinco gates e evidências](DEAD_CELLS_HASHLINK19_ATTACK_INPUT_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
-| 20 / 60% | 0 | — | PLANNED |
+| 20 / 60% | 0 | [HashLink 20 ativa](../../tasks/CODEX_CURRENT_TASK.md) — evidências pendentes | ACTIVE — meta condicional |
 | 21 / 70% | 0 | — | PLANNED |
 | 22 / 80% | 0 | — | PLANNED |
 | 23 / 90% | 0 | — | PLANNED |
 | 24 / 100% | 0 | — | PLANNED |
 
-**Placar verificado após19:50% operacional =40% de baseline estimado +5×2 pontos.** Certeza: encaminhamentos locais **confirmados**; ocorrência runtime e preservação global de identidades **condicionais**; valores do clip/configuração e pixels **desconhecidos**, sem pontos adicionais. Os gates20–24 continuam0; nenhum foi iniciado.
+**Placar verificado após19:50% operacional =40% de baseline estimado +5×2 pontos. HashLink 20 foi autorizada e ativada em 24/10/2026 (BRT), mas ainda tem zero gates comprovados; 60% é META, não resultado.** Certeza: encaminhamentos locais **confirmados**; ocorrência runtime e preservação global de identidades **condicionais**; valores do clip/configuração e pixels **desconhecidos**, sem pontos adicionais. Os gates20–24 continuam0; nenhum foi iniciado.
 
 **Cálculo do placar operacional:** `40 + 2 × (total de gates PASS das missões 19–24)`. Em separado registrar graus de confiança técnica e todas as lacunas; não somar promessas, conclusões não verificadas ou relatórios por quantidade. Esta conta mensura **completude dos objetivos de aprendizagem definidos agora**, não fração matemática do motor de Dead Cells compreendida.
 

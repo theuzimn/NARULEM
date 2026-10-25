@@ -103,12 +103,12 @@ Os **40%** do chat anterior são uma **estimativa subjetiva do conhecimento úti
 | Baseline de conhecimento útil (estimativa anterior) | — | Estudos 02–18 e documentação existente | 40% estimados, não auditados |
 | 19 / 50% | 5 | [Relatório, cinco gates e evidências](DEAD_CELLS_HASHLINK19_ATTACK_INPUT_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
 | 20 / 60% | 5 | [Relatório, fases/impacto, timeline e testes propostos](DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
-| 21 / 70% | 0 | — | PLANNED |
+| 21 / 70% | 0 | [HashLink 21 ativa na lane Codex](../../tasks/CODEX_CURRENT_TASK.md) — evidências pendentes | ACTIVE — meta condicional |
 | 22 / 80% | 0 | — | PLANNED |
 | 23 / 90% | 0 | — | PLANNED |
 | 24 / 100% | 0 | — | PLANNED |
 
-**Placar verificado após20:60% operacional =40% de baseline estimado +10×2 pontos dos gates19/20.** HashLink20: preparação/execução/recuperação, cancelamento/chain, elo condicionado até escrita de life, canais visuais/FX e matriz original de testes — cinco PASS, +10 pontos. [Evidência por gate](DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md#1-gates-e-fronteiras-de-confiança). Certeza: encaminhamentos locais **confirmados**; receptor, guardas e preservação de identidades **condicionais**; valores runtime, duração/clip/forma de hitbox, pixels, parry completo e efeitos globais de callbacks **desconhecidos**, sem pontos por essas lacunas. Testes propostos não executados. Gates21–24 continuam0, PLANNED e não iniciados.
+**Placar verificado após20:60% operacional =40% de baseline estimado +10×2 pontos dos gates19/20. A HashLink 21 foi autorizada e ativada em 25/10/2026, mas seus cinco gates seguem sem pontuação; 70% é META CONDICIONAL, não resultado.** HashLink20: preparação/execução/recuperação, cancelamento/chain, elo condicionado até escrita de life, canais visuais/FX e matriz original de testes — cinco PASS, +10 pontos. [Evidência por gate](DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md#1-gates-e-fronteiras-de-confiança). Certeza: encaminhamentos locais **confirmados**; receptor, guardas e preservação de identidades **condicionais**; valores runtime, duração/clip/forma de hitbox, pixels, parry completo e efeitos globais de callbacks **desconhecidos**, sem pontos por essas lacunas. Testes propostos não executados. Gates21–24 continuam0, PLANNED e não iniciados.
 
 Investigação20 encerrada com uma desserialização,40 corpos novos/uma ampliação, SHA preservado e reserva de cota; nenhuma alteração de gameplay/assets. O placar mede objetivos de aprendizagem delimitados, não equivalência com o jogo de referência.
 

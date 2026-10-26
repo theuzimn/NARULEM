@@ -286,3 +286,12 @@ test('report matrix',()=>console.log('PARTITION_MATRIX '+JSON.stringify(outcomes
 ```
 
 Saídas essenciais preservadas:9/9 exit0;16/16 exit0;20casos adicionais19PASS/1FAIL exit1; `selected={elapsed:100,frame:3,playing:false}`, `resumed={elapsed:100,frame:2,playing:true}`, `positiveDelta={elapsed:116,frame:3,playing:true}`, `labFrameAt(100,d)=2`, `fps24at500={elapsed:500,frame:11,playing:true}`. Registros exatos de asserções e dados permitem repetir sem instalar outro parser ou executar jogos.
+
+
+## Registro de publicação e limpeza posterior
+
+Checkpoint final de resultados: [96e4e4c](https://github.com/theuzimn/NARULEM/commit/96e4e4cf941d7865bb0371294398828496f54a3c), publicado na main e relido. Seis conteúdos coincidiram integralmente; blobs conferidos: relatório `c790f3f128d5cb1ca0156baaf133ade5e5147d73`, plano `12199858a92d444591832a6099243ff80db4f3d2`, PROJECT_STATE `08d22813e21ac31240059afaaeba1ec680e67fdc`, roadmap `c68509b1792085c8609e62c8f04ab623f783965d`, archive `bc609d20e3ed0448804c24ce761afc8b6828fcea`, taskIDLE `b484f8c2dbd668790b7e83b0595c1b6917facb78`. Esta nota posterior altera somente o blob do relatório.
+
+Após a verificação, a aba criada para o estudo e o servidor em memória desta execução foram fechados; `ownServerClosed:true`, buffers zerados. Conferidos caminho absoluto e lista exata dos quatro arquivos próprios; removidos **20.527 bytes lógicos** e a pasta temporária ficou ausente. Não é medição de espaço físico liberado no SSD. Nenhum temporário antigo/protegido ou arquivo único foi removido. A reprodução útil permanece nos fontes remotos e apêndices do relatório.
+
+Última leitura de cota antes desta nota: **88% usados na janela de cinco horas,29% na semanal**, com reserva preservada. Lane permanece IDLE,96% operacional; nada mais iniciado.

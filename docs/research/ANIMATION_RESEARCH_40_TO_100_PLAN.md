@@ -105,10 +105,10 @@ Os **40%** do chat anterior são uma **estimativa subjetiva do conhecimento úti
 | 20 / 60% | 5 | [Relatório, fases/impacto, timeline e testes propostos](DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
 | 21 / 70% | 5 | [Relatório, solo/ar/esquiva, diagramas e QA proposto](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
 | 22 / 80% | 5 | [Relatório, comparação tipada, evidências e matriz original](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
-| 23 / meta90% | 2 | [Relatório parcial, fontes, bloqueios e propostas](NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md) | PARCIAL: G1/G5 PASS; G2/G3 BLOCKED; G4 INCONCLUSIVO; arquivada |
+| 23 / meta90% | 2 | [Relatório parcial](NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md) · [Retomada visual ativa](../../tasks/CODEX_CURRENT_TASK.md) | RETOMADA ATIVA — G1/G5 PASS; G2/G3 BLOCKED; G4 INCONCLUSIVO até novas evidências |
 | 24 / 100% | 0 | — | PLANNED |
 
-**Placar verificado após entrega parcial Study23:84% operacional =40% de baseline estimado +22×2 pontos dos gates19–23.** Os20gates de19–22 permanecem PASS. Study23 acrescenta somente2gates: (1) princípios/fontes verificadas e (5) brief original priorizado/QA. Nenhuma pontuação por playback, comparação visual ou aplicação do checklist que não ocorreu. **90% permanece meta, não resultado.**
+**Placar verificado após entrega parcial Study23:84% operacional =40% de baseline estimado +22×2 pontos dos gates19–23. Retomada para G2/G3/G4 autorizada em 26/10/2026 com cota remanescente informada em ~20% da janela; AINDA NÃO há novos gates PASS.** Os20gates de19–22 permanecem PASS. Study23 acrescenta somente2gates: (1) princípios/fontes verificadas e (5) brief original priorizado/QA. Nenhuma pontuação por playback, comparação visual ou aplicação do checklist que não ocorreu. **90% permanece meta, não resultado.**
 
 | Study23 | Estado | Pontos | Condição |
 |---|---|---:|---|

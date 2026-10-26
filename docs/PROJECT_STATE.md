@@ -1,5 +1,11 @@
 # Estado Atual do Narulem
 
+## Autorização sequencial Study23 → Animation Validation24 (26/10/2026)
+
+**SOLICITAÇÃO AUTORIZADA, EXECUÇÃO CODEx AINDA NÃO COMPROVADA.** Depois do consumo reportado dos últimos ~20% da janela de 5h, usuário autorizou continuar o complemento visual Study23 **e seguir à próxima missão Animation Validation24**, na mesma solicitação ao Codex, com checkpoints GitHub entre fases. Na verificação antes da edição, nenhum novo commit de resultados da retomada apareceu na main; a ausência de commit não descarta trabalho não publicado na sessão Codex. Último placar demonstrado **84% operacional**: Study23 G1/G5 PASS; G2/G3 BLOCKED; G4 INCONCLUSIVO; Validation24 0/5 PASS e **ainda não iniciada**.
+
+[Tarefa sequencial ativa](../tasks/CODEX_CURRENT_TASK.md) · [Plano e placar](research/ANIMATION_RESEARCH_40_TO_100_PLAN.md) · [Roadmap](research/DEAD_CELLS_STUDY_ROADMAP.md). A Study23 deve ser fechada e seu checkpoint remoto confirmado antes de transicionar a lane para Validation24 ACTIVE. Se gates23 não forem resolvidos, registrar parcial sem impedir prosseguimento à 24; **100% apenas se 30/30 critérios forem comprovados**, sem aprovar arte ou editar gameplay/contratos automaticamente. Não houve agendamento nem execução disparada por esta atualização documental.
+
 ## Animation Study 23 — princípios e diagnóstico parcial (26/10/2026)
 
 **ENTREGA PARCIAL COM BLOQUEIO DE INSPEÇÃO VISUAL. G1/G5 PASS; G2/G3 BLOCKED; G4 INCONCLUSIVO. +4 pontos:80→84% operacional;90% não atingido.** Nenhum pixel/clip do NARULEM foi inspecionado nesta sessão; não há aprovação estética.

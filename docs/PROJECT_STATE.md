@@ -1,5 +1,13 @@
 # Estado Atual do Narulem
 
+## Animation Validation24 — encerramento parcial (26/10/2026)
+
+**96% operacional; 28/30 gates. Codex IDLE.** Study23 concluída como diagnóstico e verificada no commit `ea48dfa`; Validation24 iniciada depois, em `2b130c2`. G1/G4/G5 da24: PASS. G2: FAIL / BLOCKER SOL. G3: BLOCKED por ambiente. [Relatório, reproduções, fontes e limites](research/NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md) · [Arquivo](../tasks/archive/2026-10-26-codex-animation-validation24.md).
+
+Os 25 corpos de testes versionados passaram via adaptador Node24.22.1 (9+16), sem Vitest instalado. Matriz adicional:20 casos,19PASS/1FAIL, incluindo um caso apenas de emissão. **BLOCKER SOL:** step a30FPS seleciona frame3/elapsed100; retomar com delta0 retorna frame2. Reproduzido na função pura, não no Phaser. Codex não alterou o relógio. A equivalência de delta250 versus particionado passou, mas não elimina o problema de fronteira.
+
+Checkout local continua apenas com .git, sem remoto/dependências. Lab completo atual, typecheck, lint e build não foram executados. Duas capturas QA01 históricas abertas agora mostram corrida/ataque, mas não foram contadas como execução atual. Para100% faltam decisão/correção Sol e revalidação G2, mais execução Lab G3. Nenhuma aprovação estética, alteração de assets/gameplay/servidor/contratos, instalação, automação ou execução de Dead Cells. Não iniciar outra tarefa. As seções seguintes conservam o histórico.
+
 ## Checkpoint visual Study23 — 26/10/2026
 
 **Study23:5/5 gates de diagnóstico;90% operacional.** Base64 funcionou e cinco PNGs foram conferidos por hash/dimensão e vistos: corrida v3/v4, stopv2, adaga/espadão Proxy02 attack_03. Playback1×/0,5× amostrado, stepping, miniaturas nativas e silhueta; nenhum certificado de fluidez contínua ou clearance3D. Achados: entrada do stop mais curvada quev4; hold visual adaga8–11; arco espadão6→7 e aglomerado arma/mãos/cabeça8–9. [Relatório e provas](research/NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md#complemento-visual--26102026).

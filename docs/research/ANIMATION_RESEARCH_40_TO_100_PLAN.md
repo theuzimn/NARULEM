@@ -2,7 +2,7 @@
 
 Criado em 24/10/2026. Owner principal de pesquisa estática/referências visuais: Codex. Adoção de regras de jogo/servidor: Sol, por handoff posterior. Base: `main` até HashLink 18, commit `89cd46f1fb0f94e1c729b71a50aec9390631aad6`.
 
-**Estado após checkpoint visual de26/10/2026:** Study23 concluída como diagnóstico,5/5 gates; **90% operacional**. Observados PNGs v3/v4/stop/adaga/espadão, playback amostrado e stepping; não houve aprovação estética, clearance3D ou validação do Lab nesta fase. Validation24 autorizada em sequência, com0/5 gates antes da fase B. [Evidências23](NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md#complemento-visual--26102026).
+**Estado final em26/10/2026:** Study23 com5/5 diagnósticos; Validation24 encerrada parcial3/5: G1/G4/G5PASS,G2FAIL/BLOCKER SOL,G3BLOCKED ambiente. **96% operacional,28/30 critérios; não100%.** [Relatório24](NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md). CodexIDLE. Arte não aprovada.
 
 ## O que significa a barra de progresso
 
@@ -106,10 +106,12 @@ Os **40%** do chat anterior são uma **estimativa subjetiva do conhecimento úti
 |21|5|[Relatório21](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md)|70%, estático condicional|
 |22|5|[Relatório22](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md)|80%, estático condicional|
 |23|5|[Complemento visual e diagnóstico](NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md#complemento-visual--26102026)|90%, diagnóstico concluído; arte não aprovada|
-|24|0|[Autorização sequencial](../../tasks/CODEX_CURRENT_TASK.md)|Autorizada após verificar checkpoint23; não pontuada ainda|
+|24|3|[Relatório final, testes e bloqueios](NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md)|96%; parcial encerrada, CodexIDLE|
 
-**Placar:90% operacional =40 +2×25 gates.** Não é qualidade visual final, cobertura do jogo ou aprovação de assets. Study23 G1/G5 preservados; G2/G3/G4 PASS por inspeção de pixels, sequências amostradas e checklist com falhas/limites explicitados. Transição runtime, clearance3D, mobile, fluidez contínua e relógio Lab não certificados pela23. Esses limites permanecem, sem transformar diagnóstico em aprovação.
+**Placar:96% operacional =40 +2×28 gates.** Não é qualidade de arte nem cobertura do jogo. Study23 G1–G5 PASS como diagnósticos,90%; Validation24 G1/G4/G5 PASS,+6.
 
-Histórico: entrega inicial Study23 teve2/5 e84%; complemento reativado com saldo declarado~20% recuperou PNGs, mas só esta fase publicou o diagnóstico visual. Autorização mais recente permite Validation24 após checkpoint verificado, mesmo se a23 fosse parcial. [Arquivo do complemento](../../tasks/archive/2026-10-26-codex-study23-visual-followup-limited-quota.md).
+**G2 FAIL / BLOCKER SOL:** testes adicionais reproduzem retorno ao quadro anterior a30FPS ao retomar step com delta0. Os25 corpos versionados passaram via adaptador Node, não Vitest. **G3 BLOCKED:** checkout vazio/dependências ausentes impedem Lab atual; pixels do estudo e screenshots QA01 históricos não substituem integração Phaser.
 
-**Fórmula:**40 +2×total de gates PASS19–24. Só30/30 permitem100%. Nenhuma missão posterior à24 autorizada; nenhuma automação. Ao terminar24 retornar IDLE.
+[Complemento23](../../tasks/archive/2026-10-26-codex-study23-visual-followup-limited-quota.md) · [Arquivo24](../../tasks/archive/2026-10-26-codex-animation-validation24.md). Checkpoint23 publicado/verificado antes da24; autorização sequencial cumprida. Nenhum asset aprovado; nenhuma mudança de gameplay, contrato ou relógio.
+
+Para100% faltam exatamente G2/G3 da24: decisão/correção Sol com regressão e execução real do Lab com locomoção/ataque, pixels/telemetria e controles. Só retomar com nova instrução; não criar estudo25. **Codex IDLE; nenhuma automação.** Fórmula permanece40+2×total de gates PASS19–24;30/30 necessários para100%.

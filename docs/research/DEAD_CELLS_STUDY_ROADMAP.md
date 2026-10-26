@@ -44,6 +44,8 @@ Essas etapas **não precisam ser pesquisas REA sucessivas**: perguntas artístic
 
 ## Gate atual
 
+**Encerramento em26/10/2026: 96% operacional, 28/30 gates; Codex IDLE.** Study23 visual fechada5/5; Validation24 parcial3/5. [Relatório24](NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md). G2 falha na fronteira interna do relógio a30FPS, para triagem do Sol; G3 bloqueado pelo checkout/dependências. Os25 corpos versionados passaram via adaptador Node; matriz19/20. Lab completo atual não executado; screenshots QA01 históricos não são reexecução. Sem HLB/DirectX, Dead Cells, assets ou gameplay alterados. Retomar somente os dois gates mediante nova instrução; nenhum estudo25 automático. Notas seguintes são históricas.
+
 **Checkpoint Study23 visual em26/10/2026:90% operacional,5/5 gates como diagnósticos.** PNGs recuperados viaBase64 e hashes recalculados; v3/v4/stop e dois attack_03 vistos em pixels, playback amostrado, stepping e silhuetas. [Evidência e limites](NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md#complemento-visual--26102026). Nenhuma aprovação de arte ou clearance3D/runtime. Complemento arquivado; **Validation24 autorizada após verificar este checkpoint**, sem outra pesquisa automática. As notas seguintes conservam a sequência histórica de autorizações e bloqueios.
 
 

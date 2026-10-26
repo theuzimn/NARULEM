@@ -1,5 +1,19 @@
 # Estado Atual do Narulem
 
+## HashLink 22 DEEP — armas, seleção e reprodução de clips (26/10/2026)
+
+**CONCLUÍDA NO RECORTE ESTÁTICO CONDICIONAL; cinco gates PASS, +10 pontos: 70→80% operacional.** O placar mede objetivos da campanha, não cobertura de Dead Cells ou validação runtime. StartSword e StartBow/BaseBow têm diferença técnica comprovada: callback comum do registro/ciclo → pilha, versus listas de carga/disparo, callbacks substituídos e canal separado de sobreposição.
+
+Identidade/lookup/skills reusados da19; novo ramo tipado e construtores do arco confirmados. Fallback por animId nulo não garante asset existente. Ausência de grupo pode retornar sem instalar nova sobreposição; frames gráficos válidos não garantem sequência anim válida. Speed, reverse temporal, facing espacial e duração são distintos. A sobreposição pode terminar e solicitar o frame subjacente; interrupção do arco pode pedir disparo antes da base sob condições. Não afirmar idle universal, cancelamento aceito, munição/configuração concreta, FPS ou pixels.
+
+[Relatório, evidências, comparação, diagramas e matriz original](research/DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md) · [Placar](research/ANIMATION_RESEARCH_40_TO_100_PLAN.md) · [Prompt integral arquivado](../tasks/archive/2026-10-26-codex-hashlink22-weapon-clips.md).
+
+Uma desserialização em RAM;35 funções por janelas,29 novas nesta investigação e6 ampliações justificadas;2.193 posições,27 corpos integrais e8 parciais. Índice inicial corrigido e reaplicado no mesmo objeto, sem novo parsing; índice final sem erros. Leitor279,735s, exit0; SHA256 do EXE igual antes/depois. Cota compartilhada0→52% nos checkpoints da análise e61% no início do fechamento documental, com reserva para publicação. Não foi necessário consumir4h.
+
+Biblioteca por família e QA são **PROPOSTOS**, alinhados ao pipeline híbrido/ataques pose-to-pose. Nenhum teste visual/runtime executado; nenhum schema, contrato, gameplay, servidor, asset ou relógio Sol alterado. Checkout incompleto e arquivos únicos preservados, entrega pela conexão GitHub; Sol IDLE reconferido. Nenhuma limpeza, reinstalação ou automação.
+
+**Codex IDLE. Study23 e Validation24 PLANNED; não iniciar automaticamente.** As seções seguintes mantêm o histórico dos encerramentos anteriores.
+
 ## HashLink 21 DEEP — locomoção, salto, esquiva e apresentação (25/10/2026)
 
 **CONCLUÍDA NO RECORTE ESTÁTICO CONDICIONAL; cinco gates PASS, +10 pontos: 60→70% operacional.** Não é cobertura do jogo nem validação runtime. Percurso Beheaded configurado: comando horizontal e guardas → intenção/direção/reforço de dx; salto preparado → dy; física → contato/onLand. Contraste DodgeRoll: elegibilidade, concorrência de skills, velocidade própria, término/cancelamento condicionado.

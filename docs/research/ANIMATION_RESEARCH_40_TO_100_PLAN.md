@@ -2,7 +2,7 @@
 
 Criado em 24/10/2026. Owner principal de pesquisa estática/referências visuais: Codex. Adoção de regras de jogo/servidor: Sol, por handoff posterior. Base: `main` até HashLink 18, commit `89cd46f1fb0f94e1c729b71a50aec9390631aad6`.
 
-**Estado em25/10/2026 após HashLink21:** Prompts1–3 concluídos no recorte estático condicional, cinco gates PASS cada; lane Codex IDLE. **Placar70% operacional**, sem alegação de cobertura/runtime. Prompts4–6 PLANNED, sem execução automática. [Relatório19](DEAD_CELLS_HASHLINK19_ATTACK_INPUT_REPORT.md) · [Relatório20](DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md) · [Relatório21, evidências e QA proposto](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md).
+**Estado em26/10/2026 após HashLink22:** Prompts1–4 concluídos no recorte estático condicional, cinco gates PASS cada; lane Codex IDLE. **Placar80% operacional**, sem alegação de cobertura/runtime. Prompts5–6 PLANNED, sem execução automática. [Relatório19](DEAD_CELLS_HASHLINK19_ATTACK_INPUT_REPORT.md) · [Relatório20](DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md) · [Relatório21](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md) · [Relatório22, comparação de armas e matriz original](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md).
 
 ## O que significa a barra de progresso
 
@@ -104,15 +104,15 @@ Os **40%** do chat anterior são uma **estimativa subjetiva do conhecimento úti
 | 19 / 50% | 5 | [Relatório, cinco gates e evidências](DEAD_CELLS_HASHLINK19_ATTACK_INPUT_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
 | 20 / 60% | 5 | [Relatório, fases/impacto, timeline e testes propostos](DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
 | 21 / 70% | 5 | [Relatório, solo/ar/esquiva, diagramas e QA proposto](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
-| 22 / 80% | 0 | [HashLink 22 ativa na lane Codex](../../tasks/CODEX_CURRENT_TASK.md) — evidências pendentes | ACTIVE — meta condicional |
+| 22 / 80% | 5 | [Relatório, comparação tipada, evidências e matriz original](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
 | 23 / 90% | 0 | — | PLANNED |
 | 24 / 100% | 0 | — | PLANNED |
 
-**Placar verificado após21:70% operacional =40% de baseline estimado +15×2 pontos dos gates19/20/21. HashLink 22 foi autorizada/ativada em 26/10/2026, porém permanece com 0/5 gates comprovados; 80% é META, não resultado.** HashLink21: (1) comando e reforço/frenagem; (2) salto/solo/ar/contato; (3) elegibilidade, prioridade e saída da esquiva; (4) predicados visuais, pedido de grupo/quadro, speed/facing; (5) grafo/matriz e QA original — cinco PASS, +10 pontos. [Evidência e fronteiras por gate](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md#1-resultado-e-gates).
+**Placar verificado após22:80% operacional =40% de baseline estimado +20×2 pontos dos gates19–22.** HashLink22: (1) identidade e vínculo item/registro/skill/grupo; (2) seleção e fallback/ausência; (3) parâmetros, término e pedido de frame; (4) contraste StartSword versus StartBow/BaseBow; (5) matriz original de famílias/QA compatível com a estratégia de produção — cinco PASS, +10 pontos. [Provas e condições por gate](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md#1-gates-provas-e-confiança).
 
-Certeza: operações/guardas locais **confirmadas**; configuração, receptor, chegada ao ramo e callbacks **condicionais**. Ordem runtime das skills, política completa de corrida, colisões integrais, unidades, duração e pixels **desconhecidos**, sem pontos atribuídos a essas lacunas. Testes propostos não executados. Prioridade visual não prova prioridade de gameplay; pedido não prova cancelamento aceito.
+Certeza: operações, tipos e guardas locais **confirmados**; configuração, receptor, identidade entre callbacks e chegada aos ramos **condicionais**. Catálogo de clips, tag/affect nominal, dados reais, unidades, duração e pixels **desconhecidos**. Não se pontuaram essas lacunas. Comparação de classes/caminhos não equivale a taxonomia completa de famílias do jogo. Matriz e testes NARULEM são **PROPOSTOS**, não implementados/executados.
 
-Investigação21 encerrada: uma desserialização,66 funções com janelas/5.131 posições, SHA preservado e reserva de cota; nenhum gameplay/asset alterado. [Prompt arquivado](../../tasks/archive/2026-10-25-codex-hashlink21-locomotion.md). **Codex IDLE; gates22–24 continuam0, PLANNED. Não iniciar22 automaticamente e não criar agendamento.** O placar mede objetivos de aprendizagem delimitados, não equivalência com Dead Cells.
+Investigação22 encerrada: uma desserialização,35 funções/2.193 posições (29 novas nesta investigação,6 ampliações), EXE íntegro, reserva de cota. Sem gameplay/assets/contratos alterados. [Prompt integral arquivado](../../tasks/archive/2026-10-26-codex-hashlink22-weapon-clips.md). A task22 exige **seis documentos**, incluindo este placar; prevalece sobre a menção genérica anterior a cinco arquivos. **Codex IDLE; gates23–24 continuam0, PLANNED. Não iniciar23 automaticamente; nenhuma automação criada.**
 
 **Cálculo do placar operacional:** `40 + 2 × (total de gates PASS das missões 19–24)`. Em separado registrar graus de confiança técnica e todas as lacunas; não somar promessas, conclusões não verificadas ou relatórios por quantidade. Esta conta mensura **completude dos objetivos de aprendizagem definidos agora**, não fração matemática do motor de Dead Cells compreendida.
 

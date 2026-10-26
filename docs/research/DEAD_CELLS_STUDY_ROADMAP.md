@@ -1,6 +1,6 @@
 # Dead Cells — continuação de pesquisa aplicada ao NARULEM
 
-**Atualizado em 25/10/2026 após HashLink21 (locomoção/salto/esquiva no percurso estático condicional). Plano de pesquisa e índice de resultados, NÃO evidência adicional nem autorização de execução automática.**
+**Atualizado em 26/10/2026 após HashLink22 (identidade de armas, clips e reprodução no recorte estático condicional). Plano de pesquisa e índice de resultados, NÃO evidência adicional nem autorização de execução automática.**
 
 Objetivo do usuário: estudar os sistemas de Dead Cells com profundidade suficiente para entender **por que seu movimento, animações, ataques e apresentação funcionam bem**, e aplicar **princípios originais** para evoluir NARULEM. A ambição é ampla, mas pesquisa integral de todo o executável não é uma pré-condição para avançar no jogo.
 
@@ -44,7 +44,13 @@ Essas etapas **não precisam ser pesquisas REA sucessivas**: perguntas artístic
 
 ## Gate atual
 
-**HashLink 22 DEEP autorizada e ATIVA em 26/10/2026 (BRT).** [Missão Codex](../../tasks/CODEX_CURRENT_TASK.md) · [Plano e placar da campanha](ANIMATION_RESEARCH_40_TO_100_PLAN.md). A investigação compara **duas armas/estilos com evidência tipada** e rastreia identidade equipada → lookup/skill → grupo/clip → velocidade, loop/término, direção/fallback e pedido de quadro, separando o gameplay lógico da apresentação. Deverá entregar matriz original para a biblioteca de animações por família do NARULEM; **nenhuma alteração de gameplay/assets autorizada**. Cinco gates de dois pontos: **70% já verificados e meta condicional de até 80%**. Até quatro horas de análise útil, sem obrigação de gastar esse tempo; respeitar cotas compartilhadas e não tentar criar automações. Apenas análise estática do exemplar autorizado com integridade preservada; sem extrair conteúdo protegido. **Animation Study 23 e Validation 24 permanecem PLANNED**, sem início automático.
+**HashLink22 concluída em26/10/2026; cinco gates PASS, 70→80% operacional. Lane Codex IDLE.** [Relatório, comparação tipada, evidências, diagramas e QA original](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md) · [Prompt integral arquivado](../../tasks/archive/2026-10-26-codex-hashlink22-weapon-clips.md) · [Plano e placar](ANIMATION_RESEARCH_40_TO_100_PLAN.md).
+
+StartSword: registro/ciclo e callback comum pedem animação na pilha. StartBow/BaseBow: construtor substitui callbacks de carga, constrói listas de IDs e solicita disparo por overlap. Diferenças comprovadas de seleção, speed, transição e término; não são famílias nominais inferidas por nome. Fallback de identificador, retorno por grupo ausente e precondição de sequência anim são casos distintos. Interrupção pode incluir disparo sob guardas; pedido visual não comprova dano, reprodução ou pixels.
+
+Uma desserialização;35 funções/2.193 posições,29 novas nesta investigação e6 ampliações necessárias.27 integrais/8 parciais. Duas passagens de índice no mesmo objeto após corrigir unwrap; índice final sem erros. Leitor279,735s, exit0, EXE íntegro. Matriz própria de famílias e testes apenas PROPOSTOS, sem gameplay/assets/contratos alterados. Checkout incompleto preservado; seis documentos via GitHub, sem automação ou limpeza de temporários protegidos.
+
+**Study23 e Validation24 PLANNED; não iniciar automaticamente.** O placar é operacional, não fração do código de terceiro nem aprovação estética. Configuração concreta, catálogo, semântica nominal de tag/affect, efeitos globais de callbacks, unidades e pixels continuam desconhecidos.
 
 **Marco anterior — HashLink 21 DEEP encerrada em25/10/2026; lane Codex retornou a IDLE antes da autorização da 22.** [Relatório, evidências, diagramas e QA original](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md) · [Prompt integral arquivado](../../tasks/archive/2026-10-25-codex-hashlink21-locomotion.md) · [Plano e placar](ANIMATION_RESEARCH_40_TO_100_PLAN.md).
 

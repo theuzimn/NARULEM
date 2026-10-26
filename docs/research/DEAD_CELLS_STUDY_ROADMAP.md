@@ -44,7 +44,9 @@ Essas etapas **não precisam ser pesquisas REA sucessivas**: perguntas artístic
 
 ## Gate atual
 
-**HashLink 21 DEEP encerrada em25/10/2026; lane Codex IDLE.** [Relatório, evidências, diagramas e QA original](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md) · [Prompt integral arquivado](../../tasks/archive/2026-10-25-codex-hashlink21-locomotion.md) · [Plano e placar](ANIMATION_RESEARCH_40_TO_100_PLAN.md).
+**HashLink 22 DEEP autorizada e ATIVA em 26/10/2026 (BRT).** [Missão Codex](../../tasks/CODEX_CURRENT_TASK.md) · [Plano e placar da campanha](ANIMATION_RESEARCH_40_TO_100_PLAN.md). A investigação compara **duas armas/estilos com evidência tipada** e rastreia identidade equipada → lookup/skill → grupo/clip → velocidade, loop/término, direção/fallback e pedido de quadro, separando o gameplay lógico da apresentação. Deverá entregar matriz original para a biblioteca de animações por família do NARULEM; **nenhuma alteração de gameplay/assets autorizada**. Cinco gates de dois pontos: **70% já verificados e meta condicional de até 80%**. Até quatro horas de análise útil, sem obrigação de gastar esse tempo; respeitar cotas compartilhadas e não tentar criar automações. Apenas análise estática do exemplar autorizado com integridade preservada; sem extrair conteúdo protegido. **Animation Study 23 e Validation 24 permanecem PLANNED**, sem início automático.
+
+**Marco anterior — HashLink 21 DEEP encerrada em25/10/2026; lane Codex retornou a IDLE antes da autorização da 22.** [Relatório, evidências, diagramas e QA original](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md) · [Prompt integral arquivado](../../tasks/archive/2026-10-25-codex-hashlink21-locomotion.md) · [Plano e placar](ANIMATION_RESEARCH_40_TO_100_PLAN.md).
 
 Cinco gates PASS, **60→70% operacional**. Entrada/guardas → intenção/direção → reforço horizontal; salto preparado → velocidade vertical; contato físico → callbacks; DodgeRoll configurado → elegibilidade/concorrência/velocidade/saída. Predicados aéreos, esquiva explícita e orientação chegam a pedido visual sob condições. A física base é integrada antes do reforço horizontal no método; não confundir ordem local com latência runtime.
 

@@ -104,11 +104,11 @@ Os **40%** do chat anterior são uma **estimativa subjetiva do conhecimento úti
 | 19 / 50% | 5 | [Relatório, cinco gates e evidências](DEAD_CELLS_HASHLINK19_ATTACK_INPUT_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
 | 20 / 60% | 5 | [Relatório, fases/impacto, timeline e testes propostos](DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
 | 21 / 70% | 5 | [Relatório, solo/ar/esquiva, diagramas e QA proposto](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
-| 22 / 80% | 0 | — | PLANNED |
+| 22 / 80% | 0 | [HashLink 22 ativa na lane Codex](../../tasks/CODEX_CURRENT_TASK.md) — evidências pendentes | ACTIVE — meta condicional |
 | 23 / 90% | 0 | — | PLANNED |
 | 24 / 100% | 0 | — | PLANNED |
 
-**Placar verificado após21:70% operacional =40% de baseline estimado +15×2 pontos dos gates19/20/21.** HashLink21: (1) comando e reforço/frenagem; (2) salto/solo/ar/contato; (3) elegibilidade, prioridade e saída da esquiva; (4) predicados visuais, pedido de grupo/quadro, speed/facing; (5) grafo/matriz e QA original — cinco PASS, +10 pontos. [Evidência e fronteiras por gate](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md#1-resultado-e-gates).
+**Placar verificado após21:70% operacional =40% de baseline estimado +15×2 pontos dos gates19/20/21. HashLink 22 foi autorizada/ativada em 26/10/2026, porém permanece com 0/5 gates comprovados; 80% é META, não resultado.** HashLink21: (1) comando e reforço/frenagem; (2) salto/solo/ar/contato; (3) elegibilidade, prioridade e saída da esquiva; (4) predicados visuais, pedido de grupo/quadro, speed/facing; (5) grafo/matriz e QA original — cinco PASS, +10 pontos. [Evidência e fronteiras por gate](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md#1-resultado-e-gates).
 
 Certeza: operações/guardas locais **confirmadas**; configuração, receptor, chegada ao ramo e callbacks **condicionais**. Ordem runtime das skills, política completa de corrida, colisões integrais, unidades, duração e pixels **desconhecidos**, sem pontos atribuídos a essas lacunas. Testes propostos não executados. Prioridade visual não prova prioridade de gameplay; pedido não prova cancelamento aceito.
 

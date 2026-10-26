@@ -1,7 +1,9 @@
-# CODEX — ACTIVE: Animation Validation 24 — aguardando verificação do checkpoint Study23
+# CODEX — ACTIVE: Animation Validation 24
 
 **Autorização mais recente do usuário:** 26/10/2026, ~16h10 BRT: “Ele usou todo os 20% mas não concluiu; fala pra ele continuar e já passar pro próximo, tarefa”.
-**Status:** **ACTIVE — Study23 fechada com5/5 gates e90%; verificar este checkpoint antes de começar Validation24.**
+**Status:** **ACTIVE — Animation Validation24 iniciada após verificação do checkpoint Study23 `ea48dfa06197c80242f57824a7351c96dcdcbcbc`.**
+
+Seis arquivos do checkpoint23 relidos na main: conteúdo e SHAs conferidos. Placar90%; Validation24 ainda0/5 antes da investigação. Somente fase B agora; não repetir fase A.
 
 Registro de execução: cinco PNGs recuperados/inspecionados; complemento arquivado em `tasks/archive/2026-10-26-codex-study23-visual-followup-limited-quota.md`. Fase B autorizada, ainda0/5 gates. O texto abaixo preserva a autorização e limites, não é o estado final da fase A.
 **Owner:** **CODEX**, apresentação/animação/pesquisa original.

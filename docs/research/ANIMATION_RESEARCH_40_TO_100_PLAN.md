@@ -105,10 +105,10 @@ Os **40%** do chat anterior são uma **estimativa subjetiva do conhecimento úti
 | 20 / 60% | 5 | [Relatório, fases/impacto, timeline e testes propostos](DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
 | 21 / 70% | 5 | [Relatório, solo/ar/esquiva, diagramas e QA proposto](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
 | 22 / 80% | 5 | [Relatório, comparação tipada, evidências e matriz original](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
-| 23 / 90% | 0 | — | PLANNED |
+| 23 / 90% | 0 | [Animation Study 23 ativa na lane Codex](../../tasks/CODEX_CURRENT_TASK.md) — evidências pendentes | ACTIVE — meta condicional |
 | 24 / 100% | 0 | — | PLANNED |
 
-**Placar verificado após22:80% operacional =40% de baseline estimado +20×2 pontos dos gates19–22.** HashLink22: (1) identidade e vínculo item/registro/skill/grupo; (2) seleção e fallback/ausência; (3) parâmetros, término e pedido de frame; (4) contraste StartSword versus StartBow/BaseBow; (5) matriz original de famílias/QA compatível com a estratégia de produção — cinco PASS, +10 pontos. [Provas e condições por gate](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md#1-gates-provas-e-confiança).
+**Placar verificado após22:80% operacional =40% de baseline estimado +20×2 pontos dos gates19–22. Animation Study 23 autorizada e ativada em 26/10/2026, mas seus cinco gates ainda têm 0 pontos; 90% é META condicional, não resultado.** HashLink22: (1) identidade e vínculo item/registro/skill/grupo; (2) seleção e fallback/ausência; (3) parâmetros, término e pedido de frame; (4) contraste StartSword versus StartBow/BaseBow; (5) matriz original de famílias/QA compatível com a estratégia de produção — cinco PASS, +10 pontos. [Provas e condições por gate](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md#1-gates-provas-e-confiança).
 
 Certeza: operações, tipos e guardas locais **confirmados**; configuração, receptor, identidade entre callbacks e chegada aos ramos **condicionais**. Catálogo de clips, tag/affect nominal, dados reais, unidades, duração e pixels **desconhecidos**. Não se pontuaram essas lacunas. Comparação de classes/caminhos não equivale a taxonomia completa de famílias do jogo. Matriz e testes NARULEM são **PROPOSTOS**, não implementados/executados.
 

@@ -1,6 +1,6 @@
 # Dead Cells — continuação de pesquisa aplicada ao NARULEM
 
-**Atualizado em 26/10/2026 após HashLink22 (identidade de armas, clips e reprodução no recorte estático condicional). Plano de pesquisa e índice de resultados, NÃO evidência adicional nem autorização de execução automática.**
+**Atualizado em26/10/2026 após entrega parcial Animation Study23. Plano e índice de resultados, NÃO evidência adicional nem autorização de execução automática.**
 
 Objetivo do usuário: estudar os sistemas de Dead Cells com profundidade suficiente para entender **por que seu movimento, animações, ataques e apresentação funcionam bem**, e aplicar **princípios originais** para evoluir NARULEM. A ambição é ampla, mas pesquisa integral de todo o executável não é uma pré-condição para avançar no jogo.
 
@@ -44,7 +44,13 @@ Essas etapas **não precisam ser pesquisas REA sucessivas**: perguntas artístic
 
 ## Gate atual
 
-**Animation Study 23 autorizado e ATIVO em 26/10/2026 (BRT).** [Tarefa Codex](../../tasks/CODEX_CURRENT_TASK.md) · [Campanha e placar](ANIMATION_RESEARCH_40_TO_100_PLAN.md). Foco: princípios públicos de animação e diagnóstico visual de materiais originais do NARULEM — corrida atlética v4 e comparação v3 quando acessível, parada/transição, ataque rápido/pesado quando existirem, silhueta sem VFX, peso, spacing, recuperação e brief testável. **Não é pesquisa HLB/DirectX nem autoriza executar Dead Cells.** A missão usa cinco gates com evidências: **80% operacional já verificados; meta condicional de até 90%**, ainda sem pontos da 23. Não confundir revisão documental com teste de browser/Blender ou aprovação estética. O checkout local segue reportado incompleto; verificar disponibilidade real, sem limpeza/reinstalação destrutiva. Até quatro horas úteis, preservando cota; sem criar automação. Somente documentação, sem gameplay, assets, catálogos ou contratos alterados. **Validation 24 PLANNED — não iniciar automaticamente.**
+**Animation Study23 encerrada com entrega PARCIAL em26/10/2026; lane Codex IDLE.** G1/G5 PASS; G2/G3 BLOCKED; G4 INCONCLUSIVO. **80→84% operacional;90% não atingido.** [Relatório, fontes, diagnóstico documental e ponto de retomada](NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md) · [Arquivo integral](../../tasks/archive/2026-10-26-codex-animation-study23-game-feel.md) · [Placar](ANIMATION_RESEARCH_40_TO_100_PLAN.md).
+
+Cinco fontes públicas e diagrama de spacing consultados. Três casos próprios identificados: corrida v4/v3, adaga Proxy02 attack_03 e espadão Proxy02 attack_03. Receitas,catálogo,manifests e juntas projetadas analisados; **nenhum pixel NARULEM visto, nenhuma galeria/Blender/Lab executados**. Stop v2 possui manifesto POLISH; destino canônico run_stop continua PLANNED. Não confundir limite de acesso com ausência dos assets.
+
+Conector falhou ao decodificar PNG comoUTF-8; Git terminal sem autenticação e IAB sem sessãoGitHub privada. Dados não comprovam fluidez, massa percebida, impacto ou clearance. Checklist semVFX fica NÃO TESTADO; brief/QA são propostas condicionadas à inspeção. Somente seis documentos; sem HLB/DirectX, jogo executado, animações/assets/gameplay/contratos alterados, limpeza ou agendamento.
+
+**Retomada somente como complemento autorizado da Study23, recuperando pixels e avaliando G2/G3/G4. Validation24 PLANNED; NÃO iniciar automaticamente.**
 
 **Marco anterior — HashLink 22 concluída em26/10/2026; cinco gates PASS, 70→80% operacional. Lane Codex retornou a IDLE antes da autorização da 23.** [Relatório, comparação tipada, evidências, diagramas e QA original](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md) · [Prompt integral arquivado](../../tasks/archive/2026-10-26-codex-hashlink22-weapon-clips.md) · [Plano e placar](ANIMATION_RESEARCH_40_TO_100_PLAN.md).
 

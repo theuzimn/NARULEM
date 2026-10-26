@@ -1,5 +1,19 @@
 # Estado Atual do Narulem
 
+## Animation Study 23 — princípios e diagnóstico parcial (26/10/2026)
+
+**ENTREGA PARCIAL COM BLOQUEIO DE INSPEÇÃO VISUAL. G1/G5 PASS; G2/G3 BLOCKED; G4 INCONCLUSIVO. +4 pontos:80→84% operacional;90% não atingido.** Nenhum pixel/clip do NARULEM foi inspecionado nesta sessão; não há aprovação estética.
+
+Cinco fontes públicas consultadas e um diagrama de spacing realmente visto. Diagnóstico documental/numérico de três casos originais: corrida v4 versus v3, adaga Proxy02 attack_03 e espadão Proxy02 attack_03. Metadados/juntas/receitas confirmam diferenças de configuração e trajetórias projetadas; não comprovam fluidez, peso percebido, clearance ou playback. O stop não é ausente: run_stop canônico PLANNED, candidato ART_run_stop_v2 POLISH20f/24FPS, manifesto encontrado.
+
+[Relatório completo: fontes, bloqueios, métricas, briefs, checklist e QA](research/NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md) · [Placar por gate](research/ANIMATION_RESEARCH_40_TO_100_PLAN.md) · [Prompt integral arquivado](../tasks/archive/2026-10-26-codex-animation-study23-game-feel.md).
+
+Bloqueio: conector GitHub aceita texto e falha em PNG com UnicodeDecodeError/erroUTF-8; Git HTTPS sem autenticação e navegador interno sem sessão privada. Assets localizados por árvore/SHA, não declarados ausentes/corrompidos. Galerias,Blender,Lab,1×/0,5×,stepping e checklist sem VFX NÃO TESTADOS. Navegador funcionou para referência pública. Checkout incompleto preservado.
+
+Brief e QA são PROPOSTOS e condicionados à recuperação dos pixels. Sem alteração de animações,assets,catálogo,gameplay,servidor ou contratos; nenhuma pesquisa HLB/DirectX, execução de Dead Cells, reinstalação,limpeza ou automação. Somente seis documentos; Sol IDLE reconferido. Cota0→37→54% até o checkpoint documental, com reserva para publicação.
+
+**Codex IDLE.** Retomada dos gates2/3/4 pertence a complemento autorizado da Study23. **Validation24 PLANNED; não iniciar automaticamente.** Seções seguintes preservam o histórico.
+
 ## HashLink 22 DEEP — armas, seleção e reprodução de clips (26/10/2026)
 
 **CONCLUÍDA NO RECORTE ESTÁTICO CONDICIONAL; cinco gates PASS, +10 pontos: 70→80% operacional.** O placar mede objetivos da campanha, não cobertura de Dead Cells ou validação runtime. StartSword e StartBow/BaseBow têm diferença técnica comprovada: callback comum do registro/ciclo → pilha, versus listas de carga/disparo, callbacks substituídos e canal separado de sobreposição.

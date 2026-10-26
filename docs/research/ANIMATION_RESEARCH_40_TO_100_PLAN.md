@@ -2,7 +2,7 @@
 
 Criado em 24/10/2026. Owner principal de pesquisa estática/referências visuais: Codex. Adoção de regras de jogo/servidor: Sol, por handoff posterior. Base: `main` até HashLink 18, commit `89cd46f1fb0f94e1c729b71a50aec9390631aad6`.
 
-**Estado em26/10/2026 após HashLink22:** Prompts1–4 concluídos no recorte estático condicional, cinco gates PASS cada; lane Codex IDLE. **Placar80% operacional**, sem alegação de cobertura/runtime. Prompts5–6 PLANNED, sem execução automática. [Relatório19](DEAD_CELLS_HASHLINK19_ATTACK_INPUT_REPORT.md) · [Relatório20](DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md) · [Relatório21](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md) · [Relatório22, comparação de armas e matriz original](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md).
+**Estado em26/10/2026 após entrega parcial Study23:** Prompts1–4 concluídos no recorte estático condicional; Prompt5 com G1/G5 PASS e G2/G3 BLOCKED, G4 INCONCLUSIVO por falta de inspeção visual. **Placar84% operacional;90% não atingido.** Lane Codex IDLE; Validation24 PLANNED. [Relatório22](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md) · [Relatório23: fontes, diagnóstico documental, bloqueios e QA proposto](NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md).
 
 ## O que significa a barra de progresso
 
@@ -105,14 +105,22 @@ Os **40%** do chat anterior são uma **estimativa subjetiva do conhecimento úti
 | 20 / 60% | 5 | [Relatório, fases/impacto, timeline e testes propostos](DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
 | 21 / 70% | 5 | [Relatório, solo/ar/esquiva, diagramas e QA proposto](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
 | 22 / 80% | 5 | [Relatório, comparação tipada, evidências e matriz original](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
-| 23 / 90% | 0 | [Animation Study 23 ativa na lane Codex](../../tasks/CODEX_CURRENT_TASK.md) — evidências pendentes | ACTIVE — meta condicional |
+| 23 / meta90% | 2 | [Relatório parcial, fontes, bloqueios e propostas](NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md) | PARCIAL: G1/G5 PASS; G2/G3 BLOCKED; G4 INCONCLUSIVO; arquivada |
 | 24 / 100% | 0 | — | PLANNED |
 
-**Placar verificado após22:80% operacional =40% de baseline estimado +20×2 pontos dos gates19–22. Animation Study 23 autorizada e ativada em 26/10/2026, mas seus cinco gates ainda têm 0 pontos; 90% é META condicional, não resultado.** HashLink22: (1) identidade e vínculo item/registro/skill/grupo; (2) seleção e fallback/ausência; (3) parâmetros, término e pedido de frame; (4) contraste StartSword versus StartBow/BaseBow; (5) matriz original de famílias/QA compatível com a estratégia de produção — cinco PASS, +10 pontos. [Provas e condições por gate](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md#1-gates-provas-e-confiança).
+**Placar verificado após entrega parcial Study23:84% operacional =40% de baseline estimado +22×2 pontos dos gates19–23.** Os20gates de19–22 permanecem PASS. Study23 acrescenta somente2gates: (1) princípios/fontes verificadas e (5) brief original priorizado/QA. Nenhuma pontuação por playback, comparação visual ou aplicação do checklist que não ocorreu. **90% permanece meta, não resultado.**
 
-Certeza: operações, tipos e guardas locais **confirmados**; configuração, receptor, identidade entre callbacks e chegada aos ramos **condicionais**. Catálogo de clips, tag/affect nominal, dados reais, unidades, duração e pixels **desconhecidos**. Não se pontuaram essas lacunas. Comparação de classes/caminhos não equivale a taxonomia completa de famílias do jogo. Matriz e testes NARULEM são **PROPOSTOS**, não implementados/executados.
+| Study23 | Estado | Pontos | Condição |
+|---|---|---:|---|
+| G1 princípios/fontes | PASS |2|Cinco fontes lidas; diagrama público observado; matriz operacional |
+| G2 corrida/parada/transição | BLOCKED |0|Metadados v3/v4/stop v2 lidos; pixels/1×/0,5×/stepping inacessíveis |
+| G3 rápido/pesado | BLOCKED |0|Adaga/espadão originais identificados; comparação visual não realizada |
+| G4 sem VFX | INCONCLUSIVO |0|Checklist definido, aplicação NÃO TESTADA |
+| G5 brief/QA | PASS |2|Três diagnósticos documentais, hipóteses e prioridades/aceitação/owners; implementação futura condicionada à inspeção |
 
-Investigação22 encerrada: uma desserialização,35 funções/2.193 posições (29 novas nesta investigação,6 ampliações), EXE íntegro, reserva de cota. Sem gameplay/assets/contratos alterados. [Prompt integral arquivado](../../tasks/archive/2026-10-26-codex-hashlink22-weapon-clips.md). A task22 exige **seis documentos**, incluindo este placar; prevalece sobre a menção genérica anterior a cinco arquivos. **Codex IDLE; gates23–24 continuam0, PLANNED. Não iniciar23 automaticamente; nenhuma automação criada.**
+Certeza: conteúdo dos documentos/metadados e cálculos sobre juntas projetadas **confirmados**. Qualidade visual, fluidez, peso percebido, clearance, playback e compatibilidade de transição **não testados**. Receitas e relatórios históricos não substituem imagens observadas. Nenhum pixel NARULEM inspecionado nesta sessão. `ART_run_stop_v2` existe como candidato; o bloqueio é de acesso, não ausência universal de stop.
+
+[Prompt integral arquivado](../../tasks/archive/2026-10-26-codex-animation-study23-game-feel.md). Somente seis documentos; assets,animações,catálogo,gameplay e contratos preservados. **Codex IDLE; eventual complemento deve retomar os gates2/3/4 da Study23 com autorização. Validation24 continua0, PLANNED; não iniciar automaticamente. Nenhuma automação criada.**
 
 **Cálculo do placar operacional:** `40 + 2 × (total de gates PASS das missões 19–24)`. Em separado registrar graus de confiança técnica e todas as lacunas; não somar promessas, conclusões não verificadas ou relatórios por quantidade. Esta conta mensura **completude dos objetivos de aprendizagem definidos agora**, não fração matemática do motor de Dead Cells compreendida.
 

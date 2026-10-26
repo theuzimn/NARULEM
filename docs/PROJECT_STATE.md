@@ -1,5 +1,12 @@
 # Estado Atual do Narulem
 
+## Checkpoint visual Study23 — 26/10/2026
+
+**Study23:5/5 gates de diagnóstico;90% operacional.** Base64 funcionou e cinco PNGs foram conferidos por hash/dimensão e vistos: corrida v3/v4, stopv2, adaga/espadão Proxy02 attack_03. Playback1×/0,5× amostrado, stepping, miniaturas nativas e silhueta; nenhum certificado de fluidez contínua ou clearance3D. Achados: entrada do stop mais curvada quev4; hold visual adaga8–11; arco espadão6→7 e aglomerado arma/mãos/cabeça8–9. [Relatório e provas](research/NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md#complemento-visual--26102026).
+
+Sem modificar assets,catálogo,gameplay,servidor ou contratos. Sem aprovação estética. [Complemento arquivado](../tasks/archive/2026-10-26-codex-study23-visual-followup-limited-quota.md). **Validation24 autorizada em sequência após verificação deste checkpoint;0/5 antes da fase B.** Registros abaixo são históricos, incluindo o bloqueio de PNGs da entrega inicial, agora superado neste conector.
+
+
 ## Autorização sequencial Study23 → Animation Validation24 (26/10/2026)
 
 **SOLICITAÇÃO AUTORIZADA, EXECUÇÃO CODEx AINDA NÃO COMPROVADA.** Depois do consumo reportado dos últimos ~20% da janela de 5h, usuário autorizou continuar o complemento visual Study23 **e seguir à próxima missão Animation Validation24**, na mesma solicitação ao Codex, com checkpoints GitHub entre fases. Na verificação antes da edição, nenhum novo commit de resultados da retomada apareceu na main; a ausência de commit não descarta trabalho não publicado na sessão Codex. Último placar demonstrado **84% operacional**: Study23 G1/G5 PASS; G2/G3 BLOCKED; G4 INCONCLUSIVO; Validation24 0/5 PASS e **ainda não iniciada**.

@@ -2,7 +2,7 @@
 
 Criado em 24/10/2026. Owner principal de pesquisa estática/referências visuais: Codex. Adoção de regras de jogo/servidor: Sol, por handoff posterior. Base: `main` até HashLink 18, commit `89cd46f1fb0f94e1c729b71a50aec9390631aad6`.
 
-**Estado em26/10/2026 após entrega parcial Study23:** Prompts1–4 concluídos no recorte estático condicional; Prompt5 com G1/G5 PASS e G2/G3 BLOCKED, G4 INCONCLUSIVO por falta de inspeção visual. **Placar84% operacional;90% não atingido.** Lane Codex IDLE; Validation24 PLANNED. [Relatório22](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md) · [Relatório23: fontes, diagnóstico documental, bloqueios e QA proposto](NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md).
+**Estado após checkpoint visual de26/10/2026:** Study23 concluída como diagnóstico,5/5 gates; **90% operacional**. Observados PNGs v3/v4/stop/adaga/espadão, playback amostrado e stepping; não houve aprovação estética, clearance3D ou validação do Lab nesta fase. Validation24 autorizada em sequência, com0/5 gates antes da fase B. [Evidências23](NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md#complemento-visual--26102026).
 
 ## O que significa a barra de progresso
 
@@ -98,33 +98,18 @@ Os **40%** do chat anterior são uma **estimativa subjetiva do conhecimento úti
 
 ## Acompanhamento vivo
 
-| Meta | Gates PASS de 5 | Evidência | Estado |
+|Marco|Gates PASS|Evidência|Estado|
 |---|---:|---|---|
-| Baseline de conhecimento útil (estimativa anterior) | — | Estudos 02–18 e documentação existente | 40% estimados, não auditados |
-| 19 / 50% | 5 | [Relatório, cinco gates e evidências](DEAD_CELLS_HASHLINK19_ATTACK_INPUT_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
-| 20 / 60% | 5 | [Relatório, fases/impacto, timeline e testes propostos](DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
-| 21 / 70% | 5 | [Relatório, solo/ar/esquiva, diagramas e QA proposto](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
-| 22 / 80% | 5 | [Relatório, comparação tipada, evidências e matriz original](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md) | CONCLUÍDA no recorte estático condicional; arquivada |
-| 23 / meta90% | 2 | [Relatório parcial](NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md) · [Fechamento sequencial autorizado](../../tasks/CODEX_CURRENT_TASK.md) | ACTIVE — G2/G3/G4 aguardam evidências, 84% atual |
-| 24 / 100% | 0 | [PROMPT 6](#prompt-6--animation-validation-24-transformar-conhecimento-em-narulem-verificável-alvo-90--100) · [Transição autorizada após 23](../../tasks/CODEX_CURRENT_TASK.md) | AUTORIZADA EM SEQUÊNCIA — NÃO INICIADA; 0 PASS |
+|Baseline|—|Estimativa herdada, não cobertura auditada|40%|
+|19|5|[Relatório19](DEAD_CELLS_HASHLINK19_ATTACK_INPUT_REPORT.md)|50%, estático condicional|
+|20|5|[Relatório20](DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md)|60%, estático condicional|
+|21|5|[Relatório21](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md)|70%, estático condicional|
+|22|5|[Relatório22](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md)|80%, estático condicional|
+|23|5|[Complemento visual e diagnóstico](NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md#complemento-visual--26102026)|90%, diagnóstico concluído; arte não aprovada|
+|24|0|[Autorização sequencial](../../tasks/CODEX_CURRENT_TASK.md)|Autorizada após verificar checkpoint23; não pontuada ainda|
 
+**Placar:90% operacional =40 +2×25 gates.** Não é qualidade visual final, cobertura do jogo ou aprovação de assets. Study23 G1/G5 preservados; G2/G3/G4 PASS por inspeção de pixels, sequências amostradas e checklist com falhas/limites explicitados. Transição runtime, clearance3D, mobile, fluidez contínua e relógio Lab não certificados pela23. Esses limites permanecem, sem transformar diagnóstico em aprovação.
 
-**Autorização sequencial de 26/10/2026 (~16h10 BRT):** o usuário relatou consumo integral dos ~20% restantes sem fechamento publicado e solicitou continuar a Study23 **e em seguida** iniciar a Validation24 na mesma solicitação ao Codex. Verificação remota nesta ativação: não há novo commit de resultado da Study23 após a última retomada; **84% continua o último valor comprovado**. O Codex deve recuperar eventuais achados ainda locais, publicar/arquivar o fechamento da 23 (PASS ou parcial com lacunas) e só então atualizar a lane para Validation24 ACTIVE. Não exigir 90% como condição de iniciar a 24, mas **não dar pontos** pelos gates abertos: máximo justificável = 84% + 2 pontos por cada um dos 3 gates pendentes da 23 que passar + 2 pontos por cada um dos 5 gates da 24 que passar. **100% só com 30/30 gates comprovados**. Sem automação, execução de terceiros, aprovação estética ou trabalho de gameplay não autorizado.
+Histórico: entrega inicial Study23 teve2/5 e84%; complemento reativado com saldo declarado~20% recuperou PNGs, mas só esta fase publicou o diagnóstico visual. Autorização mais recente permite Validation24 após checkpoint verificado, mesmo se a23 fosse parcial. [Arquivo do complemento](../../tasks/archive/2026-10-26-codex-study23-visual-followup-limited-quota.md).
 
-**Placar verificado após entrega parcial Study23:84% operacional =40% de baseline estimado +22×2 pontos dos gates19–23. Retomada para G2/G3/G4 autorizada em 26/10/2026 com cota remanescente informada em ~20% da janela; AINDA NÃO há novos gates PASS.** Os20gates de19–22 permanecem PASS. Study23 acrescenta somente2gates: (1) princípios/fontes verificadas e (5) brief original priorizado/QA. Nenhuma pontuação por playback, comparação visual ou aplicação do checklist que não ocorreu. **90% permanece meta, não resultado.**
-
-| Study23 | Estado | Pontos | Condição |
-|---|---|---:|---|
-| G1 princípios/fontes | PASS |2|Cinco fontes lidas; diagrama público observado; matriz operacional |
-| G2 corrida/parada/transição | BLOCKED |0|Metadados v3/v4/stop v2 lidos; pixels/1×/0,5×/stepping inacessíveis |
-| G3 rápido/pesado | BLOCKED |0|Adaga/espadão originais identificados; comparação visual não realizada |
-| G4 sem VFX | INCONCLUSIVO |0|Checklist definido, aplicação NÃO TESTADA |
-| G5 brief/QA | PASS |2|Três diagnósticos documentais, hipóteses e prioridades/aceitação/owners; implementação futura condicionada à inspeção |
-
-Certeza: conteúdo dos documentos/metadados e cálculos sobre juntas projetadas **confirmados**. Qualidade visual, fluidez, peso percebido, clearance, playback e compatibilidade de transição **não testados**. Receitas e relatórios históricos não substituem imagens observadas. Nenhum pixel NARULEM inspecionado nesta sessão. `ART_run_stop_v2` existe como candidato; o bloqueio é de acesso, não ausência universal de stop.
-
-[Prompt integral arquivado](../../tasks/archive/2026-10-26-codex-animation-study23-game-feel.md). Somente seis documentos; assets,animações,catálogo,gameplay e contratos preservados. **Codex IDLE; eventual complemento deve retomar os gates2/3/4 da Study23 com autorização. Validation24 continua0, PLANNED; não iniciar automaticamente. Nenhuma automação criada.**
-
-**Cálculo do placar operacional:** `40 + 2 × (total de gates PASS das missões 19–24)`. Em separado registrar graus de confiança técnica e todas as lacunas; não somar promessas, conclusões não verificadas ou relatórios por quantidade. Esta conta mensura **completude dos objetivos de aprendizagem definidos agora**, não fração matemática do motor de Dead Cells compreendida.
-
-**Regra de promoção:** quando a missão ativa encerrar/for arquivada, o usuário poderá autorizar a próxima explicitamente. Preservar o estado das outras lanes e não marcar múltiplas missões como ACTIVE. Se uma pergunta ficar inconclusiva, concentrar complemento na mesma missão até obter evidência ou documentar bloqueio insuperável, sem deslocar percentual por conveniência.
+**Fórmula:**40 +2×total de gates PASS19–24. Só30/30 permitem100%. Nenhuma missão posterior à24 autorizada; nenhuma automação. Ao terminar24 retornar IDLE.

@@ -1,5 +1,7 @@
 # Animation Study 23 — princípios, diagnóstico documental e plano de polimento
 
+> **Atualização verificada da fase A — complemento visual de26/10:** cinco PNGs originais recuperados/íntegros e inspecionados. G2/G3/G4 concluídos como diagnósticos; Study23 com5/5 gates, **90% operacional**. Ver [complemento visual](#complemento-visual--26102026). O texto histórico abaixo preserva a entrega inicial sem pixels. Nenhuma aprovação estética ou clearance3D certificado.
+
 **26/10/2026 — ENTREGA PARCIAL COM BLOQUEIO DE INSPEÇÃO VISUAL.** G1 e G5 PASS; G2/G3 BLOCKED; G4 INCONCLUSIVO. **+4 pontos:80→84% operacional. Não atingiu90%.** A pontuação mede entregas da campanha, não aprovação de animações ou cobertura de um jogo.
 
 **Nenhum pixel, GIF ou clip do NARULEM foi inspecionado visualmente nesta sessão.** Foram lidos documentos, receitas, catálogo, HTML das galerias e coordenadas projetadas. Houve inspeção visual de um diagrama público de spacing, identificado abaixo. Dados e relatos históricos não foram convertidos em alegação de playback observado.
@@ -263,3 +265,90 @@ Nenhum jogo, executável, VM ou DLL de Dead Cells foi aberto. Nenhum asset, anim
 **Seis documentos da entrega:** este relatório, PROJECT_STATE, roadmap, plano/placar, arquivo integral da missão e lane Codex IDLE. Publicação pela conexão GitHub, com conferência de conteúdo/blob SHA/commit remoto. A confirmação do commit é dada no chat após verificação; não se inventa previamente um hash próprio.
 
 **Retomar na mesma Study23, mediante autorização:** recuperar PNGs/galerias/fontes correspondentes e executar G2/G3/G4; reaproveitar fontes e cálculos já publicados. Não repetir HLB, não promover os três gates pela documentação existente e não iniciar Validation24 como substituto das inspeções faltantes.
+
+## COMPLEMENTO VISUAL — 26/10/2026
+
+**Checkpoint da fase A: três diagnósticos visuais concluídos; G2/G3/G4 PASS como critérios de pesquisa, +6:84→90% operacional.** Isso NÃO aprova assets e NÃO afirma que todos os itens de QA artístico passaram. O histórico acima descreve a primeira entrega sem pixels; esta seção o complementa e prevalece para o estado atual. Validation24 é a fase seguinte expressamente autorizada, a iniciar somente após verificar este checkpoint.
+
+### Recuperação, procedência e método reproduzível
+
+A tentativa anterior produziu leitura Base64 real, buffers íntegros e o visualizador local em memória, ainda sem checkpoint remoto. Tudo foi reutilizado, sem nova pesquisa pública ou HLB. A tarefa sequencial foi reconfirmada na main `b642ca865b0732f22343002277f4914215c995d3`; Sol IDLE. O conector desta sessão agora expõe `fetch_file(encoding:"base64")`. Foram decodificados os cinco PNGs abaixo, conferindo assinatura PNG, dimensões IHDR, SHA-1 Git calculado sobre `blob <bytes>\0 + bytes` e SHA-256. Base dos assets: `09395c63f7f94f75de1f6fef11d8dc4d6ce60862`.
+
+| Original / caminho | Dimensões; bytes | Blob Git recalculado | SHA-256 |
+|---|---|---|---|
+|[v4](../../client/public/art-review/motion-v4/ART_run_athletic_v4/strip.png)|1024×80;24095|09261e3a47a739307679e05c7826e4af46883f61|3afb1febcdba3db6a48de4a4a93364cf7f52ed5092a304e4a5a58cc939d901c0|
+|[v3](../../client/public/art-review/motion-v4/references/heroic-v3.png)|1024×80;23576|230633d1c4180039c340a2d479993bf656106aeb|5fe688997a9d972478d76b784893f63e0f6d97632cd26629d88f6701dcf02d2e|
+|[stop v2](../../client/public/assets/characters/motion-v2/ART_run_stop_v2.png)|1280×80;26728|863d22dbf01bdf4615d51012e1bab3e59924c2fa|cc14fb59464558c1cf1d71ba1835f5829988e447253bba5ee5d7e018cf240738|
+|[dagger Proxy02](../../client/public/art-review/weapon-proxy02/dagger.png)|2304×128;20041|398baddf439c5a7263c826e790d4218f8d849d18|0f028cb6201baf59fb4cb080b73e39dcefb9f7e914b23977acf0357659d35ddd|
+|[greatsword Proxy02](../../client/public/art-review/weapon-proxy02/greatsword.png)|2304×640;107086|878bdf50837244d1a36edb910c9b30c45849a76a|76228cfc6ea05d4ac46d4918ad8e71b8b46c98706d0827833c2cb31101bcfa20|
+
+Sem escrita nos assets, checkout ou jogo. Servidor temporário limitado a `127.0.0.1`, buffers em RAM, navegador interno controlado por CUA. Nenhum binário terceiro foi aberto. O visualizador de inspeção não é o Animation Lab e seu relógio não foi usado para validar o relógio Sol. Um auxiliar revisou somente suficiência dos gates, sem editar nem declarar inspeção de pixels.
+
+Mapeamento confirmado no JSON original: corrida v3/v4, 16 quadros64×80,24FPS,linha0,loop; stop20quadros64×80,24FPS,linha0,one-shot; adaga attack_03,16quadros144×128,30FPS,linha0; espadão attack_03,16quadros144×128,18FPS,linha3. A adaga tem somente uma linha física; as demais linhas nominais do JSON NÃO foram usadas.
+
+Reprodução do recorte: `drawImage(png,f*w,row*h,w,h,x,y,w*scale,h*scale)`, índices base0, sem filtragem. Na visualização individual, escala3× e miniatura1× simultâneas; grid corrida/stop3×. O grid inicial das armas usa1,7×, apenas para localizar fases: as conclusões de pixel/contorno usaram visualização individual3× e1×. Silhueta: cópia em canvas separado, preenchimento preto via `source-in`, sem alterar o PNG. Fundo uniforme, sem VFX/som/câmera adicional.
+
+Player temporário: tempo acumula `min(delta,0.1)*speed`; quadro=`floor(time*fps)`, módulo nos loops e clamp no último quadro dos one-shots. Pausa/stepping manuais; próximo avança um índice. **Esse clamp de delta limita inferências temporais** e será separado do relógio real na24. Os testes abaixo comprovam controles e quadros exibidos em amostras, não fluidez sustentada, precisão de wall-clock, ausência de dropped frames ou três ciclos completos observados continuamente.
+
+### Registro de observações reais
+
+| Evidência | Ação / pixels efetivamente vistos | Alcance |
+|---|---|---|
+|V01|Strips v3/v4 inteiras emitidas como imagens, depois grid0/4/8/12 e vistas individuais no navegador|Comparação de poses originais; não reconstrução de metadados|
+|V02|Play corrida1×: DOMf5, captura f7;0,5×: captura f0;pausa→reinício→próximo f1;silhueta preta f1|Playback foi acionado e amostrado em ambas velocidades; não auditoria temporal contínua|
+|V03|Stepping corrida f15→f0, capturas coloridas em3×/1×|Inspeção da emenda do loop|
+|V04|Stop grid0/5/10/19;1×captura f7;reinício0,5×captura f3 e depoisf19|Frenagem/assentamento observados; não integração run→stop do jogo|
+|V05|Armas grid adaga0/3/5/11 e espadão0/5/7/12;1×captura adaga8/espadão5;0,5×captura adaga5/espadão3|Cadências próprias; comparar o mesmo índice não equivale a comparar o mesmo tempo|
+|V06|Stepping ambasf6,f7,f8,f9,f10,f11,f15;f8 também em silhueta preta|Arco, agrupamento de mão/arma/cabeça e hold efetivamente inspecionados|
+|V07|Miniaturas nativas64×80/144×128 em V02–V06, sem efeitos|Diagnóstico de leitura no tamanho nativo do atlas; não escala final no WorldScene|
+
+Capturas foram observadas na sessão, sem criar arquivos persistentes adicionais. As provas reexecutáveis são os PNGs já versionados, blobs, recortes e ações acima; não se alega um vídeo de sessão publicado. Links funcionam dentro do repositório autenticado; não há cópia pública/base64 versionada.
+
+### G2 — corrida e parada: diagnóstico PASS, qualidade ainda POLISH
+
+**OBSERVADO:** v3 e v4 são ambas humanas e eretas nas amostras. A mudança v4 é contida: cabeça/tronco mais estáveis, diferenças de recolhimento/alcance das pernas nos pares0/4/8/12, sem mudança radical de personagem. No f1 preto, joelho erguido e antebraço frontal são identificáveis; membro traseiro e quadril se fundem parcialmente. Na emenda15→0, a massa principal e a orientação se mantêm; o joelho/perna recolhida mudam de posição sem teleporte global aparente. Isso não certifica contato físico ou suavidade contínua.
+
+A parada v2 começa **visivelmente mais curvada e com cabeça mais à frente** que a corrida v4. Seus f0→5 mostram compressão e mudança da base; f10→19 mostram elevação do tronco e assentamento dos braços/lenço, terminando ereto. O pé frontal permanece na faixa inferior enquanto o outro se reorganiza, mas não há chão/root mundial nem velocidade de deslocamento no inspetor: **deslizamento e COG real não medidos**.
+
+**DIAGNÓSTICO/PROPOSTA:** preservar a estabilidade v4; revisar uma ligação por fase/apoio para o stop, reduzindo o salto de inclinação na entrada. A incompatibilidade de pose é observada, a ocorrência do pop no jogo é hipótese — não foi tocada uma transição runtime. Reavaliar recorte do braço traseiro e espaços entre coxas antes de adicionar secundários. Não chamar estabilidade de rigidez comprovada, nem reduzir amplitude automaticamente: aprovar com usuário após nova autoria autorizada.
+
+### G3 — adaga versus espadão: diagnóstico PASS, não aprovação
+
+**OBSERVADO:** na adaga, lâmina curta permanece próxima da mão/peito; preparação f3 tem recolhimento menor e f5 estende o conjunto para frente. Nos f8/9/10/11 vistos individualmente, a pose parece retida, concordando com o hold projetado anteriormente; não foi feita comparação exata de bytes por frame. O golpe é reconhecível pelo pequeno deslocamento frontal, mas separação entre empunhadura e ponta é fraca na miniatura. Não declarar extensão completa dos braços: ela não aparece nestas amostras.
+
+No espadão, tamanho e arco distinguem imediatamente a família. F5/f6 colocam a lâmina para baixo/frente; f7 a lança para cima/frente; f8/f9 trazem a lâmina e empunhadura para junto/acima da cabeça; f10/f11 continuam o retorno superior; f15 reencontra guarda frontal. Portanto este attack_03 histórico possui **trecho ascendente evidente**: não o descrever como finisher descendente só pelo nome de outra missão. A diferença6→7 é grande e realmente visível. No f6 há sobreposição projetada com a região frontal da perna; f8/9 agrupam cabeça, mãos/cabo e arma.
+
+O peso do espadão é sugerido por arma/arco/cadência mais amplos, porém o torso e a base variam pouco em comparação com a lâmina. **Interpretação artística:** falta tornar mais legível a contribuição do corpo e a absorção, sem concluir ausência de rotação3D a partir de uma projeção. A preparação/adaga parece compacta; o espadão exige mais leitura corporal, não apenas FPS menor. Contato/impacto físico, alvo e dano inexistem nesta prova.
+
+**PRIORIDADES originais:** (a) adaga: esclarecer mão/ponta e função do hold8–11; (b) espadão: verificar fonte correspondente/clearance na região8–9 e desenho da passagem6→7; (c) depois, melhorar quadril→peito→ombros→mãos e absorção, mantendo apoio e hand travel. Não copiar poses de terceiros, nem regenerar export por cima de trabalho posterior. O atlas02 é histórico; nenhum diagnóstico aqui reprova automaticamente o .blend atual de Proxy04/05.
+
+### G4 — checklist aplicado sem VFX: diagnóstico PASS; itens de produção não aprovados
+
+| Item do checklist anterior | Resultado observado / limite |
+|---|---|
+|Silhueta binária|APLICADO. Corridaf1 reconhecível; armasf8 distinguem tamanho, mas adaga mistura mão/lâmina e espadão mistura cabeça/empunhadura. Leitura não é plenamente resolvida.|
+|Espaços negativos|APLICADO. Corrida: braço traseiro junto ao tronco; armas: lacunas pequenas junto ao punho; espadãof8 tem aglomerado superior. São sobreposições2D, não prova de interpenetração.|
+|Resolução alvo|APLICADO ao tamanho nativo do atlas1× + ampliação3×. Na miniatura a adaga perde definição mais que o espadão. Escala real do jogo/mobile não testada nesta fase.|
+|Cabeça/ombro/axila|PARCIAL: uma orientação pixel observada; axila/duas mãos não isoláveis em alguns frames. Frente/costas/3D continuam NÃO TESTADOS.|
+|Direção do golpe|APLICADO a sequência amostrada/stepping: adaga curta frontal, espadão passagem baixa→alta6→7. Nenhum trail necessário para constatar isso; fluidez contínua não certificada.|
+|Smear/blur|Nenhum VFX/smear acrescentado pelo inspetor. Não foi feita auditoria de todo pixel do atlas para excluir smear autoral.|
+|Apoio/transferência|APLICADO como diagnóstico de pose; corrida e stop têm reorganização de pernas. Contato físico/COG mundial NÃO TESTADOS.|
+|Clearance3D|NÃO TESTADO; obrigatório antes de qualquer aprovação técnica do espadão. Não se esconde risco com pixelização.|
+|Fim/transição|F15→0 corrida e fimstop19/armas15 observados. Transições entre estados no jogo NÃO TESTADAS; diferença v4→stop justifica revisão.|
+|Impacto sem efeitos|A forma do golpe é legível parcialmente; contribuição corporal pesada merece polimento. Sem alvo, som ou câmera, força/impacto percebidos são interpretação limitada, não regra de dano.|
+
+**G4 PASS significa checklist aplicado com achados e limites**, não dez checks de produção aprovados. Nenhuma animação foi promovida a APPROVED.
+
+### Ajuste do brief, sem implementar
+
+P0 acesso: resolvido para os cinco PNGs nesta sessão, sem resolver Git terminal ou recuperar checkout. P0 clearance: permanece pendente3D. P1 stop: agora sustentado pela diferença de inclinação observada; selecionar poses de ligação por apoio, não adicionar atraso à lógica. P1 adaga: hold e empunhadura têm evidência visual. P1 espadão: passagem6→7 e aglomerado8/9 viram pontos explícitos de revisão. P2 pixels/lenço só depois da estrutura. Os critérios de aceitação/owners da seção8 continuam propostas e não foram executados como edição.
+
+| Gate Study23 | Estado final do diagnóstico | Pontos |
+|---|---|---:|
+|G1 princípios/fontes|PASS preservado|2|
+|G2 corrida/stop|PASS: V01–V04, limites de transição runtime explícitos|2|
+|G3 rápido/pesado|PASS: V05–V06, fases/cadências e ambiguidades identificadas|2|
+|G4 semVFX|PASS: V02/V06/V07 e checklist aplicado|2|
+|G5 brief/QA|PASS preservado, prioridades atualizadas pelas observações|2|
+
+Placar após fase A: `40 + 2×25 = 90%`. Validation24 ainda0/5 neste checkpoint, autorização sequencial preservada. Janela antes da renovação observada89% usada/14% semanal; após nova solicitação,1% usada/16% semanal. São leituras do serviço, não custo atribuível só à missão. Nenhuma automação, instalação ou modificação de jogo/assets. O servidor temporário será fechado ao término da execução; buffers serão liberados sem tocar temporários protegidos.

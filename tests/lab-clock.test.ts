@@ -65,4 +65,41 @@ describe('Animation Lab local preview timing',()=>{
   expect(state.frame).toBe(4);
   expect(state.elapsed).toBeCloseTo(500-0.00001,8);
  });
+ it('resumes every manually selected fractional-FPS frame without going backwards at delta zero',()=>{
+  for(const fps of [18,24,30,60]){
+   const durations=Array(16).fill(1000/fps);
+   for(const loop of [true,false]){
+    for(let frame=1;frame<durations.length;frame++){
+     const selected=stepLabClock({elapsed:0,frame:frame-1,playing:false},1,durations,loop);
+     expect(selected.frame).toBe(frame);
+     expect(labFrameAt(selected.elapsed,durations)).toBe(frame);
+     const resumed=advanceLabClock({...selected,playing:true},0,1,durations,loop);
+     expect(resumed.frame).toBe(frame);
+     expect(resumed.elapsed).toBe(selected.elapsed);
+     expect(resumed.playing).toBe(true);
+    }
+   }
+  }
+ });
+ it('locates exact fractional frame boundaries without snapping legitimate times before them',()=>{
+  for(const fps of [18,24,30,60]){
+   const durations=Array(16).fill(1000/fps);
+   let boundary=0;
+   for(let frame=1;frame<durations.length;frame++){
+    boundary+=durations[frame-1];
+    const gap=durations[frame]*0.0001;
+    expect(labFrameAt(boundary-gap,durations)).toBe(frame-1);
+    expect(labFrameAt(boundary,durations)).toBe(frame);
+    expect(labFrameAt(boundary+gap,durations)).toBe(frame);
+   }
+  }
+ });
+ it('keeps quarter-second at 24 FPS on frame 6 despite fractional accumulation',()=>{
+  const durations=Array(16).fill(1000/24);
+  expect(labFrameAt(250,durations)).toBe(6);
+  expect(labFrameAt(500,durations)).toBe(12);
+  const resumed=advanceLabClock({elapsed:500,frame:12,playing:true},0,1,durations,false);
+  expect(resumed.frame).toBe(12);
+  expect(resumed.elapsed).toBe(500);
+ });
 });

@@ -114,4 +114,6 @@ Os **40%** do chat anterior são uma **estimativa subjetiva do conhecimento úti
 
 [Complemento23](../../tasks/archive/2026-10-26-codex-study23-visual-followup-limited-quota.md) · [Arquivo24](../../tasks/archive/2026-10-26-codex-animation-validation24.md). Checkpoint23 publicado/verificado antes da24; autorização sequencial cumprida. Nenhum asset aprovado; nenhuma mudança de gameplay, contrato ou relógio.
 
+**Atualização Sol — 26/10/2026: patch de relógio PUBLICADO**, com [correção e regressões versionadas](../ANIMATION_LAB_CLOCK_BOUNDARY_FIX_2026_10_26.md). Testes isolados da mesma lógica em Node22.16.0: 10/10 grupos PASS; **Vitest, typecheck, build e Lab Phaser não executados nesta sessão**. Portanto o histórico G2 FAIL foi **tratado no código como candidato corrigido, ainda aguardando revalidação oficial**; G3 continua BLOCKED por ambiente. **Placar permanece96% até evidência de aceite; não conceder pontos por commit ou teste espelhado.**
+
 Para100% faltam exatamente G2/G3 da24: decisão/correção Sol com regressão e execução real do Lab com locomoção/ataque, pixels/telemetria e controles. Só retomar com nova instrução; não criar estudo25. **Codex IDLE; nenhuma automação.** Fórmula permanece40+2×total de gates PASS19–24;30/30 necessários para100%.

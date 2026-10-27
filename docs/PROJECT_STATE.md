@@ -1,5 +1,9 @@
 # Estado Atual do Narulem
 
+## Animation Validation24 — QA final autorizada ao Codex (26/10/2026)
+
+**TASK CODEx ACTIVE, execução ainda não iniciada apenas pela edição do GitHub.** [Missão específica G2/G3](../tasks/CODEX_CURRENT_TASK.md) · [Placar](research/ANIMATION_RESEARCH_40_TO_100_PLAN.md) · [Relatório histórico de bloqueios](research/NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md). Após [patch Sol](ANIMATION_LAB_CLOCK_BOUNDARY_FIX_2026_10_26.md), o usuário autorizou Codex a revalidar **G2** com Vitest oficial/near-boundary e **G3** com o Animation Lab Vite/Phaser em navegador real num workspace seguro. Checkout incompleto antigo protegido, sem limpeza/restauração destrutiva. A execução atual de Vitest, build e Lab **ainda não foi comprovada**; não reciclar screenshots históricos como QA atual. Placar **96% operacional (28/30)** até testes verificados, sem aprovação estética nem mudança de contratos/combate.
+
 ## Sol — patch do relógio local Animation Lab (26/10/2026)
 
 **CORREÇÃO IMPLEMENTADA NA MAIN; validação formal ainda pendente.** [Relatório técnico do Sol](ANIMATION_LAB_CLOCK_BOUNDARY_FIX_2026_10_26.md) · [Função corrigida](../client/src/game/lab-clock.ts) · [Regressões versionadas](../tests/lab-clock.test.ts).

@@ -1,5 +1,7 @@
 # Animation Validation 24 — relatório final de aceitação delimitada
 
+**Resultado vigente — QA final26/10/2026: G2/G3 PASS; Validation24 5/5; campanha100% operacional,30/30.** Ver [apêndice de QA final](#qa-final-g2-e-g3--26102026-brt). Os registros anteriores abaixo são históricos. Nenhuma aprovação estética.
+
 **26/10/2026 — ENCERRADA PARCIAL,3/5 gates PASS. Placar96% operacional;28/30 critérios, não100%.** G2 com falha reproduzível na função pura para triagem do Sol; G3 bloqueado para execução atual do Animation Lab completo. Nenhuma aprovação estética. Codex retorna IDLE; nenhum próximo estudo autorizado.
 
 A fase A Study23 foi publicada e verificada em [ea48dfa](https://github.com/theuzimn/NARULEM/commit/ea48dfa06197c80242f57824a7351c96dcdcbcbc), seis documentos relidos na main. A transição para fase B foi registrada/verificada em [2b130c2](https://github.com/theuzimn/NARULEM/commit/2b130c252a971fbfafab82dbc8a5401db285ff1b). Só depois começou esta auditoria. O PASS da Study23 é diagnóstico visual, não aprovação do Lab.
@@ -295,3 +297,73 @@ Checkpoint final de resultados: [96e4e4c](https://github.com/theuzimn/NARULEM/co
 Após a verificação, a aba criada para o estudo e o servidor em memória desta execução foram fechados; `ownServerClosed:true`, buffers zerados. Conferidos caminho absoluto e lista exata dos quatro arquivos próprios; removidos **20.527 bytes lógicos** e a pasta temporária ficou ausente. Não é medição de espaço físico liberado no SSD. Nenhum temporário antigo/protegido ou arquivo único foi removido. A reprodução útil permanece nos fontes remotos e apêndices do relatório.
 
 Última leitura de cota antes desta nota: **88% usados na janela de cinco horas,29% na semanal**, com reserva preservada. Lane permanece IDLE,96% operacional; nada mais iniciado.
+
+
+## QA final G2 e G3 — 26/10/2026 (BRT)
+
+**Resultado atual: G2 PASS; G3 PASS. Validation24: 5/5. Campanha: 100% operacional, 30/30 gates. Codex IDLE.** O registro de falha anterior permanece como histórico; o patch do Sol foi validado sobre a fonte real, sem reescrever o relógio. Não há aprovação estética, conclusão de todos os assets ou cobertura integral do jogo.
+
+### Fonte, ambiente e preservação
+
+Base executada: [0b18c04b3866878ec76b4322932e1795d23ae9a5](https://github.com/theuzimn/NARULEM/commit/0b18c04b3866878ec76b4322932e1795d23ae9a5). Correção Sol [1cfc55a](https://github.com/theuzimn/NARULEM/commit/1cfc55afc0de2e1ab2c0408bb4bcd75ba06037d9); regressões [57cfd09](https://github.com/theuzimn/NARULEM/commit/57cfd0975852df2ebff8a4018473100968d5f2a1). Clock blob 233f54db0ca9b79bf64c37aa78dcb4ae0007418e.
+
+A pasta antiga C:/Users/mathe/Documents/ChatGPT/Narulem continuou apenas com .git, sem commits/remoto; não foi apagada, substituída ou recuperada por cima. Git HTTPS retornou: “fatal: could not read Username for 'https://github.com': terminal prompts disabled”. Foi criada **uma única exportação integral autenticada** da árvore Git em C:/Users/mathe/AppData/Local/Temp/narulem-v24-final-2sXOMI/repo. Não é clone com histórico: 1.452 arquivos monitorados, 74.548.686 bytes, todos conferidos por tamanho e SHA-1 de blob; zero divergências. Cinco arquivos acima de1MB exigiram URLs de download retornadas pela Contents API, pois fetch_file Base64 devolveu conteúdo vazio. Nenhum URL temporário/token foi publicado. O ponteiro LFS do vídeo de referência foi preservado sem hidratação; o vídeo não foi necessário nem inspecionado nesta missão.
+
+Node24.22.1, npm11.19.1, Vitest4.1.11, TypeScript5.9.3, Vite7.3.6, Phaser3.90.0, Playwright1.63.0 e Chromium headless shell153.0.8010.12/revisão1243. npm ci usou o lock integral, com cache somente nesse diretório. O browser necessário veio do CDN oficial Playwright e ficou isolado. O servidor usou localhost/127.0.0.1 e banco :memory:, login efêmero Validation24; nenhum save real. Aviso npm de postinstall esbuild não autorizado não impediu os comandos verificados. Nenhuma instalação global ou alteração de credenciais.
+
+**Depois dos testes e antes das edições documentais, os 1.452 blobs originais foram recalculados: nenhuma alteração.** Somente dois novos arquivos de QA, logs/capturas próprios e os seis documentos da missão compõem esta entrega. Relógio, fixture histórica QA01, pacote/lock, gameplay, servidor, contratos, catálogos e assets originais preservados. Nenhum Dead Cells executado/analisado.
+
+### G2 — testes oficiais e matriz adicional
+
+|Comando executado no ambiente isolado|Resultado atual|
+|---|---|
+|npx --no-install vitest run tests/lab-clock.test.ts tests/lab-clock-jules-qa02.test.ts|**28/28 PASS**, exit0, inclui três regressões Sol|
+|npx --no-install vitest run tests/animation-validation24-final.test.ts|**33/33 PASS**, exit0|
+|npm run typecheck|PASS, exit0|
+|npm run build|PASS, exit0; typecheck + Vite + compilação servidor|
+|npm run lint|PASS global, exit0|
+
+Os dois arquivos oficiais e a matriz importaram o módulo de produção **client/src/game/lab-clock.ts** através da resolução TypeScript/Vitest normal. Não foi usado adaptador Node nem cópia JS do algoritmo. A [matriz adicional](../../tests/animation-validation24-final.test.ts) cobre18/24/30/60FPS, ambos os sentidos de step em todos os16frames, loop/one-shot, resume com delta0, pausa, speed0/0,5/1/2, fronteiras anteriores/exatas/posteriores, fim do ciclo, frame final vs término, entradas inválidas, imutabilidade, durações variáveis e250ms único vs15×16+10ms e partições irregulares.
+
+Oráculos literais independentes incluem18FPS/500ms→frame9;24FPS/250→6 e500→12;30FPS/100→3;60FPS/100→6 e250→15. Índices deste parágrafo começam em0. O caso histórico **step frame3/elapsed100, delta0 a30FPS agora permanece frame3**; o caso24FPS/500ms retorna12, não11. A tolerância limitada do patch não antecipou as fronteiras deliberadamente anteriores da matriz.
+
+**G2 PASS, +2 pontos (96→98).** Não é prova universal de todos os doubles; são os cenários oficiais e a matriz documentada. Logs: [oficiais](../../test-results/animation-validation24-final/vitest-official.log), [matriz](../../test-results/animation-validation24-final/vitest-matrix.log), [typecheck](../../test-results/animation-validation24-final/typecheck.log), [build](../../test-results/animation-validation24-final/build.log), [lint](../../test-results/animation-validation24-final/lint.log). Build avisa bundle acima de500kB; aviso não fatal, sem otimização fora de escopo. Build/lint finais executados novamente após adicionar a nova fixture de QA, para cobri-la; não houve correção de fonte.
+
+### G3 — execução integrada e pixels atuais
+
+A [fixture final](../../tests/animation-validation24-final-browser.ts) deriva da fixture QA01 existente, mantida intacta. Alterações apenas no teste: diretório novo de evidências, usuário efêmero, teste de velocidades também em attack1, coleta/classificação de console errors. **Execução real Vite/Phaser/servidor em memória/Playwright**, sem galeria substituta ou mocks do relógio. Comando: npx --no-install tsx tests/animation-validation24-final-browser.ts. **Exit0, status passed,108 comparações de quadro solicitado/atribuído, sete capturas novas.** Resultado registrado em2026-10-27T01:10:18.790Z, equivalente a26/10/2026 22:10:18 BRT.
+
+|Caso original|Quadros conferidos|Validação|
+|---|---:|---|
+|Beta idle|8|Solicitado/atribuído, frente/trás/restart/wrap; pausa e0,5/1/2×|
+|Beta attack1|8|Mesmos controles e velocidades; atlas normal/combate; autoria “Variável por fase”|
+|Foundation idle/walk/run|16+16+16|Frames, offset, controles; run a24FPS; pausa e velocidades|
+|Library ART_run_athletic_v4|16|Frames, loop, pausa, velocidades|
+|Library atlas agrupado walk|16|Offset startFrame e índice local|
+|Library ART_walk_start_v2|12|Clamp e término automático retendo último quadro, velocidades|
+|PLANNED idle_base|—|Sem sprite substituto; telemetria indisponível e transporte desabilitado|
+
+Export Foundation deliberadamente abortado: UI mostrou indisponibilidade; reload recuperou. **Zero pageerrors e zero consoleerrors inesperados. Três ERR_FAILED esperados** foram registrados durante esse teste negativo e permanecem no JSON, sem ocultação. Ao fechar o Lab, região/equipamento/x do jogador continuavam iguais, sem mutação da fixture do servidor. Browser/Vite/servidor encerrados pelo finally.
+
+As **sete imagens abaixo foram realmente abertas e inspecionadas nesta execução**. O ataque mostra corpo e espada; Foundation/run e Library mostram os personagens originais, com solicitados/atribuídos concordantes. One-shot captura12/12,600ms e botão Reproduzir; placeholder exibe PLANNED SEM EXPORT e não simula uma animação. Os controles e textos cabem em1440×900 e390×844 sem overflow horizontal; no mobile, o personagem é pequeno e o painel ocupa boa parte da tela — adequado à checagem funcional, limitado para julgamento estético fino.
+
+|Captura atual|Conteúdo observado|
+|---|---|
+|[Ataque desktop](../../test-results/animation-validation24-final/beta-attack-desktop.png)|attack1 em2/8 solicitado e atribuído; autoria variável por fase|
+|[Foundation desktop](../../test-results/animation-validation24-final/foundation-desktop.png)|run2/16,24FPS, comparação Beta|
+|[Library desktop](../../test-results/animation-validation24-final/library-desktop.png)|run_v4 1/16; comparação dos corpos|
+|[One-shot desktop](../../test-results/animation-validation24-final/one-shot-desktop.png)|walk_start_v2 terminou em12/12,600ms|
+|[Planned desktop](../../test-results/animation-validation24-final/planned-desktop.png)|Sem export/sprite; transporte inativo|
+|[Planned mobile](../../test-results/animation-validation24-final/planned-mobile.png)|Mesmo estado em390×844|
+|[Library mobile](../../test-results/animation-validation24-final/library-mobile.png)|run_v4, controles e telemetria legíveis; personagem pequeno|
+
+[Resultados detalhados e amostras de telemetria](../../test-results/animation-validation24-final/browser-results.json) · [log](../../test-results/animation-validation24-final/browser-run.log) · [ambiente, comandos e hashes SHA256/blob](../../test-results/animation-validation24-final/verification.json).
+
+**G3 PASS, +2 pontos (98→100).** O readback de108frames prova correspondência lógica no objeto Phaser; as sete capturas provam pixels amostrados atuais. Não é alegação de comparação pixel a pixel para108frames, aprovação da fluidez de todos os clips, teste em telefone físico, GPU/WebGL ou benchmark. Velocidades no browser comprovam seleção/progressão/pausa; proporções exatas de wall time não foram medidas. Delta0 foi provado no clock real pelo Vitest, sem injetar artificialmente delta0 no Phaser. Pausa no browser compara estabilidade dos índices, não diretamente elapsed; a matriz Vitest cobre o estado temporal. A barra do placeholder PLANNED aparece cheia mesmo com export indisponível: detalhe visual registrado, sem alterar a UI. A matriz variável não é exaustiva de todas as fronteiras possíveis. Essas distinções preservam a validade delimitada do gate. Uma revisão auxiliar somente de leitura conferiu testes, logs e sete capturas, sem repetir execução.
+
+### Decisão final e continuidade
+
+G1/G4/G5 mantêm as provas da entrega anterior, sem repetir os estudos. G2/G3 agora PASS; **40 +2×30 =100% operacional** da campanha. Todos os30critérios estão satisfeitos segundo sua régua e os limites condicionais dos relatórios. **Arte, poses, clearance, todos os clips e produção final não estão automaticamente aprovados.** Planos de polimento continuam propostas para tarefa posterior autorizada.
+
+Publicação exclusiva dos seis documentos previstos mais fontes QA/evidências originais. A task integral foi [arquivada](../../tasks/archive/2026-10-26-codex-animation-validation24-final-qa.md), lane Codex IDLE. Nenhuma alteração na lane Sol ou nos PRs6/7, nenhum agendamento, nenhuma missão seguinte. Cota monitorada de1% até76% na fase de preparação do fechamento, com margem preservada para commit e verificação. A confirmação de hashes/commit remoto e eventual limpeza do único workspace próprio serão registradas depois de efetivamente realizadas.
+

@@ -2,7 +2,7 @@
 
 Criado em 24/10/2026. Owner principal de pesquisa estática/referências visuais: Codex. Adoção de regras de jogo/servidor: Sol, por handoff posterior. Base: `main` até HashLink 18, commit `89cd46f1fb0f94e1c729b71a50aec9390631aad6`.
 
-**Estado final em26/10/2026:** Study23 com5/5 diagnósticos; Validation24 encerrada parcial3/5: G1/G4/G5PASS,G2FAIL/BLOCKER SOL,G3BLOCKED ambiente. **96% operacional,28/30 critérios; não100%.** [Relatório24](NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md). CodexIDLE. Arte não aprovada.
+**Estado final em26/10/2026:** Validation24 G2/G3 PASS após QA real; seis marcos5/5, **100% operacional,30/30 critérios**. [Relatório final](NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md#qa-final-g2-e-g3--26102026-brt). CodexIDLE; arte não aprovada.
 
 ## O que significa a barra de progresso
 
@@ -106,7 +106,11 @@ Os **40%** do chat anterior são uma **estimativa subjetiva do conhecimento úti
 |21|5|[Relatório21](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md)|70%, estático condicional|
 |22|5|[Relatório22](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md)|80%, estático condicional|
 |23|5|[Complemento visual e diagnóstico](NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md#complemento-visual--26102026)|90%, diagnóstico concluído; arte não aprovada|
-|24|3|[Relatório parcial anterior](NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md) · [QA final ACTIVE](../../tasks/CODEX_CURRENT_TASK.md)|96% comprovados; G2/G3 em revalidação, meta condicional 100%|
+|24|5|[QA final:28+33 Vitest,108frames,7capturas](NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md#qa-final-g2-e-g3--26102026-brt)|100% operacional; G2/G3 PASS, demais gates preservados|
+
+**Placar vigente:100% operacional =40+2×30.** G2 PASS:28 testes oficiais +33 matriz com relógio real; G3 PASS:Lab Vite/Phaser/Playwright,108 quadros e sete capturas atuais. Sem aprovação estética ou mudança de gameplay. [Task arquivada](../../tasks/archive/2026-10-26-codex-animation-validation24-final-qa.md); CodexIDLE.
+
+### Histórico de ativação e bloqueios — superado pelo QA final acima
 
 **Retomada autorizada em 26/10/2026 (BRT):** Codex vai executar QA final exclusivamente para **Validation24-G2** (suíte oficial após patch Sol) e **G3** (Animation Lab real em workspace íntegro, seguro e isolado). [Task ativa](../../tasks/CODEX_CURRENT_TASK.md). **Nenhum novo gate PASS nesta ativação**; 96% continua o placar. 98% requer um dos dois PASS, e 100% exige ambos. Checkout local antigo protegido, não restaurar destrutivamente, não simular browser com screenshot histórico. Sem aprovação estética.
 

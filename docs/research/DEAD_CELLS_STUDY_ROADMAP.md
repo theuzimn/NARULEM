@@ -1,5 +1,11 @@
 # Dead Cells — continuação de pesquisa aplicada ao NARULEM
 
+## Encerramento vigente da campanha — 26/10/2026 BRT
+
+**100% operacional,30/30 critérios; Animation Validation24 5/5.** G2 PASS com28 testes oficiais Vitest e33 matriz; G3 PASS com Lab Vite/Phaser/Playwright real,108 frames e7capturas atuais. Typecheck/build/lint PASS. [Relatório final e limites](NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md#qa-final-g2-e-g3--26102026-brt) · [Placar](ANIMATION_RESEARCH_40_TO_100_PLAN.md) · [QA arquivada](../../tasks/archive/2026-10-26-codex-animation-validation24-final-qa.md).
+
+Codex IDLE. Nenhuma pesquisa adicional de Dead Cells, mudança de gameplay/assets/contratos ou aprovação estética. O checkout antigo incompleto foi preservado; uma exportação integral isolada e autenticada permitiu testes reais. 100% fecha a régua da campanha, não comprova toda a arte ou toda a engine. Registros abaixo permanecem como histórico de cada missão; não autorizam continuação automática.
+
 **Atualizado em26/10/2026 após entrega parcial Animation Study23. Plano e índice de resultados, NÃO evidência adicional nem autorização de execução automática.**
 
 Objetivo do usuário: estudar os sistemas de Dead Cells com profundidade suficiente para entender **por que seu movimento, animações, ataques e apresentação funcionam bem**, e aplicar **princípios originais** para evoluir NARULEM. A ambição é ampla, mas pesquisa integral de todo o executável não é uma pré-condição para avançar no jogo.

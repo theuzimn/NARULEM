@@ -1,0 +1,191 @@
+{
+  "dateUtc": "2026-10-27T01:16:59.344Z",
+  "dateBrt": "2026-10-26",
+  "sourceCommit": "0b18c04b3866878ec76b4322932e1795d23ae9a5",
+  "sourceTree": "6903970677634f8ebb50a3e99d8576ad2f752061",
+  "acquisition": "One complete authenticated GitHub Git-tree export; not a Git clone/history. All tracked blobs verified by size and Git SHA-1.",
+  "trackedFiles": 1452,
+  "trackedBytes": 74548686,
+  "originalTrackedFilesModifiedAfterTests": [],
+  "lfs": "Video motion reference pointer preserved, not hydrated; not needed or used by Lab.",
+  "originalIncompleteDirectory": "C:/Users/mathe/Documents/ChatGPT/Narulem",
+  "originalDirectoryUntouched": true,
+  "isolatedDirectory": "C:\\Users\\mathe\\AppData\\Local\\Temp\\narulem-v24-final-2sXOMI",
+  "versions": {
+    "node": "24.22.1",
+    "npm": "11.19.1",
+    "vitest": "4.1.11",
+    "vite": "7.3.6",
+    "phaser": "3.90.0",
+    "playwright": "1.63.0",
+    "typescript": "5.9.3",
+    "chromium": "153.0.8010.12 headless shell revision 1243"
+  },
+  "tests": [
+    {
+      "command": "npx --no-install vitest run tests/lab-clock.test.ts tests/lab-clock-jules-qa02.test.ts",
+      "passed": 28,
+      "exitCode": 0
+    },
+    {
+      "command": "npx --no-install vitest run tests/animation-validation24-final.test.ts",
+      "passed": 33,
+      "exitCode": 0
+    },
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run lint",
+      "exitCode": 0
+    },
+    {
+      "command": "npx --no-install tsx tests/animation-validation24-final-browser.ts",
+      "exitCode": 0,
+      "framesCompared": 108,
+      "captures": 7
+    }
+  ],
+  "browser": {
+    "serverDatabase": ":memory:",
+    "renderer": "Canvas software; Chromium headless",
+    "desktop": [
+      1440,
+      900
+    ],
+    "mobileEmulation": [
+      390,
+      844
+    ],
+    "pageErrors": 0,
+    "unexpectedConsoleErrors": 0,
+    "expectedNetworkErrors": 3,
+    "expectedNetworkErrorReason": "Deliberately aborted Foundation manifest request during unavailable-export/reload test."
+  },
+  "visualInspection": "All seven actual screenshots opened and inspected by Codex; not aesthetic approval.",
+  "limits": [
+    "No physical phone, WebGL/GPU validation, or general performance benchmark.",
+    "Browser speed checks prove selection/progression/pause, not precise wall-clock ratios.",
+    "Exact delta0 checked in production clock module via Vitest, not injected into Phaser.",
+    "Assigned/requested frame comparisons and seven sampled pixel captures are distinct evidence.",
+    "Only selected original clips; not all catalog entries or all artwork."
+  ],
+  "score": {
+    "before": 96,
+    "after": 100,
+    "passedGates": 30,
+    "totalGates": 30,
+    "G2": "PASS",
+    "G3": "PASS",
+    "meaning": "Operational campaign gates; not finished art or aesthetic approval."
+  },
+  "evidence": [
+    {
+      "path": "test-results/animation-validation24-final/beta-attack-desktop.png",
+      "bytes": 160608,
+      "sha256": "80a78aac94a54f015a11584c679b8321450f0c0541ec4ef7768b95a1552366b2",
+      "gitBlobSha1": "4e8b7791a710ea9e65ca42b7b6a1c1e3f07a6ede"
+    },
+    {
+      "path": "test-results/animation-validation24-final/browser-results.json",
+      "bytes": 5108,
+      "sha256": "df2b4702aed5591fd55412fdf8a8b683937661c988d6d19e63c3bcda026ad55a",
+      "gitBlobSha1": "f7dc82aefc4e503bf62601e9a4cebe5f3deac49c"
+    },
+    {
+      "path": "test-results/animation-validation24-final/browser-run.log",
+      "bytes": 2363,
+      "sha256": "89765d13e68f8edf791661b4208faddc94a17df842fd2d064c5064eb713d5ca3",
+      "gitBlobSha1": "0acf8540d94ea3d08d68aef5ab2f548fb99c835f"
+    },
+    {
+      "path": "test-results/animation-validation24-final/build.log",
+      "bytes": 872,
+      "sha256": "505dbdb6484139ff46ac500354e136af17b3d18e5c3a0670f4bc9b423ffb939c",
+      "gitBlobSha1": "a515e4e23b329d62408e405d7eef6957b441d143"
+    },
+    {
+      "path": "test-results/animation-validation24-final/final-checks.json",
+      "bytes": 34,
+      "sha256": "67e2b9fe48ba5b2c877382a8e9331ce6815fcd51f5930e56d8ed1809ec13fd81",
+      "gitBlobSha1": "6619ffbada3aac048a6cde1ce454251911bf6903"
+    },
+    {
+      "path": "test-results/animation-validation24-final/foundation-desktop.png",
+      "bytes": 164936,
+      "sha256": "6ef2e4be86f4ce18659094dc5930a8a2b664e31347ba0bad16aef6aa6fbaa1b8",
+      "gitBlobSha1": "fc99a963fd4552beaad77fa0d5a57dd7811a85c3"
+    },
+    {
+      "path": "test-results/animation-validation24-final/library-desktop.png",
+      "bytes": 157907,
+      "sha256": "9e042541159967207e57e2132fc1d5cad5bd48293b1d023abc579cecdfeab266",
+      "gitBlobSha1": "67dc608f114a13b9931e4bdda32ba03ae3f7e97a"
+    },
+    {
+      "path": "test-results/animation-validation24-final/library-mobile.png",
+      "bytes": 68273,
+      "sha256": "736710024024c0febd8da918791d8ce3c6c9a5e8d5a7f5c9cc2639da5565f605",
+      "gitBlobSha1": "6b7dda04b77d7b6b515d0bae7cbf2938e4b73048"
+    },
+    {
+      "path": "test-results/animation-validation24-final/lint.log",
+      "bytes": 55,
+      "sha256": "2579fbf77e5f218c56e4a5213c6bc1b25c77a5c1963c66dffc4b0a7009d74fb7",
+      "gitBlobSha1": "f86807a1b53e22679e2c5aa8b09cfcbab7a55eed"
+    },
+    {
+      "path": "test-results/animation-validation24-final/one-shot-desktop.png",
+      "bytes": 157454,
+      "sha256": "c7c68bc41085695aa8722013b9b03514d06e35fa31bbc88bcbc9eac5390fbf2f",
+      "gitBlobSha1": "7fda13686d97eecc5cc57ebe0f0ad4403b82613f"
+    },
+    {
+      "path": "test-results/animation-validation24-final/planned-desktop.png",
+      "bytes": 151243,
+      "sha256": "7cfa53e369a405482f9e655684eb0851dcccf28a9e0ec23d6cf94cc5e7f8a420",
+      "gitBlobSha1": "c1eb09735ab9a7bd4142bf3c0ec9df45eae93f79"
+    },
+    {
+      "path": "test-results/animation-validation24-final/planned-mobile.png",
+      "bytes": 77496,
+      "sha256": "b4d5e0532cbfe439e483f9f0e7417f8fea095eff0f95cfe25e58817b917be343",
+      "gitBlobSha1": "412974a23f88d9f31e90a49ade502a8fbf6403ca"
+    },
+    {
+      "path": "test-results/animation-validation24-final/typecheck.log",
+      "bytes": 47,
+      "sha256": "723b1fa478da5910e86f10ba19a4fc9c900b10d7118072a4839d081f3e987e57",
+      "gitBlobSha1": "217e980554ead1c30edfdf1c3badc9e15a754858"
+    },
+    {
+      "path": "test-results/animation-validation24-final/vitest-matrix.log",
+      "bytes": 257,
+      "sha256": "f4194e295023ab79fa08777184a43b49dd267fdc813ca96d0b67c17f11d115b9",
+      "gitBlobSha1": "6389f30816de2424234c562f9b09257235f8a0a3"
+    },
+    {
+      "path": "test-results/animation-validation24-final/vitest-official.log",
+      "bytes": 258,
+      "sha256": "fb7427ca9527aae9ad7b898faab5c29913cc04d7169d2ac7aea792ab8b669705",
+      "gitBlobSha1": "0229e8dfafb788935c472dbad0214b46f92d6c98"
+    },
+    {
+      "path": "tests/animation-validation24-final.test.ts",
+      "bytes": 4856,
+      "sha256": "0b132279c05ca3d57b1a54ba88964fff42f9a5025b54e336b1a604ea6af5cd90",
+      "gitBlobSha1": "85fc3a883c2f5e1c8ce77619eeb2fe0faf786bb1"
+    },
+    {
+      "path": "tests/animation-validation24-final-browser.ts",
+      "bytes": 12975,
+      "sha256": "720a682667149a8c7cb16608550f54da09e6354912f7aa8c80b6133ef11618ca",
+      "gitBlobSha1": "ebb1b1939911a75d72b7471cdeb9162ff891bf34"
+    }
+  ]
+}

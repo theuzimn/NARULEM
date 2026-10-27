@@ -1,5 +1,15 @@
 # Estado Atual do Narulem
 
+## Animation Validation24 — QA final concluída (26/10/2026 BRT)
+
+**100% operacional,30/30 gates. Codex IDLE. G2 e G3 PASS.** [Relatório e limites](research/NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md#qa-final-g2-e-g3--26102026-brt) · [Placar](research/ANIMATION_RESEARCH_40_TO_100_PLAN.md) · [Arquivo da missão](../tasks/archive/2026-10-26-codex-animation-validation24-final-qa.md).
+
+Patch Sol validado no módulo real:28 testes Vitest oficiais +33 da matriz, incluindo18/24/30/60FPS,step→resume/delta0,fronteiras,pausa,loop/one-shot e velocidades. Typecheck,build e lint passaram. Lab Vite/Phaser/Playwright real:108 quadros solicitado/atribuído,locomoção e ataque,0,5/1/2×,controles,7capturas atuais desktop/mobile; sem pageerrors/consoleerrors inesperados. Três erros de rede deliberados no teste de export ausente estão registrados.
+
+Única exportação integral isolada autenticada da main0b18c04:1.452blobs/74.548.686bytes verificados; nenhum original modificado após os testes. Não é recuperação do checkout antigo nem clone do histórico. C:/Users/mathe/Documents/ChatGPT/Narulem e temporários protegidos intactos. Servidor em memória; fontes QA e evidências publicadas, nenhum gameplay/asset/contrato/clock alterado. 100% mede gates da campanha, não arte final ou aprovação estética; Canvas/software e mobile emulado. Lane Sol e PR6/7 preservados; sem automações ou missão seguinte.
+
+## Histórico anterior — não representa o estado vigente
+
 ## Animation Validation24 — QA final autorizada ao Codex (26/10/2026)
 
 **TASK CODEx ACTIVE, execução ainda não iniciada apenas pela edição do GitHub.** [Missão específica G2/G3](../tasks/CODEX_CURRENT_TASK.md) · [Placar](research/ANIMATION_RESEARCH_40_TO_100_PLAN.md) · [Relatório histórico de bloqueios](research/NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md). Após [patch Sol](ANIMATION_LAB_CLOCK_BOUNDARY_FIX_2026_10_26.md), o usuário autorizou Codex a revalidar **G2** com Vitest oficial/near-boundary e **G3** com o Animation Lab Vite/Phaser em navegador real num workspace seguro. Checkout incompleto antigo protegido, sem limpeza/restauração destrutiva. A execução atual de Vitest, build e Lab **ainda não foi comprovada**; não reciclar screenshots históricos como QA atual. Placar **96% operacional (28/30)** até testes verificados, sem aprovação estética nem mudança de contratos/combate.

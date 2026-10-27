@@ -1,5 +1,13 @@
 # Estado Atual do Narulem
 
+## Sol — patch do relógio local Animation Lab (26/10/2026)
+
+**CORREÇÃO IMPLEMENTADA NA MAIN; validação formal ainda pendente.** [Relatório técnico do Sol](ANIMATION_LAB_CLOCK_BOUNDARY_FIX_2026_10_26.md) · [Função corrigida](../client/src/game/lab-clock.ts) · [Regressões versionadas](../tests/lab-clock.test.ts).
+
+Corrigido o caso `step frame3/elapsed100` a 30FPS que retornava frame2 ao retomar com delta0. `labFrameAt` agora usa fronteiras cumulativas na mesma ordem do step e tolerância limitada a arredondamento. Adicionados três testes ao arquivo Vitest para 18/24/30/60FPS, step→resume, near-boundary e24FPS/500ms. Módulo isolado espelhando as três funções foi testado em Node22.16.0:10/10 grupos PASS, sem alegar execução do código remoto no Vitest ou Phaser. Não houve mudança no servidor/combate/assets, nem aprovação visual.
+
+**O placar fica em 96% (28/30)** porque Validation24-G2 ainda exige execução da suíte oficial e aceite do bugfix, e G3 requer Lab integrado em browser após recuperar checkout/dependências. Não pontuar antecipadamente. [Relatório anterior Validation24 com a falha histórica](research/NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md). Codex não executado por esta publicação.
+
 ## Animation Validation24 — encerramento parcial (26/10/2026)
 
 **96% operacional; 28/30 gates. Codex IDLE.** Study23 concluída como diagnóstico e verificada no commit `ea48dfa`; Validation24 iniciada depois, em `2b130c2`. G1/G4/G5 da24: PASS. G2: FAIL / BLOCKER SOL. G3: BLOCKED por ambiente. [Relatório, reproduções, fontes e limites](research/NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md) · [Arquivo](../tasks/archive/2026-10-26-codex-animation-validation24.md).

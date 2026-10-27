@@ -106,7 +106,9 @@ Os **40%** do chat anterior são uma **estimativa subjetiva do conhecimento úti
 |21|5|[Relatório21](DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md)|70%, estático condicional|
 |22|5|[Relatório22](DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md)|80%, estático condicional|
 |23|5|[Complemento visual e diagnóstico](NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md#complemento-visual--26102026)|90%, diagnóstico concluído; arte não aprovada|
-|24|3|[Relatório final, testes e bloqueios](NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md)|96%; parcial encerrada, CodexIDLE|
+|24|3|[Relatório parcial anterior](NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md) · [QA final ACTIVE](../../tasks/CODEX_CURRENT_TASK.md)|96% comprovados; G2/G3 em revalidação, meta condicional 100%|
+
+**Retomada autorizada em 26/10/2026 (BRT):** Codex vai executar QA final exclusivamente para **Validation24-G2** (suíte oficial após patch Sol) e **G3** (Animation Lab real em workspace íntegro, seguro e isolado). [Task ativa](../../tasks/CODEX_CURRENT_TASK.md). **Nenhum novo gate PASS nesta ativação**; 96% continua o placar. 98% requer um dos dois PASS, e 100% exige ambos. Checkout local antigo protegido, não restaurar destrutivamente, não simular browser com screenshot histórico. Sem aprovação estética.
 
 **Placar:96% operacional =40 +2×28 gates.** Não é qualidade de arte nem cobertura do jogo. Study23 G1–G5 PASS como diagnósticos,90%; Validation24 G1/G4/G5 PASS,+6.
 

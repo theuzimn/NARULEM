@@ -1,18 +1,22 @@
-# Sol Current Task — ACTIVE: Animation Lab clock boundary correction
+# Sol Current Task
 
-**Status:** ACTIVE — Sol, 26/10/2026 (BRT).
-**Owner:** GPT-6 Sol / lógica, função pura e regressão.
-**Motivo:** solicitação de verificar se a correção prometida foi implementada; realizar a correção agora.
+**Status:** IDLE.
+**Owner:** GPT-6 SOL — lógica, arquitetura, contratos e testes lógicos.
+**Encerramento:** 26/10/2026, BRT.
 
-## Escopo
+## Última entrega
 
-Corrigir exclusivamente a fronteira de representação numérica no relógio local de apresentação do Animation Lab, `client/src/game/lab-clock.ts`; acrescentar testes de regressão em `tests/lab-clock.test.ts`. Não tocar gameplay, multiplayer, servidor, lógica de combate, `shared/`, assets nem lane Codex.
+**Animation Lab — correção numérica da fronteira de quadros na função pura** em `client/src/game/lab-clock.ts`, com regressões em `tests/lab-clock.test.ts`. Os commits de código e testes foram publicados na main.
 
-**Bug documentado:** [Validation24](../docs/research/NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md#blocker-sol--validation24-clock-boundary) — `stepLabClock` em 30fps seleciona frame3/elapsed100; `advanceLabClock` com delta0 o classifica como frame2. A função `labFrameAt` subtrai durações, o step soma, e os resultados divergem por arredondamento; casos de24fps também podem cair um frame antes de fronteiras internas.
+- [Relatório de mudança, teste isolado e limites](../docs/ANIMATION_LAB_CLOCK_BOUNDARY_FIX_2026_10_26.md).
+- [Tarefa arquivada](archive/2026-10-26-sol-animation-lab-clock-boundary.md).
+- [Bug histórico da Validation24](../docs/research/NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md#blocker-sol--validation24-clock-boundary).
+- [Placar](../docs/research/ANIMATION_RESEARCH_40_TO_100_PLAN.md).
 
-## Regras de aceitação
+**Cobertura realizada:** 10 grupos de testes em Node22.16.0 sobre uma reprodução isolada da função pura, todos PASS; 166 verificações auxiliares de fronteira PASS. **Vitest oficial, typecheck, build, lint e integração Phaser não executados aqui.** Não declarar Validation24-G2 PASS apenas pelo patch; Validation24-G3 continua sem Lab integrado validado. **Placar permanece96% operacional (28/30 gates).**
 
-- Unificar método de fronteira cumulativa, com tolerância limitada a erros insignificantes de floating point, não alterar elapsed real e preservar near-boundary legítimo.
-- Provar regressão step→resume delta0 em18/24/30/60fps, incluindo frames finais de one-shots; verificar fronteiras exatas e valores abaixo delas; preservar long-delta, loop e pausa.
-- Verificar ferramentas disponíveis; se sem checkout e Vitest, não alegar que rodou suíte oficial. Publicar evidências de testes isolados de código equivalente e exigir Vitest/QA do laboratório no ambiente íntegro.
-- Registrar commit/hash, atualizar estado e devolver esta lane IDLE. Deixar Validation24 G2 ainda pendente de validação oficial e G3 bloqueado até lab/browser real, sem elevar placar automaticamente.
+Nenhuma alteração em gameplay, servidor, multiplayer, assets, `shared/`, lógica de combate, contratos, outra lane, PRs ou saves. A lane Codex estava IDLE e não foi ativada. Não aprovar assets/animations.
+
+## Parada
+
+**Não há tarefa Sol em execução.** Aguardar autorização explícita para próxima implementação ou validação final do Animation Lab, preservando a divisão Sol/Codex. Não criar automações ou iniciar outra pesquisa.

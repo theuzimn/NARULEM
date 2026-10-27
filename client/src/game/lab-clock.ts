@@ -19,10 +19,18 @@ function validatedTimeline(durations:readonly number[]):number {
 /** Locate the frame containing elapsed time. A finished one-shot holds its last frame. */
 export function labFrameAt(elapsed:number,durations:readonly number[]):number {
   validatedTimeline(durations);
-  let remaining=Math.max(0,elapsed);
+  const time=Math.max(0,elapsed);
+  let boundary=0;
   for(let index=0;index<durations.length-1;index++){
-    if(remaining<durations[index])return index;
-    remaining-=durations[index];
+    boundary+=durations[index];
+    // Manual stepping places elapsed at this cumulative boundary. Repeatedly
+    // subtracting fractional frame lengths can otherwise classify the same
+    // instant into the preceding frame (e.g. frame 3 at 30 FPS / 100 ms).
+    // Absorb only representational roundoff, never a visible near-boundary gap.
+    const roundoff=16*Number.EPSILON*Math.max(1,Math.abs(time),Math.abs(boundary));
+    const durationLimit=Math.min(durations[index],durations[index+1])*1e-6;
+    const tolerance=Math.min(roundoff,durationLimit);
+    if(time<boundary-tolerance)return index;
   }
   return durations.length-1;
 }

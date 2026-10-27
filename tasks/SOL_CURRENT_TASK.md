@@ -1,37 +1,18 @@
-# Sol Current Task
+# Sol Current Task — ACTIVE: Animation Lab clock boundary correction
 
-Status: **IDLE**
-Owner: **GPT-5.6 SOL**
-Lane: **PROGRAMMING / LOGIC / ARCHITECTURE / CONTRACTS**
+**Status:** ACTIVE — Sol, 26/10/2026 (BRT).
+**Owner:** GPT-6 Sol / lógica, função pura e regressão.
+**Motivo:** solicitação de verificar se a correção prometida foi implementada; realizar a correção agora.
 
-## Purpose
+## Escopo
 
-Este arquivo representa exclusivamente a tarefa ativa do GPT-5.6 Sol no Narulem.
+Corrigir exclusivamente a fronteira de representação numérica no relógio local de apresentação do Animation Lab, `client/src/game/lab-clock.ts`; acrescentar testes de regressão em `tests/lab-clock.test.ts`. Não tocar gameplay, multiplayer, servidor, lógica de combate, `shared/`, assets nem lane Codex.
 
-O Sol é responsável principalmente por:
+**Bug documentado:** [Validation24](../docs/research/NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md#blocker-sol--validation24-clock-boundary) — `stepLabClock` em 30fps seleciona frame3/elapsed100; `advanceLabClock` com delta0 o classifica como frame2. A função `labFrameAt` subtrai durações, o step soma, e os resultados divergem por arredondamento; casos de24fps também podem cair um frame antes de fronteiras internas.
 
-- arquitetura;
-- lógica de gameplay;
-- servidor;
-- multiplayer/autoridade;
-- persistência/save;
-- inventário e regras de item;
-- combate, dano, stamina, cooldowns, frame data e cancel windows;
-- física e state machines;
-- IA de inimigos e bosses;
-- quests e progressão;
-- dados, schemas, IDs, eventos e contratos;
-- testes lógicos e regressão estrutural.
+## Regras de aceitação
 
-## Current task
-
-Nenhuma tarefa de programação ativa neste momento.
-
-**Última entrega (19/10/2026):** relógio de prévia original do Animation Lab, integração em WorldScene, testes adicionados (não executados neste chat) e contrato opcional de telemetria. [Arquivada](archive/2026-10-19-sol-animation-lab-clock.md); [plano de QA/handoff](../docs/ANIMATION_LAB_TIMING_2026_10_19.md). Sol permanece IDLE durante a integração visual do Codex. Se QA indicar erro na lógica, registrar BLOCKER e devolver à lane Sol.
-
-A próxima tarefa deve ser escrita aqui pelo Sol quando o usuário solicitar uma implementação lógica.
-
-## Rule
-
-O Codex NÃO deve executar este arquivo como missão visual.
-Ele pode consultá-lo somente quando precisar entender quais contratos já foram criados pelo Sol.
+- Unificar método de fronteira cumulativa, com tolerância limitada a erros insignificantes de floating point, não alterar elapsed real e preservar near-boundary legítimo.
+- Provar regressão step→resume delta0 em18/24/30/60fps, incluindo frames finais de one-shots; verificar fronteiras exatas e valores abaixo delas; preservar long-delta, loop e pausa.
+- Verificar ferramentas disponíveis; se sem checkout e Vitest, não alegar que rodou suíte oficial. Publicar evidências de testes isolados de código equivalente e exigir Vitest/QA do laboratório no ambiente íntegro.
+- Registrar commit/hash, atualizar estado e devolver esta lane IDLE. Deixar Validation24 G2 ainda pendente de validação oficial e G3 bloqueado até lab/browser real, sem elevar placar automaticamente.

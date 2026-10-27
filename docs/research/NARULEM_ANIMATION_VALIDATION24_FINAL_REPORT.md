@@ -367,3 +367,10 @@ G1/G4/G5 mantêm as provas da entrega anterior, sem repetir os estudos. G2/G3 ag
 
 Publicação exclusiva dos seis documentos previstos mais fontes QA/evidências originais. A task integral foi [arquivada](../../tasks/archive/2026-10-26-codex-animation-validation24-final-qa.md), lane Codex IDLE. Nenhuma alteração na lane Sol ou nos PRs6/7, nenhum agendamento, nenhuma missão seguinte. Cota monitorada de1% até76% na fase de preparação do fechamento, com margem preservada para commit e verificação. A confirmação de hashes/commit remoto e eventual limpeza do único workspace próprio serão registradas depois de efetivamente realizadas.
 
+
+
+### Confirmação remota e limpeza — QA final
+
+Entrega [7d70abc904a52c3703814011d26ac33bed2ca04a](https://github.com/theuzimn/NARULEM/commit/7d70abc904a52c3703814011d26ac33bed2ca04a) confirmada na main. Os24arquivos foram relidos:17textos coincidiram integralmente,7PNGs coincidiram após remover somente quebras de linha do transporte Base64; os24SHAs de blob também coincidiram com a árvore remota. O diff contém exclusivamente os seis documentos, dois novos testes e16artefatos de QA, sem mudanças de produção.
+
+Browser/Vite/servidor encerrados; nenhuma instância node/Chromium com caminho do workspace encontrada na checagem posterior. A tentativa de remover exclusivamente C:/Users/mathe/AppData/Local/Temp/narulem-v24-final-2sXOMI foi rejeitada pela revisão automática: **CreateProcess Rejected — blocked by policy**. O comando Remove-Item -LiteralPath ... -Recurse -Force não foi executado. **Pasta temporária preservada, limpeza pendente; nenhuma tentativa por outro mecanismo.** Contém exportação, dependências, cache e browser isolados; evidências úteis já estão verificadas no GitHub. Checkout antigo e temporários protegidos não foram removidos. Última leitura de cota na publicação:94% da janela,45% semanal; encerramento com reserva, sem iniciar novas tarefas. CodexIDLE,100% operacional e sem aprovação estética.

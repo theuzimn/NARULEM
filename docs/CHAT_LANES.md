@@ -1,105 +1,19 @@
-# CHAT_LANES.md — Separação oficial dos chats/agentes
+# CHAT_LANES — divisão vigente em 03/12/2026
 
-Atualizado em 2026-10-12.
+Decisão explícita do usuário nesta transferência. Substitui D-003/D-006/D-012 na parte de ownership; autoria e entregas históricas do Sol/Codex permanecem intactas.
 
-O Narulem trabalha com duas lanes principais, cada uma com responsabilidade própria.
+| Owner | Responsabilidade | Tarefa |
+|---|---|---|
+| Claude Code | Direção artística, identidade, pixel art, sprites, animações de personagens/inimigos/bosses/armas, cenários, UI/HUD, VFX, luz, câmera, polimento, Blender e ferramentas artísticas/Animation Lab | [CLAUDE_CURRENT_TASK](../tasks/CLAUDE_CURRENT_TASK.md) |
+| Codex | Arquitetura, gameplay/combate lógico, servidor/multiplayer, persistência, IA, economia/progressão, otimização, segurança, testes e integração técnica | [CODEX_CURRENT_TASK](../tasks/CODEX_CURRENT_TASK.md) |
+| Sol/Jules | Autoria e QA históricos preservados; sem nova missão automática | task files históricos |
 
-## Lane 1 — GPT-5.6 Sol / Programação
+## Fronteiras
 
-Task file: `tasks/SOL_CURRENT_TASK.md`
+A animação não decide dano/stamina/cancelamento. Claude registra BLOCKER para necessidade nova de contrato; Codex não refaz visual em paralelo. Animation Lab, WorldScene, loaders, câmera com coordenadas e schemas podem ser arquivos mistos: combinar owner único por caminho, escopo e base antes de alterar.
 
-Responsável por:
+Coordenação: [Brain Link](BRAIN_LINK_NARULEM.md), [concorrência](CONCURRENCY_AND_SYNC.md). Memória visual: [master](../NARULEM_VISUAL_MASTER_HANDOFF.md). O handoff não autoriza novo estudo, merge de PR6/7 ou integração do herói.
 
-- arquitetura;
-- código de gameplay;
-- servidor;
-- multiplayer;
-- autoridade;
-- persistência/save;
-- inventário/regras;
-- combate lógico;
-- física;
-- IA;
-- quests/progressão;
-- schemas/dados;
-- eventos/contratos;
-- testes lógicos.
+## Estado na transferência
 
-O Sol pode alterar código de cliente quando isso fizer parte da lógica/core e não da apresentação visual.
-
-## Lane 2 — Codex / Visual e integração
-
-Task file: `tasks/CODEX_CURRENT_TASK.md`
-
-Responsável por:
-
-- sprites/arte integrada;
-- personagem;
-- armas visuais;
-- animações;
-- VFX;
-- iluminação;
-- ambiente;
-- mapas/tiles/decoração;
-- menus;
-- HUD/UI/UX;
-- responsividade visual;
-- assets;
-- inspeção visual/capturas.
-
-Codex não deve mudar regras de gameplay para resolver problema visual.
-
-## Por que separar
-
-Os chats não compartilham memória implícita. A separação evita:
-
-- duplicar trabalho;
-- o Codex refazer lógica do Sol;
-- o Sol sobrescrever integração visual ativa;
-- ambos alterarem o mesmo arquivo ao mesmo tempo;
-- gastar créditos com investigação desnecessária;
-- depender do histórico de uma conversa.
-
-## Regra de handoff Sol -> Codex
-
-Quando o Sol concluir uma parte lógica que necessita apresentação:
-
-1. registra contratos/eventos/IDs;
-2. atualiza o estado necessário;
-3. escreve a microtarefa em `tasks/CODEX_CURRENT_TASK.md`;
-4. informa exatamente o que o Codex pode tocar;
-5. informa o que é proibido alterar;
-6. inclui critérios de aceitação e condição de parada.
-
-O usuário não precisa reconstruir manualmente o contexto no prompt.
-
-## Regra de blocker Codex -> Sol
-
-Se Codex precisar de:
-
-- novo evento;
-- novo campo;
-- novo estado lógico;
-- mudança de contrato;
-- alteração no servidor;
-
-Codex deve parar na fronteira e registrar:
-
-`BLOCKER: <necessidade exata>`
-
-O Sol resolve e libera a continuação.
-
-## Regra para novos chats
-
-Um novo chat deve consultar o GitHub. Não assumir que sabe o que outro chat fez.
-
-Leitura mínima:
-
-1. `AGENTS.md`;
-2. `docs/AI_CONTEXT.md`;
-3. `docs/PROJECT_STATE.md`;
-4. sua task lane.
-
-## Codex econômico
-
-A lane visual trabalha em single-agent por padrão e recebe tarefas pequenas. Não fazer varredura total do repo, arquitetura paralela, alternativas múltiplas ou testes globais quando a mudança é local.
+Codex encerra esta missão documental em IDLE. Claude já comunicou Blockout03 v14 candidato local em revisão estética; o pedido de leitura integral do master não substitui essa missão nem aprova o corpo. Recebimento/entendimento do master precisam de resposta própria no Brain Link.

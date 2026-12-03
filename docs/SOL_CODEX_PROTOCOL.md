@@ -1,3 +1,9 @@
+# Protocolo histórico Sol ↔ Codex — SUBSTITUÍDO
+
+Desde 03/12/2026, D-018 e [BRAIN_LINK_NARULEM.md](BRAIN_LINK_NARULEM.md) definem Claude/visual e Codex/engenharia. O texto abaixo é preservado como registro histórico; não ativa lanes nem transfere ownership atual.
+
+---
+
 # Protocolo GPT-5.6 Sol ↔ Codex
 
 ## Objetivo

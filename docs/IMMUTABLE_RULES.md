@@ -25,12 +25,13 @@ Estas regras não devem ser alteradas por um agente de forma implícita. Mudanç
 - Nunca afirmar que algo foi testado/inspecionado se não foi.
 - Diferenciar confirmado de planejado.
 
-## Divisão Sol ↔ Codex
+## Divisão Claude ↔ Codex — decisão explícita do usuário, 03/12/2026
 
-- Sol é dono de lógica, arquitetura, sistemas e contratos.
-- Codex é usado cirurgicamente para integração visual/interativa e iteração que depende de ver o jogo rodando.
-- Codex não reimplementa lógica resolvida pelo Sol.
-- Quando uma tarefa visual precisar de novo contrato, registrar `BLOCKER` em vez de mexer silenciosamente no core.
+- Claude Code é dono da direção/produção artística e visual e das ferramentas artísticas.
+- Codex é dono da programação/engenharia, contratos, testes e integração técnica.
+- Preservar o código/contratos produzidos historicamente pelo Sol; mudança de owner não exige refazê-los.
+- Necessidade visual de novo contrato vira BLOCKER para Codex; alterações em arquivos mistos são coordenadas, um escritor por vez.
+- Aprovação estética continua com o usuário. Ver D-018 e BRAIN_LINK_NARULEM.
 
 ## Uso do Codex
 

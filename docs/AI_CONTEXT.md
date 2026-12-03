@@ -1,5 +1,7 @@
 # AI_CONTEXT.md — Cérebro Canônico do NARULEM
 
+> **Atualização vigente, 03/12/2026:** Claude Code assume direção artística/visual; Codex assume engenharia e integração técnica. Ver D-018, CHAT_LANES e BRAIN_LINK_NARULEM. O [master visual](../NARULEM_VISUAL_MASTER_HANDOFF.md) consolida decisões, evidências e lacunas. Referências antigas a “Codex visual” e “Sol programação” são autoria/fluxo históricos, não ownership atual. Validation24 terminou com 100% operacional; isso não aprova a arte. Blockout03 v14 é candidato local comunicado pelo Claude, ainda sem publicação/integração e sem aprovação estética, conforme PROJECT_STATE.
+
 > **Continuidade de chat em 19/10/2026:** este projeto tem o histórico de migração em [`docs/handoffs/CHAT_MIGRATION_2026_10_19.md`](handoffs/CHAT_MIGRATION_2026_10_19.md), o inventário dos 157 registros de anexos em [`docs/handoffs/ATTACHMENT_INVENTORY_2026_10_19.md`](handoffs/ATTACHMENT_INVENTORY_2026_10_19.md) e um [prompt para novo chat](handoffs/NEXT_CHAT_PROMPT_2026_10_19.md). Esse histórico é reconstruído, **não uma transcrição literal**; as task lanes e PROJECT_STATE mais recentes prevalecem. Última pesquisa confirmada no momento da migração: HashLink 03 concluída, Sol/Codex IDLE. ZIPs com 84 anexos recuperados foram criados fora do GitHub e precisam ser importados separadamente para persistirem no repositório.
 
 
@@ -82,51 +84,21 @@ O cliente cuida de apresentação, previsão segura, animação, VFX, UI e feedb
 
 ---
 
-## 4. Divisão oficial Sol ↔ Codex
+## 4. Divisão oficial Claude ↔ Codex — 03/12/2026
 
-### GPT-5.6 Sol — Programação/lógica
+### Claude Code — direção artística e visual
+Design gráfico, identidade visual, pixel art/sprites, personagens/inimigos/chefes, animações de armas e combate, cenários/biomas, UI/HUD/experiência visual, VFX/partículas/iluminação, câmera/apresentação cinematográfica, fluidez e polimento. Inclui Blender, Animation Lab e ferramentas de produção artística, preservando contratos de programação.
 
-Dono principal de:
+Task: `tasks/CLAUDE_CURRENT_TASK.md`. Memória principal: `NARULEM_VISUAL_MASTER_HANDOFF.md`.
 
-- arquitetura;
-- sistemas centrais;
-- servidor;
-- multiplayer e autoridade;
-- persistência/save;
-- inventário e regras de item;
-- combate, dano, stamina, cooldowns, frame data e cancel windows;
-- física/state machines;
-- IA de inimigos e bosses;
-- quests/progressão;
-- schemas, IDs, eventos e contratos;
-- testes lógicos;
-- refatorações estruturais.
+### Codex — programação e engenharia
+Arquitetura, gameplay e combate lógico, servidor/multiplayer/autoridade, banco/persistência, IA de NPCs, economia/progressão, otimização/segurança/testes e integração técnica dos materiais do Claude. Preserva as implementações e contratos históricos do Sol; não os refaz por mudança de owner.
 
-Task lane: `tasks/SOL_CURRENT_TASK.md`.
+Task: `tasks/CODEX_CURRENT_TASK.md`.
 
-### Codex — Visual/integração
+A divisão anterior Sol/lógica e Codex/visual foi substituída pelo usuário. Sol e Jules permanecem registrados como autoria/QA históricos; não são filas concorrentes automaticamente ativadas. A responsabilidade não autoriza missão nova nem aprovação estética pelo agente.
 
-Usado de forma cirúrgica para tarefas que realmente ganham valor ao abrir o projeto e observar o resultado:
-
-- personagem;
-- armas visuais;
-- animações;
-- VFX;
-- ambiente;
-- iluminação;
-- mapas/tiles/decoração;
-- menus;
-- HUD;
-- UI/UX;
-- mobile visual;
-- integração de assets;
-- inspeção visual/capturas.
-
-Task lane: `tasks/CODEX_CURRENT_TASK.md`.
-
-O Codex não deve reimplementar lógica já resolvida pelo Sol. Se uma tarefa visual precisar de novo evento/dado/contrato, registrar BLOCKER e parar nessa fronteira.
-
----
+Animation Lab é compartilhado por responsabilidade: Claude cuida da experiência artística, Codex dos contratos, relógio, loaders, invariantes e integração. Arquivo misto exige owner único combinado antes de editar.
 
 ## 5. Regra de economia do Codex
 
@@ -383,7 +355,7 @@ Não alterar sem decisão explícita do usuário + atualização de documentaç�
 7. mudanças grandes devem ser incrementais/testáveis;
 8. não transformar monetização em pay-to-win;
 9. não copiar conteúdo protegido;
-10. Sol e Codex têm responsabilidades separadas;
+10. Claude e Codex têm responsabilidades separadas, conforme D-018;
 11. prompts/tarefas Codex ficam registrados no GitHub;
 12. novos chats consultam o cérebro antes de continuar.
 
@@ -427,18 +399,13 @@ Ordem prática:
 
 ## 19. Como uma ideia vira feature
 
-1. usuário traz a ideia ao Sol;
-2. Sol separa lógica de apresentação;
-3. Sol implementa/define contratos primeiro quando aplicável;
-4. Sol testa lógica;
-5. se não houver necessidade visual, Codex não entra;
-6. se houver, Sol grava uma microtarefa em `tasks/CODEX_CURRENT_TASK.md`;
-7. Codex lê apenas o necessário, implementa visual e para;
-8. resultado é revisado;
-9. `PROJECT_STATE`, `DECISIONS` e tasks são atualizados quando necessário;
-10. tarefa concluída vai para `tasks/archive/`.
-
----
+1. O usuário define a missão; owner e caminhos ficam registrados na lane.
+2. Claude define apresentação/arte; Codex define lógica/contratos quando necessários.
+3. Acordam interfaces e arquivos compartilhados pelo Brain Link antes de editar.
+4. Cada owner produz e valida seu escopo; integração técnica tem responsável único.
+5. Publicam checkpoint verificável e evidências; o usuário decide estética.
+6. Atualizam PROJECT_STATE/DECISIONS quando aplicável, arquivam e param.
+7. Mensagem assíncrona não inicia outro agente nem substitui autorização de missão.
 
 ## 20. Regra para novos chats
 

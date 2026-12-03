@@ -1,0 +1,1749 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "timezone": "America/Sao_Paulo",
+  "repository": "theuzimn/NARULEM",
+  "base_commit": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+  "method": "Consolidação documental solicitada, com três auditorias independentes e revisão central; nenhuma reexecução de testes, render ou análise do jogo",
+  "repository_sources": [
+    {
+      "path": "AGENTS.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "458e898206fd4c2053393c1dd7232c3847de5b2f",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/AGENTS.md",
+      "inspection": "Texto canônico consultado; estado histórico preservado",
+      "sections": [
+        "coordination"
+      ]
+    },
+    {
+      "path": "art/animation-library/catalog.json",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "f1c9d0c7e7dad76df09afc8b6fc21299109a199d",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/art/animation-library/catalog.json",
+      "inspection": "inventário estruturado integral de 248 entradas, statuses e exports",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "art/exports/foundation01/manifest.json",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "dd3e3c0db8a687076064ce134619bc649f1eb90a",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/art/exports/foundation01/manifest.json",
+      "inspection": "metadados e contratos estruturados; nenhuma imagem reaberta",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "art/exports/motion-v4/manifest.json",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "d94cc74b7e5b9ae231a9521db27e1bbaa0274a99",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/art/exports/motion-v4/manifest.json",
+      "inspection": "metadados e contratos estruturados; nenhuma imagem reaberta",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "client/public/art-review/hero-foundation02/manifest.json",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "d6bcdb88bc418902524e8daa580fb3beb1053a5d",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/client/public/art-review/hero-foundation02/manifest.json",
+      "inspection": "metadados e contratos estruturados; nenhuma imagem reaberta",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/manifest.json",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "04558fee44a4f2d9a2da6c19b5f9c9a5ec22e9ad",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/client/public/art-review/npc-modular01/manifest.json",
+      "inspection": "metadados e contratos estruturados; nenhuma imagem reaberta",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "client/src/animation-library.ts",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "e3a4ec10a7b3559d2be74821217f9de34544f11a",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/client/src/animation-library.ts",
+      "inspection": "validações do catálogo e contratos; nenhum teste executado nesta transferência",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "client/src/game/animation-library-preview.ts",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "0d3a316040acb5a41f0a07398b22c96c72f94c4f",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/client/src/game/animation-library-preview.ts",
+      "inspection": "leitura documental/código do escopo",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "client/src/game/foundation-preview.ts",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "3fd357cfc392dddcd3ee9fa23cc1da8079b2f065",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/client/src/game/foundation-preview.ts",
+      "inspection": "leitura documental/código do escopo",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "client/src/game/lab-clock.ts",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "233f54db0ca9b79bf64c37aa78dcb4ae0007418e",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/client/src/game/lab-clock.ts",
+      "inspection": "leitura documental/código do escopo",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "client/src/game/WorldScene.ts",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "f7049a5ae2a6b47bfd265711ca671790069bf6ac",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/client/src/game/WorldScene.ts",
+      "inspection": "integração Lab: trecho 89–215; arquivo completo recuperado, demais sistemas não auditados",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "client/src/presentation-types.ts",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "5bedbf82947991ea3669d2a797c2756fd2b344c0",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/client/src/presentation-types.ts",
+      "inspection": "leitura documental/código do escopo",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "docs/AI_CONTEXT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "9a90424aa41041a17ece0b6444351107e52f7799",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/AI_CONTEXT.md",
+      "inspection": "Texto canônico consultado; estado histórico preservado",
+      "sections": [
+        "coordination"
+      ]
+    },
+    {
+      "path": "docs/ANIMATION_LAB_CLOCK_BOUNDARY_FIX_2026_10_26.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "cd5e08e727cba02f3c7b1dfe2eb7aaeae7ead341",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/ANIMATION_LAB_CLOCK_BOUNDARY_FIX_2026_10_26.md",
+      "inspection": "leitura documental/código do escopo",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "docs/ANIMATION_LAB_QA01_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "0a5d87a3e2ab630f73424d3ee8d931bd13750e88",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/ANIMATION_LAB_QA01_REPORT.md",
+      "inspection": "leitura documental/código do escopo",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "docs/ANIMATION_LAB_TIMING_2026_10_19.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "2c8be1a64f3fbd2d75b59a255ba9a45858304d82",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/ANIMATION_LAB_TIMING_2026_10_19.md",
+      "inspection": "leitura documental/código do escopo",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "docs/ANIMATION_PRODUCTION_STRATEGY.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "4d5c5f1c13440d7f3d919a8f4b1a9406e7a2185a",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/ANIMATION_PRODUCTION_STRATEGY.md",
+      "inspection": "leitura documental/código do escopo",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "docs/ART_DIRECTION.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "d256e80ed3ba8c2814a305e553df542474c1255d",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/ART_DIRECTION.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/ART_PIPELINE_LOCAL.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "45c266426f8243b309975c5a767c2c28619e555e",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/ART_PIPELINE_LOCAL.md",
+      "inspection": "leitura documental/código do escopo",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "docs/ART_PIPELINE.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "d2e84f62da03a4725cc79ef5d2c962ada78f8662",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/ART_PIPELINE.md",
+      "inspection": "leitura documental/código do escopo",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "docs/ART-DIRECTION.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "bd86b34d6c35c6001553a991845cb9109d35bc72",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/ART-DIRECTION.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/ATHLETIC_RUN_REVIEW.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "57f8db85a1dc36c7d48687be94762c0b256a81d9",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/ATHLETIC_RUN_REVIEW.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/BETA_0.4_VISION.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "66067baac51ff34984369ef7525147b11e8947aa",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/BETA_0.4_VISION.md",
+      "inspection": "leitura documental/código do escopo",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "docs/CHARACTER_3D_TO_PIXEL.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "f3e76b81ab5324d65088e76fdd4eb49bd8cb0696",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/CHARACTER_3D_TO_PIXEL.md",
+      "inspection": "leitura documental/código do escopo",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "docs/CHARACTER_ANIMATION_BIBLE.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "10855aa9470c090e164c3162adde38ff183b5a60",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/CHARACTER_ANIMATION_BIBLE.md",
+      "inspection": "seções narrativas, continuidade e cruzamento estruturado do catálogo; tabela extensa não relida palavra por palavra",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "docs/CHARACTER_ARTICULATION_DIRECTION.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "af2ef50bd653862c4b8c609e45318de12681658a",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/CHARACTER_ARTICULATION_DIRECTION.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history",
+        "pipeline"
+      ]
+    },
+    {
+      "path": "docs/CHARACTER_FOUNDATION_01.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "61ccf08c407b2f50d173f799873ee9fda5467180",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/CHARACTER_FOUNDATION_01.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history",
+        "pipeline"
+      ]
+    },
+    {
+      "path": "docs/CHAT_LANES.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "6f8c1ac98e88f4e5cd10386bfe91d105db1f6eea",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/CHAT_LANES.md",
+      "inspection": "Texto canônico consultado; estado histórico preservado",
+      "sections": [
+        "coordination"
+      ]
+    },
+    {
+      "path": "docs/chat-history/2026-10-19-CHAT_HANDOFF.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "ce219405b1c91cce06ef4806e68d84cd3583d84c",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/chat-history/2026-10-19-CHAT_HANDOFF.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/CONCURRENCY_AND_SYNC.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "4a471c3888f1d31807067a8d703d33671e8d57a1",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/CONCURRENCY_AND_SYNC.md",
+      "inspection": "Texto canônico consultado; estado histórico preservado",
+      "sections": [
+        "coordination"
+      ]
+    },
+    {
+      "path": "docs/DECISIONS.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "e814e43de5a46155ec13621ad1c8dc7fa51cf695",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/DECISIONS.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history",
+        "coordination"
+      ]
+    },
+    {
+      "path": "docs/GRAPHICS_SETTINGS.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "523396dabf4ed09beee42c771acaee5a38e5c90f",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/GRAPHICS_SETTINGS.md",
+      "inspection": "leitura documental/código do escopo",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "docs/handoffs/ATTACHMENT_INVENTORY_2026_10_19.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "230845d91266e0a76eefcdd44d74a572893d62f0",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/handoffs/ATTACHMENT_INVENTORY_2026_10_19.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/handoffs/CHAT_MIGRATION_2026_10_19.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "3ae380b20c3a4c11824e8b4ca045ae8572d5a5e4",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/handoffs/CHAT_MIGRATION_2026_10_19.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/HERO_CHARACTER_FOUNDATION_02_REVIEW.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "3e49b66453a242e8280749d5647d527e1eb3c3d7",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/HERO_CHARACTER_FOUNDATION_02_REVIEW.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/HERO_FOUNDATION_02_RIG_COMPATIBILITY.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "747b6e881d6dbcdceadce6c2d1d522262ce45029",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/HERO_FOUNDATION_02_RIG_COMPATIBILITY.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/HEROIC_RUN_REVIEW.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "ba22fea6b2cb5c6d080dae56c83ada07709675d1",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/HEROIC_RUN_REVIEW.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/IMMUTABLE_RULES.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "d0c311897a34ebb65f34aa600ef09b6b84d267cf",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/IMMUTABLE_RULES.md",
+      "inspection": "Texto canônico consultado; estado histórico preservado",
+      "sections": [
+        "coordination"
+      ]
+    },
+    {
+      "path": "docs/INTERIOR_HOUSE01_REPORT.md",
+      "ref": "8b2fd2a614de1609ff8097768b817ab36f78213f",
+      "blob_sha": "f91374a27054e1e452b6fb0508e1237e3cc16214",
+      "url": "https://github.com/theuzimn/NARULEM/blob/8b2fd2a614de1609ff8097768b817ab36f78213f/docs/INTERIOR_HOUSE01_REPORT.md",
+      "inspection": "leitura documental/código do escopo",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "docs/LOCAL_CONTINUITY_2026_10_12.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "68335c93009f58e8e4aa4e34a6e4974f5e1c5aa6",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/LOCAL_CONTINUITY_2026_10_12.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/MOTION_REFERENCE_STUDY_2026_10_15.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "fec406dd821d43ddced98bf2ca8dd406f8442709",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/MOTION_REFERENCE_STUDY_2026_10_15.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/MOTION_REFERENCE_STUDY_FULL_BODY_ACTION_2026_10_16.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "75f806d45ab4c48ebdad5a16b335bc3bb5eba579",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/MOTION_REFERENCE_STUDY_FULL_BODY_ACTION_2026_10_16.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/MOTION_REVIEW.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "54794a8423225dd9ee597f6504c9411457927972",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/MOTION_REVIEW.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/NPC_MODULAR_01_REVIEW.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "3a90d0e13fb797f1f3ca05b41787562e7404ee6e",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/NPC_MODULAR_01_REVIEW.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/NPC_VISUAL_SYSTEM.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "f85078b02adca5effd0632737f1b12886025d5c2",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/NPC_VISUAL_SYSTEM.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history",
+        "pipeline"
+      ]
+    },
+    {
+      "path": "docs/PROJECT_STATE.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "8f30ce0fdf60da0c04eb63ae3c019a9558a6cf81",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/PROJECT_STATE.md",
+      "inspection": "Texto canônico consultado; estado histórico preservado",
+      "sections": [
+        "coordination"
+      ]
+    },
+    {
+      "path": "docs/REFERENCE_DIRECTION_2026_10_05.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "dde3b9e027da3716838ae30fab31c2f2d69b1e08",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/REFERENCE_DIRECTION_2026_10_05.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/REFERENCE_VIDEO_STUDY.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "ed3b02679fc8e6d551166b7ebf5629bda96bbd20",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/REFERENCE_VIDEO_STUDY.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/research/ANIMATION_RESEARCH_40_TO_100_PLAN.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "b8b7dc59fe77d0f36a84dff823af80e695a246b2",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/ANIMATION_RESEARCH_40_TO_100_PLAN.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK_TOOLING_FOLLOWUP_2026_10_19.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "feef80f6c408cb8274db2332455539e39419bcc5",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK_TOOLING_FOLLOWUP_2026_10_19.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK02_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "78dcda1856edb21dcef0c7c31863b26db53f5e7c",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK02_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK03_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "53bae6328a4b9a2fe3697b1eb615cbb6df831c42",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK03_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK04_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "f736d22501b296d751f07b31df018c43e4a59016",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK04_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK05_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "f01481873c798d7e55a3796575b13905d0ae1bf2",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK05_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK06_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "da629722700b9c72692c4ce9d2856d07d10ce321",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK06_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK06R_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "43dd036149beb8c40f1d89caaabcd7494ee451bf",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK06R_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK07_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "ffabeea5053d616993466213466f6d2731dc267a",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK07_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK08_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "fa21a3004787817c8036cc355cd61b87ea6913d0",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK08_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK09_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "ae4686ae796543df40bcdaecb7cde1db31caa15d",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK09_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK10_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "697bb0b9237510e57788b2de427aa92a006e9019",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK10_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK11_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "10fad624a8e3f0bd98e04a99266f90fd20f55525",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK11_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK12_DEEP_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "2b5009bf151b6ef24d9531b02e9dceb148213f67",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK12_DEEP_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK13_RENDER_BRIDGE_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "d55744135285ae31cfdb79c9c8c42a87edc0b530",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK13_RENDER_BRIDGE_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK14_FALLBACK_FRAME_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "1aa8a7be749fb8a49b1fff4c071620a102a96faf",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK14_FALLBACK_FRAME_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK15_EMIT_TILE_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "f40e0fb3be84ae35d6d0c6365fe08b876f030c49",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK15_EMIT_TILE_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK16_DRIVER_DISPATCH_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "13cde03aee8c7792a965f3e78fa958da14a79acc",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK16_DRIVER_DISPATCH_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK17_ALLOWDRAW_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "dce3dcff29f91081eaf2783336ee4108e2e0bc03",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK17_ALLOWDRAW_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK18_GLOBAL10911_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "9110328ddffceddd980ced3b0dcbd66cb248334e",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK18_GLOBAL10911_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK19_ATTACK_INPUT_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "a090f8e0609f4128ae86671a2b11348b285d641f",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK19_ATTACK_INPUT_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "414d1ffb5580740959862b601da740a088648cab",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK20_COMBAT_PHASES_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "f9997a563f74659ba6ca2f8726520efe40f5e4b6",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK21_LOCOMOTION_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "1411f20c0ab5a3bd733c1b950fff843401d43ea0",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_HASHLINK22_WEAPON_CLIPS_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_REA_COMBAT01_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "3d4a119a669326822d048f022bc4556122ba9e5a",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_REA_COMBAT01_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/DEAD_CELLS_STUDY_ROADMAP.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "bce1105eb1eae5112d8a6faf9cc67815806d0952",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/DEAD_CELLS_STUDY_ROADMAP.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "f494da6aa10be001a25787a4ed309ec716659132",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/NARULEM_ANIMATION_STUDY23_GAME_FEEL_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "03c8ff1f339b86b0f9157f459ead8a03f457e558",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/research/REA_DEAD_CELLS_PILOT_2026_10_19.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "fa340879759590758f88c520cc8f635d3bbfe72b",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/research/REA_DEAD_CELLS_PILOT_2026_10_19.md",
+      "inspection": "Texto integral consultado documentalmente; sem execução de testes, binário ou inspeção visual nova nesta transferência.",
+      "sections": [
+        "research"
+      ]
+    },
+    {
+      "path": "docs/SCENERY_FOREST01_REPORT.md",
+      "ref": "3eaf5e19e2caba4e46167fa4403e78aa724a6343",
+      "blob_sha": "6001961869c9b95b03b0ca01d7b22438be5c5263",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3eaf5e19e2caba4e46167fa4403e78aa724a6343/docs/SCENERY_FOREST01_REPORT.md",
+      "inspection": "leitura documental/código do escopo",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "docs/SOL_CODEX_PROTOCOL.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "9e77919d6e15732d37586d6a34b62ba65031dc6c",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/SOL_CODEX_PROTOCOL.md",
+      "inspection": "Texto canônico consultado; estado histórico preservado",
+      "sections": [
+        "coordination"
+      ]
+    },
+    {
+      "path": "docs/WEAPON_PROXY_01_REVIEW.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "a1c90ade341939edd2d1b09e962a6ab468a3ba59",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/WEAPON_PROXY_01_REVIEW.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/WEAPON_PROXY_02_REVIEW.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "db5d6a624451ac732d0dd4073bda1a4ed7d7bf30",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/WEAPON_PROXY_02_REVIEW.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/WEAPON_PROXY_03_REVIEW.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "f4ab829a8511241121a228d0f3e6b13e72501502",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/WEAPON_PROXY_03_REVIEW.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/WEAPON_PROXY_04_REVIEW.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "8fed270123b5d836d5d661097e21ebe16e38a1a6",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/WEAPON_PROXY_04_REVIEW.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/WEAPON_PROXY_05_REVIEW.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "aad9b8590510550ec013e13069328a8eb0fec943",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/WEAPON_PROXY_05_REVIEW.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "docs/WEAPON_PROXY_REFERENCE.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "49dfd694f3b199e894e9fc0be3a6875084f5bf4c",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/docs/WEAPON_PROXY_REFERENCE.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "package.json",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "bcc166fefe3c739a72581fd2ef0f8d0864ab1324",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/package.json",
+      "inspection": "leitura documental/código do escopo",
+      "sections": [
+        "pipeline"
+      ]
+    },
+    {
+      "path": "tasks/archive/2026-10-13-codex-weapon-proxy01.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "7feac4d556d7cf35551ad415f563c335fbeda540",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/tasks/archive/2026-10-13-codex-weapon-proxy01.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "tasks/archive/2026-10-13-codex-weapon-proxy02.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "730df23f2e8ffa639ecbec56a6d4282883978069",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/tasks/archive/2026-10-13-codex-weapon-proxy02.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "tasks/archive/2026-10-13-codex-weapon-proxy03.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "b38a4ef25a67b4df520c1a90a0e25f5a1555768c",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/tasks/archive/2026-10-13-codex-weapon-proxy03.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "tasks/archive/2026-10-15-codex-weapon-proxy04.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "5516ca7b2fde7f4896c5a5d68bd6447926114d2e",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/tasks/archive/2026-10-15-codex-weapon-proxy04.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "tasks/archive/2026-10-15-codex-weapon-proxy05.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "f16e61a0e9e4c0cce216465595f58ba24b74daa6",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/tasks/archive/2026-10-15-codex-weapon-proxy05.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "tasks/archive/2026-10-16-codex-hero-foundation02.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "d4d8744dba74b3aef90987ef4872555f6e715189",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/tasks/archive/2026-10-16-codex-hero-foundation02.md",
+      "inspection": "missão e critérios lidos; início parcialmente truncado; revisão correspondente integral",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "tasks/archive/2026-10-16-codex-npc-modular01.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "b11bb4d652612dba2feb9beb479989faad18d900",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/tasks/archive/2026-10-16-codex-npc-modular01.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "tasks/CODEX_CURRENT_TASK.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "bd99736b89e568acbfa793f499c05d9e02d98c1b",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/tasks/CODEX_CURRENT_TASK.md",
+      "inspection": "Texto canônico consultado; estado histórico preservado",
+      "sections": [
+        "coordination"
+      ]
+    },
+    {
+      "path": "tasks/CURRENT_TASK.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "272baea22182057408ca62391165da15c3904ef3",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/tasks/CURRENT_TASK.md",
+      "inspection": "Texto canônico consultado; estado histórico preservado",
+      "sections": [
+        "coordination"
+      ]
+    },
+    {
+      "path": "tasks/JULES_CURRENT_TASK.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "f6ac3bcaa78e33422d584145a1d2c21158a94584",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/tasks/JULES_CURRENT_TASK.md",
+      "inspection": "Texto canônico consultado; estado histórico preservado",
+      "sections": [
+        "coordination"
+      ]
+    },
+    {
+      "path": "tasks/pending/weapon-proxy05c.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "dbdf1a34c49b5f95461359ae2a0512e6791f84aa",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/tasks/pending/weapon-proxy05c.md",
+      "inspection": "conteúdo consultado documentalmente",
+      "sections": [
+        "visual_history"
+      ]
+    },
+    {
+      "path": "tasks/SOL_CURRENT_TASK.md",
+      "ref": "3e23c62e9de29d31ff179f5f685b48582d5f1c1d",
+      "blob_sha": "d362dbc402c0d791d3157d123731de431489eda5",
+      "url": "https://github.com/theuzimn/NARULEM/blob/3e23c62e9de29d31ff179f5f685b48582d5f1c1d/tasks/SOL_CURRENT_TASK.md",
+      "inspection": "Texto canônico consultado; estado histórico preservado",
+      "sections": [
+        "coordination"
+      ]
+    }
+  ],
+  "inventory_only": [
+    {
+      "path": "art/characters/foundation01/narulem_foundation01.blend",
+      "blob_sha": "2b3762979e814496f6c276ad229a7cdb3f057f16",
+      "bytes": 345654,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "art/characters/hero-foundation02/narulem_hero_foundation02.blend",
+      "blob_sha": "ca1d42cda639d16c27bba1ea5b9ee09ed2693de6",
+      "bytes": 528393,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "art/characters/motion-v2/narulem_motion_v2.blend",
+      "blob_sha": "28a048b41893a5053f8aaeff96cb982b8931e534",
+      "bytes": 979935,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "art/characters/motion-v3/narulem_motion_v3.blend",
+      "blob_sha": "197e4aba6f4448aa4923f6479df66f73e96c7703",
+      "bytes": 1047824,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "art/characters/motion-v4/narulem_motion_v4.blend",
+      "blob_sha": "928933f022dac1320eaf86ebb2eb06e224f279bf",
+      "bytes": 1118389,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "art/characters/npc-modular01/narulem_npc_modular01.blend",
+      "blob_sha": "9f25a7bc13d686097c0283c68939c84fed35281b",
+      "bytes": 615310,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "art/exports/foundation01/manifest.json",
+      "blob_sha": "dd3e3c0db8a687076064ce134619bc649f1eb90a",
+      "bytes": 56818,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "art/exports/motion-v2/manifest.json",
+      "blob_sha": "ecada46fcadc90d6cfdb9f27188bed09edba1b2a",
+      "bytes": 225469,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "art/exports/motion-v3/manifest.json",
+      "blob_sha": "b44c177bb582216b8448cf1f8b29b661b685723f",
+      "bytes": 25320,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "art/exports/motion-v4/manifest.json",
+      "blob_sha": "d94cc74b7e5b9ae231a9521db27e1bbaa0274a99",
+      "bytes": 25319,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "art/weapons/proxy01/axe.blend",
+      "blob_sha": "d6a0a228a1548c328722b15d069d52f59e040b02",
+      "bytes": 493247,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "art/weapons/proxy01/dagger.blend",
+      "blob_sha": "2a74537370bbcb69fbf8e4625e4eb0dc2af21f25",
+      "bytes": 487748,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "art/weapons/proxy01/gauntlets.blend",
+      "blob_sha": "09b1258bcf7cb5fb5d49b8c721a95c4ba5e04062",
+      "bytes": 495324,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "art/weapons/proxy01/greatsword.blend",
+      "blob_sha": "5d6fd1752e95ae0d4224cab9163679eebb237d75",
+      "bytes": 6382502,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "art/weapons/proxy01/scythe.blend",
+      "blob_sha": "c2263fdb697cb8642d7a6aee57a34d255f7d39d0",
+      "bytes": 493368,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "art/weapons/proxy01/shovel.blend",
+      "blob_sha": "f4e7afbdadfe12efc3174ea22874eec4bd2afd47",
+      "bytes": 497100,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "art/weapons/proxy01/staff.blend",
+      "blob_sha": "7848fd0baefc00cc5eae4518b1811d1a0b6f5dfc",
+      "bytes": 495811,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "art/weapons/proxy01/sword.blend",
+      "blob_sha": "0d644507935e2f4e260a9abea697ef9d01b394d9",
+      "bytes": 492990,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "art/weapons/proxy01/wand.blend",
+      "blob_sha": "cd495cc85c7f474aca1739e132b82343c675e9a8",
+      "bytes": 491859,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "client/public/art-review/hero-foundation02/index.html",
+      "blob_sha": "3250a088658725dbdc2898b34bbc225713d08bcb",
+      "bytes": 39404,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "client/public/art-review/hero-foundation02/manifest.json",
+      "blob_sha": "d6bcdb88bc418902524e8daa580fb3beb1053a5d",
+      "bytes": 27149,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "client/public/art-review/motion-v3/index.html",
+      "blob_sha": "91edac4e98529c966de65630e59f5625fe9f2a6d",
+      "bytes": 45917,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "client/public/art-review/motion-v4/index.html",
+      "blob_sha": "066d50915d08ed5b1950eb1709ee4f18d0c5ad02",
+      "bytes": 45978,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/index.html",
+      "blob_sha": "9c2b35dc82720ad9c323f6e023008bd00442c364",
+      "bytes": 32571,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "client/public/art-review/npc-modular01/manifest.json",
+      "blob_sha": "04558fee44a4f2d9a2da6c19b5f9c9a5ec22e9ad",
+      "bytes": 22244,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy01/index.html",
+      "blob_sha": "8d3967eb002e78dbdcabee672f0f9c516cf93053",
+      "bytes": 430541,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy01/manifest.json",
+      "blob_sha": "6d1212dd2dd6c5634e0490c47910889db8d6e1cd",
+      "bytes": 1283302,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy02/index.html",
+      "blob_sha": "113e9ed70c64bb79b1d9150c0bfe7d9a682581f1",
+      "bytes": 856613,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy02/manifest.json",
+      "blob_sha": "93d3480c394683d624c3fafe3b094295b55a6929",
+      "bytes": 767401,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy03/index.html",
+      "blob_sha": "f478a8b99e56d7e679ee8d67d3d1eab0cb509ea9",
+      "bytes": 171979,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy03/manifest.json",
+      "blob_sha": "bdcd50cf29c235cbc9807dfbb453e849a566e8c3",
+      "bytes": 148655,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy04/index.html",
+      "blob_sha": "ce07a6c8333c556bbe7d3134693d17b80ccf5df2",
+      "bytes": 253288,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy04/manifest.json",
+      "blob_sha": "48712b9711d4dd4cc79b28cd9999335ac5b85a58",
+      "bytes": 222313,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy05/index.html",
+      "blob_sha": "fc8814977eec28778996feb0d5c51a6de96bd850",
+      "bytes": 355150,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "client/public/art-review/weapon-proxy05/manifest.json",
+      "blob_sha": "e2c0f115986c09c7bc4e6edc43049ccde08b96fb",
+      "bytes": 314058,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "client/public/assets/characters/animation-library/catalog.json",
+      "blob_sha": "f1c9d0c7e7dad76df09afc8b6fc21299109a199d",
+      "bytes": 168105,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tests/animation-lab-qa01.ts",
+      "blob_sha": "7868cf918ec68e4cab52629bd9fbceb2235fa49c",
+      "bytes": 12468,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/audit_npc_modular01.py",
+      "blob_sha": "38a4f19ad268a3d4aabc67849991d70ecdeada56",
+      "bytes": 3950,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/audit_weapon_proxy02.py",
+      "blob_sha": "d68f789cdb09b0e47e50e5177e1a6bc62ccbb171",
+      "bytes": 4730,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/audit_weapon_proxy03.py",
+      "blob_sha": "3e9aefa12c0b872e3c3f7f601d81fca16f106a83",
+      "bytes": 3723,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/audit_weapon_proxy04_source.py",
+      "blob_sha": "81335e20611d57cbbd67809d44e3f4ca24fbba49",
+      "bytes": 12062,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/audit_weapon_proxy05_source.py",
+      "blob_sha": "c6817b1e1cb28dbdb6fdfe8a1abe1abf6e1548c1",
+      "bytes": 13472,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/build_character.py",
+      "blob_sha": "a8dce75a19033edb7c1ed88b638b040aeeffc09a",
+      "bytes": 9978,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/build_reference_review.py",
+      "blob_sha": "f439a0562761fa5f148d8ff8790426b634ea83fb",
+      "bytes": 20564,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/check_hero_foundation02.mjs",
+      "blob_sha": "a66e14678d35692e13d1dad634c76f2046a288e6",
+      "bytes": 8771,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/check_npc_modular01.mjs",
+      "blob_sha": "c98e7257c82752693c226d38bdb05dc5aa7e5d2d",
+      "bytes": 6001,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/check_weapon_proxy01.mjs",
+      "blob_sha": "7ae74652c4923774f30640bdcf53a6152479c5d5",
+      "bytes": 3917,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/check_weapon_proxy02.mjs",
+      "blob_sha": "200e9da58a64faaf20936847ccb9404591c9e28c",
+      "bytes": 5703,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/check_weapon_proxy03.mjs",
+      "blob_sha": "c0bdc8321b8d883589dab96e6bb7479e6076f18e",
+      "bytes": 3896,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/check_weapon_proxy04.mjs",
+      "blob_sha": "9a8e0c2bd2cb6b5876a65116b9c20c89944b844f",
+      "bytes": 4483,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/check_weapon_proxy04_close_passes.py",
+      "blob_sha": "cb754b5c06d16d0291627bca94384193ec1a9a70",
+      "bytes": 1930,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/check_weapon_proxy05.mjs",
+      "blob_sha": "6e221bb851766c370e99b684d2a92e81a83d0416",
+      "bytes": 6824,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/check_weapon_proxy05_close_passes.py",
+      "blob_sha": "b521fc07050cc069e34fde091343261feddebc9c",
+      "bytes": 2120,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/create_motion_v3_source.py",
+      "blob_sha": "200c8095834a2b8a725287c427e64b8784f03e16",
+      "bytes": 1235,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/export_foundation01.py",
+      "blob_sha": "765ea82f4aff2c48012eaba714c09479954b54f3",
+      "bytes": 5747,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/export_motion_v2.py",
+      "blob_sha": "d16e4f8788bec4ed396c769f551f9ed609f3d369",
+      "bytes": 3354,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/foundation-review.html",
+      "blob_sha": "f9a7a7c4411c08eae0d30544e29585728e844fb9",
+      "bytes": 7525,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/foundation01.py",
+      "blob_sha": "ff9dcd2eaf197df883cac7988b252a27c5912e69",
+      "bytes": 22712,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/hero-foundation02-review.html",
+      "blob_sha": "62af9827e917f5d7c984f560d67f3c4e40a23276",
+      "bytes": 18045,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/hero_foundation02.py",
+      "blob_sha": "87b3042f2e42d2b293bed3d9d72c844deb690e6c",
+      "bytes": 30401,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/inspect_hero_foundation02.py",
+      "blob_sha": "c12fa3e89e73b712152789398fe7081d2288e086",
+      "bytes": 1464,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/motion-v2-review.html",
+      "blob_sha": "6cdd28d62c0ed3bab314ee059111154ef8ba70b8",
+      "bytes": 7678,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/motion_rig.py",
+      "blob_sha": "0ab8505bce16258b7ca15f98e9d0073de026b6c4",
+      "bytes": 5789,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/motion_v2.py",
+      "blob_sha": "a6ddddf2ada0c845efa5840d2080d8df406bf43b",
+      "bytes": 25100,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/motion_v3.py",
+      "blob_sha": "f4261626a73eb689f4941607aee0cfa51369d0b7",
+      "bytes": 6094,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/motion_v4.py",
+      "blob_sha": "27b48092ba0468cf417835e9142923eb4dada382",
+      "bytes": 6083,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/npc-modular01-review.html",
+      "blob_sha": "8795934873b4ca4995908835c0eff541374af0e7",
+      "bytes": 18452,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/npc_modular01.py",
+      "blob_sha": "84601f9046ce5263dd80d2fe647949fca635c3ba",
+      "bytes": 37463,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/pack_foundation01.py",
+      "blob_sha": "1bc6924f0895c4e4dc7b4d8190991a876b4083bb",
+      "bytes": 21362,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/pack_hero_foundation02.py",
+      "blob_sha": "d9162998c6c2d98b7f3026eb5536448dbedd1ad2",
+      "bytes": 12397,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/pack_motion_v2.py",
+      "blob_sha": "0d5b9b6b510d4aa017818d7092b087a32ff80cf5",
+      "bytes": 18954,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/pack_npc_modular01.py",
+      "blob_sha": "76f93d27c0630a9e230954ffabdf9bf410eb1933",
+      "bytes": 10927,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/pack_sheets.py",
+      "blob_sha": "5cd7aa1a1289beb2c4e07c38dec880169a10fdea",
+      "bytes": 1623,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/pack_weapon_proxy01.py",
+      "blob_sha": "49ddc985d7181f2112683a1b2910a1ee954954d7",
+      "bytes": 7322,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/pack_weapon_proxy02.py",
+      "blob_sha": "3c351405ba755f769adabb3efaf8da485c15a205",
+      "bytes": 7245,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/pack_weapon_proxy03.py",
+      "blob_sha": "0feca064771dce961efee69791ff0f4d95d3897d",
+      "bytes": 6519,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/pack_weapon_proxy04.py",
+      "blob_sha": "0acbd702d216fdf9fdbb4055efc265087eaacf43",
+      "bytes": 6409,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/pack_weapon_proxy05.py",
+      "blob_sha": "923c5bdc014fe6e3298b2e2286777209084eb030",
+      "bytes": 10711,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/review_athletic_run.py",
+      "blob_sha": "3940ba02e4aca432d733b0fc238d69ed00515aa2",
+      "bytes": 3680,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/review_heroic_run.py",
+      "blob_sha": "6172e2bebe289903ad305703676cb9d8feae63d7",
+      "bytes": 3671,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/review_sheets.py",
+      "blob_sha": "fca6f7b5453eaa05c397a4aff53d046653de1d36",
+      "bytes": 2570,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/review_weapon_proxy04_geometry.py",
+      "blob_sha": "c50f9214b743a5b0b06c7b537587280c5e2b6af0",
+      "bytes": 3976,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/review_weapon_proxy05_geometry.py",
+      "blob_sha": "e13ce9f74c40a472509c987e3bf6b0d2a51b92ca",
+      "bytes": 3976,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/solve_weapon_proxy04.py",
+      "blob_sha": "a2cc71165563640a6c11b124095c2fa5c89d9b61",
+      "bytes": 6972,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/study_full_body_reference.mjs",
+      "blob_sha": "3246d57ca72f82849d35ebd4bcec7367aebf54f1",
+      "bytes": 2507,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/study_reference_video.py",
+      "blob_sha": "98c53f7b4679ef8427441cd6cccac9ac379365db",
+      "bytes": 5169,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/sync_animation_catalog.py",
+      "blob_sha": "18ff956ebfb311309d38254b1a6bb7406278ab49",
+      "bytes": 20970,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/validate_motion_v2.py",
+      "blob_sha": "bd091a202ec476f9e9944a9ed1286711f1514fe4",
+      "bytes": 20365,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/validate_weapon_proxy04.py",
+      "blob_sha": "c640a222159f47a8b730fe1785b4122c0309e3ac",
+      "bytes": 3582,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/verify_hero_foundation02_remote.py",
+      "blob_sha": "a49ae78b48209e9dc7a46c24cb7ff46793dbb7c8",
+      "bytes": 3253,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/verify_motion_reference_lfs.py",
+      "blob_sha": "b68280567e3358e7662ecc231c978220ce064187",
+      "bytes": 3501,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/weapon-proxy01-review.html",
+      "blob_sha": "502a82458fd184a163065ad73a3923759bdcfbcd",
+      "bytes": 6270,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/weapon-proxy02-review.html",
+      "blob_sha": "1555a79bfc5bac45c8f218fcd0ed9cbd1d1812bb",
+      "bytes": 6667,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/weapon-proxy03-review.html",
+      "blob_sha": "76c2ac0e86f8c185d9b3fd9abced27de5eb58dd3",
+      "bytes": 7193,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/weapon-proxy04-review.html",
+      "blob_sha": "a4d26460d92a85866154d388dcd859bd46dabc82",
+      "bytes": 7328,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/weapon-proxy05-review.html",
+      "blob_sha": "ef83441cee909bc1bbbf7c1c9996ce87ef3aa2e7",
+      "bytes": 10250,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/weapon_proxy01.py",
+      "blob_sha": "f5e69b33570e6d770b34b03999dfceaa20323645",
+      "bytes": 20267,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/weapon_proxy02.py",
+      "blob_sha": "fc33d0a3ae8ea6df8240615b3431b62637f5a783",
+      "bytes": 15408,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/weapon_proxy03.py",
+      "blob_sha": "9b370d2f846a5373fee5c9c06ca146c78c08c6e9",
+      "bytes": 9802,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/weapon_proxy04.py",
+      "blob_sha": "91395b4e60dc86a329c3c126e7988e26a1ce4c0d",
+      "bytes": 19401,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/weapon_proxy04_clearance.py",
+      "blob_sha": "cf52891dda10dbd0ab656a91800cfda016d28d12",
+      "bytes": 25689,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/weapon_proxy04_poses.json",
+      "blob_sha": "07af0eaf29434d34de70ca5c67514c63db7c42d6",
+      "bytes": 7613,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/weapon_proxy05.py",
+      "blob_sha": "b778f2779e3c3c78fe89a65ed723b10964e9d40a",
+      "bytes": 18880,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    },
+    {
+      "path": "tools/character_pipeline/weapon_proxy05_poses.json",
+      "blob_sha": "07af0eaf29434d34de70ca5c67514c63db7c42d6",
+      "bytes": 7613,
+      "scope": "presença/metadados da árvore; não inspecionado visualmente nem executado nesta transferência"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 6,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "head": "3eaf5e19e2caba4e46167fa4403e78aa724a6343",
+      "branch": "codex/scenery-forest01",
+      "url": "https://github.com/theuzimn/NARULEM/pull/6"
+    },
+    {
+      "number": 7,
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "head": "8b2fd2a614de1609ff8097768b817ab36f78213f",
+      "branch": "codex/interior-house01",
+      "url": "https://github.com/theuzimn/NARULEM/pull/7"
+    }
+  ],
+  "catalog_snapshot": {
+    "total": 248,
+    "statuses": {
+      "PLANNED": 234,
+      "POLISH": 14,
+      "BLOCKOUT": 0,
+      "APPROVED": 0
+    },
+    "exported_ids": [
+      "ART_foundation01_idle",
+      "ART_foundation01_walk",
+      "ART_foundation01_run",
+      "ART_run_intense_v2",
+      "ART_idle_base_v2",
+      "ART_walk_v2",
+      "ART_walk_start_v2",
+      "ART_walk_stop_v2",
+      "ART_run_start_v2",
+      "ART_run_stop_v2",
+      "ART_turn_180_v2",
+      "ART_quick_turn_v2",
+      "ART_run_heroic_v3",
+      "ART_run_athletic_v4"
+    ]
+  },
+  "local_sources": [
+    {
+      "path": "C:/Users/mathe/Documents/Codex/2026-11-15/quero-iniciar-um-projeto-comercial-de/BRAINLINK/INBOX/CODEX/BL-NARULEM-HERO-BLOCKOUT03-CLAUDE-20261203T034352Z-d612.md",
+      "bytes": 1100,
+      "sha256": "82e3282a924349b58338c4efea425522d9ea0d05fbbd67b05e094c2ef8ba79fb",
+      "inspection": "Mensagem integral lida; declarações de Claude identificadas como relato"
+    },
+    {
+      "path": "C:/Users/mathe/Documents/Codex/2026-11-15/quero-iniciar-um-projeto-comercial-de/BRAINLINK/INBOX/CODEX/BL-NARULEM-HERO-BLOCKOUT03-CLAUDE-20261203T035729Z-c58d.md",
+      "bytes": 951,
+      "sha256": "2710ef47ab379aca55788f538a32a89d56c2ee4dfab25a54fbb8b261c5c6d390",
+      "inspection": "Mensagem integral lida; declarações de Claude identificadas como relato"
+    },
+    {
+      "path": "C:/Users/mathe/Documents/Codex/2026-11-15/quero-iniciar-um-projeto-comercial-de/BRAINLINK/INBOX/CODEX/BL-NARULEM-HERO-BLOCKOUT03-CLAUDE-20261203T062331Z-286d.md",
+      "bytes": 1320,
+      "sha256": "53541be16fd74b8f6cea744265151f667fcc35d3903c5cf08db88227d3f037cb",
+      "inspection": "Mensagem integral lida; declarações de Claude identificadas como relato"
+    },
+    {
+      "path": "C:/Users/mathe/Documents/Codex/2026-11-15/quero-iniciar-um-projeto-comercial-de/BRAINLINK/INBOX/CODEX/BL-NARULEM-VISUAL-HANDOFF-CLAUDE-20261203T025111Z-d68e.md",
+      "bytes": 1936,
+      "sha256": "9feecaf44e8e25f3067b5aa105c02fd2fdea5509f099364a778236e6892d7f32",
+      "inspection": "Mensagem integral lida; declarações de Claude identificadas como relato"
+    },
+    {
+      "path": "C:/Users/mathe/Documents/ChatGPT/Narulem/work/hero-body-blockout03/README.md",
+      "bytes": 5214,
+      "sha256": "25fae5602fdb00f4f1faaa9f2b085eabf8e7a5ee9019b0ca8c9aba70ed4d0ebe",
+      "inspection": "README integral lido, sem abrir ou validar malha/render"
+    },
+    {
+      "path": "C:/Users/mathe/Documents/ChatGPT/Narulem/CLAUDE_VISUAL_CONTEXT.md",
+      "bytes": 42589,
+      "sha256": "a453cfa7de2fae46a0e374417a406b51f4faf16b95948f7aa423f9b2faf929cd",
+      "inspection": "Consulta parcial de contexto/ambiente e histórico do produtor; não tratado como comprovação independente"
+    }
+  ],
+  "local_chat_snapshots": [
+    {
+      "path": "C:/Users/mathe/.codex/sessions/2026/10/05/rollout-2026-10-05T00-28-42-01a10a1b-47ee-7cb0-abe6-2c06339e595a.jsonl",
+      "bytes": 481346776,
+      "sha256": "3f3f1ef3e81b7853fab6321784fa6a344c46b9f4d7843ba176d4afa79ec5d09f",
+      "messages": 134,
+      "parseErrors": 0
+    },
+    {
+      "path": "C:/Users/mathe/.codex/sessions/2026/09/30/rollout-2026-09-30T20-02-00-01a0f48d-aba7-7e90-8ba6-af20824720f0.jsonl",
+      "bytes": 63218571,
+      "sha256": "f94bfd09eb938bbd4e535802a571e4c1ca6b448b790139cca12bd6df7a9c090b",
+      "messages": 22,
+      "parseErrors": 0
+    }
+  ],
+  "accessible_threads": [
+    {
+      "id": "01a10a1b-47ee-7cb0-abe6-2c06339e595a",
+      "title": "NARULEM DESIGN",
+      "coverage": "Contexto atual, snapshot local filtrado; sem declarar recuperação de todo anexo"
+    },
+    {
+      "id": "01a0f48d-aba7-7e90-8ba6-af20824720f0",
+      "title": "NARULEM PROGRAM",
+      "coverage": "Páginas acessíveis do app e snapshot local"
+    },
+    {
+      "id": "8d84ca7b-1c48-832f-b54d-c5a18a3ef6c7",
+      "title": "Proposta de espada comum",
+      "coverage": "5 turns retornados; não histórico integral"
+    },
+    {
+      "id": "97fed92d-7348-832e-a363-faaef90ee948",
+      "title": "Criar site pelo Codex",
+      "coverage": "5+2 turns; paginação terminou em19/10 apesar da criação30/09; sem recuperação completa desde criação"
+    }
+  ],
+  "limitations": [
+    "Assets inventariados não foram reabertos/inspecionados visualmente nesta transferência",
+    "Testes relatados são históricos, não reexecutados",
+    "Anexos antigos/ZIPs não integralmente recuperados; caminho atual dos ZIPs não confirmado",
+    "Relatos recentes de Claude não constituem aprovação estética ou teste independente",
+    "Arquivo vivo do chat pode crescer após o snapshot de hash",
+    "Não publica conversas completas, segredos, código ou assets proprietários de terceiros"
+  ]
+}

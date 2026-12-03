@@ -1,5 +1,18 @@
 # Estado Atual do Narulem
 
+## Transferência visual Claude/Codex — 03/12/2026
+
+A pedido explícito do usuário, Claude Code assume direção artística e visual; Codex assume engenharia, contratos, testes e integração técnica. [Memória visual central](../NARULEM_VISUAL_MASTER_HANDOFF.md) · [Brain Link](BRAIN_LINK_NARULEM.md) · [D-018](DECISIONS.md#d-018--claude-visual-codex-engenharia-e-brain-link). Esta entrega é documental; nenhuma animação, asset ou gameplay foi alterado.
+
+A base remota examinada foi `3e23c62e9de29d31ff179f5f685b48582d5f1c1d`. Validation24 permanece 100% operacional/30 gates: não é aprovação estética. Foundation02 foi rejeitada esteticamente; catálogo com 248 entradas/234 PLANNED/14 POLISH/0 APPROVED; corrida v4 é candidata. PR6/7 continuam drafts abertos, sem merge.
+
+**Atualização fora da main histórica:** Claude comunicou pelo Brain Link o Hero Body Blockout03 v14, candidato local em `C:/Users/mathe/Documents/ChatGPT/Narulem/work/hero-body-blockout03/`. README e mensagens d612/c58d consultados: sem rig/textura/sprites/integração, sem commit/push informado, aguardando aprovação estética. Dados de medidas/Blender são relato do produtor; não houve inspeção geométrica ou visual nova por Codex. Este estado supera “Blockout03 não iniciado” nos históricos de outubro. Arquivos do Claude foram preservados.
+
+A pasta local continua sem checkout íntegro; agora contém contexto/work do Claude. Sua existência não prova restauração. Claude informou acesso Git de terminal restaurado em sua sessão; esta entrega usa o conector autorizado, sem testar nem alterar credenciais. Limpeza anteriormente bloqueada continua respeitada.
+
+Codex: IDLE após entrega documental. Claude: Blockout03 em revisão estética, mais leitura integral/ACK do master solicitado pelo Brain Link; não substituímos sua missão. A mensagem anterior do Claude confirma a divisão, mas não é confirmação de leitura deste master ainda inexistente naquele momento.
+
+
 ## Animation Validation24 — QA final concluída (26/10/2026 BRT)
 
 **100% operacional,30/30 gates. Codex IDLE. G2 e G3 PASS.** [Relatório e limites](research/NARULEM_ANIMATION_VALIDATION24_FINAL_REPORT.md#qa-final-g2-e-g3--26102026-brt) · [Placar](research/ANIMATION_RESEARCH_40_TO_100_PLAN.md) · [Arquivo da missão](../tasks/archive/2026-10-26-codex-animation-validation24-final-qa.md).

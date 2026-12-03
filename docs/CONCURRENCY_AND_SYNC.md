@@ -1,120 +1,17 @@
-# CONCURRENCY_AND_SYNC.md — Regras para vários chats/agentes
+# Concorrência e sincronização — NARULEM
+Atualizado em 03/12/2026 por decisão do usuário.
 
-Atualizado em 2026-10-12.
+1. GitHub é memória persistente; main é base compartilhada. Brain Link é caixa assíncrona de coordenação, não sincronizador nem serviço que acorda agentes.
+2. Owner visual: Claude. Owner engenharia/contratos/integração técnica: Codex. Consultar as duas task lanes e mensagens antes de agir.
+3. Uma tarefa registra ID, owner, commit-base, branch, lista de arquivos permitidos e proibidos, testes e integrador.
+4. Antes de editar recursos compartilhados, adquirir reserva cooperativa por arquivo/módulo no hub único descrito em BRAIN_LINK_NARULEM.md. Nomes incluem narulem para não colidir com outro projeto. Aquisição atômica; nenhuma expiração por inatividade.
+5. Nunca escrever em arquivo reservado por outro agente. Não tocar na fonte artística do Claude para resolver bug lógico, nem no contrato lógico para contornar problema visual. Separar caminhos ou aguardar handoff.
+6. Arquivos mistos — WorldScene, presentation-lab, loaders, câmera/coordenadas, shared, catálogos consumidos — exigem acordo explícito de quem escreve, base e mudança. Responsabilidade por área não concede escrita simultânea no mesmo arquivo.
+7. Usar claude/<missao> e codex/<missao> em trabalho concorrente. Um integrador serializa main; verificar HEAD antes de publicar e rejeitar mudança de base inesperada. Sem force push para encobrir conflito.
+8. Preservar arquivos únicos, .git incompleto, work local alheio e temporários com limpeza bloqueada. Não executar reset, clean, checkout forçado ou remoção presumindo que tudo está no remoto.
+9. Entregar fonte, evidência e commit antes de passar trabalho. Confirmar conteúdo/blob remoto. Presença de asset ou CI verde não dá aprovação estética.
+10. Se houver conflito, documentar e combinar solução; não escolher um lado automaticamente. Bugs fora da responsabilidade viram BLOCKER com reprodução.
+11. Ao encerrar, arquivar somente reservas próprias, registrar entrega e lane IDLE ou estado real da missão de outro owner. Não iniciar outra missão.
+12. Locks são acordo entre agentes: aquisição atômica não impede agente que ignore o protocolo de escrever. Não alegar bloqueio absoluto ou confirmação de leitura inexistente.
 
-Este documento resolve o principal risco de trabalhar com mais de um chat/agente ligado ao mesmo projeto: dois agentes não compartilham memória automática e podem tentar editar o mesmo sistema ao mesmo tempo.
-
-## 1. GitHub é a memória compartilhada
-
-Nunca depender apenas do que foi dito em outro chat.
-
-Tudo que precisa sobreviver entre chats deve estar em um destes lugares:
-
-- código;
-- `docs/`;
-- task lane;
-- histórico de commits/PRs;
-- Linear para planejamento/espelho.
-
-## 2. Uma tarefa tem um owner
-
-Toda task ativa deve declarar `Owner`.
-
-Owners principais:
-
-- `GPT-5.6 SOL`
-- `CODEX`
-
-Se a task não tiver owner, não executar até classificar.
-
-## 3. Não editar a mesma área em paralelo
-
-Antes de alterar arquivos compartilhados, verificar a task da outra lane.
-
-Se o outro agente já estiver trabalhando na mesma área:
-
-- não sobrescrever;
-- registrar conflito;
-- esperar integração/handoff;
-- ou separar explicitamente arquivos/contratos.
-
-## 4. Fronteiras preferidas
-
-Sol tende a possuir:
-
-- `server/`;
-- `shared/` de contratos/dados/regras;
-- client core/gameplay lógico;
-- testes lógicos.
-
-Codex tende a possuir:
-
-- apresentação;
-- UI;
-- animação;
-- VFX;
-- assets;
-- mapas visuais;
-- integração visual.
-
-Os caminhos reais devem ser confirmados após sincronização do código; esta lista é arquitetural, não uma suposição de estrutura atual.
-
-## 5. Branches
-
-Para mudanças significativas ou quando duas lanes estiverem ativas ao mesmo tempo, preferir branches separados:
-
-- `sol/<task-slug>`
-- `codex/<task-slug>`
-
-Não deixar dois agentes empurrarem alterações não coordenadas direto em `main` ao mesmo tempo.
-
-Para mudança pequena sequencial, main pode ser usado apenas se não houver trabalho concorrente e o estado estiver limpo.
-
-## 6. Base commit
-
-Uma task importante pode registrar o commit/base a partir do qual começou.
-
-Se a base mudou muito antes do push, revalidar antes de integrar.
-
-## 7. Handoff
-
-Quando uma lane terminar algo que outra precisa:
-
-- commit primeiro;
-- registrar resumo curto;
-- registrar contratos/IDs relevantes;
-- atualizar task da próxima lane;
-- só então continuar.
-
-## 8. Não corrigir fora do escopo silenciosamente
-
-Se durante uma task visual o Codex encontrar bug lógico, registrar o bug/blocker em vez de refatorar servidor.
-
-Se durante uma task lógica o Sol encontrar problema puramente visual não necessário para a lógica, registrar handoff em vez de expandir a tarefa.
-
-## 9. Conflitos
-
-Se houver conflito Git:
-
-- não escolher um lado automaticamente sem entender;
-- preservar alterações funcionais de ambos quando compatíveis;
-- comparar intenção das duas tasks;
-- se a decisão for ambígua, parar e registrar o conflito.
-
-## 10. Atualização do cérebro
-
-Atualizar `docs/AI_CONTEXT.md` apenas para contexto duradouro.
-Atualizar `docs/PROJECT_STATE.md` quando o estado real do jogo mudar.
-Atualizar `docs/DECISIONS.md` quando uma decisão arquitetural/produto relevante for tomada.
-Atualizar `AGENTS.md` apenas quando a forma permanente de trabalho dos agentes mudar.
-
-## 11. Regra de saída
-
-Ao terminar uma task:
-
-- código consistente;
-- testes/validações proporcionais ao risco;
-- task marcada DONE;
-- resultado resumido;
-- task arquivada quando apropriado;
-- próxima lane recebe somente o contexto necessário.
+[Protocolo atual](BRAIN_LINK_NARULEM.md) · [Lanes](CHAT_LANES.md). SOL_CODEX_PROTOCOL é registro histórico substituído.

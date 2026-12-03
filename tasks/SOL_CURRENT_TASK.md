@@ -1,3 +1,9 @@
+# SOL — REGISTRO HISTÓRICO / IDLE
+
+**03/12/2026: responsabilidade de engenharia agora é do Codex (D-018).** Não executar a fila antiga automaticamente. O resultado abaixo é histórico; Validation24 posterior concluiu G2/G3 e 100% operacional.
+
+---
+
 # Sol Current Task
 
 **Status:** IDLE.

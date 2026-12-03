@@ -18,7 +18,7 @@ Regras críticas de gameplay permanecem no servidor. Cliente não ganha autorida
 
 ## D-003 — Divisão Sol ↔ Codex
 
-Status: ATIVA
+Status: SUBSTITUÍDA por D-018 quanto à divisão de responsabilidades/lanes; conteúdo histórico preservado.
 
 GPT-5.6 Sol é dono principal de lógica, arquitetura, sistemas, contratos e testes lógicos.
 Codex é usado cirurgicamente para integração visual/interativa, assets, animação, UI, VFX, ambiente e tarefas que precisam ver o jogo rodando.
@@ -37,7 +37,7 @@ Novos chats não dependem do histórico da conversa. GitHub guarda regras, estad
 
 ## D-006 — Duas task lanes
 
-Status: ATIVA
+Status: SUBSTITUÍDA por D-018 quanto à divisão de responsabilidades/lanes; conteúdo histórico preservado.
 
 - `tasks/SOL_CURRENT_TASK.md`: programação/lógica.
 - `tasks/CODEX_CURRENT_TASK.md`: visual/integração.
@@ -76,7 +76,7 @@ Todo chat/agente deve consultar o cérebro persistente. Trabalho simultâneo na 
 
 ## D-012 — Handoff por contratos
 
-Status: ATIVA
+Status: SUBSTITUÍDA por D-018 quanto à divisão de responsabilidades/lanes; conteúdo histórico preservado.
 
 Sol expõe IDs/eventos/estados claros. Codex consome esses contratos para apresentação. Se faltar contrato, Codex registra BLOCKER em vez de duplicar regra.
 
@@ -131,6 +131,18 @@ Status: **DIREÇÃO FUTURA**, não implementação aprovada neste momento.
 Em interiores definitivos do NARULEM, **o personagem humano genérico da prévia não é o herói final**: será substituído pelo **protagonista original do NARULEM**, modelado e animado em 3D e apresentado no runtime 2D por sprites/atlases conforme o pipeline híbrido D-009. A estética do personagem deve ser aprovada antes da integração; a Foundation02 rejeitada não é uma aprovação implícita.
 
 A `Casa do Vale` atual permanece intacta como protótipo isolado e como referência do jogo de terror futuro. Interiores de gameplay reais, entradas, navegação, colisões e sincronização multiplayer requerem contratos e implementação da lane Sol, seguidos de integração visual delimitada do Codex. Não alterar o proxy na branch de referência apenas por essa decisão.
+
+## D-018 — Claude visual, Codex engenharia e Brain Link
+
+Status: ATIVA — decisão explícita do usuário, registrada em 03/12/2026.
+
+Claude Code assume direção artística, identidade, sprites/pixel art, animações, cenários, UI/HUD, VFX/iluminação/câmeras, polimento e ferramentas artísticas/Animation Lab. Codex assume arquitetura, gameplay/combate, servidor/multiplayer, persistência, IA, economia/progressão, otimização, segurança, testes e integração técnica.
+
+Substitui a distribuição Sol/lógica ↔ Codex/visual de D-003/D-006/D-012. Sol e Jules permanecem como autoria/QA históricos, sem fila concorrente automática. Não reimplementar sistemas existentes por causa da mudança.
+
+Memória central: NARULEM_VISUAL_MASTER_HANDOFF.md. Filas: tasks/CLAUDE_CURRENT_TASK.md e tasks/CODEX_CURRENT_TASK.md. Brain Link existente é reutilizado com namespace NARULEM e reservas por recurso; não misturar regras do Brainrot Inc. Integração/publicação e arquivo misto têm um owner por vez.
+
+Preservar arte e fontes. Aprovação técnica/100% operacional não é aprovação estética. D-016/D-017 permanecem válidas; suas menções anteriores Sol/Codex são históricas: futuros contratos cabem ao Codex e produção visual ao Claude.
 
 ## Como adicionar decisão
 

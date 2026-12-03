@@ -1,14 +1,14 @@
 # AGENTS.md — NARULEM
 
-**Rotina confirmada pelo usuário em 12/10/2026:** este chat pertence à lane de artes visuais/integração. Após cada missão, consultar o GitHub e os prompts da lane Codex; registrar o que mudou, o que permaneceu e as pendências. Atualizar este guia para mudanças permanentes do fluxo; resultados detalhados ficam na task/arquivo e em PROJECT_STATE. Não depende de vigilância automática em background. A continuidade local anterior foi preservada em `docs/LOCAL_CONTINUITY_2026_10_12.md`; seus caminhos de máquina e resultados históricos não substituem o estado do checkout atual.
+**Divisão vigente — 03/12/2026:** Claude Code dirige a arte e o visual; Codex responde por programação, engenharia e integração técnica. Ler o [master visual](NARULEM_VISUAL_MASTER_HANDOFF.md) e o [protocolo Brain Link do NARULEM](docs/BRAIN_LINK_NARULEM.md). A rotina anterior que chamava este Codex de lane visual é histórica. Registrar alterações, preservações e pendências após cada missão, sem vigilância automática em background.
 
-**Fluxo vigente esclarecido pelo usuário em 12/10/2026 — execução local e entrega no GitHub:** o notebook pode ser usado normalmente para editar, programar, instalar dependências necessárias, testar e renderizar. A restrição anterior de trabalho exclusivamente remoto foi corrigida pelo próprio usuário; o objetivo é evitar acúmulo no SSD, não impedir execução local. Fonte compartilhada: `theuzimn/NARULEM`, branch `main`; checkout de trabalho: `outputs/narulem-github`.
+**Fluxo vigente esclarecido pelo usuário em 12/10/2026 — execução local e entrega no GitHub:** o notebook pode ser usado normalmente para editar, programar, instalar dependências necessárias, testar e renderizar. A restrição anterior de trabalho exclusivamente remoto foi corrigida pelo próprio usuário; o objetivo é evitar acúmulo no SSD, não impedir execução local. Fonte compartilhada: `theuzimn/NARULEM`, branch `main`; caminho histórico de checkout: `outputs/narulem-github`. Após reinstalação, a pasta `C:/Users/mathe/Documents/ChatGPT/Narulem` continua incompleta e contém trabalho local do Claude; verificar o ambiente antes de sincronizar, sem reset/limpeza destrutiva.
 
 - Ao concluir uma missão, enviar código, fontes editáveis, assets necessários e documentação ao GitHub; conferir o commit remoto e a integridade dos arquivos antes da limpeza local.
 - Depois do envio confirmado, limpar temporários, caches e artefatos reproduzíveis criados pela missão quando não estiverem em uso. Remover cópias redundantes concluídas somente após confirmar que todo conteúdo necessário está recuperável no destino. Manter um checkout de trabalho enxuto; evitar novos clones, ZIPs, backups repetidos e exportações duplicadas sem necessidade.
 - Preservar saves reais, credenciais, referências privadas, alterações não enviadas e qualquer arquivo único sem cópia verificada. Não enviá-los automaticamente ao GitHub para liberar espaço. Não remover arquivos rastreados isoladamente de forma que quebre o checkout; não afetar outros projetos/processos. Antes de remoção recursiva, conferir caminho absoluto e limitar a limpeza aos alvos da missão.
 - Mostrar as prévias no próprio chat para aprovação. Não gerar pacotes/downloads como entrega padrão. Aprovação técnica não substitui aprovação estética.
-- Consultar contexto e prompts da lane visual e registrar alterações/preservações/pendências após cada missão. Informar a limpeza realmente realizada e o espaço liberado quando medido; não prometer armazenamento zero nem alegar envio, limpeza ou testes sem verificação.
+- Consultar contexto e prompts da sua lane e registrar alterações/preservações/pendências após cada missão. Informar a limpeza realmente realizada e o espaço liberado quando medido; não prometer armazenamento zero nem alegar envio, limpeza ou testes sem verificação.
 
 ### Regra permanente — GitHub-first / não acumular no computador
 
@@ -27,20 +27,14 @@ Este arquivo é a constituição curta e permanente para qualquer agente que tra
 
 ## 1. Ordem obrigatória de leitura
 
-Antes de agir:
+1. Leia este AGENTS.md.
+2. Leia docs/AI_CONTEXT.md e docs/PROJECT_STATE.md.
+3. Identifique sua lane: Codex lê tasks/CODEX_CURRENT_TASK.md; Claude lê tasks/CLAUDE_CURRENT_TASK.md.
+4. Consulte docs/BRAIN_LINK_NARULEM.md, as mensagens e reservas pertinentes ao projeto.
+5. Leia os documentos citados pela missão. Claude lê integralmente NARULEM_VISUAL_MASTER_HANDOFF.md na assunção visual.
+6. Abra somente código e dependências necessários.
 
-1. leia este `AGENTS.md`;
-2. leia `docs/AI_CONTEXT.md`;
-3. leia `docs/PROJECT_STATE.md`;
-4. identifique sua lane de trabalho;
-5. se você for GPT-5.6 Sol, leia `tasks/SOL_CURRENT_TASK.md`;
-6. se você for Codex, leia `tasks/CODEX_CURRENT_TASK.md`;
-7. leia apenas a documentação específica citada pela sua tarefa;
-8. abra apenas os arquivos de código necessários e suas dependências diretas.
-
-`tasks/CURRENT_TASK.md` existe apenas como ponte de compatibilidade e aponta para as duas lanes.
-
-**Não faça varredura do repositório inteiro por padrão.**
+tasks/CURRENT_TASK.md é ponteiro; SOL_CURRENT_TASK.md preserva histórico, sem fila concorrente ativa. Não fazer varredura ampla por padrão; a transferência documental abrangente foi exceção explicitamente pedida pelo usuário.
 
 ## 2. Regra de verdade
 
@@ -71,48 +65,21 @@ Portanto:
 
 Detalhes: `docs/CHAT_LANES.md` e `docs/CONCURRENCY_AND_SYNC.md`.
 
-## 4. Donos das camadas
+## 4. Donos das camadas — decisão do usuário, 03/12/2026
 
-### GPT-5.6 Sol — lane de programação / lógica / contratos
+### Claude Code — direção artística e visual
+Design gráfico, identidade visual, pixel art/sprites, personagens/inimigos/chefes, animações de armas e combate, cenários/biomas, UI/HUD/experiência visual, VFX/partículas/iluminação, câmera/apresentação cinematográfica, fluidez e polimento. Inclui Blender, Animation Lab e ferramentas de produção artística, preservando contratos de programação.
 
-Responsável principalmente por:
+Task: `tasks/CLAUDE_CURRENT_TASK.md`. Memória principal: `NARULEM_VISUAL_MASTER_HANDOFF.md`.
 
-- arquitetura;
-- sistemas centrais;
-- servidor;
-- autoridade de multiplayer;
-- persistência/save;
-- inventário e regras de itens;
-- combate, dano, stamina, cooldowns, frame data e cancel windows;
-- física e state machines;
-- IA de inimigos e bosses;
-- quests e progressão;
-- dados, schemas, IDs, eventos e contratos;
-- testes lógicos;
-- refatorações estruturais.
+### Codex — programação e engenharia
+Arquitetura, gameplay e combate lógico, servidor/multiplayer/autoridade, banco/persistência, IA de NPCs, economia/progressão, otimização/segurança/testes e integração técnica dos materiais do Claude. Preserva as implementações e contratos históricos do Sol; não os refaz por mudança de owner.
 
-A tarefa ativa do Sol vive em `tasks/SOL_CURRENT_TASK.md`.
+Task: `tasks/CODEX_CURRENT_TASK.md`.
 
-### Codex — lane visual / integração / interação
+A divisão anterior Sol/lógica e Codex/visual foi substituída pelo usuário. Sol e Jules permanecem registrados como autoria/QA históricos; não são filas concorrentes automaticamente ativadas. A responsabilidade não autoriza missão nova nem aprovação estética pelo agente.
 
-Responsável principalmente por tarefas que ganham valor ao abrir o jogo, observar e iterar:
-
-- personagem;
-- armas visuais;
-- animações;
-- VFX;
-- ambiente e iluminação;
-- mapas/tiles/decoração;
-- menus;
-- HUD;
-- UI/UX;
-- responsividade visual/mobile;
-- integração de assets;
-- revisão visual e capturas.
-
-A tarefa ativa do Codex vive em `tasks/CODEX_CURRENT_TASK.md`.
-
-Codex não deve reimplementar lógica já resolvida pelo Sol.
+Animation Lab é compartilhado por responsabilidade: Claude cuida da experiência artística, Codex dos contratos, relógio, loaders, invariantes e integração. Arquivo misto exige owner único combinado antes de editar.
 
 ## 5. Política econômica do Codex
 
@@ -129,15 +96,9 @@ Objetivo: reduzir leituras, loops de ferramentas e consumo de créditos sem redu
 
 ## 6. Regra anti-duplicação
 
-Durante uma tarefa, a camada tem dono.
+Cada tarefa e arquivo tem um owner ativo. Claude e Codex não executam a mesma implementação em paralelo. O visual consome os contratos existentes; se precisar de novo dado/evento/regra, registra BLOCKER para Codex e continua apenas o trabalho independente autorizado. Codex fornece contrato e integração técnica, sem redesenhar arte do Claude.
 
-Sol e Codex não devem executar a mesma implementação em paralelo.
-
-Se Codex precisar de um novo dado/evento vindo da lógica, ele deve **parar e registrar um `BLOCKER`** em vez de alterar silenciosamente servidor, regras de combate ou contratos centrais.
-
-O Sol resolve o contrato; depois a tarefa visual continua.
-
-Se o Sol identificar que uma tarefa é puramente visual/interativa, ele não deve gastar tempo reimplementando essa apresentação: deve preparar contratos/contexto e registrar a missão em `tasks/CODEX_CURRENT_TASK.md`.
+Antes de alterar arquivo misto, combinar caminho exato, base, branch, finalidade e integrador pelo Brain Link. Uma reserva de publicação não transfere propriedade de assets. Não apagar arquivos/reservas alheios nem refazer trabalho por desconhecer seu histórico.
 
 ## 7. Regra para vários chats no mesmo projeto
 
@@ -148,7 +109,7 @@ Antes de alterar arquivos compartilhados:
 - consulte a task da outra lane;
 - identifique owner;
 - evite sobrescrever trabalho em andamento;
-- para mudanças significativas simultâneas, prefira branches `sol/<task>` e `codex/<task>`;
+- para mudanças significativas simultâneas, prefira branches `claude/<task>` e `codex/<task>`;
 - se houver sobreposição ou conflito, pare e registre coordenação/BLOCKER.
 
 Detalhes: `docs/CONCURRENCY_AND_SYNC.md`.
@@ -229,41 +190,18 @@ Narulem deve manter identidade original.
 
 ## 12. Filosofia de teste
 
-- Sol: testes de regras, dados, servidor, contratos e regressão lógica.
-- Codex: testes ligados à integração + inspeção visual + capturas quando fizer sentido.
-- Ampliar a suíte somente quando risco/dependência justificar.
-- Um teste passando não substitui inspeção visual para animação/UI/VFX.
+- Codex: regras, dados, servidor, contratos, segurança, regressão e integração técnica.
+- Claude: inspeção visual real, poses, animação, UI/VFX, capturas e QA artístico; testes técnicos das ferramentas em coordenação com Codex.
+- Ampliar a suíte conforme risco. Teste técnico não substitui inspeção visual nem aprovação estética do usuário.
+- 100% da campanha Animation Research é operacional, não aprovação de todos os assets.
 
-## 13. Duas lanes de tarefa
+## 13. Duas lanes atuais
 
-O projeto possui duas filas ativas independentes:
+- Claude: tasks/CLAUDE_CURRENT_TASK.md — direção/produção visual.
+- Codex: tasks/CODEX_CURRENT_TASK.md — programação/engenharia/integração técnica.
+- Sol e Jules: registros preservados, execução só com atribuição explícita coordenada.
 
-### Lane Sol
-Arquivo: `tasks/SOL_CURRENT_TASK.md`
-
-Usada apenas para programação, lógica, arquitetura, contratos, servidor, dados e testes lógicos.
-
-### Lane Codex
-Arquivo: `tasks/CODEX_CURRENT_TASK.md`
-
-Usada apenas para integração visual/interativa, animações, assets, mapas, UI, HUD, VFX e tarefas locais que exigem observar o jogo rodando.
-
-Cada tarefa deve informar:
-
-- objetivo;
-- contexto mínimo;
-- owner/lane;
-- o que já está pronto;
-- contratos disponíveis;
-- arquivos/pastas esperados;
-- áreas proibidas;
-- critérios de aceitação;
-- validação necessária;
-- condição de parada.
-
-Ao concluir uma tarefa, arquive um resumo em `tasks/archive/` e deixe a respectiva lane como `IDLE` até a próxima missão.
-
-Nunca use uma lane como desculpa para invadir a responsabilidade da outra.
+Cada missão declara objetivo, owner, base, contratos, caminhos permitidos/proibidos, critérios, validação, reservas e parada. Ao concluir, arquivar em tasks/archive e retornar à IDLE. Nunca substituir tarefa ativa de outra lane, iniciar outra missão ou interpretar recebimento de handoff como autorização de produção.
 
 ## 14. Documentos permanentes
 
@@ -274,7 +212,9 @@ Nunca use uma lane como desculpa para invadir a responsabilidade da outra.
 - `docs/DECISIONS.md` — decisões duradouras.
 - `docs/CHAT_LANES.md` — divisão dos chats/agentes.
 - `docs/CONCURRENCY_AND_SYNC.md` — sincronização/concorrência.
-- `docs/SOL_CODEX_PROTOCOL.md` — handoff entre Sol e Codex.
+- `docs/BRAIN_LINK_NARULEM.md` — coordenação atual Claude/Codex.
+- `NARULEM_VISUAL_MASTER_HANDOFF.md` — memória visual central.
+- `docs/SOL_CODEX_PROTOCOL.md` — protocolo histórico substituído, preservado.
 - docs específicos de arte, combate e versões conforme necessário.
 
 Não transforme este arquivo numa enciclopédia. Atualize `AGENTS.md` somente quando uma regra permanente da forma de trabalho mudar.

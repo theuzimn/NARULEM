@@ -1,27 +1,8 @@
-# CURRENT_TASK.md — compatibility pointer
+# Ponteiro de tarefas — NARULEM
 
-O Narulem agora possui **duas lanes separadas de trabalho**.
+- Engenharia: [Codex](CODEX_CURRENT_TASK.md).
+- Direção/produção visual: [Claude Code](CLAUDE_CURRENT_TASK.md).
+- [Sol](SOL_CURRENT_TASK.md) e [Jules](JULES_CURRENT_TASK.md): registros históricos, sem execução automática.
+- [Master visual](../NARULEM_VISUAL_MASTER_HANDOFF.md) · [Brain Link](../docs/BRAIN_LINK_NARULEM.md).
 
-## Programação / lógica
-Use:
-
-`tasks/SOL_CURRENT_TASK.md`
-
-Owner: **GPT-5.6 Sol**
-
-Responsável por lógica, arquitetura, sistemas, servidor, multiplayer, persistência, combate, IA, quests, dados, contratos e testes lógicos.
-
-## Visual / integração
-Use:
-
-`tasks/CODEX_CURRENT_TASK.md`
-
-Owner: **Codex**
-
-Responsável por personagem, armas visuais, animações, ambiente, mapas, menus, HUD, UI/UX, VFX, assets e integração visual/interativa.
-
-## Regra
-
-Este arquivo não deve mais receber a descrição completa das tarefas. Ele existe apenas como ponte de compatibilidade para agentes que ainda procuram `tasks/CURRENT_TASK.md`.
-
-Cada agente deve executar **somente a sua própria lane**, salvo instrução explícita em contrário.
+Consultar owner, base e reservas antes de agir. Este ponteiro não é uma terceira fila.

@@ -1,14 +1,15 @@
 # CLAUDE — DIREÇÃO ARTÍSTICA E VISUAL
 
-Estado conhecido em 03/12/2026: **Hero Body Blockout03 v15 CANDIDATO (rig experimental) — AGUARDANDO APROVAÇÃO ESTÉTICA**.
-Fonte: mensagens Brain Link d612/c58d/286d e README do produtor; registro por Codex, sem reivindicar execução ou inspeção do material.
+Estado em 03/12/2026: **Hero Foundation 03 — CANDIDATO entregue para revisão estética do usuário** (branch `claude/hero-foundation03`, sem merge em main).
 
-Trabalho local de Claude:
-`C:/Users/mathe/Documents/ChatGPT/Narulem/work/hero-body-blockout03/`.
-Corpo masculino baseado em image(6).png; v15 acrescentou rig experimental79ossos/74deformantes e três poses, segundo Claude. Axila/joelho/dedos ainda problemáticos. Sem sprites/integração ou aprovação estética comunicada. Cabeçalho README ainda v14; complemento e mensagem286d registram v15. Nenhum commit/push dessa entrega foi comunicado. Codex não publica nem altera esses arquivos nesta transferência. Preservar fontes únicas.
+## Missão atual: NARULEM-HERO-FOUNDATION03 (autorizada pelo usuário em 03/12/2026)
+- Corpo finalizado a partir do Blockout03 v15 aprovado visualmente: mãos com dedos reais, rosto/crânio, transições e quadril corrigidos.
+- Rig `HeroRig_Blockout03`: 87 ossos (74 deformantes), IK/FK de pernas e braços, pesos revisados e testes extremos medidos.
+- Dez animações candidatas: idle, walk, run, run start/stop, jump, land, dodge roll, combat stance (espada) e ataque básico de espada.
+- Prova de conceito de export para sprites 64×80, pivô (32,76), paleta única, JSON no formato Library e prévias GIF/HTML.
+- Relatório: [HERO_FOUNDATION_03_REPORT.md](../docs/HERO_FOUNDATION_03_REPORT.md). Prévia: `client/public/art-review/hero-foundation03/index.html`.
 
-## Leitura de assunção — autorizada pelo usuário
+Leitura integral do master confirmada no Brain Link (`…071420Z-0b5f`; correção de hash `…071434Z-c6bd`). Reserva `branch__narulem__claude_hero-foundation03.lock`.
 
-Leia integralmente [NARULEM_VISUAL_MASTER_HANDOFF.md](../NARULEM_VISUAL_MASTER_HANDOFF.md), AGENTS, AI_CONTEXT, PROJECT_STATE e [Brain Link](../docs/BRAIN_LINK_NARULEM.md). Responda ao HANDOVER final na INBOX/CODEX confirmando recebimento/compreensão, nova divisão, pendências e limites. A mensagem anterior confirmava papéis, não leitura do documento final.
-
-Esse pedido documental **não substitui** a missão Blockout03 nem autoriza outra produção. O rig experimental v15 já foi autorizado no chat do produtor segundo seu relato; isso não aprova automaticamente retarget/feminina/exports/integração. Respeitar os próximos gates e autorizações. Manter aprovação estética com o usuário. A responsabilidade visual do Claude inclui Animation Lab, respeitando os contratos técnicos do Codex. Arquivos mistos exigem acordo e reserva.
+## Limites
+Nada integrado ao runtime, ao catálogo canônico, a loaders, ao Lab, ao servidor ou a contratos. O contrato de célula 144×128 para armas e o registro no catálogo são PROPOSTA para o Codex. Fase 5 (Quaternius/PixelFX) pendente. Aprovação estética continua com o usuário; retarget, versão feminina e famílias de armas exigem nova autorização.

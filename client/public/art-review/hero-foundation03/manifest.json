@@ -1,0 +1,297 @@
+{
+ "version": "art-hero-foundation03",
+ "status": "CANDIDATE (aesthetic approval pending)",
+ "frameWidth": 64,
+ "frameHeight": 80,
+ "pivot": [
+  32,
+  76
+ ],
+ "palette": [
+  [
+   22,
+   19,
+   28
+  ],
+  [
+   69,
+   78,
+   93
+  ],
+  [
+   91,
+   72,
+   67
+  ],
+  [
+   91,
+   72,
+   68
+  ],
+  [
+   92,
+   72,
+   68
+  ],
+  [
+   92,
+   73,
+   69
+  ],
+  [
+   119,
+   95,
+   85
+  ],
+  [
+   121,
+   131,
+   147
+  ],
+  [
+   141,
+   112,
+   100
+  ],
+  [
+   152,
+   123,
+   106
+  ],
+  [
+   158,
+   168,
+   179
+  ],
+  [
+   166,
+   135,
+   116
+  ],
+  [
+   177,
+   187,
+   199
+  ],
+  [
+   178,
+   144,
+   123
+  ],
+  [
+   187,
+   151,
+   128
+  ],
+  [
+   187,
+   151,
+   129
+  ],
+  [
+   188,
+   151,
+   129
+  ],
+  [
+   188,
+   152,
+   129
+  ],
+  [
+   188,
+   152,
+   130
+  ],
+  [
+   206,
+   174,
+   149
+  ],
+  [
+   222,
+   190,
+   163
+  ],
+  [
+   223,
+   189,
+   161
+  ],
+  [
+   223,
+   189,
+   162
+  ],
+  [
+   223,
+   190,
+   162
+  ]
+ ],
+ "pixelScaleMetres": 0.0295,
+ "camera": "orthographic, side view from -X, character faces right",
+ "outline": "1px outside silhouette, palette index 0",
+ "animations": {
+  "ART_idle_hf03": {
+   "frames": 24,
+   "fps": 12,
+   "loop": true,
+   "frameWidth": 64,
+   "frameHeight": 80,
+   "pivot": [
+    32,
+    76
+   ],
+   "image": "ART_idle_hf03.png",
+   "atlasSha256": "b5f36d173bbe009f2afc7a6a2b7eb37e0211dac2d9c38a4aefdb0e5ac7f379d2",
+   "libraryLoaderCompatible": true,
+   "status": "BLOCKOUT",
+   "framesTouchingBorder": 0
+  },
+  "ART_walk_hf03": {
+   "frames": 32,
+   "fps": 24,
+   "loop": true,
+   "frameWidth": 64,
+   "frameHeight": 80,
+   "pivot": [
+    32,
+    76
+   ],
+   "image": "ART_walk_hf03.png",
+   "atlasSha256": "ae40399ceb3c29f3575da7384a8637deadfe02180172f964541b07a4df354676",
+   "libraryLoaderCompatible": true,
+   "status": "BLOCKOUT",
+   "framesTouchingBorder": 0
+  },
+  "ART_run_hf03": {
+   "frames": 16,
+   "fps": 24,
+   "loop": true,
+   "frameWidth": 64,
+   "frameHeight": 80,
+   "pivot": [
+    32,
+    76
+   ],
+   "image": "ART_run_hf03.png",
+   "atlasSha256": "9b14c82a5989ff9f19f2c10c99aaa3e17279eefcaab068909bce07b5a8fa03bd",
+   "libraryLoaderCompatible": true,
+   "status": "BLOCKOUT",
+   "framesTouchingBorder": 0
+  },
+  "ART_run_start_hf03": {
+   "frames": 14,
+   "fps": 24,
+   "loop": false,
+   "frameWidth": 64,
+   "frameHeight": 80,
+   "pivot": [
+    32,
+    76
+   ],
+   "image": "ART_run_start_hf03.png",
+   "atlasSha256": "0398196fc70ffea0d3d432ca69583cd0045107e0e192d88a007635859eb230f9",
+   "libraryLoaderCompatible": true,
+   "status": "BLOCKOUT",
+   "framesTouchingBorder": 0
+  },
+  "ART_run_stop_hf03": {
+   "frames": 18,
+   "fps": 24,
+   "loop": false,
+   "frameWidth": 64,
+   "frameHeight": 80,
+   "pivot": [
+    32,
+    76
+   ],
+   "image": "ART_run_stop_hf03.png",
+   "atlasSha256": "1f24d1763c6f5975c34788ef9475b9b5de1a7fb9710ea8f46a48b8c49a176f0b",
+   "libraryLoaderCompatible": true,
+   "status": "BLOCKOUT",
+   "framesTouchingBorder": 0
+  },
+  "ART_jump_hf03": {
+   "frames": 20,
+   "fps": 24,
+   "loop": false,
+   "frameWidth": 64,
+   "frameHeight": 80,
+   "pivot": [
+    32,
+    76
+   ],
+   "image": "ART_jump_hf03.png",
+   "atlasSha256": "820f83e0de57f72219848b13f2e1148f1129987673c61d3888d406593ef0b50e",
+   "libraryLoaderCompatible": true,
+   "status": "BLOCKOUT",
+   "framesTouchingBorder": 0
+  },
+  "ART_land_hf03": {
+   "frames": 14,
+   "fps": 24,
+   "loop": false,
+   "frameWidth": 64,
+   "frameHeight": 80,
+   "pivot": [
+    32,
+    76
+   ],
+   "image": "ART_land_hf03.png",
+   "atlasSha256": "1bc8d09b33be25ea5efe0ff2329ab0c40ffd82e42089f4e577a2e7d1a58cdef2",
+   "libraryLoaderCompatible": true,
+   "status": "BLOCKOUT",
+   "framesTouchingBorder": 0
+  },
+  "ART_dodge_roll_hf03": {
+   "frames": 20,
+   "fps": 24,
+   "loop": false,
+   "frameWidth": 64,
+   "frameHeight": 80,
+   "pivot": [
+    32,
+    76
+   ],
+   "image": "ART_dodge_roll_hf03.png",
+   "atlasSha256": "8bf11172d841a306c5487084522e7a1859df80725962bade92ea7c18910b41a8",
+   "libraryLoaderCompatible": true,
+   "status": "BLOCKOUT",
+   "framesTouchingBorder": 4
+  },
+  "ART_combat_stance_sword_hf03": {
+   "frames": 16,
+   "fps": 12,
+   "loop": true,
+   "frameWidth": 144,
+   "frameHeight": 128,
+   "pivot": [
+    72,
+    124
+   ],
+   "image": "ART_combat_stance_sword_hf03.png",
+   "atlasSha256": "ac2d8abce54dcb912b380a7a17ee65d14f0a832ba5b566257c12b99ba0902090",
+   "libraryLoaderCompatible": false,
+   "status": "BLOCKOUT",
+   "framesTouchingBorder": 0
+  },
+  "ART_sword_attack_hf03": {
+   "frames": 24,
+   "fps": 24,
+   "loop": false,
+   "frameWidth": 144,
+   "frameHeight": 128,
+   "pivot": [
+    72,
+    124
+   ],
+   "image": "ART_sword_attack_hf03.png",
+   "atlasSha256": "325d6be623b2fecd3850220ea0117f7501ad3fe67daa9871bd8339857faa6b42",
+   "libraryLoaderCompatible": false,
+   "status": "BLOCKOUT",
+   "framesTouchingBorder": 0
+  }
+ }
+}

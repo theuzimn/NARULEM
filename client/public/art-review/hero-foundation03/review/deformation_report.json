@@ -1,0 +1,43 @@
+{
+  "rest": {
+    "volume_m3": 0.084508,
+    "self_hit_pairs": 118
+  },
+  "poses": {
+    "bracos_erguidos_150": {
+      "volume_ratio": 1.2196,
+      "self_hit_pairs": 118,
+      "new_hits_vs_rest": 0
+    },
+    "cotovelos_145": {
+      "volume_ratio": 1.007,
+      "self_hit_pairs": 400,
+      "new_hits_vs_rest": 282
+    },
+    "agachamento_profundo": {
+      "volume_ratio": 0.98,
+      "self_hit_pairs": 450,
+      "new_hits_vs_rest": 332
+    },
+    "torcao_tronco_cabeca": {
+      "volume_ratio": 0.9999,
+      "self_hit_pairs": 128,
+      "new_hits_vs_rest": 10
+    },
+    "punho_e_dedos": {
+      "volume_ratio": 1.0001,
+      "self_hit_pairs": 457,
+      "new_hits_vs_rest": 339
+    },
+    "chute_e_passada": {
+      "volume_ratio": 0.9938,
+      "self_hit_pairs": 197,
+      "new_hits_vs_rest": 79
+    },
+    "braco_cruzado": {
+      "volume_ratio": 1.0008,
+      "self_hit_pairs": 216,
+      "new_hits_vs_rest": 98
+    }
+  }
+}

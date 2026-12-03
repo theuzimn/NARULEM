@@ -48,3 +48,6 @@ Depois de publicado e verificado o documento, Codex envia HANDOVER com caminho l
 ## Persistência
 
 Fontes, decisões e entregas do NARULEM vão ao GitHub após verificação; o hub continua operacional local e não é copiado integralmente ao repo. O [manifesto de fontes](handoffs/VISUAL_MASTER_HANDOFF_SOURCES_2026_12_03.json) registra os documentos consultados. Conversas completas, informações do outro projeto, binários privados e segredos não são publicados.
+
+## Entrega efetiva e atualização concorrente
+Master inicial publicado em41236d4,17/17conteúdos remotos conferidos. HANDOVER entregue: BL-NARULEM-VISUAL-HANDOFF-CODEX-20261203T063503Z-c78a, com pedido de leitura integral/ACK. A nova INFO Claude286d registra Blockout03v15/rig79ossos; foi incorporada ao master e à task sem editar a produção do Claude. O suplemento de entrega aponta o commit atualizado; ainda não há confirmação de leitura integral do master nesta conferência.

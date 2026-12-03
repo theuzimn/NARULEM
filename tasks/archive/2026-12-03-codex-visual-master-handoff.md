@@ -27,3 +27,6 @@ Históricos de nuvem e anexos parcialmente acessíveis; ZIP84anexos com hashes h
 Auditorias paralelas foram necessárias pelo escopo explicitamente abrangente: história visual, pipeline e pesquisa tinham fontes independentes. Não houve agentes duplicando autoria. Claude já produziu contexto e Blockout03; foram consultados e preservados, sem refazer.
 
 Encerrar Codex em IDLE. Não iniciar outra missão, automação, Proxy05c, merge ou pesquisa.
+
+## Publicação e adendo de fechamento
+Commit inicial41236d4b6b02d5545043efdf3c0cfd44824130d6:17/17arquivos relidos no remoto, textos iguais, diff só documentação. HANDOVER c78a entregue e conferido na caixa Claude. INFO Claude286d recebida durante fechamento: Blockout03v15/rig79ossos com limitações; adendo incorporado ao master/task/estado sem inspeção ou edição artística. ACK de leitura integral ainda pendente. [Comprovante](../../docs/handoffs/VISUAL_MASTER_HANDOFF_DELIVERY_2026_12_03.json).

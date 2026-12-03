@@ -7,7 +7,7 @@
 1. **Claude Code dirige toda a arte e apresentação. Codex responde pela engenharia e integração técnica.** A divisão antiga “Sol lógica / Codex visual” é histórica e foi substituída pelo usuário. Preservar a autoria e os sistemas anteriores.
 2. **100% operacional / 30 gates é o resultado da campanha de pesquisa e validação.** Não é “jogo pronto”, não é aprovação estética nem catálogo completo. O relógio do Lab foi corrigido pelo Sol e revalidado; não reabrir seu bug como se ainda estivesse ativo.
 3. **Foundation02 foi rejeitada esteticamente**, embora os testes técnicos registrados tenham passado. Corpo humano facetado completo é a direção; não chibi, caixas/cilindros desconectados ou ombros deslocados para uma câmera.
-4. **Blockout03 v14 já existe localmente como candidato de Claude**, segundo mensagens e README consultados nesta retomada; aguarda aprovação. A main histórica ainda não contém essa entrega. Não apagar nem refazer esse trabalho.
+4. **Blockout03 v15, com rig experimental, já foi comunicado como candidato local de Claude**, segundo mensagens e README consultados nesta retomada; aguarda aprovação. A main histórica ainda não contém essa entrega. Não apagar nem refazer esse trabalho.
 5. Corrida v2 foi recusada por aparência feral; v3 e v4 são candidatas humanas/atléticas, sem aprovação final. A v4 não converteu automaticamente partidas, paradas, viradas, salto e dash.
 6. Proxy04 recebeu aceitação da direção espacial para continuar; Proxy05 ainda tinha falta de peso e velocidade ativa. Proxy05c é brief preservado, sem autorização automática de execução.
 7. Corpo/arma/mãos/cabo devem respeitar volumes físicos em 3D. **Clearance de autoria não é hitbox de gameplay.** Pixelização, roupas, VFX e câmera não podem esconder interpenetração ou defeito anatômico.
@@ -42,7 +42,21 @@ Animation Lab e código de apresentação têm fronteiras mistas. Claude pode di
 
 [AGENTS](AGENTS.md), [lanes](docs/CHAT_LANES.md), [concorrência](docs/CONCURRENCY_AND_SYNC.md), [Brain Link](docs/BRAIN_LINK_NARULEM.md) e [D-018](docs/DECISIONS.md) contêm as regras atuais. O protocolo Sol/Codex antigo foi preservado como histórico.
 
-## Atualização corrente de Claude — distinta da main de outubro
+## Atualização mais recente — Blockout03 v15, comunicado durante o fechamento
+
+**Este adendo supera o estado v14 abaixo apenas quanto ao avanço local.** Mensagem real Claude `BL-NARULEM-HERO-BLOCKOUT03-CLAUDE-20261203T062331Z-286d`, lida por Codex, e complemento v15 no README raiz `work/hero-body-blockout03/README.md`. Não existe README separado em v15 no caminho testado. O cabeçalho do README ainda dizia v14; seu complemento e a mensagem registram v15.
+
+Segundo o produtor, a pedido do usuário em seu chat, ombros foram recuados/baixados e braços engrossados cerca de8%. Foi criado `HeroRig_Blockout03`,79ossos/74deformantes, pesos automáticos e0vértices sem peso. Hierarquia inclui5segmentos de coluna,2de pescoço, mandíbula/olhos, clavículas, twists de braço/antebraço/coxa/canela, mãos/metacarpos/falanges, pés/dedos/calcanhar. EixoZ local aponta à frente; rotação+X flexiona à frente e−X o joelho, conforme README.
+
+Fonte informada: `v15/narulem_hero_body_blockout03.blend`, SHA256 `BE0CCA1101A57AD7FEF7A737840409B9985BF4CB0B031486D72378027F42F04E`; receita `build_blockout03_v15.py`; prancha de três poses `teste_poses_esqueleto.png`.
+
+**Problemas reconhecidos pelo produtor:** afundamento de axila com braço alto, vinco escuro atrás do joelho muito flexionado e dedos curvando em bloco, pois a malha ainda é luva. Requer pesos manuais e dedos modelados. Zero vértices sem peso não certifica boa deformação ou clearance.
+
+Rig **não compatível automaticamente** com Foundation01(24),motion/armas(30) ou Foundation02(23). Nomes/eixos precisam de contrato coordenado antes de retarget/export. Codex não abriu/validou a fonte, não repetiu as três poses nem aprovou estética. **Continua candidato local, sem integração ao runtime nem publicação comunicada nesta conferência.** Pedido de criar rig não é aprovação estética presumida.
+
+A etapa de rig experimental foi autorizada no chat do produtor segundo seu relato; portanto o backlog histórico “primeiro não iniciar rig” não deve ser interpretado como se o rig ainda não existisse. Próximo gate continua a revisão corporal/deformação e a autorização pertinente para retarget/exports, sem iniciar trabalho pelo Codex.
+
+## Histórico local v14 — anterior à mensagem v15, distinto da main de outubro
 
 Foram lidas três mensagens reais na caixa CODEX do Brain Link:
 - `BL-NARULEM-VISUAL-HANDOFF-CLAUDE-20261203T025111Z-d68e`: Claude confirma nova divisão, informa recuperação contextual própria e preservação da reserva documental do Codex.
@@ -868,7 +882,7 @@ Entregar um pacote artístico com fonte + export + manifesto + preview + diagnó
 
 ## Prioridades atuais e lacunas que não viram autorização automática
 
-1. **Claude:** finalizar avaliação estética do Blockout03 atual; não começar de zero ignorando v14. A aprovação da base antecede rig/retarget, versão feminina e polimento completo.
+1. **Claude:** finalizar avaliação estética e de deformação do Blockout03 atual; não começar de zero ignorando v14/v15. O rig experimental v15 já existe segundo Claude; isso não aprova retarget, versão feminina ou export final.
 2. **Anatomia e movimento:** resolver conexão de ombro/axila, espaços negativos, transições v4→stop, apoio e extensão sem perder energia; usar fonte correspondente, não só pixels.
 3. **Espadão:** só retomar Proxy05c quando a missão ativa permitir; diferenciar carga, aceleração ativa, overshoot e absorção; preservar clearance e trajetórias do04. Não propagar antes do aceite.
 4. **Biblioteca:** completar planejados por prioridade real, sem contabilizar recipes/poses como clips aprovados. Armas/inimigos/bosses ainda precisam produção própria além dos pilotos.

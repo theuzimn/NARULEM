@@ -1698,6 +1698,18 @@
       "bytes": 42589,
       "sha256": "a453cfa7de2fae46a0e374417a406b51f4faf16b95948f7aa423f9b2faf929cd",
       "inspection": "Consulta parcial de contexto/ambiente e histórico do produtor; não tratado como comprovação independente"
+    },
+    {
+      "path": "C:/Users/mathe/Documents/Codex/2026-11-15/quero-iniciar-um-projeto-comercial-de/BRAINLINK/INBOX/CODEX/BL-NARULEM-HERO-BLOCKOUT03-CLAUDE-20261203T062331Z-286d.md",
+      "bytes": 1320,
+      "sha256": "53541be16fd74b8f6cea744265151f667fcc35d3903c5cf08db88227d3f037cb",
+      "inspection": "Mensagem integral lida; relato de rig v15 experimental, não validação independente"
+    },
+    {
+      "path": "C:/Users/mathe/Documents/ChatGPT/Narulem/work/hero-body-blockout03/README.md",
+      "bytes": 5214,
+      "sha256": "25fae5602fdb00f4f1faaa9f2b085eabf8e7a5ee9019b0ca8c9aba70ed4d0ebe",
+      "inspection": "Segundo snapshot lido: complemento v15 e limitações; cabeçalho v14 desatualizado"
     }
   ],
   "local_chat_snapshots": [

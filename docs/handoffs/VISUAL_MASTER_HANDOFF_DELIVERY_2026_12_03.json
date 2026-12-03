@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-03",
+  "initial_commit": "41236d4b6b02d5545043efdf3c0cfd44824130d6",
+  "initial_publication_verified": [
+    {
+      "path": "AGENTS.md",
+      "match": true,
+      "sha": "3b89ab4167614e0523b917219f8d8f1ec4dadd0f",
+      "isError": false,
+      "characters": 13946
+    },
+    {
+      "path": "docs/AI_CONTEXT.md",
+      "match": true,
+      "sha": "7bf6a3707f08475a7594104f4d9d44bf67ea4bf1",
+      "isError": false,
+      "characters": 14379
+    },
+    {
+      "path": "docs/CHAT_LANES.md",
+      "match": true,
+      "sha": "53e8297dc8c6a64568b470361beb01410fc003c8",
+      "isError": false,
+      "characters": 1716
+    },
+    {
+      "path": "docs/CONCURRENCY_AND_SYNC.md",
+      "match": true,
+      "sha": "e6c86322b970336a50df8dc83cef7d6434d5970b",
+      "isError": false,
+      "characters": 2363
+    },
+    {
+      "path": "docs/SOL_CODEX_PROTOCOL.md",
+      "match": true,
+      "sha": "6619f44e57fe51a87f9f82b3256f46f15aeaee1c",
+      "isError": false,
+      "characters": 5142
+    },
+    {
+      "path": "docs/DECISIONS.md",
+      "match": true,
+      "sha": "b73a6a183bb675aecdfce453b81bfd726469ade4",
+      "isError": false,
+      "characters": 9028
+    },
+    {
+      "path": "tasks/SOL_CURRENT_TASK.md",
+      "match": true,
+      "sha": "67f2b6b2a704c95badcd57fa13ce38648e373f3e",
+      "isError": false,
+      "characters": 1854
+    },
+    {
+      "path": "tasks/CURRENT_TASK.md",
+      "match": true,
+      "sha": "1e4b814ac9d477a9bedd73b16b9e8aa556353be2",
+      "isError": false,
+      "characters": 445
+    },
+    {
+      "path": "docs/PROJECT_STATE.md",
+      "match": true,
+      "sha": "2ec66194c1dc914dd32c46161f87bd30e1c727fc",
+      "isError": false,
+      "characters": 70942
+    },
+    {
+      "path": "docs/IMMUTABLE_RULES.md",
+      "match": true,
+      "sha": "dd72f22bf7957440bcdea09fcaba5f5e2b658ac3",
+      "isError": false,
+      "characters": 3530
+    },
+    {
+      "path": "docs/BRAIN_LINK_NARULEM.md",
+      "match": true,
+      "sha": "f18ca608f2d67ece7684673b60db0f1b638072a1",
+      "isError": false,
+      "characters": 4556
+    },
+    {
+      "path": "tasks/CODEX_CURRENT_TASK.md",
+      "match": true,
+      "sha": "d6e557189a2bf830b183f5a2c837f819d8318f7d",
+      "isError": false,
+      "characters": 809
+    },
+    {
+      "path": "tasks/CLAUDE_CURRENT_TASK.md",
+      "match": true,
+      "sha": "320d0ae60772db433b2d759037fb121aa12fd98b",
+      "isError": false,
+      "characters": 1440
+    },
+    {
+      "path": "CLAUDE.md",
+      "match": true,
+      "sha": "2aaf84c4ad0ec45bcb3bfa83ffdb8e078c85cb19",
+      "isError": false,
+      "characters": 631
+    },
+    {
+      "path": "NARULEM_VISUAL_MASTER_HANDOFF.md",
+      "match": true,
+      "sha": "1111d3610d125629b32bdfdbd380c699de514a64",
+      "isError": false,
+      "characters": 140337
+    },
+    {
+      "path": "docs/handoffs/VISUAL_MASTER_HANDOFF_SOURCES_2026_12_03.json",
+      "match": true,
+      "sha": "179a953d367930c3956a3b4f87f188181eaeee9c",
+      "isError": false,
+      "characters": 79547
+    },
+    {
+      "path": "tasks/archive/2026-12-03-codex-visual-master-handoff.md",
+      "match": true,
+      "sha": "3ceec218f886424953d9ef66f5c3e5c13f9e5cd0",
+      "isError": false,
+      "characters": 2994
+    }
+  ],
+  "initial_handover": {
+    "id": "BL-NARULEM-VISUAL-HANDOFF-CODEX-20261203T063503Z-c78a",
+    "path": "C:/Users/mathe/Documents/Codex/2026-11-15/quero-iniciar-um-projeto-comercial-de/BRAINLINK/INBOX/CLAUDE/BL-NARULEM-VISUAL-HANDOFF-CODEX-20261203T063503Z-c78a.md",
+    "sha256": "c6c05531373633f748c7ac1e32f4b9f7bc7d100884a744ec7b8855e0ffb0c314",
+    "delivered_and_read_back": true
+  },
+  "updated_master_sha256": "2f0f39ef2c786892967c45eb058c38f1bbdf338db4acabdc54eade41584a494c",
+  "followup": "Atualização v15 incorporada ao master, task, estado e fontes no commit que contém este comprovante; suplemento Brain Link identificará esse commit após verificação",
+  "ack_status": "Pendente confirmação de leitura integral; mensagem anterior de Claude confirma papéis, não o master final",
+  "preservation": "Somente documentação; nenhum arquivo de arte/produção ou work do Claude alterado; registros Brain Link alheios preservados por append verificado"
+}

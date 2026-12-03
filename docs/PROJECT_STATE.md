@@ -2,6 +2,9 @@
 
 ## Transferência visual Claude/Codex — 03/12/2026
 
+**Atualização posterior recebida durante o fechamento:** Claude comunicou Blockout03v15 com rig experimental79ossos/74deformantes e três poses testadas por ele; README aponta axila/joelho/dedos ainda problemáticos. Candidato local, incompatível automaticamente com rigs antigos; sem integração/aprovação estética/publicação comunicada. Codex somente leu mensagem/README, sem testar a malha. Este adendo supera v14 como versão local mais recente informada. Ver master, seção v15.
+
+
 A pedido explícito do usuário, Claude Code assume direção artística e visual; Codex assume engenharia, contratos, testes e integração técnica. [Memória visual central](../NARULEM_VISUAL_MASTER_HANDOFF.md) · [Brain Link](BRAIN_LINK_NARULEM.md) · [D-018](DECISIONS.md#d-018--claude-visual-codex-engenharia-e-brain-link). Esta entrega é documental; nenhuma animação, asset ou gameplay foi alterado.
 
 A base remota examinada foi `3e23c62e9de29d31ff179f5f685b48582d5f1c1d`. Validation24 permanece 100% operacional/30 gates: não é aprovação estética. Foundation02 foi rejeitada esteticamente; catálogo com 248 entradas/234 PLANNED/14 POLISH/0 APPROVED; corrida v4 é candidata. PR6/7 continuam drafts abertos, sem merge.

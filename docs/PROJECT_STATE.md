@@ -4,6 +4,8 @@
 
 **Implementação testada na branch `codex/living-world-v1`, candidata à integração; sem merge/deploy automático. Codex IDLE ao encerrar.** [Relatório completo](LIVING_WORLD_V1_PHASE1_REPORT.md) · [Missão arquivada](../tasks/archive/2026-12-03-codex-living-world-v1-phase1.md).
 
+Entrega publicada no [PR #8](https://github.com/theuzimn/NARULEM/pull/8), código/testes `7c2454c`, 18/18 hashes de arquivos conferidos pela API GitHub. Limpeza de `node_modules`/`dist` desta missão bloqueada por revisão automática (`blocked by policy`); ~305 MiB permanecem, sem contorno do bloqueio. Detalhes no relatório.
+
 Quatro NPCs reais usam identidade, personalidade, memória e relações direcionais persistentes no SQLite existente. Contatos válidos produzem reconhecimento individual; perigo próximo afeta a abordagem do diálogo. Relações NPC–NPC têm API validada, sem encontros/rotinas autônomos nem memórias fictícias. Quests/recompensas/combate preservados; nenhum asset, animação, cliente ou arquivo do Claude alterado.
 
 QA: 182/182 Vitest (36 novos), 11/11 checks HTTP/ws/SQLite real com reinício, regressão multiplayer, typecheck/build/lint e revisão independente PASS. Limites: distância sem oclusão, retenção futura de receipts, sem replay de escrita malsucedida, sem atomicidade entre memória e recompensa. Sem QA visual nesta missão.

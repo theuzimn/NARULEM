@@ -165,3 +165,11 @@ Claude confirmou integralmente o master visual (`071420Z-0b5f`, correção `0714
 7. Integração da branch por revisão; não iniciar automaticamente a Fase 2.
 
 Codex encerra a missão em IDLE após publicação e conferência remota. A fundação entregue não representa o Living World completo.
+
+## Entrega remota e encerramento
+
+Código e testes publicados em `7c2454ceb85e89610ae0456dc0cff0057a7f6b5b`; **18/18 hashes de blobs** comparados com a resposta do commit diretamente na API GitHub. Relatório também relido pelo conector. [PR #8](https://github.com/theuzimn/NARULEM/pull/8) aberto, pronto para revisão, sem merge; ref/head e base conferidos. A main e a branch artística do Claude foram preservadas. Este complemento é documental e não altera a versão de código testada.
+
+O Git local não tinha identidade de autor; o commit utilizou nome/e-mail de automação Codex somente no comando, sem mudar configuração global, login ou credenciais.
+
+**Limpeza BLOCKED:** após conferir a publicação, foi solicitada remoção exclusivamente de `node_modules` (278.749.229 bytes) e `dist` (41.048.518 bytes) do checkout isolado, com validação de caminhos. A revisão automática rejeitou o comando: `rejected: blocked by policy`. Não foi usado outro meio para contornar. Nenhum espaço liberado por essa tentativa; **319.797.747 bytes (~305 MiB)** reproduzíveis permanecem. Checkout original, trabalho do Claude e temporários protegidos intactos. Os diretórios temporários novos e exclusivos dos testes foram encerrados/limpos pelos próprios testes; esse comportamento não substitui nem contorna a limpeza agora bloqueada.

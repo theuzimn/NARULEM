@@ -5,6 +5,8 @@ import type { ItemId, ItemStack, PlayerState } from '../../shared/types.js';
 import { CONFIG } from '../../shared/config.js';
 import { addItem } from './inventory.js';
 import { safePlayerState } from './player.js';
+import { SqliteNpcRepository } from './living-world/repository.js';
+import type { NpcRepository } from './living-world/model.js';
 
 export interface Account { id: string; name: string; tokenHash: string; player: PlayerState }
 export interface ClearRecord { id: string; boss: string; group: string[]; durationMs: number; date: string }
@@ -18,9 +20,12 @@ export interface PlayerRepository {
   close(): void;
 }
 
-/** Gameplay depends on this interface, never SQLite statements. */
-export class SqlitePlayerRepository implements PlayerRepository {
+export interface WorldRepository extends PlayerRepository { readonly npcs: NpcRepository }
+
+/** Gameplay depends on the repository interfaces, never SQLite statements. */
+export class SqlitePlayerRepository implements WorldRepository {
   readonly database: DatabaseSync;
+  readonly npcs: SqliteNpcRepository;
   constructor(path: string) {
     if (path !== ':memory:') mkdirSync(dirname(path), { recursive: true });
     this.database = new DatabaseSync(path);
@@ -30,6 +35,8 @@ export class SqlitePlayerRepository implements PlayerRepository {
       CREATE TABLE IF NOT EXISTS player_boss_clears(player_id TEXT NOT NULL REFERENCES players(id), boss TEXT NOT NULL, clear_id TEXT NOT NULL REFERENCES boss_clears(id), clear_date TEXT NOT NULL, PRIMARY KEY(player_id,boss));
       CREATE TABLE IF NOT EXISTS pending_rewards(player_id TEXT NOT NULL REFERENCES players(id), item_id TEXT NOT NULL, quantity INTEGER NOT NULL, PRIMARY KEY(player_id,item_id));
       PRAGMA user_version=3;`);
+    try { this.npcs = new SqliteNpcRepository(this.database); }
+    catch (error) { this.database.close(); throw error; }
   }
   findByName(name: string): Account | null {
     const row = this.database.prepare('SELECT id,name,token_hash,state FROM players WHERE name_key=?').get(name.toLowerCase()) as {id: string; name: string; token_hash: string; state: string} | undefined;

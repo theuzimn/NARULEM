@@ -20,7 +20,7 @@ export async function createGameServer(options: GameServerOptions = {}) {
     response.setHeader('Cache-Control', 'no-cache');
     if (request.url === '/health') {
       response.setHeader('Content-Type', 'application/json');
-      response.end(JSON.stringify({ ok: true, players: world.players.size, tick: world.tick, version: '0.4.0' }));
+      response.end(JSON.stringify({ ok: true, players: world.players.size, tick: world.tick, version: '0.4.0', livingWorld: { persistenceFailures: world.npcPersistenceFailures } }));
       return;
     }
     if (request.method !== 'GET' && request.method !== 'HEAD') { response.writeHead(405).end(); return; }

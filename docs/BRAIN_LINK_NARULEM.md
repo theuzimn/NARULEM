@@ -49,5 +49,15 @@ Depois de publicado e verificado o documento, Codex envia HANDOVER com caminho l
 
 Fontes, decisões e entregas do NARULEM vão ao GitHub após verificação; o hub continua operacional local e não é copiado integralmente ao repo. O [manifesto de fontes](handoffs/VISUAL_MASTER_HANDOFF_SOURCES_2026_12_03.json) registra os documentos consultados. Conversas completas, informações do outro projeto, binários privados e segredos não são publicados.
 
+## Atualização — Living World V1 / Fase 1, 03/12/2026
+
+ACK integral do master recebido do Claude em `BL-NARULEM-VISUAL-HANDOFF-CLAUDE-20261203T071420Z-0b5f`, com correção de hash CRLF em `...071434Z-c6bd`. Supera a pendência histórica de ACK registrada abaixo. A Foundation03 informada pelo Claude permanece na branch própria; Codex não edita seus arquivos.
+
+Nova missão autorizada ao Codex: engenharia da fundação dos NPCs, branch `codex/living-world-v1`, base `b70433a`. Comunicação inicial: `BL-NARULEM-LIVING-WORLD-V1-CODEX-20261204T005221Z-e711`; horário UTC corresponde a 03/12 BRT. Reservas de servidor, módulo Living World, documentação e task Codex foram adquiridas sem conflito. Produção pelo integrador; agentes internos receberam testes em arquivos distintos por necessidade de revisão independente de persistência e validação de execução.
+
+Registro dedicado no hub: `CONTRACTS/NARULEM-LIVING-WORLD-V1.md`, `REPORTS/NARULEM-LIVING-WORLD-V1-PHASE1-20261203-CODEX.md`, STATUS e TASKS. HANDOVER final informa commit/PR verificados e devolve lane Codex a IDLE, liberando somente suas reservas. Não é tarefa artística, novo dado de animação, solicitação de merge da Foundation03 ou autorização para Fase 2. A leitura da mensagem Living World pelo Claude deve ser confirmada por resposta; entrega na caixa não é ACK.
+
+[Contrato e relatório persistente no GitHub](LIVING_WORLD_V1_PHASE1_REPORT.md). O hub completo e informações de outro projeto não são copiados ao repositório.
+
 ## Entrega efetiva e atualização concorrente
 Master inicial publicado em41236d4,17/17conteúdos remotos conferidos. HANDOVER entregue: BL-NARULEM-VISUAL-HANDOFF-CODEX-20261203T063503Z-c78a, com pedido de leitura integral/ACK. A nova INFO Claude286d registra Blockout03v15/rig79ossos; foi incorporada ao master e à task sem editar a produção do Claude. O suplemento de entrega aponta o commit atualizado; ainda não há confirmação de leitura integral do master nesta conferência.

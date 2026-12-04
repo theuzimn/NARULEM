@@ -19,7 +19,7 @@ interface ElyraContext {
 export class ElyraService {
  private gatherAt=new Map<string,number>();
  constructor(private repository:PlayerRepository,private context:ElyraContext){}
- warden(player:PlayerState):void {
+ warden(player:PlayerState,greeting=''):void {
   const quest=player.elyraQuest;
   let text:string;
   if(quest.status==='NOT_STARTED'){
@@ -34,7 +34,7 @@ export class ElyraService {
    text='O arco da nascente leva de volta às ruínas. Na copa mais alta, o orvalho nunca termina. Trate os galhos caídos como presentes; não fira árvores vivas.';
   }else text=`Memória das Raízes: totens ${quest.totems.length}/3 · Ancião ${quest.eliteDefeated?'liberto':'a libertar'} · Flor ${quest.flowerCollected?'colhida':'aguarda chuva ou neblina'}. A copa tem um caminho que o chão não revela.`;
   this.repository.save(player);
-  this.context.send(player.id,{type:'dialogue',title:'Flora • Memória das Raízes',text});
+  this.context.send(player.id,{type:'dialogue',title:'Flora • Memória das Raízes',text:greeting+text});
  }
  interact(player:PlayerState):boolean {
   if(player.region!=='elyra')return false;

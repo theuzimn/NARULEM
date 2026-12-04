@@ -1,5 +1,15 @@
 # Arquitetura do Narulem
 
+## Living World V1 / Fase 1 — implementação na branch de engenharia
+
+`server/src/living-world/model.ts` define identidade/perfil, evento com procedência, relação direcional e decisor puro. `repository.ts` do módulo implementa `NpcRepository` na conexão SQLite existente, com schema NPC 1 separado, receipts idempotentes, savepoints e memória limitada. `service.ts` adapta interação/percepção e normaliza o relógio da simulação.
+
+O `WorldRepository` estende `PlayerRepository` com `npcs`; a implementação existente compõe o repositório social. `GameWorld` mantém autoridade de proximidade/vida/cooldown, escolhe saudação e observa somente hit/morte próximos de ator conhecido. `ElyraService.warden` recebe prefixo opcional sem alterar a quest. `/health.livingWorld.persistenceFailures` expõe degradação sem revelar identidades.
+
+Não há comando social do cliente, novo snapshot/contrato visual, banco paralelo, loop de escrita por frame ou gerador fictício de encontros. Relações NPC–NPC são infraestrutura confiável para produtores futuros. Falha social faz rollback e é observável, preservando o fluxo legado; ainda não existe replay/outbox nem transação única com recompensa/combate.
+
+[Relatório, migração, regras e testes](LIVING_WORLD_V1_PHASE1_REPORT.md). Entrega em `codex/living-world-v1`; não presumir integração na main por este documento.
+
 ## Caminhos reais confirmados na importação — 12/10/2026
 
 - `client/src/main.ts`:boot; `network.ts`:WebSocket; `game/WorldScene.ts`:cena; `game/actors.ts`:apresentação; `presentation-lab.ts`:Lab.

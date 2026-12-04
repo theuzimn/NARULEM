@@ -10,11 +10,12 @@ import { canUse, parryResult } from './combat.js';
 import { makeEnemy, tickEnemies, tickProjectiles, type EnemyRuntime } from './enemies.js';
 import { addItem, countItem, removeItem } from './inventory.js';
 import { guardDialogue, updateQuest } from './quest.js';
-import type { PlayerRepository } from './repository.js';
+import type { WorldRepository } from './repository.js';
 import { attackDuration, weaponContact } from './weapon-combat.js';
 import { canCancelAttack } from '../../shared/combat-timing.js';
 import { EnvironmentService } from './environment.js';
 import { ElyraService, newElyraQuest } from './elyra.js';
+import { LivingWorldService } from './living-world/service.js';
 
 export interface PlayerRuntime { input: InputState; lastInput: number; staminaSpent: number; interactionAt: number; lastGrounded: number; jumpBufferedUntil: number; pendingAttack:{skill:boolean;until:number;weaponId:WeaponId}|null }
 export class GameWorld {
@@ -28,6 +29,9 @@ export class GameWorld {
   readonly bossParticipants = new Set<string>();
   readonly environment = new EnvironmentService();
   readonly elyra:ElyraService;
+  readonly livingWorld: LivingWorldService;
+  /** Observable degradation; memory failures never deny an existing quest or combat action. */
+  npcPersistenceFailures = 0;
   private bossParticipantPlayers = new Map<string, PlayerState>();
   private attackTargets = new Map<string, Map<number, Set<string>>>();
   private attackSerial = 0;
@@ -36,7 +40,8 @@ export class GameWorld {
   bossStartedAt = 0;
   private eventId = 0;
   private events: GameEvent[] = [];
-  constructor(readonly repository: PlayerRepository, readonly send: (playerId: string, message: ServerMessage) => void = () => {}, readonly log: (message: string) => void = console.log) {
+  constructor(readonly repository: WorldRepository, readonly send: (playerId: string, message: ServerMessage) => void = () => {}, readonly log: (message: string) => void = console.log) {
+    this.livingWorld = new LivingWorldService(repository.npcs, this.now);
     this.elyra=new ElyraService(repository,{now:()=>this.now,weather:()=>this.environment.current('elyra',this.now).kind,send:this.send,event:event=>this.event(event),log:this.log});
     for (const spawn of ENEMY_SPAWNS) this.spawnEnemy(spawn.id, spawn.kind, spawn.region, spawn.x);
     for (const [id, region, x, kind] of [
@@ -285,17 +290,20 @@ export class GameWorld {
     const near = (object: {x: number; y: number}) => Math.hypot(p.x - object.x, p.y - object.y) <= CONFIG.interactionRange;
     const npc = region.npcs.find(near);
     if (npc) {
+      let greeting = '';
+      try { greeting = this.livingWorld.interact(p.region, npc, p.id, this.now).greeting + '\n\n'; }
+      catch (error) { this.npcMemoryFailure(error); }
       this.event({type:'interact',region:p.region,x:p.x,y:p.y,actorId:p.id,targetId:npc.id});
-      if(npc.id==='warden')this.elyra.warden(p);
+      if(npc.id==='warden')this.elyra.warden(p,greeting);
       else if (npc.id === 'guard') {
         const result = guardDialogue(p);
-        this.send(p.id, { type: 'dialogue', title: 'Guarda • Ecos das Ruínas', text: result.text });
+        this.send(p.id, { type: 'dialogue', title: 'Guarda • Ecos das Ruínas', text: greeting + result.text });
         if (result.completed) { this.progressionRewards(p); this.repository.save(p); this.log(`quest completada: ${p.name}`); }
       } else if(npc.id==='smith'){
         const reward=WEAPON_LIST.find(w=>w.acquisition==='npc'&&!p.obtainedRewards.includes(`smith:${w.id}`));
         if(reward)this.repository.grantReward(p,`smith:${reward.id}`,[{itemId:reward.id,quantity:1}]);
-        this.send(p.id,{type:'dialogue',title:'Ferreiro • Arsenal de treino',text:reward?`Receba ${reward.name}. Cada categoria pede um ritmo diferente. Equipe pelo inventário; volte a falar comigo para experimentar outra das dez armas do vale. Materiais aguardam uma futura oficina de criação.`:'As dez armas de treino já são suas. As ruínas guardam juramentos; na gruta há um suporte de armas claras. A forja completa ainda está sendo preparada.'});
-      }else this.send(p.id, { type: 'dialogue', title: npc.name, text: 'Minha avó dizia que a primeira luz nunca abandonou a pedra. Na gruta, onde a água deixa de cantar, uma parede espera alguém que esqueceu de acreditar nela.' });
+        this.send(p.id,{type:'dialogue',title:'Ferreiro • Arsenal de treino',text:greeting+(reward?`Receba ${reward.name}. Cada categoria pede um ritmo diferente. Equipe pelo inventário; volte a falar comigo para experimentar outra das dez armas do vale. Materiais aguardam uma futura oficina de criação.`:'As dez armas de treino já são suas. As ruínas guardam juramentos; na gruta há um suporte de armas claras. A forja completa ainda está sendo preparada.')});
+      }else this.send(p.id, { type: 'dialogue', title: npc.name, text: greeting + 'Minha avó dizia que a primeira luz nunca abandonou a pedra. Na gruta, onde a água deixa de cantar, uma parede espera alguém que esqueceu de acreditar nela.' });
       return;
     }
     if(this.elyra.interact(p)){this.event({type:'activate',region:p.region,x:p.x,y:p.y,actorId:p.id});return;}
@@ -413,6 +421,18 @@ export class GameWorld {
   event(event: Omit<GameEvent, 'id'>): void {
     this.events.push({ ...event, time:this.now, id: ++this.eventId });
     if (this.events.length > 300) this.events.shift();
+    if ((event.type === 'hit' || event.type === 'death') && event.actorId) {
+      const player = this.players.get(event.actorId), enemy = this.enemies.get(event.actorId);
+      const actor = player ?? enemy;
+      if (actor?.region === event.region) {
+        try { this.livingWorld.observeDanger(event, { kind: player ? 'player' : 'enemy', id: actor.id }, this.now); }
+        catch (error) { this.npcMemoryFailure(error); }
+      }
+    }
+  }
+  private npcMemoryFailure(error: unknown): void {
+    this.npcPersistenceFailures++;
+    this.log(`living-world persistence failure #${this.npcPersistenceFailures}: ${error instanceof Error ? error.message : String(error)}`);
   }
   flushEvents(): GameEvent[] { const events = this.events; this.events = []; return events; }
   snapshot(): WorldSnapshot {

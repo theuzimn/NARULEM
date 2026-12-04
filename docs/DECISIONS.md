@@ -144,6 +144,14 @@ Memória central: NARULEM_VISUAL_MASTER_HANDOFF.md. Filas: tasks/CLAUDE_CURRENT_
 
 Preservar arte e fontes. Aprovação técnica/100% operacional não é aprovação estética. D-016/D-017 permanecem válidas; suas menções anteriores Sol/Codex são históricas: futuros contratos cabem ao Codex e produção visual ao Claude.
 
+## D-019 — Fundação incremental do Living World no servidor existente
+
+Status: **IMPLEMENTADA/TESTADA na branch `codex/living-world-v1`, para integração**, 03/12/2026. Escopo autorizado pelo usuário: somente Fase 1, preservando arte e sistemas existentes. Escolhas técnicas do Codex detalhadas no [relatório](LIVING_WORLD_V1_PHASE1_REPORT.md).
+
+Reutilizar quatro NPCs reais, identidade autenticada do jogador e SQLite existente. Perfis originais/versionados; memória e relações inicialmente vazias, fatos com origem autoritativa, relações direcionais e decisão determinística. Sem histórias fictícias ou LLM, sem duplicar quest/recompensa. NPC–NPC começa pelo contrato servidor testado; encontros e rotinas ficam para missão posterior.
+
+Dedupe e mutações sociais atômicos por NPC; 128 memórias recentes, receipts duráveis, sem política de poda de receipts ainda. Conversa dá familiaridade limitada e não confiança. Falha social é registrada e não bloqueia regras legadas; recuperação durável ainda pendente. Nenhuma aprovação de arte, alteração de contrato visual ou autorização de Fase 2 é inferida.
+
 ## Como adicionar decisão
 
 Adicionar uma entrada `D-XXX` com:

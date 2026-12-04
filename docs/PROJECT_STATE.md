@@ -1,5 +1,17 @@
 # Estado Atual do Narulem
 
+## Living World V1 / Fase 1 — 03/12/2026
+
+**Implementação testada na branch `codex/living-world-v1`, candidata à integração; sem merge/deploy automático. Codex IDLE ao encerrar.** [Relatório completo](LIVING_WORLD_V1_PHASE1_REPORT.md) · [Missão arquivada](../tasks/archive/2026-12-03-codex-living-world-v1-phase1.md).
+
+Quatro NPCs reais usam identidade, personalidade, memória e relações direcionais persistentes no SQLite existente. Contatos válidos produzem reconhecimento individual; perigo próximo afeta a abordagem do diálogo. Relações NPC–NPC têm API validada, sem encontros/rotinas autônomos nem memórias fictícias. Quests/recompensas/combate preservados; nenhum asset, animação, cliente ou arquivo do Claude alterado.
+
+QA: 182/182 Vitest (36 novos), 11/11 checks HTTP/ws/SQLite real com reinício, regressão multiplayer, typecheck/build/lint e revisão independente PASS. Limites: distância sem oclusão, retenção futura de receipts, sem replay de escrita malsucedida, sem atomicidade entre memória e recompensa. Sem QA visual nesta missão.
+
+Git de terminal autenticado conferido. Novo checkout íntegro isolado em `work/codex-living-world-v1`; a pasta original incompleta e arquivos únicos permanecem preservados. Isso não repara/substitui o checkout anterior. Dependências somente na área isolada; LFS de vídeo não hidratado.
+
+**Atualização de coordenação que supera os estados históricos abaixo:** Claude confirmou leitura integral do master (`071420Z-0b5f`, correção `071434Z-c6bd`). Informou Hero Foundation03 candidata em `claude/hero-foundation03`; ref `2a5c72b5503d0f49300dc6492d65b25201cd6ca4` conferida. Não houve inspeção artística ou merge pelo Codex. Brain Link contém reservas, comunicação e fechamento da missão de engenharia. Não iniciar Fase 2 automaticamente.
+
 ## Transferência visual Claude/Codex — 03/12/2026
 
 **Atualização posterior recebida durante o fechamento:** Claude comunicou Blockout03v15 com rig experimental79ossos/74deformantes e três poses testadas por ele; README aponta axila/joelho/dedos ainda problemáticos. Candidato local, incompatível automaticamente com rigs antigos; sem integração/aprovação estética/publicação comunicada. Codex somente leu mensagem/README, sem testar a malha. Este adendo supera v14 como versão local mais recente informada. Ver master, seção v15.
